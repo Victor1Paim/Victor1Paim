@@ -79,6 +79,12 @@
   "elevenlabs-music": {
    "segundos": 13333.0,
    "obs": "ESTIMATIVA: música ~US$ 0,80 por minuto gerado (créditos do plano). Preço por 1M de segundos."
+  },
+  "gemini-3-pro-image": {
+   "entrada_texto": 2.0,
+   "entrada_imagem": 2.0,
+   "saida_imagem": 120.0,
+   "obs": "ESTIMATIVA: ~1120 tokens por imagem 1K/2K (~US$ 0,13). Conferir na página de preços."
   }
  },
  "gratis": [
