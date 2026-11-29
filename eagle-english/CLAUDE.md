@@ -373,3 +373,11 @@ no Metricool. Depois o usuário pediu: "pode manter os posts da agenda já produ
 (27/11 19h, 28/11 9h/12h/19h) continuam saindo sozinhos no Instagram. Os avisos das 8h50, 11h50 e 17h50 conferem no Metricool se o
 post do horário está agendado: se sim, o usuário só posta no TikTok; se não, posta à mão no Instagram e no TikTok (arquivo + capa +
 legenda + comentário vão no aviso). Para voltar a agendar coisas novas, só se o usuário pedir.
+
+## CTA SÓ NO FINAL — SEM CHAMADA NO MEIO (29/11/2026, pedido do usuário — manda sobre "CHAMADA LEVE NO MEIO")
+O usuário notou que as views caíram depois que a chamada de ~6 s ("Tá curtindo a aula? No Eagle Primeira Classe tem muito mais…") passou a entrar
+no meio dos vídeos (entra cedo, aos ~60%, e quebra a retenção). **Regra nova: os vídeos levam SÓ o CTA completo no fim** (pc_* da variante do dia).
+`python3 scripts/montar_cta_produto.py anexar posts/<post> <variante>` já faz isso por padrão; a chamada do meio só volta com `--com-meio`.
+Não usar mais `--meio-em` nem conferir ponto do meio. Mantém: CTA de engajamento (Segue e comenta), CTA do produto no fim, "até 3x" (só Primeira Classe).
+Refeitos sem a chamada do meio em 29/11 (ainda não postados): Aulas 11 a 14 e ABC #5 "na rua". Aulas 1 a 10 e posts antigos ficam como foram postados.
+Acompanhar as views nas próximas semanas para ver se a retenção volta.

@@ -110,9 +110,8 @@ if __name__ == "__main__":
         d = AULAS[n]; print(f"=== AULA {n} {d['v']}", flush=True)
         post = montar(n, d); vozes(post)
         sh("python3", "scripts/montar_verbo.py", str(post))
-        t = ponto_meio(post, modelo)
-        args = [f"--meio-em={t:.1f}"] if t else []
-        sh("python3", "scripts/montar_cta_produto.py", "anexar", str(post), d["cta"], *args)
+        t = None   # 29/11: regra do usuário — só o CTA final, sem chamada do meio
+        sh("python3", "scripts/montar_cta_produto.py", "anexar", str(post), d["cta"])
         legenda(post, n, d)
         print(f"=== FIM AULA {n} (meio em {t})", flush=True)
     print("LOTE_FIM", flush=True)

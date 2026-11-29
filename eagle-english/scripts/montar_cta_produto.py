@@ -155,7 +155,7 @@ if __name__ == "__main__":
     if len(sys.argv) > 2 and sys.argv[1] == "anexar":
         args = [a for a in sys.argv[3:] if not a.startswith("--")]
         em = next((float(a.split("=")[1]) for a in sys.argv if a.startswith("--meio-em=")), None)
-        anexar(sys.argv[2], args[0] if args else None, None if "--sem-meio" in sys.argv else "pc_meio", em)
+        anexar(sys.argv[2], args[0] if args else None, "pc_meio" if "--com-meio" in sys.argv else None, em)   # 29/11: padrão = SÓ o CTA final (chamada do meio só com --com-meio)
     else:
         for n in (sys.argv[1:] or ROTACAO):
             montar(n)
