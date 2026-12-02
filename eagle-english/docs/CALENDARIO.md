@@ -59,8 +59,8 @@ Os antigos com mascote (sorvete, prova de comidas, passeio, grande/pequeno etc.)
 | dom 29/11 | Aula 10 · THINK | ABC #5 (na rua: com licença, desculpa, onde fica) | Repita #6 | ✅ ✅ ✅ |
 | seg 30/11 | Aula 11 · COME | Lista 12: rotina da manhã | Caderno #4 | ✅ 🎬 🎬 |
 | ter 01/12 | Aula 12 · WANT | 19h MEME 01 (cursinho, pronto) | INICIANTE × NATIVO #2 | ✅ ✅ 🎬 |
-| qua 02/12 | Aula 13 · GIVE | ABC #6 (no trabalho) | NÃO CONFUNDA #1 (pronto) | ✅ 🎬 🎬 |
-| qui 03/12 | Aula 14 · TELL | 19h CENA DE FILME #1 (aguarda vídeo do usuário) | PRONÚNCIA ✗/✓ #1 (pronto) | ✅ ⏳ 🎬 |
+| qua 02/12 | Aula 13 · GIVE | ABC #6 (no trabalho) | NÃO CONFUNDA #1 (pronto) | ✅ ✅ ✅ |
+| qui 03/12 | Aula 14 · TELL | 19h ABC #7 (na farmácia; no lugar da cena de filme, sem vídeo no Drive) | PRONÚNCIA ✗/✓ #1 (pronto) | ✅ ✅ ✅ |
 | sex 04/12 | Aula 15 · FEEL | Lista 12: emoções | A PRONÚNCIA É IGUAL #1 (pronto) | 🎬 🎬 🎬 |
 | sáb 05/12 | Aula 16 · LOOK | 19h MEME (aguarda vídeo do usuário) | INICIANTE × NATIVO #3 | 🎬 ⏳ 🎬 |
 | dom 06/12 | Aula 17 · NEED | ABC #7 (no telefone) | Repita #7 | 🎬 🎬 🎬 |
