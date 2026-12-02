@@ -1,5 +1,8 @@
 # Rotina de stories · Eagle English (24/11/2026)
 
+> **01/12: SUBSTITUÍDA.** Agora são 2 a 3 stories por dia, todos para o infoproduto (dor + enquete → solução → link), postados juntos às 12h.
+> Ver a seção "STORIES: 2 A 3 POR DIA" do CLAUDE.md. O resto deste arquivo vale só para os links com UTM e as regras de texto.
+
 Stories são para quem JÁ segue: aprofundar, conversar e vender. 5 stories por dia, pedido (adesivo) no story 4.
 Gerar: `posts/<data>_stories/stories.json` → `python3 scripts/montar_stories.py posts/<data>_stories` (story_1…5.png).
 Modelos: `posts/2026-11-26_stories/` (CTA de produto) e `posts/2026-11-27_stories/` (CTA do quiz).

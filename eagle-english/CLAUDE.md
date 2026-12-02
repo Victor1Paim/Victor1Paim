@@ -381,3 +381,12 @@ no meio dos vídeos (entra cedo, aos ~60%, e quebra a retenção). **Regra nova:
 Não usar mais `--meio-em` nem conferir ponto do meio. Mantém: CTA de engajamento (Segue e comenta), CTA do produto no fim, "até 3x" (só Primeira Classe).
 Refeitos sem a chamada do meio em 29/11 (ainda não postados): Aulas 11 a 14 e ABC #5 "na rua". Aulas 1 a 10 e posts antigos ficam como foram postados.
 Acompanhar as views nas próximas semanas para ver se a retenção volta.
+
+## STORIES: 2 A 3 POR DIA, SÓ PARA O INFOPRODUTO (01/12/2026, pedido do usuário — manda sobre "STORIES DIÁRIOS")
+Acabou a rotina de 5 stories (abertura · frase do dia · quiz · CTA · resposta). Agora são **no máximo 3 stories por dia, todos levando ao
+Eagle Primeira Classe** (sem frase do dia nem quiz de inglês). Sequência padrão, postada junto às 12h (aviso das 11h50):
+1. **Dor/identificação** do público do dia + adesivo de ENQUETE (ex.: "Já pagou curso e não aprendeu?" SIM / NÃO).
+2. **Solução**: o que o curso faz diferente (aula curtinha, frase pronta, pronúncia escrita), com print/tela real do material se couber.
+3. **Pedido** com adesivo LINK: quiz ("Descubra onde você trava") ou oferta ("Ver o Eagle Primeira Classe"), alternando.
+Públicos em rodízio: seg/qui já tentou · ter/sex mãe/pai · qua/sáb viagem · dom não só prova. Links com UTM (docs/ROTINA_STORIES.md).
+Mesmo `scripts/montar_stories.py` (frames no stories.json, sem a lista "frases"). Sem preço, sem número inventado, sem urgência falsa.
