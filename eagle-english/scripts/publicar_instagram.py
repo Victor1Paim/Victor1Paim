@@ -2,10 +2,12 @@
 """Publica um post no @eagle.english.br pela API do Instagram — SÓ depois da aprovação do usuário (pedido 03/12: "deixe pronto e eu aprovo").
 Uso (em eagle-english/, com a mídia já commitada e enviada ao GitHub):
   python3 scripts/publicar_instagram.py posts/<post> --so-preparar   # sobe a mídia e confere, NÃO publica (teste)
-  python3 scripts/publicar_instagram.py posts/<post>                 # publica + comentário fixado (só com o "aprovado" do usuário)
+  python3 scripts/publicar_instagram.py posts/<post>                 # publica + comentário (03/12: o usuário autorizou publicar os posts DIÁRIOS no próprio dia)
+Travas: só publica post com a data de hoje no nome; não publica de novo se a 1ª linha da legenda já está num post recente.
 Carrossel = slides/*.png · Reels = video/final.mp4 + video/capa.png. Legenda e comentário vêm do legenda.md.
 """
 import json, os, re, subprocess, sys, time, urllib.parse, urllib.request
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 IG = "17841427307076698"
@@ -56,8 +58,15 @@ def esperar(cid):
 def main():
     post = (PROJ / sys.argv[1]).resolve() if not Path(sys.argv[1]).is_absolute() else Path(sys.argv[1])
     so_preparar = "--so-preparar" in sys.argv
+    hoje = (datetime.now(timezone.utc) - timedelta(hours=3)).strftime("%Y-%m-%d")
+    if not so_preparar and not post.name.startswith(hoje):
+        sys.exit(f"{post.name} não é de hoje ({hoje}): só publico no dia do post")
     md = (post / "legenda.md").read_text()
     legenda, comentario = bloco(md, "Legenda"), bloco(md, "Comentário fixado")
+    l1 = legenda.splitlines()[0].strip() if legenda else ""
+    for m in api("GET", f"{IG}/media", fields="caption,permalink", limit=10).get("data", []):
+        if l1 and (m.get("caption") or "").strip().startswith(l1):
+            print(f"JÁ PUBLICADO (não publico de novo): {m.get('permalink')}"); return
     slides = sorted((post / "slides").glob("*.png"))
     if slides:
         filhos = []
@@ -71,7 +80,7 @@ def main():
         r = api("POST", f"{IG}/media", media_type="CAROUSEL", children=",".join(filhos), caption=legenda)
     else:
         r = api("POST", f"{IG}/media", media_type="REELS", video_url=url_publica(post / "video/final.mp4"),
-                cover_url=url_publica(post / "video/capa.png"), caption=legenda, share_to_feed="true")
+                cover_url=url_publica(next(c for c in [post / "video/capa.png", post / "capa.png"] if c.exists())), caption=legenda, share_to_feed="true")
     if "error" in r:
         sys.exit(f"erro ao preparar: {r['error'].get('message')}")
     cid = r["id"]

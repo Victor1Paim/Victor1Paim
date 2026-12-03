@@ -400,4 +400,10 @@ depois de o usuário decidir como (aprovar antes ou automático). Se o token sum
 
 ## RESPOSTAS "APRENDER" E PUBLICAÇÃO COM APROVAÇÃO (03/12/2026)
 - `scripts/responder_aprender.py`: direct com o link do teste + resposta pública "te mandei no direct". Roda no passo (0) dos avisos 8h50/11h50/17h50. **Só envia das 8h às 22h (Brasília), nunca de madrugada.** Estado (usuários já respondidos) fica no scratchpad, fora do git.
-- `scripts/publicar_instagram.py posts/<post> [--so-preparar]`: sobe carrossel/reels pela API e publica com comentário. **Só publicar depois do "aprovado" do usuário** ("deixe pronto e eu aprovo"). A mídia precisa estar commitada e com push (usa raw.githubusercontent).
+- `scripts/responder_stories.py`: direct com o link do teste (utm_campaign=story) para quem responde/reage aos stories (até 23h depois; 8h–22h).
+- `scripts/publicar_instagram.py posts/<post> [--so-preparar]`: sobe carrossel/reels pela API e publica com comentário. Nos avisos o post do horário é
+  PREPARADO (--so-preparar) e o usuário responde "aprovado"; **só publicar depois do aprovado daquele post e só no dia dele** (pedido 03/12: aprovações
+  só no dia, pois o calendário vai ser reorganizado). Travas no script: só publica post com a data de hoje; não publica de novo o que já está no perfil.
+  A mídia precisa estar commitada e com push (usa raw.githubusercontent).
+- Token novo (03/12, usuário do sistema "Conversions API System User", validade Nunca) já tem instagram_manage_insights e ads_management.
+  Página do Facebook "English Eagle" id 1468837552975125. NUNCA clicar/pedir "Anular tokens" (derruba o token em uso).
