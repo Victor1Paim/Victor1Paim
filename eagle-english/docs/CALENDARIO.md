@@ -63,8 +63,15 @@ Os antigos com mascote (sorvete, prova de comidas, passeio, grande/pequeno etc.)
 | qui 03/12 | Aula 14 · TELL | 19h ABC #7 (na farmácia; no lugar da cena de filme, sem vídeo no Drive) | PRONÚNCIA ✗/✓ #1 (pronto) | ✅ ✅ ✅ |
 | sex 04/12 | Aula 15 · FEEL | Lista 12: emoções | A PRONÚNCIA É IGUAL #1 (pronto) | ✅ ✅ ✅ |
 | sáb 05/12 | Aula 16 · LOOK | 19h MEME 04 (Chaves, pronto) | INICIANTE × NATIVO #3 | 🎬 ✅ 🎬 |
-| dom 06/12 | Aula 17 · NEED | ABC #7 (no telefone) | Repita #7 | 🎬 🎬 🎬 |
-(Memes já prontos, NÃO refazer: ter 08/12 → posts/2026-12-08_meme-05-gringo · sáb 12/12 → posts/2026-12-12_meme-06-mais-ou-menos. Aula do dia 05/12 deve usar CTA ≠ pc_ja_tentou; 08/12 ≠ pc_viagem; 12/12 ≠ pc_nao_so_prova.)
+| dom 06/12 | Aula 17 · NEED | ABC #8 (no telefone) | Repita #7 | 🎬 🎬 🎬 |
+| seg 07/12 | Aula 18 · FIND | Lista 12: no aeroporto | VOCABULÁRIO COM EMOJI #1 | 🎬 🎬 🎬 |
+| ter 08/12 | Aula 19 · LEAVE | 19h MEME 05 (gringo, pronto: posts/2026-12-08_meme-05-gringo) | INICIANTE × NATIVO #4 | 🎬 ✅ 🎬 |
+| qua 09/12 | Aula 20 · PUT | ABC #9 (no hotel) | NÃO CONFUNDA #2 | 🎬 🎬 🎬 |
+| qui 10/12 | Aula 21 · BUY | 19h CENA DE FILME (se não houver vídeo no Drive: ABC #10 no mercado) | PRONÚNCIA ✗/✓ #2 | 🎬 ⏳ 🎬 |
+| sex 11/12 | Aula 22 · EAT | Lista 12: Natal | A PRONÚNCIA É IGUAL #2 | 🎬 🎬 🎬 |
+| sáb 12/12 | Aula 23 · DRINK | 19h MEME 06 (mais ou menos, pronto: posts/2026-12-12_meme-06-mais-ou-menos) | INICIANTE × NATIVO #5 | 🎬 ✅ 🎬 |
+| dom 13/12 | Aula 24 · SLEEP | ABC #11 (festa de fim de ano) | Repita #8 | 🎬 🎬 🎬 |
+(Memes prontos NÃO se refazem. CTA de produto da Aula ≠ do meme no mesmo dia: 05/12 ≠ pc_ja_tentou · 08/12 ≠ pc_viagem · 12/12 ≠ pc_nao_so_prova. Aulas 16 LOOK e 17 NEED entraram fora da ordem da série; a partir da 18 segue docs/SERIE_VERBO_DO_DIA.md pulando os já usados.)
 (O usuário postou Aula 1 + ABC #1 + Repita #3 + Lista 12 comandos + Caderno #1 até sex 20/11; a série segue 1 aula por dia. Thanksgiving = qui 26/11, Black Friday = sex 27/11.)
 Regras do conteúdo: frases A1 verdadeiras e naturais; no ABC as erradas são traduções literais plausíveis (I'm delayed, I lack you);
 cada Lista 12 com tema único; nunca repetir frase de um post anterior; capas sem revelar respostas.
