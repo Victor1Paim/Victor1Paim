@@ -423,3 +423,9 @@ depois de o usuário decidir como (aprovar antes ou automático). Se o token sum
   dividindo o material que já existe (10 aulas, 2.100 frases com pronúncia, MP3, mapas mentais, cola de viagem, checklist,
   caderno de exercícios). Não mexer em preço/página/robô até o usuário retomar; ao retomar, ajustar `respostas_instagram.json`,
   a página `/oferta` e as linhas pc_* da bíblia.
+  - Ideia de referência (03/12, anúncio que o usuário mandou): "300 mapas de inglês com áudio, do A1 ao C2" — 50 mapas por
+    nível, cada mapa = tema central (ex.: verbo to be, present continuous, condicional 3, inversões) com ramos, "veja e
+    ouça" (frases + tradução), "erro comum de brasileiro", exercício "sua vez" e QR code para o áudio. Anúncio em vídeo
+    folheando um mapa por nível (A1→C2) e fechando com preço único + "toque em Saiba mais". Usar como modelo para o
+    produto central/upsell (nossos mapas mentais + MP3 já existentes podem virar a "trilha por nível").
+- Créditos dos memes 05/12, 08/12 e 12/12: o usuário aprovou como estão.
