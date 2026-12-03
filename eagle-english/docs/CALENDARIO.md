@@ -61,7 +61,7 @@ Os antigos com mascote (sorvete, prova de comidas, passeio, grande/pequeno etc.)
 | ter 01/12 | Aula 12 · WANT | 19h MEME 01 (cursinho, pronto) | INICIANTE × NATIVO #2 | ✅ ✅ 🎬 |
 | qua 02/12 | Aula 13 · GIVE | ABC #6 (no trabalho) | NÃO CONFUNDA #1 (pronto) | ✅ ✅ ✅ |
 | qui 03/12 | Aula 14 · TELL | 19h ABC #7 (na farmácia; no lugar da cena de filme, sem vídeo no Drive) | PRONÚNCIA ✗/✓ #1 (pronto) | ✅ ✅ ✅ |
-| sex 04/12 | Aula 15 · FEEL | Lista 12: emoções | A PRONÚNCIA É IGUAL #1 (pronto) | 🎬 🎬 🎬 |
+| sex 04/12 | Aula 15 · FEEL | Lista 12: emoções | A PRONÚNCIA É IGUAL #1 (pronto) | ✅ ✅ ✅ |
 | sáb 05/12 | Aula 16 · LOOK | 19h MEME (aguarda vídeo do usuário) | INICIANTE × NATIVO #3 | 🎬 ⏳ 🎬 |
 | dom 06/12 | Aula 17 · NEED | ABC #7 (no telefone) | Repita #7 | 🎬 🎬 🎬 |
 (O usuário postou Aula 1 + ABC #1 + Repita #3 + Lista 12 comandos + Caderno #1 até sex 20/11; a série segue 1 aula por dia. Thanksgiving = qui 26/11, Black Friday = sex 27/11.)
