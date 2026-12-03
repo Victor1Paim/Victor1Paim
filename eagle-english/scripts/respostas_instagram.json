@@ -1,0 +1,70 @@
+{
+ "_sobre": "Palavras-chave dos comentários → direct + resposta pública (03/12). Usado por scripts/responder_aprender.py. A 1ª palavra que bater (na ordem abaixo) decide. Comentário curto (até 'max_letras' letras) para não responder conversa longa. Sem preço, sem número inventado, sem urgência falsa.",
+ "links": {
+  "quiz": "https://eagle-viagem.vercel.app/?utm_source=instagram&utm_medium=dm&utm_campaign={campanha}",
+  "oferta": "https://eagle-viagem.vercel.app/oferta?utm_source=instagram&utm_medium=dm&utm_campaign={campanha}"
+ },
+ "chaves": [
+  {
+   "nome": "preco",
+   "palavras": ["preco", "valor", "quantocusta", "quanto", "custa", "investimento"],
+   "max_letras": 40,
+   "link": "oferta",
+   "direct": "Oi! 🦅 Te mando aqui todos os detalhes do Eagle Primeira Classe: o que vem no curso e a forma de pagamento (pagamento único, sem mensalidade, dá pra parcelar em até 3x no cartão) 👇\n{link}",
+   "publicas": [
+    "Te mandei todos os detalhes no direct 📩🦅",
+    "Enviei no seu direct! 📩 Lá tem tudo sobre o curso 🇺🇸",
+    "Corre no direct que te mandei as informações 📩"
+   ]
+  },
+  {
+   "nome": "curso",
+   "palavras": ["curso", "comofunciona", "funciona", "info", "informacao", "informacoes", "detalhes", "saibamais"],
+   "max_letras": 40,
+   "link": "oferta",
+   "direct": "Oi! 🦅 O Eagle Primeira Classe é inglês do jeito fácil: aula curtinha, frase pronta do dia a dia e pronúncia escrita do jeito que se lê, sem decoreba e sem mensalidade. Tudo explicado aqui 👇\n{link}",
+   "publicas": [
+    "Te expliquei tudo no direct 📩🦅",
+    "Mandei no seu direct como funciona! 📩",
+    "Enviado! 📩 Dá uma olhada no direct 🇺🇸"
+   ]
+  },
+  {
+   "nome": "filho",
+   "palavras": ["filho", "filha", "filhos", "meufilho", "minhafilha", "criancas"],
+   "max_letras": 40,
+   "link": "quiz",
+   "direct": "Oi! 🦅 Dá pra aprender junto em casa, sem mensalidade cara! Faz esse teste de 1 minuto (pode fazer com ele) e descobre onde vocês travam e o jeito mais fácil de destravar 👇\n{link}",
+   "publicas": [
+    "Te mandei no direct um jeito fácil de aprender junto em casa 📩👩‍👦",
+    "Enviei no direct! 📩 Bora destravar o inglês da família 🦅"
+   ]
+  },
+  {
+   "nome": "viagem",
+   "palavras": ["viagem", "viajar", "vouviajar", "disney", "intercambio"],
+   "max_letras": 40,
+   "link": "quiz",
+   "direct": "Oi! 🦅 Pra não travar na viagem: faz esse teste rápido de 1 minuto e descobre onde você trava no inglês e o jeito mais fácil de chegar falando 👇\n{link}",
+   "publicas": [
+    "Te mandei no direct o caminho pra não travar na viagem ✈️📩",
+    "Enviei no direct! 📩 Boa viagem antecipada 🦅✈️"
+   ]
+  },
+  {
+   "nome": "aprender",
+   "palavras": ["aprend", "quero", "euquero", "teste", "link", "destravar", "manda", "eu"],
+   "palavra_exata": ["eu", "manda", "link"],
+   "max_letras": 20,
+   "link": "quiz",
+   "direct": "Oi! 🦅 Que bom que você quer aprender! Faz esse teste rápido de 1 minuto e descobre onde você trava no inglês e o jeito mais fácil pra destravar, sem decoreba e sem mensalidade 👇\n{link}",
+   "publicas": [
+    "Te mandei no direct a solução pra destravar seu inglês 📩🦅",
+    "Acabei de te enviar no direct o caminho pra destravar o inglês! Corre lá 📩",
+    "Mandei no seu direct! 📩 Lá tem o jeito mais fácil pra destravar seu inglês 🇺🇸",
+    "Bora destravar esse inglês! 💪 Te enviei tudo no direct 📩",
+    "Enviado! 📩 Dá uma olhada no direct, tem a solução pra você destravar 🦅"
+   ]
+  }
+ ]
+}

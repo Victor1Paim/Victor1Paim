@@ -41,6 +41,31 @@ def api(metodo, caminho, **params):
         return {"error": json.loads(e.read() or b"{}").get("error", {"message": str(e)})}
 
 
+CFG = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "respostas_instagram.json")))
+
+
+def classificar(txt):
+    """Devolve a chave (dict do respostas_instagram.json) que o comentário pede, ou None."""
+    t = unicodedata.normalize("NFKD", (txt or "").lower()).encode("ascii", "ignore").decode()
+    t = re.sub(r"[^a-z]", "", t)
+    if not t:
+        return None
+    for k in CFG["chaves"]:
+        if len(t) > k.get("max_letras", 20):
+            continue
+        exatas = set(k.get("palavra_exata", []))
+        if t in exatas or any(p in t for p in k["palavras"] if p not in exatas):
+            return k
+    import difflib
+    if len(t) <= 20 and difflib.SequenceMatcher(None, t, "aprender").ratio() >= 0.75:
+        return CFG["chaves"][-1]
+    return None
+
+
+def montar_direct(k):
+    return k["direct"].replace("{link}", CFG["links"][k["link"]].replace("{campanha}", k["nome"]))
+
+
 def eh_aprender(txt):
     t = unicodedata.normalize("NFKD", txt.lower()).encode("ascii", "ignore").decode()
     t = re.sub(r"[^a-z]", "", t)
@@ -69,7 +94,7 @@ def main():
     pend = []
     for m in midia:
         for c in api("GET", f"{m['id']}/comments", fields="id,text,username,timestamp,replies{username}", limit=100).get("data", []):
-            if c["id"] in feitos or c.get("username") == "eagle.english.br" or not eh_aprender(c.get("text", "")):
+            if c["id"] in feitos or c.get("username") == "eagle.english.br" or not classificar(c.get("text", "")):
                 continue
             if any(r.get("username") == "eagle.english.br" for r in c.get("replies", {}).get("data", [])):
                 feitos.add(c["id"]); continue
@@ -84,6 +109,7 @@ def main():
         if velho:   # 03/12: o usuário pediu para focar só nos comentários novos; os antigos ficam sem resposta
             feitos.add(c["id"]); continue
         novos += 1
+        print(f"- {c['timestamp'][:16]} [{classificar(c.get('text',''))['nome']}] {c.get('text','')[:60]!r}")
         if teste:
             continue
         if velho:   # passou de 7 dias: a Meta não deixa mandar direct, só responde em público apontando a bio
@@ -91,13 +117,14 @@ def main():
             if "error" in pub:
                 print("  resposta pública NÃO foi:", pub["error"].get("message", "")[:120]); continue
         else:
-            dm = api("POST", f"{IG}/messages", recipient=json.dumps({"comment_id": c["id"]}), message=json.dumps({"text": DIRECT}))
+            k = classificar(c.get("text", ""))
+            dm = api("POST", f"{IG}/messages", recipient=json.dumps({"comment_id": c["id"]}), message=json.dumps({"text": montar_direct(k)}))
             if "error" in dm:
                 print("  direct NÃO foi:", dm["error"].get("message", "")[:120])
                 if dm["error"].get("code") in (4, 17, 32, 613):   # limite de chamadas da Meta: para e continua na próxima rodada
                     print("  limite da Meta atingido, paro aqui"); break
                 continue   # sem direct não responde em público dizendo que mandou
-            pub = api("POST", f"{c['id']}/replies", message=random.choice(PUBLICAS))
+            pub = api("POST", f"{c['id']}/replies", message=random.choice(k["publicas"]))
             if "error" in pub:
                 print("  resposta pública NÃO foi:", pub["error"].get("message", "")[:120])
         feitos.add(c["id"]); enviados += 1
