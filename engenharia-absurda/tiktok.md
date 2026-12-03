@@ -5,15 +5,14 @@ Checklist de montagem do perfil. Peças da marca em `marca/` (geradas por `cd vi
 
 ## 1. Criar a conta
 - [ ] Conta nova com e-mail próprio do canal (não o pessoal) — facilita entregar acesso a editor depois.
-- [ ] **Nome de usuário:** `@engenhariaabsurda`. Se estiver ocupado, nesta ordem: `@engenharia.absurda`,
-      `@engenhariaabsurdaa`, `@engenhariaabsurda.br`. Usar o MESMO @ no Instagram e no YouTube.
+- [x] **Nome de usuário:** `@engenharia.absurda` (definido). Usar o MESMO @ no Instagram e no YouTube.
 - [ ] **Nome exibido:** `Engenharia Absurda`
 - [ ] **Tipo de conta:** manter **pessoal** no começo. Conta comercial perde o acesso à maior parte das músicas em
       alta; só vale mudar se for vender ou anunciar.
 - [ ] Região/idioma: Brasil, português.
 
 ## 2. Perfil
-- [ ] **Foto:** `marca/avatar.png` (o Engenheiro de capacete, com cara de "absurdo!", sobre planta azul). Funciona
+- [ ] **Foto:** escolher entre `marca/avatar-opcoes/` (choque, convencido, gargalhada); padrão `marca/avatar.png` (o Engenheiro de capacete, com cara de "absurdo!", sobre planta azul). Funciona
       em círculo e em tamanho pequeno.
 - [ ] **Bio** (até 80 caracteres) — escolher uma:
   1. `Engenharia que parece mentira 🏗️ Histórias reais explicadas pela física.` (72) ← recomendada

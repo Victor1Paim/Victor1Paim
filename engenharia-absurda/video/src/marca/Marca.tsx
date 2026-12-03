@@ -55,10 +55,10 @@ const Logo: React.FC<{ escala?: number; cor?: string }> = ({ escala = 1, cor = "
 );
 
 // ---------- avatar (TikTok/Instagram/YouTube: aparece em círculo; tudo importante no círculo central) ----------
-export const Avatar: React.FC = () => (
+export const Avatar: React.FC<{ expr?: Expr }> = ({ expr = "shock" }) => (
   <AbsoluteFill>
     <Planta w={1080} h={1080} />
-    <Mascote w={1080} h={1080} expr="shock" janela={[95, 95, 410]} />
+    <Mascote w={1080} h={1080} expr={expr} janela={[95, 95, 410]} />
   </AbsoluteFill>
 );
 
