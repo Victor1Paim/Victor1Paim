@@ -60,7 +60,7 @@ def main():
     if not teste and not horario_ok():
         print("Fora do horário (8h às 22h de Brasília): nada enviado, fica para o próximo aviso.")
         return
-    dias = int(next((a.split("=")[1] for a in sys.argv if a.startswith("--dias=")), 7))
+    dias = int(next((a.split("=")[1] for a in sys.argv if a.startswith("--dias=")), 2))   # só comentários recentes
     maximo = int(next((a.split("=")[1] for a in sys.argv if a.startswith("--max=")), 80))   # até 80 por rodada (anti-spam)
     desde = datetime.now(timezone.utc) - timedelta(days=dias)
     feitos = set(json.load(open(ESTADO))) if os.path.exists(ESTADO) else set()
@@ -81,6 +81,8 @@ def main():
         if enviados >= maximo:
             break
         velho = datetime.strptime(c["timestamp"], "%Y-%m-%dT%H:%M:%S%z") < desde
+        if velho:   # 03/12: o usuário pediu para focar só nos comentários novos; os antigos ficam sem resposta
+            feitos.add(c["id"]); continue
         novos += 1
         if teste:
             continue
