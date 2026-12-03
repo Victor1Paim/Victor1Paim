@@ -407,3 +407,4 @@ depois de o usuário decidir como (aprovar antes ou automático). Se o token sum
   A mídia precisa estar commitada e com push (usa raw.githubusercontent).
 - Token novo (03/12, usuário do sistema "Conversions API System User", validade Nunca) já tem instagram_manage_insights e ads_management.
   Página do Facebook "English Eagle" id 1468837552975125. NUNCA clicar/pedir "Anular tokens" (derruba o token em uso).
+- **Conta de anúncios (03/12):** act_1176198348135834 "Eagle English BR" (BRL, America/Sao_Paulo, ativa, R$ 0 gasto, orçamento mínimo diário R$ 5,62). Sem campanhas e SEM Pixel ligado a ela ainda. Campanhas: criar sempre PAUSADAS e só ativar com o "aprovado" do usuário.
