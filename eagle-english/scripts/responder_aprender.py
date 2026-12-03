@@ -19,6 +19,11 @@ PUBLICAS = [
     "Bora destravar esse inglês! 💪 Te enviei tudo no direct 📩",
     "Enviado! 📩 Dá uma olhada no direct, tem a solução pra você destravar 🦅",
 ]
+VELHOS = [
+    "Oi! 🦅 O teste de 1 minuto pra descobrir onde você trava no inglês tá no link da bio 👆",
+    "Bora destravar! 💪 O link do teste rápido tá na nossa bio 👆🦅",
+    "Tá no link da bio! 👆 Faz o teste de 1 minuto e descobre onde você trava 🇺🇸",
+]
 DIRECT = ("Oi! 🦅 Que bom que você quer aprender! Faz esse teste rápido de 1 minuto e descobre onde você trava no inglês "
           "e o jeito mais fácil pra destravar, sem decoreba e sem mensalidade 👇\n" + LINK)
 
@@ -56,26 +61,34 @@ def main():
         print("Fora do horário (8h às 22h de Brasília): nada enviado, fica para o próximo aviso.")
         return
     dias = int(next((a.split("=")[1] for a in sys.argv if a.startswith("--dias=")), 7))
-    maximo = int(next((a.split("=")[1] for a in sys.argv if a.startswith("--max=")), 999))
+    maximo = int(next((a.split("=")[1] for a in sys.argv if a.startswith("--max=")), 80))   # até 80 por rodada (anti-spam)
     desde = datetime.now(timezone.utc) - timedelta(days=dias)
     feitos = set(json.load(open(ESTADO))) if os.path.exists(ESTADO) else set()
-    midia = api("GET", f"{IG}/media", fields="id,timestamp,caption", limit=40).get("data", [])
-    novos = enviados = 0
+    # 03/12: filtra pela data do COMENTÁRIO (antes filtrava pela data do post e perdia APRENDER em posts antigos)
+    midia = api("GET", f"{IG}/media", fields="id,caption", limit=60).get("data", [])
+    pend = []
     for m in midia:
-        if datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z") < desde:
-            continue
-        coms = api("GET", f"{m['id']}/comments", fields="id,text,username,timestamp,replies{username}", limit=100).get("data", [])
-        for c in coms:
-            if enviados >= maximo:
-                break
+        for c in api("GET", f"{m['id']}/comments", fields="id,text,username,timestamp,replies{username}", limit=100).get("data", []):
             if c["id"] in feitos or c.get("username") == "eagle.english.br" or not eh_aprender(c.get("text", "")):
                 continue
             if any(r.get("username") == "eagle.english.br" for r in c.get("replies", {}).get("data", [])):
                 feitos.add(c["id"]); continue
-            novos += 1
-            print(f"- {c['timestamp'][:16]} @{c['username']}: {c['text']!r} ({(m.get('caption') or '')[:30]!r})")
-            if teste:
-                continue
+            pend.append(c)
+    # primeiro os que ainda cabem no direct (até 7 dias), do mais antigo pro mais novo; depois os velhos (só resposta pública)
+    pend.sort(key=lambda c: (c["timestamp"] < desde.strftime("%Y-%m-%dT%H:%M:%S"), c["timestamp"]))
+    novos = enviados = 0
+    for c in pend:
+        if enviados >= maximo:
+            break
+        velho = datetime.strptime(c["timestamp"], "%Y-%m-%dT%H:%M:%S%z") < desde
+        novos += 1
+        if teste:
+            continue
+        if velho:   # passou de 7 dias: a Meta não deixa mandar direct, só responde em público apontando a bio
+            pub = api("POST", f"{c['id']}/replies", message=random.choice(VELHOS))
+            if "error" in pub:
+                print("  resposta pública NÃO foi:", pub["error"].get("message", "")[:120]); continue
+        else:
             dm = api("POST", f"{IG}/messages", recipient=json.dumps({"comment_id": c["id"]}), message=json.dumps({"text": DIRECT}))
             if "error" in dm:
                 print("  direct NÃO foi:", dm["error"].get("message", "")[:120])
@@ -83,9 +96,10 @@ def main():
             pub = api("POST", f"{c['id']}/replies", message=random.choice(PUBLICAS))
             if "error" in pub:
                 print("  resposta pública NÃO foi:", pub["error"].get("message", "")[:120])
-            feitos.add(c["id"]); enviados += 1
-            json.dump(sorted(feitos), open(ESTADO, "w"))
-            time.sleep(random.uniform(4, 9))   # ritmo humano, evita bloqueio por spam
+        feitos.add(c["id"]); enviados += 1
+        json.dump(sorted(feitos), open(ESTADO, "w"))
+        time.sleep(random.uniform(4, 9))   # ritmo humano, evita bloqueio por spam
+    json.dump(sorted(feitos), open(ESTADO, "w"))
     print(f"{novos} comentário(s) APRENDER novo(s); {enviados} respondido(s){' (teste: nada enviado)' if teste else ''}.")
 
 
