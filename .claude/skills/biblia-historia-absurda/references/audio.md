@@ -2,15 +2,23 @@
 
 Regras do usuário (inegociáveis): **áudio limpo, sem sons desnecessários, sem cortes nas transições.**
 
-## Voz
-- Gerador: **Gemini TTS** (decisão do canal). Enquanto a chave não estiver liberada para a API nativa do Gemini
-  (ver "Credenciais"), o teste usa `gpt-4o-mini-tts` voz `onyx` como substituta — marcar isso em toda entrega.
-- Direção para o TTS: "Narrador brasileiro de vídeos curtos de história, contador de histórias carismático.
-  Português do Brasil, sotaque neutro. Animado sem gritar, ritmo ágil e constante, frases curtas, leve sorriso na
-  voz." + uma instrução específica para a virada (pausa curta, ironia seca).
-- Ritmo alvo: ~2,5–3 palavras/s em português (a referência faz ~3,9 em inglês). 15 s ≈ 33–40 palavras; 60 s ≈ 160–180.
-- Escolha entre candidatas: transcrever cada uma com Whisper; descartar a que errar palavra; preferir pausas de
-  0,3–0,7 s entre frases (são os pontos de corte).
+## Voz (Gemini TTS)
+- **Modelo:** `gemini-2.5-pro-preview-tts` (API nativa, `generateContent`, `responseModalities: ["AUDIO"]`, saída PCM
+  16 bits 24 kHz mono → converter com `ffmpeg -f s16le -ar 24000 -ac 1`). Testado em 03/12/2026.
+  - `gemini-3.8-flash-tts` **lê a instrução de estilo em voz alta** e não aceita `systemInstruction` — não usar.
+  - `gemini-2.5-flash-preview-tts` funciona também (reserva).
+- **Direção:** uma frase curta em inglês terminada em dois-pontos antes do texto:
+  `Narrate in Brazilian Portuguese as a charismatic storyteller, upbeat but not shouting, brisk steady pace, a short pause and dry irony on the last sentence: <texto>`
+- **Validação obrigatória:** transcrever cada take (faster-whisper local) e só aceitar se começar pela primeira palavra
+  do roteiro e terminar na última (o modelo às vezes lê a direção). Até 3 tentativas por voz.
+- Vozes testadas: Puck, Charon, Fenrir, Orus (Orus errou "convés" uma vez). Voz do canal: _a escolher_.
+- **Chave:** API nativa exige o cabeçalho `x-goog-api-key`. O formulário de credenciais da sessão só salva
+  `Authorization: Bearer` — e um segredo Bearer salvo para `generativelanguage.googleapis.com` faz o Google recusar
+  qualquer chave ("API keys are not supported by this API"). Por isso o ambiente `Victor1Paim-gemini` NÃO tem esse
+  segredo; a chave vai na variável de ambiente `GEMINI_API_KEY` (configurar em Edit do ambiente) e o código a manda
+  em `x-goog-api-key`.
+- Ritmo alvo: ~2,5–3 palavras/s em português. 15 s ≈ 33–40 palavras; 60 s ≈ 160–180.
+- Reserva sem Gemini: `gpt-4o-mini-tts` voz `onyx` (OpenAI; exige créditos).
 
 ## Tratamento (cadeia ffmpeg do teste)
 ```
@@ -36,8 +44,5 @@ Regras do usuário (inegociáveis): **áudio limpo, sem sons desnecessários, se
 - Conferir no final: `ffmpeg -i final.mp4 -af ebur128=peak=true -f null -` e ouvir/olhar as junções de plano.
 
 ## Credenciais
-- OpenAI: injetada pelo proxy do ambiente (`Authorization: Bearer`).
-- Gemini: salva no ambiente para `generativelanguage.googleapis.com` como Bearer — funciona no endpoint compatível
-  com OpenAI (`/v1beta/openai/...`) para texto, mas o áudio do TTS só sai pela API nativa, que exige o cabeçalho
-  `x-goog-api-key`. Para liberar: nas configurações do ambiente, mudar o cabeçalho do segredo para `x-goog-api-key`
-  (sem prefixo) ou criar a variável `GEMINI_API_KEY`.
+- OpenAI: segredo do ambiente antigo `Victor1Paim` (Bearer). Sem créditos em 03/12/2026.
+- Gemini: variável `GEMINI_API_KEY` no ambiente `Victor1Paim-gemini`, enviada em `x-goog-api-key`. Nunca commitar a chave.
