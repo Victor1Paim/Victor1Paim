@@ -86,6 +86,7 @@ def ponto_meio(post, modelo):
 
 
 def legenda(post, n, d):
+    from cta_comentario import escolher   # 03/12: pedido de comentário varia (APRENDER, QUERO, TESTE…)
     prox = d["prox"]
     (post / "legenda.md").write_text(f"""# "1 verbo por dia · 100 dias" — AULA {n}: {d['v']} · {d['data']} (12h) · CTA: {d['cta']}
 
@@ -93,7 +94,8 @@ def legenda(post, n, d):
 ```
 Aula {n} de 100: o verbo {d['v']} 🇺🇸
 
-Comenta "APRENDER" e segue pra não perder a próxima aula 👇
+{escolher(d['data'], '12h')[0]}
+Segue pra não perder a próxima aula 👇
 
 {LEG[d['cta']]}
 

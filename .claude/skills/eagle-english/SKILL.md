@@ -80,8 +80,10 @@ Idioma com o usuário: português do Brasil, direto e curto. Trabalhar dentro de
 - pc_ja_tentou: "💡 Já fez cursinho e não aprendeu? Conheça o Eagle Primeira Classe, o jeito fácil. Link na bio!"
 - pc_viagem: "✈️ Vai viajar? Eagle Primeira Classe: 10 aulas + 2.100 frases com pronúncia. Link na bio!"
 - Comentário fixado: dica curta + pergunta ("Comenta X se você já sabia 👇").
-- Palavra pedida no comentário deve bater com uma palavra-chave da seção 7 (APRENDER, QUERO, VIAGEM, FILHO…),
-  para o robô responder no direct.
+- **Pedido de comentário VARIA (03/12)**: `python3 scripts/cta_comentario.py <data> <09h|12h|19h>` dá a linha da legenda
+  (APRENDER, QUERO, TESTE, LINK, EU QUERO, CURSO — os 3 posts do dia nunca repetem a palavra). Todas batem com o robô
+  (seção 7). A Aula já usa sozinha (`lote_verbos.py`). **Nada de CTA por público (mãe, viagem…) por enquanto**: o usuário
+  deixou para depois — não pedir "comenta FILHO/VIAGEM" nos posts.
 
 ---
 

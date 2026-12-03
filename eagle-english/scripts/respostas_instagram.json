@@ -7,7 +7,14 @@
  "chaves": [
   {
    "nome": "preco",
-   "palavras": ["preco", "valor", "quantocusta", "quanto", "custa", "investimento"],
+   "palavras": [
+    "preco",
+    "valor",
+    "quantocusta",
+    "quanto",
+    "custa",
+    "investimento"
+   ],
    "max_letras": 40,
    "link": "oferta",
    "direct": "Oi! 🦅 Te mando aqui todos os detalhes do Eagle Primeira Classe: o que vem no curso e a forma de pagamento (pagamento único, sem mensalidade, dá pra parcelar em até 3x no cartão) 👇\n{link}",
@@ -19,7 +26,16 @@
   },
   {
    "nome": "curso",
-   "palavras": ["curso", "comofunciona", "funciona", "info", "informacao", "informacoes", "detalhes", "saibamais"],
+   "palavras": [
+    "curso",
+    "comofunciona",
+    "funciona",
+    "info",
+    "informacao",
+    "informacoes",
+    "detalhes",
+    "saibamais"
+   ],
    "max_letras": 40,
    "link": "oferta",
    "direct": "Oi! 🦅 O Eagle Primeira Classe é inglês do jeito fácil: aula curtinha, frase pronta do dia a dia e pronúncia escrita do jeito que se lê, sem decoreba e sem mensalidade. Tudo explicado aqui 👇\n{link}",
@@ -31,7 +47,14 @@
   },
   {
    "nome": "filho",
-   "palavras": ["filho", "filha", "filhos", "meufilho", "minhafilha", "criancas"],
+   "palavras": [
+    "filho",
+    "filha",
+    "filhos",
+    "meufilho",
+    "minhafilha",
+    "criancas"
+   ],
    "max_letras": 40,
    "link": "quiz",
    "direct": "Oi! 🦅 Dá pra aprender junto em casa, sem mensalidade cara! Faz esse teste de 1 minuto (pode fazer com ele) e descobre onde vocês travam e o jeito mais fácil de destravar 👇\n{link}",
@@ -42,7 +65,13 @@
   },
   {
    "nome": "viagem",
-   "palavras": ["viagem", "viajar", "vouviajar", "disney", "intercambio"],
+   "palavras": [
+    "viagem",
+    "viajar",
+    "vouviajar",
+    "disney",
+    "intercambio"
+   ],
    "max_letras": 40,
    "link": "quiz",
    "direct": "Oi! 🦅 Pra não travar na viagem: faz esse teste rápido de 1 minuto e descobre onde você trava no inglês e o jeito mais fácil de chegar falando 👇\n{link}",
@@ -53,11 +82,24 @@
   },
   {
    "nome": "aprender",
-   "palavras": ["aprend", "quero", "euquero", "teste", "link", "destravar", "manda", "eu"],
-   "palavra_exata": ["eu", "manda", "link"],
+   "palavras": [
+    "aprend",
+    "quero",
+    "euquero",
+    "teste",
+    "link",
+    "destravar",
+    "manda",
+    "eu"
+   ],
+   "palavra_exata": [
+    "eu",
+    "manda",
+    "link"
+   ],
    "max_letras": 20,
    "link": "quiz",
-   "direct": "Oi! 🦅 Que bom que você quer aprender! Faz esse teste rápido de 1 minuto e descobre onde você trava no inglês e o jeito mais fácil pra destravar, sem decoreba e sem mensalidade 👇\n{link}",
+   "direct": "Oi! 🦅 Aqui está o teste rápido de 1 minuto: você descobre onde trava no inglês e o jeito mais fácil pra destravar, sem decoreba e sem mensalidade 👇\n{link}",
    "publicas": [
     "Te mandei no direct a solução pra destravar seu inglês 📩🦅",
     "Acabei de te enviar no direct o caminho pra destravar o inglês! Corre lá 📩",
