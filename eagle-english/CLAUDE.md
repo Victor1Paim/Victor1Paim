@@ -414,3 +414,4 @@ depois de o usuário decidir como (aprovar antes ou automático). Se o token sum
   webhook configurado pelo usuário; página English Eagle assinada no app (campo feed). FALTA: (1) usuário pôr META_APP_SECRET no Vercel
   e eu republicar; (2) app em modo Ao vivo (privacidade/termos/categoria Educação); (3) testar com resposta digitada a story.
 - 03/12: 110 APRENDER + 131 outros comentários respondidos; ~189 APRENDER antigos ficam para as próximas rodadas (limite de chamadas da Meta).
+- **03/12 (tarde):** avisos às 8h29/11h29/18h29; revisão de comentários de hora em hora (xx:07, 8h–21h, trigger trig_012dFGucmPD9H3DrBHCRo93N, `--max=40`). Gemini voltou: o segredo "Gemini API key" do ambiente atrapalhava; chaves em `<scratchpad>/gemini.key:gemini_nova.key`.
