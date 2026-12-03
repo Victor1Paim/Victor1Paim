@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Prepara uma sessão nova: submódulo do OpenMontage, dependências do Remotion e do OpenMontage.
+# Prepara uma sessão nova: submódulo do OpenMontage, dependências do Remotion e do OpenMontage, yt-dlp.
 # Idempotente. Pode virar um hook SessionStart em .claude/settings.json.
 set -u
 raiz="$(cd "$(dirname "$0")/.." && pwd)"
@@ -13,5 +13,8 @@ fi
 
 if [ -f ferramentas/OpenMontage/requirements.txt ] && ! python3 -c "import pydantic, yaml, dotenv, openai" >/dev/null 2>&1; then
   pip install -q -r ferramentas/OpenMontage/requirements.txt >/dev/null 2>&1 || echo "aviso: pip install do OpenMontage falhou"
+fi
+if ! command -v yt-dlp >/dev/null 2>&1; then
+  pip install -q -U yt-dlp >/dev/null 2>&1 || echo "aviso: pip install do yt-dlp falhou"
 fi
 exit 0
