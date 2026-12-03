@@ -11,7 +11,7 @@ Regras do usuário (inegociáveis): **áudio limpo, sem sons desnecessários, se
   `Narrate in Brazilian Portuguese as a charismatic storyteller, upbeat but not shouting, brisk steady pace, a short pause and dry irony on the last sentence: <texto>`
 - **Validação obrigatória:** transcrever cada take (faster-whisper local) e só aceitar se começar pela primeira palavra
   do roteiro e terminar na última (o modelo às vezes lê a direção). Até 3 tentativas por voz.
-- Vozes testadas: Puck, Charon, Fenrir, Orus (Orus errou "convés" uma vez). Voz do canal: _a escolher_.
+- Vozes testadas: Puck, Charon, Fenrir, Orus (Orus errou "convés" uma vez). Voz do canal: **Fenrir** (escolhida em 03/12/2026; take com direção "measured pace, dramatic pause before the last sentence"). Fenrir fala rápido: pedir ritmo medido para caber ~2,7 pal/s.
 - **Chave:** API nativa exige o cabeçalho `x-goog-api-key`. O formulário de credenciais da sessão só salva
   `Authorization: Bearer` — e um segredo Bearer salvo para `generativelanguage.googleapis.com` faz o Google recusar
   qualquer chave ("API keys are not supported by this API"). Por isso o ambiente `Victor1Paim-gemini` NÃO tem esse

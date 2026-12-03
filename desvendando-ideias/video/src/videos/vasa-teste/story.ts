@@ -16,20 +16,20 @@ const lerp3 = (a: V3, b: V3, k: number): V3 => [lerp(a[0], b[0], k), lerp(a[1], 
 
 /** palavras-chave (s) — de palavras.json */
 export const W = {
-  trinta: 0.3, marinheiros: 0.64, correram: 1.4, conves: 3.54, guerra: 4.7, na: 5.88, terceira: 5.98, volta: 6.5, navio2: 7.4,
-  balancava: 7.7, tanto: 8.3, mandaram: 9.28, parar: 9.7, e: 10.78, lancaram: 10.94, mar: 11.94, assim: 12.24, mesmo: 12.9, fim: 13.25,
+  trinta: 0.3, marinheiros: 0.6, correram: 1.32, conves: 3.44, guerra: 4.82, na: 5.86, terceira: 6.14, volta: 6.54, navio2: 7.36,
+  balancava: 7.66, tanto: 8.2, mandaram: 8.9, parar: 9.26, e: 10.1, lancaram: 10.34, mar: 11.34, assim: 11.64, mesmo: 12.14, fim: 12.6,
 };
 export const LEAD = 2; // quadros de antecipação
 
 export type ShotDef = { id: number; a: number; b: number; light: "day" | "golden"; ride: boolean };
 // cortes nas pausas da fala (regra de áudio: corte nunca no meio de palavra)
 export const SHOTS: ShotDef[] = [
-  { id: 1, a: 0, b: 173, light: "day", ride: true },    // convés, câmera presa ao navio
-  { id: 2, a: 173, b: 321, light: "day", ride: false }, // atrás da popa, horizonte parado, almirante
-  { id: 3, a: 321, b: TOTAL, light: "day", ride: false }, // nível da água no cais, o navio parte
+  { id: 1, a: 0, b: 165, light: "day", ride: true },    // convés, câmera presa ao navio
+  { id: 2, a: 165, b: 301, light: "day", ride: false }, // atrás da popa, horizonte parado, almirante
+  { id: 3, a: 301, b: TOTAL, light: "day", ride: false }, // nível da água no cais, o navio parte
 ];
 export const shotAt = (f: number) => SHOTS.find((s) => f >= s.a && f < s.b) ?? SHOTS[SHOTS.length - 1];
-export const FLASH_AT = 321; // flash branco de 4 q no corte para o lançamento
+export const FLASH_AT = 301; // flash branco de 4 q no corte para o lançamento
 
 // ---------------- a corrida (3 travessias) e o balanço ----------------
 export const CROSS = 1.9; // s por travessia de bordo a bordo
@@ -94,22 +94,22 @@ const CAM1: Key[] = [
 ];
 // plano 2: mundo (fora do navio), à frente e acima da proa olhando para a popa: tripulação + almirante de frente
 const CAM2: Key[] = [
-  { f: 173, dur: 1, curva: "linear", pos: [30, 19, 10], look: [-10, 5.5, 0], fov: 40 },
-  { f: 180, dur: 70, curva: "pico_suave", pos: [27, 17.5, 9], look: [-11, 5.8, 0], fov: 38 },
+  { f: 165, dur: 1, curva: "linear", pos: [30, 19, 10], look: [-10, 5.5, 0], fov: 40 },
+  { f: 172, dur: 70, curva: "pico_suave", pos: [27, 17.5, 9], look: [-11, 5.8, 0], fov: 38 },
   // "mandaram parar": empurra para o almirante no tombadilho
   { f: Math.round(W.mandaram * FPS) - 10, dur: 26, curva: "pico", pos: [-10.5, QDECK + 3.0, 2.8], look: [-20.6, QDECK + 1.5, 2.2], fov: 38 },
 ];
 // plano 3: nível da água junto ao cais, multidão em primeiro plano
 const CAM3: Key[] = [
-  { f: 321, dur: 1, curva: "linear", pos: [24, D0 + 3.2, 27], look: [-2, 8, 0], fov: 46 },
-  { f: 324, dur: 120, curva: "freio", pos: [30, D0 + 4.2, 32], look: [6, 9, -12], fov: 42 },
+  { f: 301, dur: 1, curva: "linear", pos: [24, D0 + 3.2, 27], look: [-2, 8, 0], fov: 46 },
+  { f: 304, dur: 140, curva: "freio", pos: [30, D0 + 4.2, 32], look: [6, 9, -12], fov: 42 },
 ];
 
 export const camAt = (f: number): Cam => {
   const s = shotAt(f);
   if (s.id === 1) return creep(keyed(CAM1, f), f, 60, 0.0008);
   if (s.id === 2) return keyed(CAM2, f);
-  return creep(keyed(CAM3, f), f, 330, 0.0006);
+  return creep(keyed(CAM3, f), f, 310, 0.0006);
 };
 
 // ---------------- desfoque (cInf px a 1080) ----------------
