@@ -390,3 +390,10 @@ Eagle Primeira Classe** (sem frase do dia nem quiz de inglês). Sequência padr�
 3. **Pedido** com adesivo LINK: quiz ("Descubra onde você trava") ou oferta ("Ver o Eagle Primeira Classe"), alternando.
 Públicos em rodízio: seg/qui já tentou · ter/sex mãe/pai · qua/sáb viagem · dom não só prova. Links com UTM (docs/ROTINA_STORIES.md).
 Mesmo `scripts/montar_stories.py` (frames no stories.json, sem a lista "frases"). Sem preço, sem número inventado, sem urgência falsa.
+
+## API DO INSTAGRAM (03/12/2026) — token de usuário do sistema "Eagle Automação System User"
+Conta: @eagle.english.br · **IG user id 17841427307076698** · Graph API em `https://graph.facebook.com/v21.0/` (token "EAA…").
+Token SÓ em `<scratchpad>/meta.token` (nunca no git; o usuário colou no chat em 03/12). Permissões: instagram_basic, instagram_content_publish,
+instagram_manage_comments, instagram_manage_messages. **Falta instagram_manage_insights** (views/alcance dão erro #10): pedir ao usuário para
+gerar o token de novo com essa permissão. Funciona: listar posts (likes, comentários), ler comentários. Publicar e responder comentários: só
+depois de o usuário decidir como (aprovar antes ou automático). Se o token sumir do scratchpad, pedir de novo ao usuário.
