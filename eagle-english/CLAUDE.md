@@ -397,3 +397,7 @@ Token SÓ em `<scratchpad>/meta.token` (nunca no git; o usuário colou no chat e
 instagram_manage_comments, instagram_manage_messages. **Falta instagram_manage_insights** (views/alcance dão erro #10): pedir ao usuário para
 gerar o token de novo com essa permissão. Funciona: listar posts (likes, comentários), ler comentários. Publicar e responder comentários: só
 depois de o usuário decidir como (aprovar antes ou automático). Se o token sumir do scratchpad, pedir de novo ao usuário.
+
+## RESPOSTAS "APRENDER" E PUBLICAÇÃO COM APROVAÇÃO (03/12/2026)
+- `scripts/responder_aprender.py`: direct com o link do teste + resposta pública "te mandei no direct". Roda no passo (0) dos avisos 8h50/11h50/17h50. **Só envia das 8h às 22h (Brasília), nunca de madrugada.** Estado (usuários já respondidos) fica no scratchpad, fora do git.
+- `scripts/publicar_instagram.py posts/<post> [--so-preparar]`: sobe carrossel/reels pela API e publica com comentário. **Só publicar depois do "aprovado" do usuário** ("deixe pronto e eu aprovo"). A mídia precisa estar commitada e com push (usa raw.githubusercontent).
