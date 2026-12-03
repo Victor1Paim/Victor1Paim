@@ -1,0 +1,171 @@
+---
+name: eagle-english
+description: Bíblia de produção do Eagle English BR (@eagle.english.br) — regras VIGENTES de conteúdo, grade diária, formatos (Aula do verbo, Lista 12, ABC, Meme, carrosséis, stories), voz, pronúncia, CTA do Eagle Primeira Classe, entrega, publicação pela API do Instagram, respostas automáticas e custos. Use SEMPRE antes de produzir, revisar, entregar ou publicar qualquer post do Eagle English, ao planejar o calendário, ao escrever legenda/CTA/stories, ou quando bater dúvida sobre "qual é a regra agora".
+---
+
+# Eagle English BR — Bíblia de produção
+
+Atualizada em **03/12/2026**. Esta skill reúne as regras que valem HOJE. O histórico das decisões está em
+`eagle-english/CLAUDE.md` (lido de cima para baixo, a seção mais nova manda). **Se uma regra mudar, atualize esta skill
+no mesmo commit** — ela é a fonte única para não nos perdermos.
+
+Idioma com o usuário: português do Brasil, direto e curto. Trabalhar dentro de `eagle-english/`.
+
+---
+
+## 1. Quem somos e o que vendemos
+
+- Perfil de inglês para brasileiros, nível **A1** (iniciante de verdade). Tom leve, próximo, sem professor chato.
+- Produto principal: **Eagle Primeira Classe** — inglês do jeito fácil: aula curtinha, frase pronta do dia a dia,
+  pronúncia escrita do jeito que se lê, **sem decoreba e sem mensalidade**. Pagamento único, **até 3x no cartão**
+  (nunca falar de juros). O Bagagem de Mão NÃO parcela.
+- Vendemos a **solução/sentimento** ("dessa vez o inglês vai sair"), sempre puxando para o **quiz de 1 minuto**
+  ("descubra onde você trava"): `https://eagle-viagem.vercel.app/` · oferta: `/oferta`.
+- Públicos (rodízio de CTA): **mãe/pai** (filho aprender sem mensalidade cara) · **já tentou** (fez cursinho e não
+  aprendeu: o problema foi o método) · **viagem** (medo de travar lá fora) · **não só prova** (aprender pra usar).
+
+### Proibido (sempre)
+- Citar concorrente ou marca real (dizer "cursinho", "mensalidade cara", "app").
+- Preço no conteúdo orgânico; "grátis"; urgência falsa; número/depoimento inventado; promessa de fluência.
+- Link escrito no vídeo/legenda (sempre "link na bio"; links com UTM só em stories e directs).
+- Higgsfield. ElevenLabs no dia a dia (só anúncios).
+- Chave/token/CPF/nome de usuário no git (o repositório é PÚBLICO). Segredos só no scratchpad ou no ambiente.
+- **Refazer conteúdo que já está pronto.** Produzir só o que falta.
+
+---
+
+## 2. Grade diária (3 posts + stories)
+
+| Hora | O quê | Rodízio |
+|---|---|---|
+| **09h** | Carrossel | seg **Caderno** ↔ **Vocabulário com emoji** (semana sim/não) · ter/sáb **Iniciante × Nativo** · qua **Não confunda** · qui **Pronúncia ✗/✓** · sex **A pronúncia é igual** · dom **Repita** |
+| **12h** | **Aula do verbo** (série "1 verbo por dia · 100 dias") + **até 3 stories** do infoproduto | fixo |
+| **19h** | Vídeo da noite | seg/sex **Lista 12** · qua/dom **ABC** · ter/sáb **MEME** · qui **CENA DE FILME** |
+
+- Meme e Cena de filme dependem de vídeo do usuário no Drive (pasta `1bDdwI7LxWN0vpy09SYi7ZbdvAW43dMlL`).
+  Sem vídeo: Meme → Lista 12; Cena → ABC. Pedir vídeos com 2 dias de antecedência.
+- Calendário vivo: `eagle-english/docs/CALENDARIO.md` (marcar ✅ ao produzir/postar).
+- Produção automática às 5h17 faz o **dia seguinte** (no máximo 1 dia por execução).
+
+---
+
+## 3. Regras de conteúdo
+
+- **Inglês A1**: frases de 1 a 4 palavras, do dia a dia, estruturas que se repetem. Nada elaborado no feed.
+- **Nunca repetir frase** já usada: `grep -rli --include=*.json -F "<frase>" posts` antes de usar.
+- **Pronúncia escrita simples**: minúsculas, sem hífen, acento só para guiar ("ái fíl gúd", "uók", "mêibi nékst táim").
+- Toda frase em inglês ganha a tradução em português.
+- Contradições/dicas têm que ser verdadeiras. No ABC, as erradas são traduções literais plausíveis ("I'm delayed").
+- Personagem próprio (SVG, roupa **jeans**) no Verbo, ABC, Nativo e stories. **Lista 12 nunca tem personagem.**
+- Capas não revelam respostas.
+
+### Voz (regra fixa)
+- **Gemini Achird nas duas línguas**: pt `gemini-3.8-flash-tts`, en `gemini-3.8-flash-lite-tts`; `vozes.py` já manda
+  pt-BR/en-US. Nunca trocar de voz/modelo para fugir de limite.
+- Chaves: `GEMINI_KEY_FILES=<scratchpad>/gemini.key:<scratchpad>/gemini_nova.key` (se todas falharem: avisar e parar).
+  Se aparecer `X-Proxy-Error ... connection "Gemini API key"`, o segredo do ambiente está atrapalhando: o usuário
+  corrige em Editar ambiente → Network secrets.
+- Conferir no Whisper (en com `base.en`; se a frase afirmativa sair com "?", regerar).
+
+### CTA nos vídeos
+- Fim do vídeo: **CTA de engajamento** (segue + comenta) e depois o **CTA do produto** (clipe `pc_*`).
+- **SEM chamada no meio** (derrubou views). `montar_cta_produto.py anexar posts/<post> <variante>` já faz só o final.
+- Variantes: `pc_mae`, `pc_ja_tentou`, `pc_viagem`, `pc_nao_so_prova` — **diferentes nos 2 vídeos do dia**.
+- Meme já tem a faixa do produto (não anexar CTA).
+
+### Legenda (todo post)
+1 linha do tema · 1 pedido de comentário/seguir · 1 linha do Primeira Classe do público · 5 hashtags.
+- pc_mae: "👩‍👦 Inglês de verdade pro seu filho, sem mensalidade cara: conheça o Eagle Primeira Classe, link na bio!"
+- pc_nao_so_prova: "📘 Inglês pra usar na vida, não só pra prova: conheça o Eagle Primeira Classe, link na bio!"
+- pc_ja_tentou: "💡 Já fez cursinho e não aprendeu? Conheça o Eagle Primeira Classe, o jeito fácil. Link na bio!"
+- pc_viagem: "✈️ Vai viajar? Eagle Primeira Classe: 10 aulas + 2.100 frases com pronúncia. Link na bio!"
+- Comentário fixado: dica curta + pergunta ("Comenta X se você já sabia 👇").
+- Palavra pedida no comentário deve bater com uma palavra-chave da seção 7 (APRENDER, QUERO, VIAGEM, FILHO…),
+  para o robô responder no direct.
+
+---
+
+## 4. Formatos (comandos em `references/formatos.md`)
+
+| Formato | Arquivo de entrada | Comando |
+|---|---|---|
+| Aula do verbo | entrada em `AULAS` de `scripts/lote_verbos.py` | `python3 scripts/lote_verbos.py N` |
+| Lista 12 | `lista.json` + `falas.json` | vozes → `recortar_whisper.py` → `montar_lista12.py` → CTA |
+| ABC | `abc.json` | modelo `posts/2026-11-29_abc-na-rua` |
+| Meme | `meme.json` | `scripts/montar_meme.py` |
+| Caderno | `caderno.json` | `scripts/carrossel_caderno.py` |
+| Repita | slides + capa gerada | `scripts/carrossel_tt.py` |
+| Iniciante × Nativo | `nativo.json` | `scripts/carrossel_nativo.py` |
+| Não confunda / Pronúncia / Igual / Vocab | `variado.json` | `scripts/carrossel_variado.py` |
+| Stories | `stories.json` + `instrucoes.md` | `scripts/montar_stories.py` |
+
+Na nuvem (4 núcleos): rodar a fila **em sequência num script em segundo plano**, nunca em paralelo.
+`CHROMIUM_PATH=/opt/pw-browsers/chromium`.
+
+### Stories (no máximo 3/dia, todos para o Primeira Classe, postados juntos às 12h)
+1. **Dor** do público do dia + adesivo **ENQUETE** (espaço vazio no frame).
+2. **Solução** (aula curtinha, frase pronta, pronúncia escrita).
+3. **Pedido** + adesivo **LINK**, alternando **quiz** e **oferta** a cada dia.
+Público: seg/qui já tentou · ter/sex mãe/pai · qua/sáb viagem · dom não só prova.
+Links (UTM): quiz `https://eagle-viagem.vercel.app/?utm_source=instagram&utm_medium=stories&utm_campaign=quiz` ·
+oferta `https://eagle-viagem.vercel.app/oferta?utm_source=instagram&utm_medium=stories&utm_campaign=produto`.
+Stories com adesivo são postados à mão pelo usuário.
+
+---
+
+## 5. Conferência antes de entregar
+
+- Whisper do vídeo final bate com o roteiro (respostas da Lista no `base.en`).
+- Olhar `contato.jpg`, `capa.png`, slides e stories (abrir as imagens).
+- Loudness perto de -14 LUFS; sem estalo/corte (o `vozes.py` já limpa).
+- Nada importante nos 250 px de cima, 400 px de baixo, 150 px da direita.
+- `legenda.md` com `## Legenda` e `## Comentário fixado` em blocos de código (o publicador lê esses blocos).
+- `git add -f` de `final.mp4`, `capa.png`, `slides/*.png`, `story_*.png` (nunca `final_sem_cta.mp4`);
+  commit + push em `claude/charming-cerf-y3w346` **e** `claude/eagle-english`. Marcar no `docs/CALENDARIO.md`.
+- **Custo**: na raiz do repo, `python3 scripts/custos.py relatorio eagle-english/posts/<post>` e mostrar a tabela (US$ e R$).
+
+---
+
+## 6. Avisos e publicação (Instagram pela API)
+
+- Avisos automáticos: **8h29** (carrossel) · **11h29** (aula + stories) · **18h29** (vídeo das 19h).
+  Em cada aviso: o post é **preparado** no Instagram (`publicar_instagram.py posts/<post> --so-preparar`),
+  os arquivos vão ao usuário (para o TikTok) e ele responde **"aprovado"**.
+- Publicar: `python3 scripts/publicar_instagram.py posts/<post>` — **só com o "aprovado" daquele post e só no dia
+  dele** (o script recusa outra data e não publica duas vezes). O usuário fixa o comentário no app.
+- Nada novo no Metricool. TikTok e stories com adesivo: manual pelo usuário.
+- Token da Meta: `<scratchpad>/meta.token` (usuário do sistema, sem validade). **Nunca "Anular tokens".**
+  IG 17841427307076698 · página English Eagle 1468837552975125 · app Eagle Automação 2765025143967753.
+
+---
+
+## 7. Respostas automáticas (comentários e direct)
+
+- **De hora em hora (xx:07, 8h–21h)** + nos avisos: `responder_aprender.py --max=40` e `responder_stories.py`.
+- **Nunca mandar nada entre 22h e 8h.** Só comentários dos **últimos 2 dias** (os antigos foram anulados a pedido).
+- Palavras-chave em `scripts/respostas_instagram.json` (editar SÓ esse arquivo para mudar textos):
+  preço/valor → oferta · curso/como funciona → oferta · filho → quiz · viagem → quiz ·
+  aprender/quero/teste/link/eu/manda → quiz. Direct primeiro; resposta pública só se o direct sair.
+- Comentário longo ou conversa: **não** responder no automático (fica para o usuário).
+- Reação rápida com emoji em story: a Meta não deixa responder. Resposta **digitada** ao story: responde.
+- Limite de chamadas da Meta (#4): o script para sozinho; continua na rodada seguinte.
+- Webhook em tempo real (`api/instagram.js` no Vercel, projeto eagle-viagem): pronto, **pausado** até o usuário pôr
+  `META_APP_SECRET` no Vercel e publicar o app (modo Ao vivo).
+
+---
+
+## 8. Anúncios (quando retomar)
+
+- Criativos prontos: `posts/anuncios-campanha-1/` (notas, lousa, quadro) e `posts/anuncios-teste-1/` (vídeos e
+  estáticos de remarketing). Textos em `ANUNCIOS.md` de cada pasta. Estudo: `docs/META_ADS.md`.
+- Conta de anúncios a usar: **2381415872689410** (ainda precisa ser liberada ao usuário do sistema) — a
+  act_1176198348135834 também está visível. Falta ligar o **Pixel**.
+- Campanha sempre criada **PAUSADA**; só ativar com o "aprovado". Marcar conteúdo de IA quando houver.
+
+---
+
+## 9. Quando o usuário pedir algo novo
+
+1. Registrar a regra nova no `eagle-english/CLAUDE.md` (seção com data) **e nesta skill**.
+2. Se a regra muda um formato, atualizar `references/formatos.md`.
+3. Commit + push nas duas branches.
