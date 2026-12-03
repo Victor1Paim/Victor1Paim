@@ -10,6 +10,8 @@
    `shade [0,36 0,32 0,32]`, `lift [0,05 0,05 0,07]` no dia.
 5. Noite/interior: azul-marinho + 1 fonte quente forte (janela, lampião).
 6. Contraste: tinta preta fina (0,3–0,4 % da tela) + cores médias saturadas; nada de preto chapado em área grande.
+8. **Objeto que balança (navio, ponte) com sombreamento em 2 tons pisca** quando a superfície cruza o limite
+   luz/sombra: usar sol alto (el ≥ 65°) e terminador suave nesses planos (erro do Vasa 001).
 7. Bloom só em emissivos (sol, fogo, faísca), limiar 1,0.
 
 ## Observações da referência

@@ -13,6 +13,10 @@
 7. Objetos-herói (navio, tanque, máquina) ocupam 60–85 % da largura nos planos de ênfase.
 8. Insertos explicativos (corte transversal, raio-X, maquete) usam a paleta `RAIOX` ou um corte com terra/camadas
    pintadas.
+10. **Faixas, frisos e corrimãos longos são UMA peça contínua**, nunca caixas em segmentos (o contorno desenha cada
+   pedaço e vira pontilhado — erro do Vasa 001).
+11. Superestruturas (castelos, cabines) seguem a curva do casco; caixa reta mais larga que o casco aparece "colada".
+12. Câmera sempre ≥ 1,5 m de cordas, mastros e amuradas (atravessar cordame = erro do Vasa 001).
 9. Cuidado com objeto colado na lente (cabrestante do Vasa): checar cada câmera com fotograma de 0,5×.
 
 ## Observações da referência
