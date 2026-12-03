@@ -429,3 +429,4 @@ depois de o usuário decidir como (aprovar antes ou automático). Se o token sum
     folheando um mapa por nível (A1→C2) e fechando com preço único + "toque em Saiba mais". Usar como modelo para o
     produto central/upsell (nossos mapas mentais + MP3 já existentes podem virar a "trilha por nível").
 - Créditos dos memes 05/12, 08/12 e 12/12: o usuário aprovou como estão.
+- **REORGANIZAÇÃO DO INFOPRODUTO INICIADA (03/12):** plano em `docs/FUNIL_OFERTA.md`. Upsell 1 escolhido pelo usuário: "Inglês para cristãos" (orações, versículos em domínio público KJV/WEB, mapas da fé, devocional, hinos PD). Material do produto vai para a pasta privada do estúdio, nunca para este repo público.

@@ -1,0 +1,30 @@
+# Funil do infoproduto (reorganização iniciada em 03/12)
+
+Hoje: 2 produtos soltos na Kiwify — Bagagem de Mão (2 itens) e Primeira Classe (11 itens, tudo junto).
+Ideia: dividir o que já temos em degraus, cada um resolvendo uma coisa. Preços: decisão do usuário.
+
+| Degrau | Produto | O que entra | Status |
+|---|---|---|---|
+| Downsell (recusou o central) | **Bagagem de Mão** | Eagle 350 Mapas Visuais + 500 Frases para o Dia a Dia | pronto |
+| **Central** | **Primeira Classe** | 10 aulas gravadas · Eagle 350 Mapas · Guia de 21 Dias · Cards de Gramática · 100 Combinações de Verbos · 500 Frases · Caderno de Exercícios | pronto (só reorganizar) |
+| Order bump (no checkout) | **Kit Viagem** | Cola de Viagem · Checklist Antes de Embarcar · Mapas Mentais (aeroporto, hotel…) · 100 áudios das frases de viagem | pronto (sai do central) |
+| **Upsell 1** (pós-compra) | **Eagle Fé — Inglês para Cristãos** | ver abaixo | a produzir |
+| Upsell 2 (depois) | Trilha por nível (mapas com áudio A1→B1) | modelo do anúncio de referência (CLAUDE.md, 03/12) | ideia |
+
+## Eagle Fé — Inglês para Cristãos (rascunho do conteúdo)
+Tudo no padrão da casa: frase curta, pronúncia escrita, tradução, áudio (Gemini Achird).
+1. **Guia de Orações em Inglês** — Pai Nosso, Salmo 23, oração antes da refeição, bênção, oração da manhã/noite.
+2. **30 versículos para guardar no coração** — versão **KJV ou WEB (domínio público)**; NIV/ESV/NVI têm direitos.
+3. **Mapas da fé** — "No culto", "Na célula / estudo bíblico", "Viagem missionária e acampamento", "Contando seu testemunho".
+4. **Devocional de 21 dias em inglês A1** — 1 versículo + 3 frases + 1 oração curta por dia.
+5. **Hinos de domínio público** com pronúncia — Amazing Grace, Holy Holy Holy (nada de louvor moderno com direitos).
+6. Áudio de tudo (MP3) para ouvir e repetir.
+
+Cuidados: tom respeitoso, sem denominação específica, sem promessa espiritual ("vai abençoar sua vida financeira" etc.),
+sem prometer fluência. Conferir cada versículo palavra por palavra com a fonte.
+
+## Próximos passos
+1. Usuário aprova a estrutura e os nomes.
+2. Produzir o Eagle Fé (PDFs + áudios) na pasta privada do estúdio (repo público não recebe material do produto).
+3. Montar na Kiwify: central + order bump + upsell + downsell; ajustar `pagina/oferta.html`, `config.js`,
+   `respostas_instagram.json` (preço/curso) e as linhas pc_* da bíblia.
