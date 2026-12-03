@@ -11,7 +11,7 @@ const C = IDENTIDADE.cores;
 const MASCOTE = ELENCO.find((c) => c.id === "engenheiro")!;
 
 /** fundo de planta técnica: azul, grade fina e grossa, e o desenho de uma torre torta tracejada */
-const Planta: React.FC<{ w: number; h: number; torre?: boolean }> = ({ w, h, torre = true }) => (
+export const Planta: React.FC<{ w: number; h: number; torre?: boolean }> = ({ w, h, torre = true }) => (
   <svg width={w} height={h} style={{ position: "absolute", inset: 0 }}>
     <defs>
       <pattern id="g1" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M27 0H0V27" fill="none" stroke={C.grade} strokeOpacity=".18" strokeWidth="1.5" /></pattern>
@@ -31,7 +31,7 @@ const Planta: React.FC<{ w: number; h: number; torre?: boolean }> = ({ w, h, tor
 );
 
 /** mascote desenhado em canvas (sistema toon do canal); janela = recorte do quadro de desenho 600×1000 */
-const Mascote: React.FC<{ w: number; h: number; expr?: Expr; janela: [number, number, number]; opts?: Partial<FrontOpts> }> = ({ w, h, expr = "shock", janela, opts = {} }) => (
+export const Mascote: React.FC<{ w: number; h: number; expr?: Expr; janela: [number, number, number]; opts?: Partial<FrontOpts> }> = ({ w, h, expr = "shock", janela, opts = {} }) => (
   <canvas width={w * 2} height={h * 2} style={{ width: w, height: h, position: "absolute", left: 0, top: 0 }}
     ref={(cv) => {
       if (!cv) return;
@@ -43,7 +43,7 @@ const Mascote: React.FC<{ w: number; h: number; expr?: Expr; janela: [number, nu
     }} />
 );
 
-const Logo: React.FC<{ escala?: number; cor?: string }> = ({ escala = 1, cor = "#ffffff" }) => (
+export const Logo: React.FC<{ escala?: number; cor?: string }> = ({ escala = 1, cor = "#ffffff" }) => (
   <div style={{ fontFamily: "Montserrat", fontWeight: 800, lineHeight: 0.86, letterSpacing: -2 * escala, textAlign: "center" }}>
     <div style={{ fontSize: 118 * escala, color: cor, textShadow: `0 ${8 * escala}px 0 ${C.tinta}` }}>ENGENHARIA</div>
     <div style={{ fontSize: 150 * escala, color: C.capacete, textShadow: `0 ${9 * escala}px 0 ${C.tinta}`, display: "flex", justifyContent: "center" }}>
