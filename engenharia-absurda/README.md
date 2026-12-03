@@ -4,7 +4,7 @@ Canal de vídeos curtos (e longos no YouTube) com **histórias reais de engenhar
 pela física do dia a dia. Animação própria: personagens 2D com contorno preto em cenários 3D, narração (Gemini,
 voz Puck) e legenda de uma palavra por vez.
 
-- @: `@engenharia.absurda` (TikTok, Instagram, YouTube) · mascote: **o Engenheiro** (capacete amarelo).
+- @: TikTok `@engenharia.absurda` · Instagram `@engenharia_absurda` · YouTube a criar · mascote: **o Engenheiro** (capacete amarelo).
 - Decisão de nicho e pesquisa: `pesquisa/decisao-nicho.md`.
 - Formato dos vídeos: `formato-base.md` · Bíblia de produção: skill `biblia-historia-absurda`.
 - **TikTok (montagem do perfil e rotina): `tiktok.md`**.

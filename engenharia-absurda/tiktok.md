@@ -5,7 +5,7 @@ Checklist de montagem do perfil. Peças da marca em `marca/` (geradas por `cd vi
 
 ## 1. Criar a conta
 - [ ] Conta nova com e-mail próprio do canal (não o pessoal) — facilita entregar acesso a editor depois.
-- [x] **Nome de usuário:** `@engenharia.absurda` (definido). Usar o MESMO @ no Instagram e no YouTube.
+- [x] **Nome de usuário:** `@engenharia.absurda` (criado). Instagram ficou `@engenharia_absurda` (o ponto não estava livre lá).
 - [ ] **Nome exibido:** `Engenharia Absurda`
 - [ ] **Tipo de conta:** manter **pessoal** no começo. Conta comercial perde o acesso à maior parte das músicas em
       alta; só vale mudar se for vender ou anunciar.
