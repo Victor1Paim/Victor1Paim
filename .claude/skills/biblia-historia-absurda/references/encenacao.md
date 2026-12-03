@@ -11,7 +11,10 @@
 6. Flash branco de 4 q (0,9→0,1) no corte de virada; partículas e linhas de som em cartões 2D pintados (`Fx`).
 7. Transições: deslize/push-in > dissolvência curta (6–8 q) > corte seco na pausa.
 8. Fecho: volta à imagem do gancho; a câmera desacelera (`freio`) mas não congela; sem fade para preto.
-9. **Nunca** copiar: cartão "COMMENT …", marca d'água da referência, histórias ou enquadramentos dela.
+8b. **CTA final (obrigatório, ~4 s):** fala própria da história pedindo curtir, seguir e compartilhar ("manda pra
+    quem…"), com o cartão do Engenheiro: mascote reagindo + ícones de coração, seguir e compartilhar entrando em
+    estalo (3 q) um por palavra + @ do canal. A legenda continua de uma palavra.
+9. **Nunca** copiar: cartão "COMMENT …" (o nosso CTA é outro), marca d'água da referência, histórias ou enquadramentos dela.
    Nossa marca: discreta e fixa (a definir).
 
 ## Observações da referência
