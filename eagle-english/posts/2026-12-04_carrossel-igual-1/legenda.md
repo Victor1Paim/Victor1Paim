@@ -4,7 +4,9 @@
 ```
 Escrevem diferente, falam igualzinho 🤯🇺🇸
 
-Salva e mostra pra quem tá aprendendo 📌 Qual você não sabia? Comenta 👇
+Salva e mostra pra quem tá aprendendo 📌
+
+Comenta "EU QUERO" que eu te envio no direct o caminho pra destravar seu inglês 📩
 
 👩‍👦 Inglês de verdade pro seu filho, sem mensalidade cara: conheça o Eagle Primeira Classe, link na bio!
 
