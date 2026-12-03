@@ -1,0 +1,184 @@
+{
+ "vozes": {
+  "pt": "Achird",
+  "en": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "perguntas_pt",
+   "lingua": "pt",
+   "texto": "Em inglês, como se diz: estou bem?..\n\nComo se diz: estou nervoso?..\n\nComo se diz: estou animado?..\n\nComo se diz: estou preocupado?..\n\nComo se diz: estou calmo?..\n\nComo se diz: estou estressado?..\n\nComo se diz: sou tímido?..\n\nComo se diz: estou confuso?..\n\nComo se diz: estou orgulhoso?..\n\nComo se diz: me sinto sozinho?..\n\nComo se diz: estou com ciúmes?..\n\nComo se diz: estou apaixonado?.."
+  },
+  {
+   "id": "respostas_en",
+   "lingua": "en",
+   "modelo": "gemini-3.8-flash-lite-tts",
+   "texto": "I'm fine....\n\nI'm nervous....\n\nI'm excited!...\n\nI'm worried....\n\nI'm calm....\n\nI'm stressed....\n\nI'm shy....\n\nI'm confused....\n\nI'm proud!...\n\nI'm lonely....\n\nI'm jealous!...\n\nI'm in love!..."
+  },
+  {
+   "id": "rg1",
+   "lingua": "pt",
+   "texto": "Curte o vídeo se você já sabia as três primeiras. Bora pra próxima!"
+  },
+  {
+   "id": "rg2",
+   "lingua": "pt",
+   "texto": "Salva esse vídeo pra treinar depois. E segue a página!"
+  },
+  {
+   "id": "rg3",
+   "lingua": "pt",
+   "texto": "Tá acertando tudo? Comenta um emoji de coração! Falta só uma."
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Quantas das doze você acertou? Comenta o número! E segue o perfil pra treinar todo dia."
+  },
+  {
+   "id": "q1",
+   "lingua": "pt",
+   "texto": "Em inglês, como se diz: estou bem?",
+   "recorte": true
+  },
+  {
+   "id": "q2",
+   "lingua": "pt",
+   "texto": "Como se diz: estou nervoso?",
+   "recorte": true
+  },
+  {
+   "id": "q3",
+   "lingua": "pt",
+   "texto": "Como se diz: estou animado?",
+   "recorte": true
+  },
+  {
+   "id": "q4",
+   "lingua": "pt",
+   "texto": "Como se diz: estou preocupado?",
+   "recorte": true
+  },
+  {
+   "id": "q5",
+   "lingua": "pt",
+   "texto": "Como se diz: estou calmo?",
+   "recorte": true
+  },
+  {
+   "id": "q6",
+   "lingua": "pt",
+   "texto": "Como se diz: estou estressado?",
+   "recorte": true
+  },
+  {
+   "id": "q7",
+   "lingua": "pt",
+   "texto": "Como se diz: sou tímido?",
+   "recorte": true
+  },
+  {
+   "id": "q8",
+   "lingua": "pt",
+   "texto": "Como se diz: estou confuso?",
+   "recorte": true
+  },
+  {
+   "id": "q9",
+   "lingua": "pt",
+   "texto": "Como se diz: estou orgulhoso?",
+   "recorte": true
+  },
+  {
+   "id": "q10",
+   "lingua": "pt",
+   "texto": "Como se diz: me sinto sozinho?",
+   "recorte": true
+  },
+  {
+   "id": "q11",
+   "lingua": "pt",
+   "texto": "Como se diz: estou com ciúmes?",
+   "recorte": true
+  },
+  {
+   "id": "q12",
+   "lingua": "pt",
+   "texto": "Como se diz: estou apaixonado?",
+   "recorte": true
+  },
+  {
+   "id": "r1",
+   "lingua": "en",
+   "texto": "I'm fine.",
+   "recorte": true
+  },
+  {
+   "id": "r2",
+   "lingua": "en",
+   "texto": "I'm nervous.",
+   "recorte": true
+  },
+  {
+   "id": "r3",
+   "lingua": "en",
+   "texto": "I'm excited!",
+   "recorte": true
+  },
+  {
+   "id": "r4",
+   "lingua": "en",
+   "texto": "I'm worried.",
+   "recorte": true
+  },
+  {
+   "id": "r5",
+   "lingua": "en",
+   "texto": "I'm calm.",
+   "recorte": true
+  },
+  {
+   "id": "r6",
+   "lingua": "en",
+   "texto": "I'm stressed.",
+   "recorte": true
+  },
+  {
+   "id": "r7",
+   "lingua": "en",
+   "texto": "I'm shy.",
+   "recorte": true
+  },
+  {
+   "id": "r8",
+   "lingua": "en",
+   "texto": "I'm confused.",
+   "recorte": true
+  },
+  {
+   "id": "r9",
+   "lingua": "en",
+   "texto": "I'm proud!",
+   "recorte": true
+  },
+  {
+   "id": "r10",
+   "lingua": "en",
+   "texto": "I'm lonely.",
+   "recorte": true
+  },
+  {
+   "id": "r11",
+   "lingua": "en",
+   "texto": "I'm jealous!",
+   "recorte": true
+  },
+  {
+   "id": "r12",
+   "lingua": "en",
+   "texto": "I'm in love!",
+   "recorte": true
+  }
+ ]
+}

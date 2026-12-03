@@ -35,6 +35,10 @@ AULAS = {
              e1=("Tell me!", "têl mi!", "Me conta!"), e2=("Tell him I'm here.", "têl rim áim rír", "Diz pra ele que eu tô aqui."),
              ep=("I told you!", "ái tôuld iú!", "Eu te falei!"), pt10="eu te falei",
              prox="Aula 15, o verbo FEEL 💙", dica="\"How do you feel?\" é \"Como você se sente?\".", com="I told you"),
+    15: dict(data="2026-12-04", v="FEEL", sig="sentir", SIG="SENTIR", pv="fíl", p="FELT", pp="félt", cta="pc_viagem", fundo=33,
+             e1=("I feel good.", "ái fíl gúd", "Eu me sinto bem."), e2=("How do you feel?", "ráu du iú fíl?", "Como você se sente?"),
+             ep=("I felt sick.", "ái félt sík", "Eu passei mal."), pt10="eu passei mal",
+             prox="Aula 16, o verbo LOOK 👀", dica="\"Look!\" é o jeito rápido de dizer \"Olha!\".", com="I felt sick"),
 }
 
 

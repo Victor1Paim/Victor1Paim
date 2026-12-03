@@ -1,0 +1,89 @@
+{
+ "selo": "@eagle.english.br",
+ "fundo_video": "maldivas",
+ "fundo_inicio": 40,
+ "contagem": 2.0,
+ "capa": "Como se diz\nem inglês? 💙",
+ "capa_sub": "12 emoções do dia a dia",
+ "reganchos": {
+  "3": "rg1",
+  "6": "rg2",
+  "11": "rg3"
+ },
+ "cta": "cta",
+ "respiro": 0.4,
+ "itens": [
+  {
+   "en": "I'm fine.",
+   "pt": "estou bem",
+   "q": "q1",
+   "r": "r1"
+  },
+  {
+   "en": "I'm nervous.",
+   "pt": "estou nervoso",
+   "q": "q2",
+   "r": "r2"
+  },
+  {
+   "en": "I'm excited!",
+   "pt": "estou animado",
+   "q": "q3",
+   "r": "r3"
+  },
+  {
+   "en": "I'm worried.",
+   "pt": "estou preocupado",
+   "q": "q4",
+   "r": "r4"
+  },
+  {
+   "en": "I'm calm.",
+   "pt": "estou calmo",
+   "q": "q5",
+   "r": "r5"
+  },
+  {
+   "en": "I'm stressed.",
+   "pt": "estou estressado",
+   "q": "q6",
+   "r": "r6"
+  },
+  {
+   "en": "I'm shy.",
+   "pt": "sou tímido",
+   "q": "q7",
+   "r": "r7"
+  },
+  {
+   "en": "I'm confused.",
+   "pt": "estou confuso",
+   "q": "q8",
+   "r": "r8"
+  },
+  {
+   "en": "I'm proud!",
+   "pt": "estou orgulhoso",
+   "q": "q9",
+   "r": "r9"
+  },
+  {
+   "en": "I'm lonely.",
+   "pt": "me sinto sozinho",
+   "q": "q10",
+   "r": "r10"
+  },
+  {
+   "en": "I'm jealous!",
+   "pt": "estou com ciúmes",
+   "q": "q11",
+   "r": "r11"
+  },
+  {
+   "en": "I'm in love!",
+   "pt": "estou apaixonado",
+   "q": "q12",
+   "r": "r12"
+  }
+ ]
+}
