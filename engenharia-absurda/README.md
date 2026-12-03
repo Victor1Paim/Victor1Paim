@@ -13,5 +13,6 @@ voz Puck) e legenda de uma palavra por vez.
 - Marca (avatar, logo, capa): `marca/` — gerar com `cd video && npm run marca`.
 - Biblioteca visual (elenco, expressões, paletas, curvas): `biblioteca/` — `npm run biblioteca`.
 - Projeto de vídeo (Remotion + three.js): `video/`.
+- Render na nuvem (AWS / Remotion Lambda): `nuvem/README.md`
 - Vídeos finais: Google Drive, pasta "Engenharia Absurda — Produções" (fora do Git).
 - Arquivo do canal antigo (Desvendando Ideias): `arquivo-desvendando-ideias/`.
