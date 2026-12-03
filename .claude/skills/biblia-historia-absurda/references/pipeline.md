@@ -1,15 +1,15 @@
-# Fluxo de produção (projeto `desvendando-ideias/video`)
+# Fluxo de produção (projeto `engenharia-absurda/video`)
 
 Modelo vivo: `src/videos/vasa-teste/` (15 s, 3 planos, 30 marinheiros, almirante, multidão, navio completo).
 
 ## 0. Preparar
 ```bash
-cd desvendando-ideias/video && npm ci
+cd engenharia-absurda/video && npm ci
 ```
 Chromium: `/opt/pw-browsers/chromium` (nuvem). WebGL por software: `--gl=angle`.
 
 ## 1. Roteiro
-`desvendando-ideias/roteiros/NNN-nome.md`: fatos com fonte no topo; tabela batida | narração | imagem.
+`engenharia-absurda/roteiros/NNN-nome.md`: fatos com fonte no topo; tabela batida | narração | imagem.
 Nunca descrever na imagem o que a narração já diz.
 
 ## 2. Voz → `public/<video>/voz.wav` + `palavras.json`

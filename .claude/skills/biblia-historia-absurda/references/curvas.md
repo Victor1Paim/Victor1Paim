@@ -1,7 +1,7 @@
 # Curvas de movimento
 
 Fonte: o "Editor de Curvas" do usuário (gráfico de velocidade estilo After Effects, presets "Da casa").
-Código: `desvendando-ideias/video/src/lib/curvas.ts` (porte exato). Ficha visual: `desvendando-ideias/biblioteca/curvas.png`.
+Código: `engenharia-absurda/video/src/lib/curvas.ts` (porte exato). Ficha visual: `engenharia-absurda/biblioteca/curvas.png`.
 
 ## Como ler
 

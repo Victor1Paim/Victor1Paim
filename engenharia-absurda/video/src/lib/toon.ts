@@ -423,6 +423,17 @@ const hatOn = (p: Pen, o: Outfit, hp: P2[], H: Blob, cx: number, hc: number, lig
     p.shadedFill(body, col, mul(col, SH_FELT), light, H.a, 0.35);
     p.poly(body, null, ow);
     p.poly(R([[cx - 0.5 * W, yb - 0.07 * HH], [cx + 0.5 * W, yb - 0.07 * HH], [cx + 0.5 * W, yb + 0.03 * HH], [cx - 0.5 * W, yb + 0.03 * HH]]), shade(col, 0.8), ow);
+  } else if (o.hat === "helmet") { // capacete de obra (mascote do canal)
+    const col = o.cap ?? "#ffc21a", yb = crown + 0.3 * HH, w0 = 0.5 * W;
+    const dome: P2[] = [];
+    for (let i = 0; i <= 24; i++) { const a2 = Math.PI * (i / 24); dome.push([cx - w0 * Math.cos(a2), yb - 0.42 * HH * Math.sin(a2)]); }
+    const body = R(dome);
+    p.shadedFill(body, col, mul(col, SH_CLOTH), light, w0, 0.35);
+    p.poly(body, null, ow);
+    p.clip(body, () => p.band(R([[cx, yb - 0.44 * HH], [cx, yb + 2 * u]]), shade(col, 0.82), 0.09 * W, 0.8 * u)); // nervura central
+    p.stroke(R([[cx, yb - 0.42 * HH], [cx, yb]]), ow * 0.6);
+    const [bx, by] = R([[cx + 2 * u * facing, yb + 1 * u]])[0];
+    p.ell(bx, by, 0.6 * W, 0.06 * HH, shade(col, 0.9), ow, 0, 360, (a * 180) / Math.PI); // aba
   } else if (o.hat === "crown") { // coroa
     const yb = crown + 0.16 * HH, ht = 0.3 * HH, wb = 0.36 * W, gold = "#e8b93a";
     const pts: P2[] = [[cx - wb, yb], [cx - wb, yb - ht * 0.6]];

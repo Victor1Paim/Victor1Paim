@@ -1,0 +1,16 @@
+# Engenharia Absurda
+
+Canal de vídeos curtos (e longos no YouTube) com **histórias reais de engenharia que parecem mentira**, explicadas
+pela física do dia a dia. Animação própria: personagens 2D com contorno preto em cenários 3D, narração (Gemini,
+voz Puck) e legenda de uma palavra por vez.
+
+- @: `@engenhariaabsurda` (TikTok, Instagram, YouTube) · mascote: **o Engenheiro** (capacete amarelo).
+- Decisão de nicho e pesquisa: `pesquisa/decisao-nicho.md`.
+- Formato dos vídeos: `formato-base.md` · Bíblia de produção: skill `biblia-historia-absurda`.
+- **TikTok (montagem do perfil e rotina): `tiktok.md`**.
+- Pautas: `pautas/engenharia-absurda.md` · Roteiros: `roteiros/`.
+- Marca (avatar, logo, capa): `marca/` — gerar com `cd video && npm run marca`.
+- Biblioteca visual (elenco, expressões, paletas, curvas): `biblioteca/` — `npm run biblioteca`.
+- Projeto de vídeo (Remotion + three.js): `video/`.
+- Vídeos finais: Google Drive, pasta "Engenharia Absurda — Produções" (fora do Git).
+- Arquivo do canal antigo (Desvendando Ideias): `arquivo-desvendando-ideias/`.

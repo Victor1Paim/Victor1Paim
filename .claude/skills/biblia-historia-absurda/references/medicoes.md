@@ -17,4 +17,4 @@ Tempos de corte (s):
 - V2 cavalo (53,4 s): 0.4, 1.83, 3.07, 4.7, 12.47, 15.23, 30.47, 31.8, 38.27, 41.3, 41.93, 42.23, 44.4, 46.4, 50.27, 52.8
 - V3 cruzamento (59,6 s): 5.63, 18.4, 29.1, 33.47, 45.37, 45.83
 
-Paletas medidas: ver `desvendando-ideias/biblioteca/paletas.png` (faixas inferiores) e `REFERENCIA` em `src/lib/paletas.ts`.
+Paletas medidas: ver `engenharia-absurda/biblioteca/paletas.png` (faixas inferiores) e `REFERENCIA` em `src/lib/paletas.ts`.

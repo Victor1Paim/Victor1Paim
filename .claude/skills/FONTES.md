@@ -17,7 +17,7 @@ de origem em `LICENSE.origem`. Para atualizar, clone o repositório de novo e co
 
 Adaptações:
 - Skills `ig-*`: o perfil de voz saiu de `~/.claude/instagram/` (não sobrevive à sessão na nuvem) para
-  `desvendando-ideias/instagram/`. Modelo em `desvendando-ideias/instagram/voice.md` — preencher.
+  `engenharia-absurda/instagram/`. Modelo em `engenharia-absurda/instagram/voice.md` — preencher.
 - `yt-dlp` (yt-dlp/yt-dlp) não é skill: é a ferramenta usada pela skill `video-download`; instalada via pip por
   `scripts/preparar-sessao.sh`.
 

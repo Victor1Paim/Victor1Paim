@@ -2,7 +2,7 @@
 
 Fichas geradas do próprio código — se o desenho mudar, rode de novo e elas mudam junto:
 ```bash
-cd desvendando-ideias/video && npm run biblioteca   # salva em desvendando-ideias/biblioteca/*.png
+cd engenharia-absurda/video && npm run biblioteca   # salva em engenharia-absurda/biblioteca/*.png
 ```
 
 | Ficha | Conteúdo | Fonte no código |

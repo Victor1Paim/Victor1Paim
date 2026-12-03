@@ -1,4 +1,4 @@
-# Formato-base: História Real Absurda
+# Formato-base: História Real Absurda (canal Engenharia Absurda)
 
 O formato principal do canal nos curtos. Referência de linguagem: `referencias/segment-zero.md`.
 Skill de produção: `cartoon-3d-short` (`.claude/skills/cartoon-3d-short/`), com as adaptações abaixo.

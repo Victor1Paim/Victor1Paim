@@ -1,6 +1,6 @@
 ---
 name: biblia-historia-absurda
-description: Bíblia de produção do Desvendando Ideias para o formato História Real Absurda (~60 s vertical, personagens 2D com contorno preto em cenários 3D, legenda de uma palavra, narração). Contém a análise quadro a quadro de 3 reels de referência (personagens, expressões e transições, movimento de personagem e câmera, cenários e texturas, cores e luz, encenação e sincronia), a doutrina das curvas de movimento da casa, as regras de áudio limpo e o fluxo de produção com o projeto desvendando-ideias/video (Remotion + three.js). Use ao roteirizar, desenhar, animar, montar, mixar ou revisar qualquer vídeo do canal, ao criar personagens/cenas novos, ou quando o usuário falar em "bíblia", "estilo do canal", "como os vídeos são feitos".
+description: Bíblia de produção do canal Engenharia Absurda para o formato História Real Absurda (~60 s vertical, personagens 2D com contorno preto em cenários 3D, legenda de uma palavra, narração). Contém a análise quadro a quadro de 3 reels de referência (personagens, expressões e transições, movimento de personagem e câmera, cenários e texturas, cores e luz, encenação e sincronia), a doutrina das curvas de movimento da casa, as regras de áudio limpo e o fluxo de produção com o projeto engenharia-absurda/video (Remotion + three.js). Use ao roteirizar, desenhar, animar, montar, mixar ou revisar qualquer vídeo do canal, ao criar personagens/cenas novos, ou quando o usuário falar em "bíblia", "estilo do canal", "como os vídeos são feitos".
 ---
 
 # Bíblia — História Real Absurda
@@ -10,7 +10,7 @@ Leia esta página inteira antes de produzir; abra a referência do tema que vai 
 ## As 12 leis (resumo de tudo)
 
 1. **História real, absurda, com causa física visível** e uma analogia do dia a dia. Fatos com fonte (2 fontes para
-   número e data). Fórmula de 7 batidas em `desvendando-ideias/formato-base.md`.
+   número e data). Fórmula de 7 batidas em `engenharia-absurda/formato-base.md`.
 2. **Uma só linguagem visual:** cabeça branca em feijão, contorno preto (#141217), pernas de palito, mão = ponto;
    quem distingue o personagem é a silhueta do acessório (chapéu, bigode, óculos, cor). → `references/personagens.md`
 3. **Rosto é traço preto** (olhos, sobrancelhas, boca); sem blush, sem brilho no olho. Toda troca de expressão
@@ -35,15 +35,15 @@ Leia esta página inteira antes de produzir; abra a referência do tema que vai 
 
 | O quê | Onde |
 |---|---|
-| Projeto de vídeo do canal (Remotion + three.js) | `desvendando-ideias/video/` (`npm run dev`, `npm run biblioteca`) |
-| Curvas de movimento (porte do Editor de Curvas) | `desvendando-ideias/video/src/lib/curvas.ts` |
-| Desenho dos personagens (Pen, corpos, rostos, chapéus) | `desvendando-ideias/video/src/lib/toon.ts` |
-| Elenco, expressões, transições | `desvendando-ideias/video/src/lib/elenco.ts` |
-| Paletas nomeadas | `desvendando-ideias/video/src/lib/paletas.ts` |
-| **Biblioteca visual** (fichas PNG geradas do código) | `desvendando-ideias/biblioteca/` — ver `references/biblioteca.md` |
-| Vídeo-teste (modelo de cena completa) | `desvendando-ideias/video/src/videos/vasa-teste/` |
+| Projeto de vídeo do canal (Remotion + three.js) | `engenharia-absurda/video/` (`npm run dev`, `npm run biblioteca`) |
+| Curvas de movimento (porte do Editor de Curvas) | `engenharia-absurda/video/src/lib/curvas.ts` |
+| Desenho dos personagens (Pen, corpos, rostos, chapéus) | `engenharia-absurda/video/src/lib/toon.ts` |
+| Elenco, expressões, transições | `engenharia-absurda/video/src/lib/elenco.ts` |
+| Paletas nomeadas | `engenharia-absurda/video/src/lib/paletas.ts` |
+| **Biblioteca visual** (fichas PNG geradas do código) | `engenharia-absurda/biblioteca/` — ver `references/biblioteca.md` |
+| Vídeo-teste (modelo de cena completa) | `engenharia-absurda/video/src/videos/vasa-teste/` |
 | Template original (ponte, referência técnica) | `.claude/skills/cartoon-3d-short/` e `src/videos/bridge/` |
-| Análise da referência (fórmula de roteiro) | `desvendando-ideias/referencias/segment-zero.md` |
+| Análise da referência (fórmula de roteiro) | `engenharia-absurda/referencias/segment-zero.md` |
 | Medições brutas (cortes, cor, movimento) | `references/medicoes.md` |
 
 ## Fluxo de um vídeo → `references/pipeline.md`

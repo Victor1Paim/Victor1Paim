@@ -7,6 +7,9 @@ export type Personagem = { id: string; nome: string; papel: string; traco: strin
 const V = VASA_1628.cores;
 
 export const ELENCO: Personagem[] = [
+  // --- mascote do canal ---
+  { id: "engenheiro", nome: "O Engenheiro (mascote)", papel: "avatar, aberturas, cartões; reage às histórias", traco: "capacete amarelo, colete laranja, lápis na orelha",
+    o: { jacket: "#f08a2c", pants: "#2b3a55", boots: "#3a2a20", hat: "helmet", cap: "#ffc21a", belt: "#e8e2d2", buttons: "#d9dde0" }, expr: "shock", seed: 21 },
   // --- Vasa (1628) ---
   { id: "rei", nome: "Rei Gustavo II Adolfo", papel: "quer mais canhões; aparece no gancho e no contexto", traco: "coroa dourada, bigode, faixa azul",
     o: { jacket: V.azulSueco, pants: "#2b2f3d", boots: INK, hat: "crown", moustache: "#6b4a2a", sash: V.amareloSueco, buttons: V.ouro, build: "stout" }, expr: "smug", seed: 11 },

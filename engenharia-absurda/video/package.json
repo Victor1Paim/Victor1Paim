@@ -1,11 +1,12 @@
 {
-  "name": "desvendando-ideias-video",
+  "name": "engenharia-absurda-video",
   "private": true,
   "scripts": {
     "dev": "remotion studio",
     "typecheck": "tsc --noEmit",
     "render": "remotion render",
-    "biblioteca": "bash scripts-biblioteca.sh"
+    "biblioteca": "bash scripts-biblioteca.sh",
+    "marca": "bash scripts-marca.sh"
   },
   "dependencies": {
     "@fontsource/montserrat": "^5.3.0",

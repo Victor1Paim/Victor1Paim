@@ -1,0 +1,85 @@
+// Marca do canal Engenharia Absurda: avatar, logo e modelo de capa — tudo gerado do código (npm run marca).
+import React from "react";
+import { AbsoluteFill, staticFile } from "remotion";
+import { loadFont } from "@remotion/fonts";
+import { Pen, bodyFront, Expr, FrontOpts } from "../lib/toon";
+import { ELENCO } from "../lib/elenco";
+import { IDENTIDADE } from "../lib/paletas";
+
+loadFont({ family: "Montserrat", url: staticFile("fonts/Montserrat-ExtraBold.woff2"), weight: "800" });
+const C = IDENTIDADE.cores;
+const MASCOTE = ELENCO.find((c) => c.id === "engenheiro")!;
+
+/** fundo de planta técnica: azul, grade fina e grossa, e o desenho de uma torre torta tracejada */
+const Planta: React.FC<{ w: number; h: number; torre?: boolean }> = ({ w, h, torre = true }) => (
+  <svg width={w} height={h} style={{ position: "absolute", inset: 0 }}>
+    <defs>
+      <pattern id="g1" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M27 0H0V27" fill="none" stroke={C.grade} strokeOpacity=".18" strokeWidth="1.5" /></pattern>
+      <pattern id="g2" width="135" height="135" patternUnits="userSpaceOnUse"><path d="M135 0H0V135" fill="none" stroke={C.grade} strokeOpacity=".35" strokeWidth="3" /></pattern>
+      <radialGradient id="vin" cx="50%" cy="45%" r="70%"><stop offset="0%" stopColor={C.plantaClara} /><stop offset="100%" stopColor={C.planta} /></radialGradient>
+    </defs>
+    <rect width={w} height={h} fill="url(#vin)" />
+    <rect width={w} height={h} fill="url(#g1)" />
+    <rect width={w} height={h} fill="url(#g2)" />
+    {torre ? (
+      <g transform={`translate(${w * 0.73} ${h * 0.95}) rotate(9)`} stroke="#ffffff" strokeOpacity=".5" strokeWidth="5" fill="none" strokeDasharray="18 10">
+        {[0, 1, 2, 3, 4, 5].map((k) => <rect key={k} x={-95 + k * 6} y={-150 * (k + 1)} width={190 - k * 12} height={150} />)}
+        <path d="M -260 0 H 260" strokeDasharray="none" />
+      </g>
+    ) : null}
+  </svg>
+);
+
+/** mascote desenhado em canvas (sistema toon do canal); janela = recorte do quadro de desenho 600×1000 */
+const Mascote: React.FC<{ w: number; h: number; expr?: Expr; janela: [number, number, number]; opts?: Partial<FrontOpts> }> = ({ w, h, expr = "shock", janela, opts = {} }) => (
+  <canvas width={w * 2} height={h * 2} style={{ width: w, height: h, position: "absolute", left: 0, top: 0 }}
+    ref={(cv) => {
+      if (!cv) return;
+      const g = cv.getContext("2d")!;
+      const [x0, y0, larg] = janela, k = (w * 2) / larg;
+      g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, cv.width, cv.height);
+      g.setTransform(k, 0, 0, k, -x0 * k, -y0 * k);
+      bodyFront(new Pen(g), MASCOTE.o, { mode: "stand", expr, seed: MASCOTE.seed, light: (-120 * Math.PI) / 180, ...opts });
+    }} />
+);
+
+const Logo: React.FC<{ escala?: number; cor?: string }> = ({ escala = 1, cor = "#ffffff" }) => (
+  <div style={{ fontFamily: "Montserrat", fontWeight: 800, lineHeight: 0.86, letterSpacing: -2 * escala, textAlign: "center" }}>
+    <div style={{ fontSize: 118 * escala, color: cor, textShadow: `0 ${8 * escala}px 0 ${C.tinta}` }}>ENGENHARIA</div>
+    <div style={{ fontSize: 150 * escala, color: C.capacete, textShadow: `0 ${9 * escala}px 0 ${C.tinta}`, display: "flex", justifyContent: "center" }}>
+      {"ABSURDA".split("").map((l, i) => (
+        <span key={i} style={{ display: "inline-block", transform: `rotate(${[-6, 4, -3, 7, -5, 3, -8][i]}deg) translateY(${[0, 6, -4, 8, -2, 5, -6][i] * escala}px)` }}>{l}</span>
+      ))}
+    </div>
+  </div>
+);
+
+// ---------- avatar (TikTok/Instagram/YouTube: aparece em círculo; tudo importante no círculo central) ----------
+export const Avatar: React.FC = () => (
+  <AbsoluteFill>
+    <Planta w={1080} h={1080} />
+    <Mascote w={1080} h={1080} expr="shock" janela={[95, 95, 410]} />
+  </AbsoluteFill>
+);
+
+// ---------- logo horizontal (cartões, banner do YouTube, marca d'água) ----------
+export const LogoMarca: React.FC = () => (
+  <AbsoluteFill style={{ justifyContent: "center", alignItems: "center" }}>
+    <Planta w={1600} h={600} torre={false} />
+    <div style={{ position: "absolute", left: 40, top: 30, width: 520, height: 560 }}><Mascote w={520} h={560} expr="smug" janela={[110, 90, 380]} /></div>
+    <div style={{ marginLeft: 420, position: "relative" }}><Logo escala={1.05} /></div>
+  </AbsoluteFill>
+);
+
+// ---------- modelo de capa de vídeo (1080×1920): título grande no terço de cima, mascote reagindo embaixo ----------
+export const Capa: React.FC<{ titulo?: string; destaque?: string }> = ({ titulo = "O NAVIO QUE AFUNDOU", destaque = "NA ESTREIA" }) => (
+  <AbsoluteFill>
+    <Planta w={1080} h={1920} />
+    <div style={{ position: "absolute", top: 210, width: "100%", textAlign: "center", fontFamily: "Montserrat", fontWeight: 800, lineHeight: 0.95, letterSpacing: -2 }}>
+      <div style={{ fontSize: 112, color: "#ffffff", textShadow: `0 8px 0 ${C.tinta}`, padding: "0 60px" }}>{titulo}</div>
+      <div style={{ fontSize: 132, color: C.capacete, textShadow: `0 9px 0 ${C.tinta}`, marginTop: 18, transform: "rotate(-3deg)" }}>{destaque}</div>
+    </div>
+    <div style={{ position: "absolute", left: 0, bottom: 0, width: 1080, height: 1080 }}><Mascote w={1080} h={1080} expr="shock" janela={[60, 160, 480]} /></div>
+    <div style={{ position: "absolute", bottom: 60, width: "100%", display: "flex", justifyContent: "center" }}><Logo escala={0.42} /></div>
+  </AbsoluteFill>
+);

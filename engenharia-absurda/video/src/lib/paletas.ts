@@ -5,9 +5,9 @@ export type Paleta = { nome: string; uso: string; cores: Record<string, string> 
 
 /** identidade do canal (avatar vermelho/preto + papel) */
 export const IDENTIDADE: Paleta = {
-  nome: "Identidade",
-  uso: "marca, legendas, cartões, miniaturas",
-  cores: { tinta: "#141217", papel: "#fbf6ee", vermelho: "#d7262e", vermelhoEscuro: "#8f1820", destaque: "#ffc533", sombraLegenda: "#000000" },
+  nome: "Engenharia Absurda",
+  uso: "marca, avatar, legendas, capas, cartões",
+  cores: { tinta: "#141217", papel: "#fbf6ee", capacete: "#ffc21a", capaceteSombra: "#e09a00", planta: "#1d4f91", plantaClara: "#3f7fc8", grade: "#9cc3ef", alerta: "#e2453c", sombraLegenda: "#000000" },
 };
 
 /** luz de dia (céu azul, sombra fria só na sombra) */
