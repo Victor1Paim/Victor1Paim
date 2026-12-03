@@ -97,7 +97,7 @@ const CAM2: Key[] = [
   { f: 168, dur: 1, curva: "linear", pos: [30, 19, 10], look: [-10, 5.5, 0], fov: 40 },
   { f: 175, dur: 70, curva: "pico_suave", pos: [27, 17.5, 9], look: [-11, 5.8, 0], fov: 38 },
   // "mandaram parar": empurra para o almirante no tombadilho
-  { f: Math.round(W.mandaram * FPS) - 10, dur: 26, curva: "pico", pos: [-10.5, QDECK + 3.0, 2.8], look: [-20.6, QDECK + 1.5, 2.2], fov: 38 },
+  { f: Math.round(W.mandaram * FPS) - 10, dur: 26, curva: "pico", pos: [-10.5, QDECK + 6.0, 2.9], look: [-20.6, QDECK + 1.4, 2.2], fov: 36 },
 ];
 // plano 3: nível da água junto ao cais, multidão em primeiro plano
 const CAM3: Key[] = [

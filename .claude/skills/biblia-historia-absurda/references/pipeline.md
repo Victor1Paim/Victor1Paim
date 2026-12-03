@@ -49,7 +49,13 @@ tapando o assunto, cor fora da paleta, personagem cortado.
 ```bash
 npx remotion render src/index.ts <Comp> out/<v>/final.mp4 --codec=h264 --crf=18 --gl=angle --browser-executable=/opt/pw-browsers/chromium --concurrency=2 --timeout=600000
 ```
-Na máquina da nuvem (4 núcleos, WebGL por software) `--concurrency=4` estoura o tempo: usar 2.
+Na máquina da nuvem (4 núcleos, WebGL por software, ~4 s/quadro): `--concurrency=4` estoura o tempo e
+`--concurrency=2` deixa ~8 % dos quadros em **mosaico** (a imagem repetida em faixas). Depois de todo render:
+1. detectar mosaico (correlação da imagem com ela mesma deslocada 1/5 da altura > 0,9 — ver `scripts/`);
+2. refazer os quadros ruins um a um com `node scripts/refazer-quadros.mjs <Comp> <pasta> <q1,q2,a-b>` (faz um
+   quadro de aquecimento antes, porque o 1º quadro de cada sessão sai com cor errada);
+3. extrair os quadros do MP4, trocar os refeitos e reencodar com a voz (h264 crf 18, AAC).
+Numa máquina com GPU nada disso é necessário.
 
 ## 8. QA final
 - Duração, 1080×1920, 30 fps; loudness −14 LUFS / pico ≤ −1,5 dBTP.
