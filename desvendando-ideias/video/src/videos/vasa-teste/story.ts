@@ -62,11 +62,13 @@ export const shipRoll = (t: number) => {
   return (drive * ampAt(t) * Math.PI) / 180; // +z (estibordo) desce quando a multidão está lá
 };
 /** deslocamento do navio no lançamento (s ≥ início do plano 3): afasta-se do cais (−z) e avança (+x) */
+/** guinada (rad) ao partir: vira a proa para o mar aberto */
+export const shipYaw = (t: number) => { const t3 = SHOTS[2].a / FPS; return t < t3 ? 0 : -0.42 * curva("pico_suave", clamp01((t - t3) / 4.4)); };
 export const shipPos = (t: number): V3 => {
   const t3 = SHOTS[2].a / FPS;
   if (t < t3) return [0, 0, 0];
-  const k = curva("arranque", clamp01((t - t3) / 4.6));
-  return [9 * k, 0, -16 * k];
+  const k = curva("pico_suave", clamp01((t - t3 + 0.3) / 4.4));
+  return [16 * k, 0, -36 * k];
 };
 
 // ---------------- câmeras ----------------
@@ -86,11 +88,12 @@ const creep = (c: Cam, f: number, a: number, k = 0.0025): Cam => ({ ...c, fov: c
 
 // plano 1: no referencial do navio (x = proa, y = acima da água, z = estibordo)
 const CAM1: Key[] = [
-  { f: 0, dur: 1, curva: "linear", pos: [-11.5, DECK + 1.7, 3.0], look: [6, DECK + 1.4, -0.6], fov: 44 },
-  // "marinheiros": recua e sobe para revelar os trinta (pico da casa)
-  { f: 18, dur: 40, curva: "pico", pos: [-12.5, DECK + 5.2, -3.2], look: [6, DECK + 0.4, 0.4], fov: 50 },
-  // "convés": desce ao nível das pernas, deriva lateral
-  { f: 100, dur: 60, curva: "pico_suave", pos: [-11.2, DECK + 2.3, 3.4], look: [6, DECK + 1.0, -0.4], fov: 46 },
+  // fora do eixo dos mastros, junto à amurada de estibordo, olhando a tripulação atravessar o convés
+  { f: 0, dur: 1, curva: "linear", pos: [-12.6, DECK + 2.0, 3.9], look: [-3, DECK + 1.1, -1.2], fov: 48 },
+  // "marinheiros": sobe em três-quartos e revela os trinta (pico da casa)
+  { f: 18, dur: 40, curva: "pico", pos: [-13.0, DECK + 6.4, 4.3], look: [-4.5, DECK + 0.5, -0.6], fov: 52 },
+  // "convés": desce do outro bordo, ao nível do peito
+  { f: 100, dur: 60, curva: "pico_suave", pos: [-12.5, DECK + 2.7, -4.0], look: [-3.5, DECK + 1.0, 1.0], fov: 48 },
 ];
 // plano 2: mundo (fora do navio), à frente e acima da proa olhando para a popa: tripulação + almirante de frente
 const CAM2: Key[] = [
@@ -101,8 +104,11 @@ const CAM2: Key[] = [
 ];
 // plano 3: nível da água junto ao cais, multidão em primeiro plano
 const CAM3: Key[] = [
-  { f: 315, dur: 1, curva: "linear", pos: [24, D0 + 3.2, 27], look: [-2, 8, 0], fov: 46 },
-  { f: 318, dur: 130, curva: "freio", pos: [30, D0 + 4.2, 32], look: [6, 9, -12], fov: 42 },
+  // atrás da multidão, baixo; sobe como uma grua revelando o navio que parte
+  { f: 315, dur: 1, curva: "linear", pos: [22, D0 + 1.8, 23.5], look: [4, 6.5, 0], fov: 44 },
+  { f: 322, dur: 70, curva: "pico", pos: [29, D0 + 9.5, 32], look: [9, 5.5, -14], fov: 47 },
+  // acompanha o navio que se afasta
+  { f: 380, dur: 70, curva: "pico_suave", pos: [30, D0 + 10, 33], look: [15, 5.5, -27], fov: 46 },
 ];
 
 export const camAt = (f: number): Cam => {

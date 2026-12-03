@@ -10,7 +10,7 @@ import { Pool, Actor, Fx, Stage, begin, person, blob, lidAt, viewOf, hh } from "
 import { Pen, Expr, Outfit } from "../../lib/toon";
 import { ELENCO } from "../../lib/elenco";
 import { VASA_1628 } from "../../lib/paletas";
-import { FPS, D0, DECK, QDECK, V3, W, LEAD, STOP, shotAt, camAt, shipRoll, shipPos, runU, runDir, clamp01, smooth } from "./story";
+import { FPS, D0, DECK, QDECK, V3, W, LEAD, STOP, shotAt, camAt, shipRoll, shipPos, shipYaw, runU, runDir, clamp01, smooth } from "./story";
 
 const C = VASA_1628.cores;
 
@@ -111,7 +111,7 @@ const FOLK: Outfit[] = [cast("cidada").o, cast("cidadao").o, cast("crianca").o, 
   { ...cast("cidada").o, jacket: "#3f6fb5", dress: "#d9a441" }, { ...cast("cidadao").o, jacket: "#5d7a3a" }];
 const ADM = cast("almirante");
 /** 30 marinheiros: posição no navio (x) e fileira; z vem da corrida */
-const CREW = Array.from({ length: 30 }, (_, i) => ({ i, x: -9.5 + (i % 10) * 2.25 + (hh(i, 1) - 0.5) * 0.9, lane: Math.floor(i / 10), lag: hh(i, 4) * 0.22 + Math.floor(i / 10) * 0.06 }));
+const CREW = Array.from({ length: 30 }, (_, i) => ({ i, x: -11.2 + (i % 10) * 1.0 + Math.floor(i / 10) * 0.33 + (hh(i, 1) - 0.5) * 0.3, lane: Math.floor(i / 10), lag: hh(i, 4) * 0.22 + Math.floor(i / 10) * 0.06 }));
 
 export class World {
   root = new THREE.Group();
@@ -244,8 +244,8 @@ export class World {
       sb.add(boxGeo(V(xs[i], 0.25, s * halfB(xs[i]) * 0.97 - 0.05), V(xs[i + 1], 0.45, s * halfB(xs[i]) * 0.97 + 0.05)), red);
     }
     // escotilhas, cabrestante, rolos de corda
-    for (const x of [-3.5, 5]) { sb.add(boxGeo(V(x - 1.1, DECK, -1.0), V(x + 1.1, DECK + 0.35, 1.0), 0.6), darkWood); sb.add(boxGeo(V(x - 0.9, DECK + 0.35, -0.8), V(x + 0.9, DECK + 0.38, 0.8)), black); }
-    sb.add(cyl(0.55, 0.45, 1.2, V(-2.5, DECK, -3.3), V(-2.5, DECK + 1.2, -3.3), 12), darkWood);
+    for (const x of [5]) { sb.add(boxGeo(V(x - 1.1, DECK, -1.0), V(x + 1.1, DECK + 0.35, 1.0), 0.6), darkWood); sb.add(boxGeo(V(x - 0.9, DECK + 0.35, -0.8), V(x + 0.9, DECK + 0.38, 0.8)), black); }
+    sb.add(cyl(0.55, 0.45, 1.2, V(7, DECK, -3.3), V(7, DECK + 1.2, -3.3), 12), darkWood);
     for (const [x, z] of [[-11, -3.4], [8.5, 3.3], [2, -3.6]]) { const t = new THREE.TorusGeometry(0.42, 0.13, 6, 14); t.rotateX(Math.PI / 2); t.translate(x, DECK + 0.13, z); sb.add(t, ropeM); }
     // mastros, vergas, velas recolhidas, cordame (ovéns)
     const furl = new Batch(), set = new Batch();
@@ -295,7 +295,7 @@ export class World {
     const t = f / FPS, s = shotAt(f), L = LIGHTS[s.light], K = LOOK[s.light];
     // ---- navio ----
     const sp = shipPos(t), roll = shipRoll(t);
-    this.ship.position.set(...sp); this.ship.rotation.set(roll, 0, 0); this.ship.updateMatrixWorld(true);
+    this.ship.position.set(...sp); this.ship.rotation.set(roll, shipYaw(t), 0, "YXZ"); this.ship.updateMatrixWorld(true);
     this.sails.visible = s.id === 3; this.furled.visible = s.id !== 3;
     // ---- câmera (plano 1 vai presa ao navio) ----
     const c = camAt(f);
@@ -407,8 +407,10 @@ export class World {
       for (let i = 0; i < 26; i++) {
         const x = 4 + (i % 13) * 2.1 + (hh(i, 3) - 0.5) * 0.8, z = 14.2 + Math.floor(i / 13) * 1.6 + (hh(i, 5) - 0.5) * 0.6;
         const expr: Expr = i % 4 === 0 ? "laugh" : i % 4 === 1 ? "grin" : i % 4 === 2 ? "relief_open" : "smile_closed";
-        const wave = i % 3 === 0 ? 0.5 + 0.5 * Math.sin(t * 7 + i) : undefined;
-        out.places.push(person(cam, { i: 200 + i, o: FOLK[i % 6], okey: `p${i % 6}` }, x, D0, z, { side: false, mirror: false }, { expr, mode: "stand", wave, blink: lidAt(t, 200 + i), look: -1 }, { expr }));
+        // todos acenam (fase própria); metade pula comemorando
+        const wave = i % 4 === 3 ? undefined : 0.5 + 0.5 * Math.sin(t * (6 + (i % 3)) + i * 1.7);
+        const jump = i % 2 === 0 ? 0.32 * Math.max(0, Math.sin(t * 8.5 + i * 0.9)) : 0;
+        out.places.push(person(cam, { i: 200 + i, o: FOLK[i % 6], okey: `p${i % 6}` }, x, D0 + jump, z, { side: false, mirror: false }, { expr, mode: "stand", wave, blink: lidAt(t, 200 + i), look: i % 5 === 0 ? 1 : -1 }, { expr }));
         blob(out, x, D0, z);
       }
       // marinheiros acenando na amurada (pequenos, ao longe)
