@@ -419,3 +419,7 @@ depois de o usuário decidir como (aprovar antes ou automático). Se o token sum
 - **03/12 (tarde):** avisos às 8h29/11h29/18h29; revisão de comentários de hora em hora (xx:07, 8h–21h, trigger trig_012dFGucmPD9H3DrBHCRo93N, `--max=40`). Gemini voltou: o segredo "Gemini API key" do ambiente atrapalhava; chaves em `<scratchpad>/gemini.key:gemini_nova.key`.
 - **Palavras-chave (03/12):** `scripts/respostas_instagram.json` (preço/valor → oferta; curso/como funciona → oferta; filho → quiz; viagem → quiz; aprender/quero/teste/link/eu/manda → quiz). Para mudar textos ou palavras, editar só esse JSON. O webhook do Vercel ainda usa a lista antiga: alinhar quando retomar.
 - **CTA de comentário (03/12):** `scripts/cta_comentario.py` gira a palavra pedida na legenda (APRENDER, QUERO, TESTE, LINK, EU QUERO, CURSO), sem repetir no dia. Sem CTA por público (mãe/viagem) por enquanto, a pedido do usuário.
+- **PENDENTE (03/12, pedido do usuário, "depois"):** remodelar a oferta em funil: produto central + upsell + downsell,
+  dividindo o material que já existe (10 aulas, 2.100 frases com pronúncia, MP3, mapas mentais, cola de viagem, checklist,
+  caderno de exercícios). Não mexer em preço/página/robô até o usuário retomar; ao retomar, ajustar `respostas_instagram.json`,
+  a página `/oferta` e as linhas pc_* da bíblia.
