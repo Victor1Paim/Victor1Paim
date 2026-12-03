@@ -72,15 +72,16 @@ export const LogoMarca: React.FC = () => (
 );
 
 // ---------- modelo de capa de vídeo (1080×1920): título grande no terço de cima, mascote reagindo embaixo ----------
-export const Capa: React.FC<{ titulo?: string; destaque?: string }> = ({ titulo = "O NAVIO QUE AFUNDOU", destaque = "NA ESTREIA" }) => (
+export const Capa: React.FC<{ titulo?: string; destaque?: string; expr?: Expr }> = ({ titulo = "O NAVIO QUE AFUNDOU", destaque = "NA ESTREIA", expr = "shock" }) => (
   <AbsoluteFill>
     <Planta w={1080} h={1920} />
-    <div style={{ position: "absolute", top: 210, width: "100%", textAlign: "center", fontFamily: "Montserrat", fontWeight: 800, lineHeight: 0.95, letterSpacing: -2 }}>
-      <div style={{ fontSize: 112, color: "#ffffff", textShadow: `0 8px 0 ${C.tinta}`, padding: "0 60px" }}>{titulo}</div>
-      <div style={{ fontSize: 132, color: C.capacete, textShadow: `0 9px 0 ${C.tinta}`, marginTop: 18, transform: "rotate(-3deg)" }}>{destaque}</div>
+    {/* área visível em todo lugar: o grid do Instagram corta 240 px em cima e embaixo (3:4) */}
+    <div style={{ position: "absolute", top: 330, width: "100%", textAlign: "center", fontFamily: "Montserrat", fontWeight: 800, lineHeight: 0.95, letterSpacing: -2 }}>
+      <div style={{ fontSize: 116, color: "#ffffff", textShadow: `0 8px 0 ${C.tinta}`, padding: "0 60px" }}>{titulo}</div>
+      <div style={{ fontSize: 136, color: C.capacete, textShadow: `0 9px 0 ${C.tinta}`, marginTop: 18, transform: "rotate(-3deg)" }}>{destaque}</div>
     </div>
-    <div style={{ position: "absolute", left: 0, bottom: 0, width: 1080, height: 1080 }}><Mascote w={1080} h={1080} expr="shock" janela={[60, 160, 480]} /></div>
-    <div style={{ position: "absolute", bottom: 60, width: "100%", display: "flex", justifyContent: "center" }}><Logo escala={0.42} /></div>
+    <div style={{ position: "absolute", left: 90, top: 760, width: 900, height: 900 }}><Mascote w={900} h={900} expr={expr} janela={[60, 160, 480]} /></div>
+    <div style={{ position: "absolute", top: 1560, width: "100%", display: "flex", justifyContent: "center" }}><div style={{ position: "relative" }}><Logo escala={0.42} /></div></div>
   </AbsoluteFill>
 );
 

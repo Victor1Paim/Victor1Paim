@@ -57,7 +57,14 @@ Na máquina da nuvem (4 núcleos, WebGL por software, ~4 s/quadro): `--concurren
 3. extrair os quadros do MP4, trocar os refeitos e reencodar com a voz (h264 crf 18, AAC).
 Numa máquina com GPU nada disso é necessário.
 
-## 8. QA final
+## 8. Pacote de publicação (obrigatório em toda entrega)
+- **Capa** 1080×1920: `npx remotion still src/index.ts marca-capa ../posts/NNN-nome-capa.png --props='{"titulo":"…","destaque":"…"}'`.
+  Título dentro da faixa y 240–1680 (o grid do Instagram corta 3:4).
+- **Legendas curtas** por plataforma em `engenharia-absurda/posts/NNN-nome.md`: TikTok (1 linha + 5 hashtags),
+  Instagram (1 linha + "Fonte nos comentários" + hashtags), YouTube Shorts (título ≤ 60 caracteres + #shorts,
+  descrição de 2 linhas com fontes), comentário fixado com as fontes. Rótulo de IA ligado nas três.
+
+## 9. QA final
 - Duração, 1080×1920, 30 fps; loudness −14 LUFS / pico ≤ −1,5 dBTP.
 - Folha de contato de 1 quadro/s; olhar cada corte e cada troca de expressão.
 - Fatos conferidos; fonte no comentário fixado.
