@@ -1,0 +1,57 @@
+# Fluxo de produção (projeto `desvendando-ideias/video`)
+
+Modelo vivo: `src/videos/vasa-teste/` (15 s, 3 planos, 30 marinheiros, almirante, multidão, navio completo).
+
+## 0. Preparar
+```bash
+cd desvendando-ideias/video && npm ci
+```
+Chromium: `/opt/pw-browsers/chromium` (nuvem). WebGL por software: `--gl=angle`.
+
+## 1. Roteiro
+`desvendando-ideias/roteiros/NNN-nome.md`: fatos com fonte no topo; tabela batida | narração | imagem.
+Nunca descrever na imagem o que a narração já diz.
+
+## 2. Voz → `public/<video>/voz.wav` + `palavras.json`
+Ver `audio.md` (geração, escolha, tratamento, alinhamento por palavra).
+
+## 3. Planos → `src/videos/<video>/story.ts`
+- `W`: tempos das palavras-chave (s). `LEAD = 2` quadros de antecipação.
+- `SHOTS`: `{id, a, b, light, ride}` — cortes nas pausas da fala; `ride: true` = câmera presa ao objeto que balança.
+- Câmeras por chaves `{f, dur, curva, pos, look, fov}` avaliadas com `curvas.ts`; `creep()` = push-in contínuo.
+- `dofAt(f)`: desfoque (cInf px a 1080): close 12–16, médio 9–12, geral 4–6, aéreo 0.
+- Física da história (balanço, corrida, queda) como funções puras do tempo.
+
+## 4. Mundo → `world.ts`
+- Céu (5 paradas por elevação), nuvens pintadas, sol relativo à câmera de abertura do plano (congelado no plano),
+  névoa = cor do horizonte, mar com o shader do template.
+- Geometria com `Batch`/`boxGeo`/`lam` (`build.ts`); todo material é `twoTone` (luz e sombra em dois tons).
+- Texturas pintadas em canvas (`paint.ts`: `planksHD`, `beamHD`, `stoneHD`, `cobbleHD`, `grassHD`, `roofHD`,
+  `facadeHD`) ou novas com `ctex()` — ex.: `sternTex()` do Vasa.
+- Cores claras e quentes em madeira: albedo escuro + sombra fria = roxo (erro corrigido no Vasa).
+
+## 5. Elenco → `stage()` em `world.ts`
+- `person(cam, who, x, y, z, view, frontOpts, sideOpts)` desenha o personagem num cartão iluminado.
+- `viewOf()` decide frente/lado e espelho pela direção do movimento; `lidAt()` dá as piscadas; `blob()` a sombra de
+  contato. Em superfície que inclina, passar `roll` no cartão.
+- Expressões trocam `LEAD` quadros antes da palavra.
+
+## 6. Composição → `<Video>.tsx`
+Pós: contorno → desfoque de lente → bloom (só emissivos) → tone map NEUTRAL → grade. Legenda de uma palavra
+(`Legenda`), flash branco de 4 q no corte de virada, `<Audio>` da voz. Registrar em `src/Root.tsx`.
+
+## 7. Checar e renderizar
+```bash
+npx remotion still src/index.ts <Comp> out/<v>/s_0100.png --frame=100 --scale=0.5 --gl=angle --browser-executable=/opt/pw-browsers/chromium --props='{"mudo":true}'
+```
+Folha de contato de 6 quadros (2 por plano) a cada rodada; corrigir: câmera dentro de objeto, mastro/objeto
+tapando o assunto, cor fora da paleta, personagem cortado.
+```bash
+npx remotion render src/index.ts <Comp> out/<v>/final.mp4 --codec=h264 --crf=18 --gl=angle --browser-executable=/opt/pw-browsers/chromium --concurrency=2 --timeout=600000
+```
+Na máquina da nuvem (4 núcleos, WebGL por software) `--concurrency=4` estoura o tempo: usar 2.
+
+## 8. QA final
+- Duração, 1080×1920, 30 fps; loudness −14 LUFS / pico ≤ −1,5 dBTP.
+- Folha de contato de 1 quadro/s; olhar cada corte e cada troca de expressão.
+- Fatos conferidos; fonte no comentário fixado.
