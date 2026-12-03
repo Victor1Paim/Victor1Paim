@@ -119,7 +119,12 @@ Melhor começar com menos e constante. Meta inicial realista: **5 curtos/semana 
 - **Longos:** retenção média, CTR da miniatura, pontos de queda por capítulo.
 - Decidir pelo conjunto de 10 vídeos, não por um vídeo isolado.
 
-## 12. Decisões em aberto
+## 12. Decisões tomadas
+
+- **Formato principal dos curtos: História Real Absurda** — ~1 min, personagens 2D com contorno preto em cenários 3D. Ver `formato-base.md`.
+- **Voz:** sintética, Gemini TTS, narrador fixo.
+
+## 13. Decisões em aberto
 
 1. Assinatura do canal (rótulo Comprovado/Hipótese/Mito, pergunta em aberto, personagem guia).
 2. Voz: sintética, sua, ou mista.
