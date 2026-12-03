@@ -92,6 +92,8 @@ def main():
             dm = api("POST", f"{IG}/messages", recipient=json.dumps({"comment_id": c["id"]}), message=json.dumps({"text": DIRECT}))
             if "error" in dm:
                 print("  direct NÃO foi:", dm["error"].get("message", "")[:120])
+                if dm["error"].get("code") in (4, 17, 32, 613):   # limite de chamadas da Meta: para e continua na próxima rodada
+                    print("  limite da Meta atingido, paro aqui"); break
                 continue   # sem direct não responde em público dizendo que mandou
             pub = api("POST", f"{c['id']}/replies", message=random.choice(PUBLICAS))
             if "error" in pub:
