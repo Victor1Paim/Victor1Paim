@@ -83,3 +83,32 @@ export const Capa: React.FC<{ titulo?: string; destaque?: string }> = ({ titulo 
     <div style={{ position: "absolute", bottom: 60, width: "100%", display: "flex", justifyContent: "center" }}><Logo escala={0.42} /></div>
   </AbsoluteFill>
 );
+
+// ---------- capa do YouTube (2560×1440; área segura central 1546×423 — tudo importante dentro dela) ----------
+export const CapaYouTube: React.FC<{ guia?: boolean }> = ({ guia = false }) => (
+  <AbsoluteFill>
+    <Planta w={2560} h={1440} torre={false} />
+    {/* torre torta só nas laterais (aparecem na TV/computador), fora da área segura */}
+    <svg width={2560} height={1440} style={{ position: "absolute", inset: 0 }}>
+      <g transform="translate(2300 1330) rotate(9)" stroke="#ffffff" strokeOpacity=".5" strokeWidth="6" fill="none" strokeDasharray="20 12">
+        {[0, 1, 2, 3, 4, 5].map((k) => <rect key={k} x={-110 + k * 7} y={-175 * (k + 1)} width={220 - k * 14} height={175} />)}
+      </g>
+      <g transform="translate(260 1330) rotate(-7)" stroke="#ffffff" strokeOpacity=".35" strokeWidth="6" fill="none" strokeDasharray="20 12">
+        <path d="M -160 0 Q 0 -420 160 0 M -200 0 H 200 M -120 -140 H 120 M -60 -300 H 60" />
+      </g>
+    </svg>
+    {/* área segura: x 507–2053, y 508–931 */}
+    <div style={{ position: "absolute", left: 507, top: 508, width: 1546, height: 423, display: "flex", alignItems: "center", justifyContent: "center" }}>
+      <div style={{ position: "relative", width: 400, height: 423, flex: "none" }}>
+        <Mascote w={400} h={423} expr="shock" janela={[95, 95, 410]} />
+      </div>
+      <div style={{ position: "relative", marginLeft: 40, display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
+        <div style={{ position: "relative" }}><Logo escala={1.0} /></div>
+        <div style={{ fontFamily: "Montserrat", fontWeight: 800, fontSize: 50, color: "#ffffff", textShadow: `0 5px 0 ${C.tinta}`, marginTop: 16, letterSpacing: -0.5, whiteSpace: "nowrap" }}>
+          Histórias reais que parecem <span style={{ color: C.capacete }}>mentira</span>
+        </div>
+      </div>
+    </div>
+    {guia ? <div style={{ position: "absolute", left: 507, top: 508, width: 1546, height: 423, outline: "6px dashed #ff3b30" }} /> : null}
+  </AbsoluteFill>
+);

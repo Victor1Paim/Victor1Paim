@@ -3,6 +3,6 @@
 set -e
 cd "$(dirname "$0")"
 mkdir -p ../marca
-for id in avatar logo capa; do
+for id in avatar logo capa youtube; do
   npx remotion still src/index.ts marca-$id ../marca/$id.png --browser-executable=${CHROMIUM:-/opt/pw-browsers/chromium} --log=error
 done
