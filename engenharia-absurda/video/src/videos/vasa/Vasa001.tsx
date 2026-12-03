@@ -202,6 +202,7 @@ export const Vasa001: React.FC = () => {
   let flash = 0;
   for (const fa of FLASHES) if (f >= fa && f < fa + 4) flash = [0.9, 0.6, 0.3, 0.1][f - fa];
   const semAudio = (getInputProps() as { mudo?: boolean }).mudo;
+  const limpo = (getInputProps() as { limpo?: boolean }).limpo; // quadro para capa: sem legenda nem flash
   return (
     <AbsoluteFill style={{ background: "#cfe3f2" }}>
       {id !== 13 || f < SHOTS[12].a + 10 ? (
@@ -214,8 +215,8 @@ export const Vasa001: React.FC = () => {
       {id === 10 ? <Regua f={f} /> : null}
       {id === 11 ? <Data1961 f={f} /> : null}
       {id === 13 || (id === 12 && f >= SHOTS[12].a - 9) ? <CTA f={f} /> : null}
-      {flash > 0 && <AbsoluteFill style={{ background: "#ffffff", opacity: flash }} />}
-      <Legenda />
+      {!limpo && flash > 0 && <AbsoluteFill style={{ background: "#ffffff", opacity: flash }} />}
+      {limpo ? null : <Legenda />}
       {semAudio ? null : <Audio src={staticFile("vasa/voz.wav")} />}
     </AbsoluteFill>
   );
