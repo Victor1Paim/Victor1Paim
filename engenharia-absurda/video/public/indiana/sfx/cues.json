@@ -299,10 +299,11 @@
   {
    "s": "giro-rapido",
    "t": 51.55,
-   "alvo": -21,
+   "alvo": -19,
    "fi": 0.05,
    "fo": 0.6,
-   "_": "flash 51,7 + meia-volta inteira em segundos"
+   "_": "flash 51,7 + meia-volta inteira em segundos",
+   "destaque": true
   },
   {
    "s": "rua1930",

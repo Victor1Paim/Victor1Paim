@@ -224,10 +224,12 @@
    "s": "entrada",
    "t": 51.75,
    "fim": 53.45,
-   "alvo": -21,
+   "alvo": -19,
    "fi": 0.03,
    "fo": 0.15,
-   "_": "dentro da atmosfera + tremor (51,83)"
+   "_": "dentro da atmosfera + tremor (51,83)",
+   "destaque": true,
+   "baixa": -6
   },
   {
    "s": "sinal",

@@ -23,25 +23,28 @@ def medir(f):
     return {"dur": round(len(a) / 16000, 2), "onset": round(float(np.argmax(e > e.max() - 25)) * 0.01, 2), "pico": round(float(e.argmax()) * 0.01, 2), "lufs": float(L[-1]) if L else None}
 cat = json.load(open(f"{LIB}/catalogo.json")) if os.path.exists(f"{LIB}/catalogo.json") else {}
 pedidos = {}
-for lj in glob.glob(f"{BASE}/*/sfx/lista*.json"):
+for lj in glob.glob(f"{BASE}/*/sfx/lista*.json") + glob.glob(f"{LIB}/_desejos/lista*.json"):
     for it in json.load(open(lj)):
-        pedidos[it["nome"]] = {"texto": it["texto"], "loop": bool(it.get("loop")), "video": lj.split("/")[1]}
+        pedidos[it["nome"]] = {"texto": it["texto"], "loop": bool(it.get("loop")), "video": "biblioteca (lista de desejos)" if "_desejos" in lj else lj.split("/")[1], "cat": it.get("cat")}
 hashes = {v["md5"]: k for k, v in cat.items()}
 novos = 0
-for f in sorted(glob.glob(f"{BASE}/*/sfx/*.mp3")):
-    nome, video = os.path.basename(f)[:-4], f.split("/")[1]
+for f in sorted(glob.glob(f"{BASE}/*/sfx/*.mp3")) + sorted(glob.glob(f"{LIB}/_desejos/*.mp3")):
+    nome, video = os.path.basename(f)[:-4], ("desejos" if "_desejos" in f else f.split("/")[1])
     md5 = hashlib.md5(open(f, "rb").read()).hexdigest()
-    if md5 in hashes: continue  # mesmo arquivo já catalogado (cópias entre vídeos)
+    if md5 in hashes:
+        if "_desejos" in f: os.remove(f)  # já está na categoria
+        continue  # mesmo arquivo já catalogado (cópias entre vídeos)
     chave = nome if nome not in cat else f"{nome}-{video}"
-    c = cat_of.get(nome, "outros"); os.makedirs(f"{LIB}/{c}", exist_ok=True)
+    c = pedidos.get(nome, {}).get("cat") or cat_of.get(nome, "outros"); os.makedirs(f"{LIB}/{c}", exist_ok=True)
     dst = f"{LIB}/{c}/{chave}.mp3"; shutil.copy2(f, dst)
     p = pedidos.get(nome, {"texto": "sintetizado (ffmpeg)" if nome == "reta" else "", "loop": False, "video": video})
     cat[chave] = {"arquivo": dst[len(BASE) + 1:], "categoria": c, "descricao": p["texto"], "loop": p["loop"], "origem": p.get("video", video), "md5": md5, **medir(dst)}
     hashes[md5] = chave; novos += 1
+    if "_desejos" in f: os.remove(f)  # a lista de desejos só guarda o pedido; o som fica na categoria
 json.dump(dict(sorted(cat.items())), open(f"{LIB}/catalogo.json", "w"), ensure_ascii=False, indent=1)
 linhas = ["# Biblioteca de efeitos sonoros", "", "Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json`, ponha `\"dir\": \"public/sfx\"` e",
           "`\"s\": \"<categoria>/<nome>\"` (ex.: `transicoes/whoosh-sobe`). Pico = onde o som bate mais forte (alinhe ao quadro do evento).", ""]
-for c in list(CAT) + ["outros"]:
+for c in list(CAT) + ["aviacao", "guerra", "espaco", "materiais", "obras", "outros"]:
     itens = [(k, v) for k, v in cat.items() if v["categoria"] == c]
     if not itens: continue
     linhas += [f"## {c} ({len(itens)})", "", "| nome | dur | pico | loop | origem | descrição |", "|---|---|---|---|---|---|"]

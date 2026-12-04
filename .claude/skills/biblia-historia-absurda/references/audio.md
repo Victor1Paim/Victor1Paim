@@ -80,3 +80,11 @@ Regras do usuário (inegociáveis): **áudio limpo, sem sons desnecessários, se
 - Sem chave da ElevenLabs: o canal segue só com a biblioteca; som que faltar → sintetizar com ffmpeg (ex.: bipe
   contínuo `sine=880`) ou adaptar um parecido (trecho, velocidade, filtro).
 - Nos cues, usar direto: `"dir": "public/sfx"`, `"s": "transicoes/whoosh-sobe"`.
+
+### Efeito de destaque (a voz abaixa para o estrondo passar), desde 04/12/2026
+- No cue: `"destaque": true` (opcional `"baixa": -9` dB, `"segura": 0.5` s depois do pico). O efeito não passa pelo
+  sidechain; a VOZ desce em 80 ms até 0,1 s antes do pico do efeito, segura e volta em 250 ms (medido no Vasa:
+  −8 dB por ~0,8 s).
+- 1–3 por vídeo: explosões, estrondo sônico, impacto da virada. De preferência numa pausa da fala; se a voz
+  continua por cima, `"baixa": -6` para não perder a palavra.
+- Sons do mês já gerados: `video/public/sfx/LISTA-DESEJOS.md` (aviação, guerra, espaço, materiais, obras…).

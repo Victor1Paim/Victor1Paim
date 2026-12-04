@@ -47,6 +47,30 @@
   "pico": 4.13,
   "lufs": -10.9
  },
+ "alarme-cabine": {
+  "arquivo": "sfx/aviacao/alarme-cabine.mp3",
+  "categoria": "aviacao",
+  "descricao": "Aircraft cockpit warning alarm: repeating urgent electronic chime and buzzer.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "f92d49c9ee9a7d4e7161eb1d310e3309",
+  "dur": 3.0,
+  "onset": 0.0,
+  "pico": 2.16,
+  "lufs": -1.7
+ },
+ "alarme-nave": {
+  "arquivo": "sfx/espaco/alarme-nave.mp3",
+  "categoria": "espaco",
+  "descricao": "Spacecraft master alarm: urgent repeating klaxon tone.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "1e8371993f7e752ad1c8fcd828e038e7",
+  "dur": 3.0,
+  "onset": 0.0,
+  "pico": 0.16,
+  "lufs": -2.3
+ },
  "alerta": {
   "arquivo": "sfx/maquinas-estruturas/alerta.mp3",
   "categoria": "maquinas-estruturas",
@@ -59,6 +83,18 @@
   "pico": 1.47,
   "lufs": -8.7
  },
+ "alto-falante-guerra": {
+  "arquivo": "sfx/guerra/alto-falante-guerra.mp3",
+  "categoria": "guerra",
+  "descricao": "Huge outdoor loudspeaker playing distant recorded engine and truck noises for deception, echoing at night.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "903a50a2ef1320a9a70aa5506a7382d5",
+  "dur": 5.0,
+  "onset": 0.0,
+  "pico": 2.82,
+  "lufs": -12.7
+ },
  "apito": {
   "arquivo": "sfx/pessoas/apito.mp3",
   "categoria": "pessoas",
@@ -70,6 +106,18 @@
   "onset": 0.0,
   "pico": 0.19,
   "lufs": -2.7
+ },
+ "artilharia": {
+  "arquivo": "sfx/guerra/artilharia.mp3",
+  "categoria": "guerra",
+  "descricao": "Distant artillery barrage, several heavy cannon booms rumbling one after another.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "08effd24711ef356a2f7466f0463a010",
+  "dur": 5.0,
+  "onset": 0.0,
+  "pico": 0.21,
+  "lufs": -23.5
  },
  "assobio": {
   "arquivo": "sfx/pessoas/assobio.mp3",
@@ -95,6 +143,114 @@
   "pico": 2.46,
   "lufs": -9.9
  },
+ "aviao-helice-passa": {
+  "arquivo": "sfx/aviacao/aviao-helice-passa.mp3",
+  "categoria": "aviacao",
+  "descricao": "WWII propeller airplane flying past overhead, engine roar doppler fly-by, outdoors. No music.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "100d055f77eba120af75eb5bcfd27c43",
+  "dur": 5.0,
+  "onset": 0.71,
+  "pico": 2.02,
+  "lufs": -17.9
+ },
+ "bate-estaca": {
+  "arquivo": "sfx/obras/bate-estaca.mp3",
+  "categoria": "obras",
+  "descricao": "Pile driver hammering a wooden pile into mud, heavy rhythmic thuds.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "ffffe3562a72afedda96d61e0ba804d5",
+  "dur": 5.0,
+  "onset": 0.22,
+  "pico": 0.23,
+  "lufs": -12.5
+ },
+ "bicadas-vidro": {
+  "arquivo": "sfx/pessoas/bicadas-vidro.mp3",
+  "categoria": "pessoas",
+  "descricao": "Bird beak tapping and pecking on a glass screen, rapid taps.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "7889ce6a1492cc5841b102e30c273010",
+  "dur": 2.0,
+  "onset": 0.09,
+  "pico": 1.32,
+  "lufs": -28.2
+ },
+ "bomba-assobio": {
+  "arquivo": "sfx/guerra/bomba-assobio.mp3",
+  "categoria": "guerra",
+  "descricao": "Falling bomb whistle descending in pitch, cartoon-like, ending just before impact.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "67b7ee77f70c04c1770595e82a58b98d",
+  "dur": 2.48,
+  "onset": 0.0,
+  "pico": 1.54,
+  "lufs": -2.0
+ },
+ "bombardeiro-baixo": {
+  "arquivo": "sfx/aviacao/bombardeiro-baixo.mp3",
+  "categoria": "aviacao",
+  "descricao": "Heavy four-engine WWII bomber flying very low over water, deep droning propellers getting closer and passing.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "5a964adb4614f62146ec5f813e6f8795",
+  "dur": 6.0,
+  "onset": 0.16,
+  "pico": 2.84,
+  "lufs": -10.5
+ },
+ "boom-cinematico": {
+  "arquivo": "sfx/transicoes/boom-cinematico.mp3",
+  "categoria": "transicoes",
+  "descricao": "Deep cinematic boom hit with sub bass, trailer style, short.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "26fd1ccb6ba92d0d081f0399118ce8e2",
+  "dur": 2.0,
+  "onset": 0.0,
+  "pico": 0.92,
+  "lufs": -7.2
+ },
+ "cabine-aviao": {
+  "arquivo": "sfx/aviacao/cabine-aviao.mp3",
+  "categoria": "aviacao",
+  "descricao": "Airliner cockpit ambience at cruise: steady engine hum, air flow, soft instrument clicks. No voices.",
+  "loop": true,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "b2c04d03e0c92409c79a9d03449a6c15",
+  "dur": 12.0,
+  "onset": 0.0,
+  "pico": 3.04,
+  "lufs": -12.7
+ },
+ "cabine-nave": {
+  "arquivo": "sfx/espaco/cabine-nave.mp3",
+  "categoria": "espaco",
+  "descricao": "Spacecraft capsule interior ambience: fans, electronic hum, soft beeps. No voices.",
+  "loop": true,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "43051fbc016f63cc3a0fc07e57a8bf71",
+  "dur": 12.0,
+  "onset": 0.0,
+  "pico": 10.21,
+  "lufs": -13.9
+ },
+ "canal-veneza": {
+  "arquivo": "sfx/agua-vento-fogo/canal-veneza.mp3",
+  "categoria": "agua-vento-fogo",
+  "descricao": "Calm canal water lapping against stone walls, gondola oar dipping.",
+  "loop": true,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "96bb7941048bddbc1736cd9f1827dcbd",
+  "dur": 10.0,
+  "onset": 0.0,
+  "pico": 1.61,
+  "lufs": -25.3
+ },
  "canoa": {
   "arquivo": "sfx/agua-vento-fogo/canoa.mp3",
   "categoria": "agua-vento-fogo",
@@ -119,6 +275,18 @@
   "pico": 0.0,
   "lufs": -35.7
  },
+ "carretel-cabo": {
+  "arquivo": "sfx/obras/carretel-cabo.mp3",
+  "categoria": "obras",
+  "descricao": "Giant cable reel unwinding, heavy cable sliding and creaking off a rotating drum.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "2f71292b186017aac7029856a79421dc",
+  "dur": 5.0,
+  "onset": 0.01,
+  "pico": 0.63,
+  "lufs": -20.7
+ },
  "carro": {
   "arquivo": "sfx/ambiente/carro.mp3",
   "categoria": "ambiente",
@@ -130,6 +298,66 @@
   "onset": 0.0,
   "pico": 2.01,
   "lufs": -9.6
+ },
+ "chuva-pedacos": {
+  "arquivo": "sfx/agua-vento-fogo/chuva-pedacos.mp3",
+  "categoria": "agua-vento-fogo",
+  "descricao": "Wet heavy chunks raining down onto sand and cars, splats and thuds, comedic.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "aee110fac2b7ff81b30b7c59e5c8f5ac",
+  "dur": 4.0,
+  "onset": 0.0,
+  "pico": 0.66,
+  "lufs": -13.4
+ },
+ "cidade-antiga": {
+  "arquivo": "sfx/ambiente/cidade-antiga.mp3",
+  "categoria": "ambiente",
+  "descricao": "19th century city street: horse carriages on cobblestones, distant bells. No voices.",
+  "loop": true,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "bf3a64e1bb6a8c2fa0630f0f75ab086d",
+  "dur": 12.0,
+  "onset": 0.02,
+  "pico": 8.89,
+  "lufs": -14.3
+ },
+ "click-foco": {
+  "arquivo": "sfx/graficos-ui/click-foco.mp3",
+  "categoria": "graficos-ui",
+  "descricao": "Camera lens focusing click and a soft focus whirr.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "b01fbc0186fb42e5c3980c46b4bf95aa",
+  "dur": 1.0,
+  "onset": 0.04,
+  "pico": 0.53,
+  "lufs": -12.3
+ },
+ "codigo-morse": {
+  "arquivo": "sfx/guerra/codigo-morse.mp3",
+  "categoria": "guerra",
+  "descricao": "Telegraph morse code beeping rapidly, clean tones.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "ebe484e5d53673129c7cb33ef154c7e1",
+  "dur": 3.0,
+  "onset": 0.0,
+  "pico": 1.63,
+  "lufs": -12.4
+ },
+ "contagem-regressiva": {
+  "arquivo": "sfx/espaco/contagem-regressiva.mp3",
+  "categoria": "espaco",
+  "descricao": "Launch control countdown beeps, ten electronic beeps one per second, no voices.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "bd3271f16024b84b6511c8152fa086ca",
+  "dur": 10.0,
+  "onset": 0.01,
+  "pico": 1.11,
+  "lufs": -9.1
  },
  "copo": {
   "arquivo": "sfx/agua-vento-fogo/copo.mp3",
@@ -251,6 +479,66 @@
   "pico": 11.52,
   "lufs": -13.6
  },
+ "estrondo-sonico": {
+  "arquivo": "sfx/aviacao/estrondo-sonico.mp3",
+  "categoria": "aviacao",
+  "descricao": "Sonic boom: a sharp double crack-boom of a supersonic aircraft, outdoors, short.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "b41a0bccb6ad65f18601c948e70c05a5",
+  "dur": 2.0,
+  "onset": 0.0,
+  "pico": 0.23,
+  "lufs": -12.6
+ },
+ "explosao-agua": {
+  "arquivo": "sfx/guerra/explosao-agua.mp3",
+  "categoria": "guerra",
+  "descricao": "Underwater explosion erupting into a huge water column, deep thump then roaring splash falling back.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "4e9a05907318008d0d634a97506fc317",
+  "dur": 4.0,
+  "onset": 0.0,
+  "pico": 0.13,
+  "lufs": -7.8
+ },
+ "explosao-ceu": {
+  "arquivo": "sfx/espaco/explosao-ceu.mp3",
+  "categoria": "espaco",
+  "descricao": "Rocket exploding high in the sky: huge muffled boom and crackling debris.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "0608131e573d20292b59196f45f0598a",
+  "dur": 4.0,
+  "onset": 0.0,
+  "pico": 0.28,
+  "lufs": -9.6
+ },
+ "explosao-longe": {
+  "arquivo": "sfx/guerra/explosao-longe.mp3",
+  "categoria": "guerra",
+  "descricao": "Distant explosion: deep boom rolling across the landscape with echo, no debris.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "aa3dede478aef42b0203afb9864fa0ca",
+  "dur": 3.0,
+  "onset": 0.0,
+  "pico": 0.2,
+  "lufs": -16.9
+ },
+ "explosao-perto": {
+  "arquivo": "sfx/guerra/explosao-perto.mp3",
+  "categoria": "guerra",
+  "descricao": "Big close explosion with a punchy boom, debris and dirt falling afterwards, cinematic.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "012a14457705085cef5b498b984c64c0",
+  "dur": 3.0,
+  "onset": 0.0,
+  "pico": 0.37,
+  "lufs": -10.5
+ },
  "fanfarra": {
   "arquivo": "sfx/maquinas-estruturas/fanfarra.mp3",
   "categoria": "maquinas-estruturas",
@@ -275,6 +563,54 @@
   "pico": 0.51,
   "lufs": -10.1
  },
+ "fita-adesiva": {
+  "arquivo": "sfx/espaco/fita-adesiva.mp3",
+  "categoria": "espaco",
+  "descricao": "Duct tape being pulled off a roll and ripped, then pressed down.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "4719c78bed42dcaed111383639877cea",
+  "dur": 2.0,
+  "onset": 0.21,
+  "pico": 1.35,
+  "lufs": -10.5
+ },
+ "foguetes-roda": {
+  "arquivo": "sfx/guerra/foguetes-roda.mp3",
+  "categoria": "guerra",
+  "descricao": "Several small rockets igniting and screeching while a big wheel spins wildly, chaotic.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "6004ab3e75b4fb1b6d3b1bd8e7455e2f",
+  "dur": 4.0,
+  "onset": 0.95,
+  "pico": 1.11,
+  "lufs": -8.7
+ },
+ "gelo-racha": {
+  "arquivo": "sfx/materiais/gelo-racha.mp3",
+  "categoria": "materiais",
+  "descricao": "Thick ice cracking and creaking loudly, deep groans and sharp cracks.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "2d036a26329c99babac2447f14aec14c",
+  "dur": 4.0,
+  "onset": 0.45,
+  "pico": 1.54,
+  "lufs": -17.2
+ },
+ "gente-corre": {
+  "arquivo": "sfx/pessoas/gente-corre.mp3",
+  "categoria": "pessoas",
+  "descricao": "Group of people running away on sand in panic, footsteps, cartoon, no screaming voices.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "57ddd5fc28fdffbccf7cfffad4575707",
+  "dur": 3.0,
+  "onset": 0.0,
+  "pico": 1.14,
+  "lufs": -22.7
+ },
  "giro-rapido": {
   "arquivo": "sfx/transicoes/giro-rapido.mp3",
   "categoria": "transicoes",
@@ -287,6 +623,18 @@
   "pico": 0.4,
   "lufs": -10.8
  },
+ "gotejar": {
+  "arquivo": "sfx/materiais/gotejar.mp3",
+  "categoria": "materiais",
+  "descricao": "Fuel dripping steadily onto a concrete floor in a hangar, echoing drips.",
+  "loop": true,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "1c4c57080b8a012df34224ea6d6ab7ed",
+  "dur": 5.0,
+  "onset": 0.04,
+  "pico": 4.68,
+  "lufs": -27.8
+ },
  "guindaste": {
   "arquivo": "sfx/maquinas-estruturas/guindaste.mp3",
   "categoria": "maquinas-estruturas",
@@ -298,6 +646,42 @@
   "onset": 0.0,
   "pico": 0.12,
   "lufs": -10.1
+ },
+ "guindaste-obra": {
+  "arquivo": "sfx/obras/guindaste-obra.mp3",
+  "categoria": "obras",
+  "descricao": "Construction site: tower crane motor whirring, cables, distant hammering. No voices.",
+  "loop": true,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "3f689683f0b1204508f5d41ab68bfbc7",
+  "dur": 8.0,
+  "onset": 0.0,
+  "pico": 3.93,
+  "lufs": -27.4
+ },
+ "hidraulico": {
+  "arquivo": "sfx/obras/hidraulico.mp3",
+  "categoria": "obras",
+  "descricao": "Hydraulic pistons extending and retracting, pressurized hiss and mechanical clunks.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "e5bb79acaf4d5913322ac82585a60d98",
+  "dur": 4.0,
+  "onset": 0.0,
+  "pico": 0.02,
+  "lufs": -14.0
+ },
+ "hidroaviao-agua": {
+  "arquivo": "sfx/aviacao/hidroaviao-agua.mp3",
+  "categoria": "aviacao",
+  "descricao": "Giant seaplane racing across water with eight propeller engines roaring, spray and splashing hull.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "faed8448eebb7da7c7c1b6f35e319818",
+  "dur": 5.0,
+  "onset": 0.0,
+  "pico": 0.55,
+  "lufs": -10.4
  },
  "ideia": {
   "arquivo": "sfx/graficos-ui/ideia.mp3",
@@ -323,6 +707,42 @@
   "pico": 0.76,
   "lufs": -9.9
  },
+ "inflando": {
+  "arquivo": "sfx/guerra/inflando.mp3",
+  "categoria": "guerra",
+  "descricao": "Air compressor inflating a big rubber balloon, whooshing air and rubber stretching.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "803c8be8e1ac445134089760b9731a34",
+  "dur": 4.0,
+  "onset": 0.0,
+  "pico": 3.64,
+  "lufs": -10.8
+ },
+ "jato-foguete": {
+  "arquivo": "sfx/aviacao/jato-foguete.mp3",
+  "categoria": "aviacao",
+  "descricao": "Rocket plane engine igniting and roaring, intense hissing thrust, high altitude.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "3fc6ded0df4a560d23bbe33edf04724d",
+  "dur": 4.0,
+  "onset": 0.0,
+  "pico": 1.95,
+  "lufs": -3.3
+ },
+ "jato-passa": {
+  "arquivo": "sfx/aviacao/jato-passa.mp3",
+  "categoria": "aviacao",
+  "descricao": "Fighter jet flying past at high speed, roaring jet engine fly-by with doppler.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "1d1ee7ff4ab2e44b759f1a20059a1227",
+  "dur": 4.0,
+  "onset": 0.25,
+  "pico": 0.99,
+  "lufs": -8.1
+ },
  "lancamento": {
   "arquivo": "sfx/agua-vento-fogo/lancamento.mp3",
   "categoria": "agua-vento-fogo",
@@ -334,6 +754,18 @@
   "onset": 0.0,
   "pico": 0.76,
   "lufs": -10.3
+ },
+ "lancamento-foguete": {
+  "arquivo": "sfx/espaco/lancamento-foguete.mp3",
+  "categoria": "espaco",
+  "descricao": "Rocket launch: ignition roar, massive rumbling thrust, crackling exhaust rising.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "22031df1bad83bc198c7827cd5477f4d",
+  "dur": 8.0,
+  "onset": 0.02,
+  "pico": 1.82,
+  "lufs": -7.6
  },
  "linha": {
   "arquivo": "sfx/graficos-ui/linha.mp3",
@@ -359,6 +791,18 @@
   "pico": 0.0,
   "lufs": -6.7
  },
+ "londres-rua": {
+  "arquivo": "sfx/ambiente/londres-rua.mp3",
+  "categoria": "ambiente",
+  "descricao": "Modern busy city street: cars, buses, footsteps, distant sirens. No voices.",
+  "loop": true,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "3f8895f6e1698156dd8c1910da5bf530",
+  "dur": 12.0,
+  "onset": 0.0,
+  "pico": 0.73,
+  "lufs": -12.5
+ },
  "macaco": {
   "arquivo": "sfx/maquinas-estruturas/macaco.mp3",
   "categoria": "maquinas-estruturas",
@@ -370,6 +814,30 @@
   "onset": 0.0,
   "pico": 1.56,
   "lufs": -16.8
+ },
+ "macacos-rosca": {
+  "arquivo": "sfx/obras/macacos-rosca.mp3",
+  "categoria": "obras",
+  "descricao": "Many screw jacks being turned together, ratcheting metal clicks in unison, wooden beams creaking.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "3774d4b7a29eac941ba4c153633a542a",
+  "dur": 5.0,
+  "onset": 0.09,
+  "pico": 3.53,
+  "lufs": -26.7
+ },
+ "machado-gelo": {
+  "arquivo": "sfx/materiais/machado-gelo.mp3",
+  "categoria": "materiais",
+  "descricao": "Axe striking a solid block of ice repeatedly, dull thuds, ice not breaking.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "95e8bdfd731d7101c005cf33cdc61a9d",
+  "dur": 3.0,
+  "onset": 0.01,
+  "pico": 0.03,
+  "lufs": -23.7
  },
  "mar": {
   "arquivo": "sfx/ambiente/mar.mp3",
@@ -383,6 +851,30 @@
   "pico": 12.73,
   "lufs": -35.7
  },
+ "mar-agitado": {
+  "arquivo": "sfx/agua-vento-fogo/mar-agitado.mp3",
+  "categoria": "agua-vento-fogo",
+  "descricao": "Rough sea with big waves crashing and strong wind. No music.",
+  "loop": true,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "7e66a61d194fec3d68a3e0eb493dbec8",
+  "dur": 12.0,
+  "onset": 0.0,
+  "pico": 11.43,
+  "lufs": -15.7
+ },
+ "marcha-soldados": {
+  "arquivo": "sfx/guerra/marcha-soldados.mp3",
+  "categoria": "guerra",
+  "descricao": "Soldiers marching in step on gravel, boots crunching rhythmically. No voices.",
+  "loop": true,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "c295e912fc4afa35824fe8185e4c1b85",
+  "dur": 5.0,
+  "onset": 0.0,
+  "pico": 4.44,
+  "lufs": -15.2
+ },
  "mesa-arrasta": {
   "arquivo": "sfx/maquinas-estruturas/mesa-arrasta.mp3",
   "categoria": "maquinas-estruturas",
@@ -394,6 +886,54 @@
   "onset": 0.0,
   "pico": 0.36,
   "lufs": -17.6
+ },
+ "metal-dilata": {
+  "arquivo": "sfx/materiais/metal-dilata.mp3",
+  "categoria": "materiais",
+  "descricao": "Large steel structure creaking and pinging as it expands in the heat.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "f7b534a802c400072819a0f861c13b75",
+  "dur": 4.0,
+  "onset": 0.0,
+  "pico": 1.33,
+  "lufs": -11.4
+ },
+ "missil-assobio": {
+  "arquivo": "sfx/guerra/missil-assobio.mp3",
+  "categoria": "guerra",
+  "descricao": "Missile whistling through the air, fast whoosh.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "afb3047cfcde945762a28263faf09ecf",
+  "dur": 2.0,
+  "onset": 0.0,
+  "pico": 0.59,
+  "lufs": -4.2
+ },
+ "motor-antigo": {
+  "arquivo": "sfx/aviacao/motor-antigo.mp3",
+  "categoria": "aviacao",
+  "descricao": "Early 1900s small gasoline engine sputtering and clattering, propeller starting to spin.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "2ae93a682c3bde6f65b0c0bee56205db",
+  "dur": 4.0,
+  "onset": 0.0,
+  "pico": 3.46,
+  "lufs": -15.7
+ },
+ "motor-apagando": {
+  "arquivo": "sfx/aviacao/motor-apagando.mp3",
+  "categoria": "aviacao",
+  "descricao": "Jet engine spooling down and shutting off in flight, whine fading to silence.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "840b089bc6478e4a762b773a0731dae0",
+  "dur": 4.0,
+  "onset": 0.0,
+  "pico": 0.39,
+  "lufs": -5.7
  },
  "multidao-espanto": {
   "arquivo": "sfx/pessoas/multidao-espanto.mp3",
@@ -479,6 +1019,66 @@
   "pico": 0.31,
   "lufs": -29.0
  },
+ "pedra-range": {
+  "arquivo": "sfx/materiais/pedra-range.mp3",
+  "categoria": "materiais",
+  "descricao": "Heavy stone tower grinding and creaking slowly, settling sound.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "e158285c8afb367bbb8e64c02545333f",
+  "dur": 4.0,
+  "onset": 0.22,
+  "pico": 0.94,
+  "lufs": -17.5
+ },
+ "planeio-vento": {
+  "arquivo": "sfx/aviacao/planeio-vento.mp3",
+  "categoria": "aviacao",
+  "descricao": "Eerie quiet wind rushing over an airplane gliding with no engines, only air noise.",
+  "loop": true,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "f0a624a129aefe059389f1d44720acc5",
+  "dur": 8.0,
+  "onset": 0.0,
+  "pico": 6.91,
+  "lufs": -36.6
+ },
+ "plastico-derrete": {
+  "arquivo": "sfx/materiais/plastico-derrete.mp3",
+  "categoria": "materiais",
+  "descricao": "Plastic melting and sizzling under intense heat, crackling and bubbling.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "dec704cc58001c90c92cb13d6de285d6",
+  "dur": 4.0,
+  "onset": 0.0,
+  "pico": 0.85,
+  "lufs": -37.3
+ },
+ "pombos": {
+  "arquivo": "sfx/pessoas/pombos.mp3",
+  "categoria": "pessoas",
+  "descricao": "Pigeons cooing and flapping wings, close.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "5df379032ec81e08d5d15a73dac1763e",
+  "dur": 4.0,
+  "onset": 0.22,
+  "pico": 1.13,
+  "lufs": -16.8
+ },
+ "ponte-pessoas": {
+  "arquivo": "sfx/pessoas/ponte-pessoas.mp3",
+  "categoria": "pessoas",
+  "descricao": "Large crowd walking in step across a footbridge, many footsteps, bridge rumbling. No voices.",
+  "loop": true,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "ad3c7d374baabefd611e9533f12872cd",
+  "dur": 8.0,
+  "onset": 0.0,
+  "pico": 1.88,
+  "lufs": -24.9
+ },
  "pop": {
   "arquivo": "sfx/graficos-ui/pop.mp3",
   "categoria": "graficos-ui",
@@ -502,6 +1102,30 @@
   "onset": 0.0,
   "pico": 0.57,
   "lufs": -9.0
+ },
+ "pouso-pneus": {
+  "arquivo": "sfx/aviacao/pouso-pneus.mp3",
+  "categoria": "aviacao",
+  "descricao": "Airplane hard landing: tires screeching and bursting on runway, heavy thump, brakes.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "883a894d9eb91644d04b5b501976fd05",
+  "dur": 3.0,
+  "onset": 0.0,
+  "pico": 1.11,
+  "lufs": -4.0
+ },
+ "praia": {
+  "arquivo": "sfx/ambiente/praia.mp3",
+  "categoria": "ambiente",
+  "descricao": "Beach ambience: waves on the shore, wind, distant seagulls. No voices.",
+  "loop": true,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "1888e62d8152ef14e174c2435157edf2",
+  "dur": 12.0,
+  "onset": 0.0,
+  "pico": 10.59,
+  "lufs": -21.1
  },
  "predio-anda": {
   "arquivo": "sfx/maquinas-estruturas/predio-anda.mp3",
@@ -527,6 +1151,30 @@
   "pico": 0.09,
   "lufs": -6.6
  },
+ "quique-agua": {
+  "arquivo": "sfx/guerra/quique-agua.mp3",
+  "categoria": "guerra",
+  "descricao": "A heavy object skipping across water several times, smacking splashes with pauses.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "e04040b2fca16ba6f209cc9b12a5b13a",
+  "dur": 3.0,
+  "onset": 0.06,
+  "pico": 0.25,
+  "lufs": -19.0
+ },
+ "radio-estatica": {
+  "arquivo": "sfx/guerra/radio-estatica.mp3",
+  "categoria": "guerra",
+  "descricao": "Old military radio static and squelch, crackling tuning noise. No voices.",
+  "loop": true,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "05cd30f030cda024f87f2823d9c23b51",
+  "dur": 4.0,
+  "onset": 0.0,
+  "pico": 3.63,
+  "lufs": -8.7
+ },
  "rangido-balanco": {
   "arquivo": "sfx/maquinas-estruturas/rangido-balanco.mp3",
   "categoria": "maquinas-estruturas",
@@ -538,6 +1186,18 @@
   "onset": 0.39,
   "pico": 5.38,
   "lufs": -16.7
+ },
+ "rebocador": {
+  "arquivo": "sfx/agua-vento-fogo/rebocador.mp3",
+  "categoria": "agua-vento-fogo",
+  "descricao": "Tugboat engine chugging and horn blowing, rough sea waves around.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "12c23250da681a1c7ce7a95d8ac422cd",
+  "dur": 6.0,
+  "onset": 0.01,
+  "pico": 0.58,
+  "lufs": -22.4
  },
  "relogio": {
   "arquivo": "sfx/ambiente/relogio.mp3",
@@ -551,6 +1211,18 @@
   "pico": 1.45,
   "lufs": -50.1
  },
+ "respiracao-capacete": {
+  "arquivo": "sfx/espaco/respiracao-capacete.mp3",
+  "categoria": "espaco",
+  "descricao": "Astronaut breathing inside a helmet, slow and steady, muffled.",
+  "loop": true,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "7254f737fa6c1c256cd75f53f6a6f789",
+  "dur": 6.0,
+  "onset": 0.0,
+  "pico": 4.62,
+  "lufs": -34.3
+ },
  "reta": {
   "arquivo": "sfx/maquinas-estruturas/reta.mp3",
   "categoria": "maquinas-estruturas",
@@ -562,6 +1234,30 @@
   "onset": 0.0,
   "pico": 2.27,
   "lufs": -31.6
+ },
+ "reverse-whoosh": {
+  "arquivo": "sfx/transicoes/reverse-whoosh.mp3",
+  "categoria": "transicoes",
+  "descricao": "Reverse whoosh sucking in, short, clean.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "cfad15efac08247195f9e9b1c1e68e37",
+  "dur": 1.0,
+  "onset": 0.08,
+  "pico": 0.34,
+  "lufs": -8.1
+ },
+ "riser": {
+  "arquivo": "sfx/transicoes/riser.mp3",
+  "categoria": "transicoes",
+  "descricao": "Rising tension riser whoosh building up for two seconds, ends abruptly.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "252ae4f863d17035f2d06b8bde501126",
+  "dur": 2.0,
+  "onset": 0.69,
+  "pico": 1.11,
+  "lufs": -10.5
  },
  "rua1930": {
   "arquivo": "sfx/ambiente/rua1930.mp3",
@@ -623,6 +1319,42 @@
   "pico": 0.0,
   "lufs": -11.1
  },
+ "sino-igreja": {
+  "arquivo": "sfx/pessoas/sino-igreja.mp3",
+  "categoria": "pessoas",
+  "descricao": "Old church bell tower ringing, Italian town.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "15e2188201bab9b29c0b6e0bf364a3b3",
+  "dur": 5.0,
+  "onset": 0.0,
+  "pico": 0.02,
+  "lufs": -13.0
+ },
+ "sirene-ataque": {
+  "arquivo": "sfx/guerra/sirene-ataque.mp3",
+  "categoria": "guerra",
+  "descricao": "WWII air raid siren winding up and down, distant over a city.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "591fe4b264d8504aa569082070fb19db",
+  "dur": 6.0,
+  "onset": 0.0,
+  "pico": 1.28,
+  "lufs": -8.8
+ },
+ "solda-noite": {
+  "arquivo": "sfx/obras/solda-noite.mp3",
+  "categoria": "obras",
+  "descricao": "Welding at night: electric arc buzzing and crackling, sparks, quiet city behind.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "bc17e47a9274e0ae7b030c035777ed0f",
+  "dur": 5.0,
+  "onset": 0.03,
+  "pico": 2.05,
+  "lufs": -17.3
+ },
  "suspense": {
   "arquivo": "sfx/graficos-ui/suspense.mp3",
   "categoria": "graficos-ui",
@@ -634,6 +1366,30 @@
   "onset": 0.0,
   "pico": 0.02,
   "lufs": -28.0
+ },
+ "tanque-antigo": {
+  "arquivo": "sfx/guerra/tanque-antigo.mp3",
+  "categoria": "guerra",
+  "descricao": "WWI-era huge tank with giant wooden wheels creaking and an old engine chugging, getting stuck in mud.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "529383a230c88fcbb78b9b62515b2ee9",
+  "dur": 5.0,
+  "onset": 0.0,
+  "pico": 2.67,
+  "lufs": -9.1
+ },
+ "tanque-esteira": {
+  "arquivo": "sfx/guerra/tanque-esteira.mp3",
+  "categoria": "guerra",
+  "descricao": "Heavy tank tracks clanking and squeaking with diesel engine rumbling, moving slowly.",
+  "loop": true,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "4972c7fd6d3761b33ff5efa0526c56e9",
+  "dur": 5.0,
+  "onset": 0.0,
+  "pico": 1.99,
+  "lufs": -12.6
  },
  "tchibum": {
   "arquivo": "sfx/agua-vento-fogo/tchibum.mp3",
@@ -659,6 +1415,18 @@
   "pico": 0.35,
   "lufs": -16.7
  },
+ "tick-tock": {
+  "arquivo": "sfx/graficos-ui/tick-tock.mp3",
+  "categoria": "graficos-ui",
+  "descricao": "Clock ticking fast, tense countdown.",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "9243b40fc07b4dba78f6b120d74d3ccb",
+  "dur": 3.0,
+  "onset": 0.0,
+  "pico": 2.6,
+  "lufs": -19.9
+ },
  "traco": {
   "arquivo": "sfx/graficos-ui/traco.mp3",
   "categoria": "graficos-ui",
@@ -682,6 +1450,18 @@
   "onset": 0.2,
   "pico": 2.32,
   "lufs": -16.6
+ },
+ "vento-forte": {
+  "arquivo": "sfx/agua-vento-fogo/vento-forte.mp3",
+  "categoria": "agua-vento-fogo",
+  "descricao": "Strong gusting wind howling around a tall building and cables.",
+  "loop": true,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "c5e577f470aafdb9486b6c75dfba2988",
+  "dur": 10.0,
+  "onset": 0.0,
+  "pico": 9.49,
+  "lufs": -17.5
  },
  "vento1": {
   "arquivo": "sfx/agua-vento-fogo/vento1.mp3",
