@@ -18,7 +18,7 @@ export type Palavra = { w: string; a: number; b: number };
 export type Seg = { v: number; a: number; b: number; z?: number; fx?: number; fy?: number; entra?: "corte" | "whip" | "zoom"; lado?: 1 | -1 };
 export type Efeito =
   | { tipo: "punch"; v: number; t: number; ate?: number; dur?: number }
-  | { tipo: "selo"; v: number; t: number; ate: number; linhas: string[] }
+  | { tipo: "selo"; v: number; t: number; ate: number; linhas: string[]; topo?: number }
   | { tipo: "gancho"; ate: number; linhas: string[]; destaque: string }
   | { tipo: "local"; de: number; ate: number; texto: string }
   | { tipo: "anel"; v: number; pontos: number[][]; rotulo: string }
@@ -174,7 +174,7 @@ export const Story: React.FC<StoryProps> = ({ segs, efeitos, palavras, destaques
           if (f0 === null || f1 === null || f < f0 || f > f1 + 8) return null;
           const pop = f - f0 < 4 ? [0.5, 1.12, 0.96, 1][f - f0] : 1, sai = curva("in", u(f, f1, f1 + 8));
           return (
-            <AbsoluteFill key={i} style={{ top: 360, alignItems: "flex-end", paddingRight: 70 }}>
+            <AbsoluteFill key={i} style={{ top: e.topo ?? 360, alignItems: "flex-end", paddingRight: 70 }}>
               <div style={{ transform: `scale(${pop * (1 - sai)}) rotate(6deg)`, width: 290, height: 290, borderRadius: "50%", background: AMARELO, border: `8px solid ${TINTA}`,
                 display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", boxShadow: "0 10px 0 rgba(0,0,0,.35)" }}>
                 <div style={{ fontFamily: MONT, fontWeight: 800, fontSize: 44, color: TINTA }}>{e.linhas[0]}</div>
