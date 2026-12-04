@@ -439,3 +439,6 @@ Motivo: a aula é o formato que mais puxa alcance; a Aula 11 às 9h (30/11) foi 
 Vídeos de filme/série enviados pelo usuário viram aula: normal → devagar → "Sua vez! Repete" → transição, por fala; sem faixa do
 produto no meio; no fim a imagem cheia (story) do Eagle Primeira Classe sobe. `cena.json` → `scripts/montar_cena.py` (template
 `templates/cena.html`). Detalhes na bíblia (references/formatos.md).
+- **Grade reorganizada (04/12, aprovada):** 3 posts/dia. 19h seg/qua/sex Lista 12 · dom Caderno falado · ter/sáb Meme/Cena · qui Cena
+  (sem vídeo → Lista 12); ABC de reserva. 12h seg/sex Caderno · ter/sáb Repita · qui Vocabulário · qua/dom especial em rodízio. Motivo: relatório
+  de 04/12 (Lista 12 mediana 6,6 mil views; Aula 2,5 mil; ABC/Meme 1,7 mil; carrosséis especiais < 1 mil).
