@@ -38,8 +38,11 @@ sem prometer fluência. Conferir cada versículo palavra por palavra com a fonte
 | Upsell | Eagle Fé: Inglês para Cristãos | R$ 27,90 | 4ib2si5 | io4msai | pay.cakto.com.br/io4msai |
 | Downsell | Eagle Fé Essencial | R$ 12,90 | 4yaB3FY | 3c4yx5t | pay.cakto.com.br/3c4yx5t |
 | Entrada | Eagle Bagagem de Mão | R$ 14,90 | AGofJjm | sopjrwp | pay.cakto.com.br/sopjrwp |
+| Tráfego pago direto | Eagle Fé: Inglês para Cristãos (direto) | R$ 37,00 | AR3223w | kmeuw43 | pay.cakto.com.br/kmeuw43 |
 
 - Order bump ligado: Kit Viagem no checkout da Primeira Classe (bump 6on6UXc, "Sim, quero o Kit Viagem").
+- Eagle Fé (direto) para anúncio (04/12, pedido do usuário): mesmo conteúdo do Eagle Fé completo, R$ 37 (o upsell de R$ 27,90 continua sendo
+  o "desconto" de quem já comprou). Bump Kit Viagem (AXbF8PS). Upsell pós-compra = Primeira Classe (configurar no painel).
 - A API devolveu os 5 como "active" (mesmo pedindo waiting_config) e SEM entrega de conteúdo: subir o material no painel antes de divulgar.
 - Falta no painel: entrega (área de membros/arquivos) de cada produto; aba Upsell/Downsell da Primeira Classe → página de upsell (Eagle Fé)
   com o botão do "Gerador de Upsell"; recusou → página de downsell (Eagle Fé Essencial).
