@@ -434,3 +434,8 @@ depois de o usuário decidir como (aprovar antes ou automático). Se o token sum
 ## GRADE NOVA (04/12/2026, pedido do usuário): AULA ÀS 9H, CARROSSEL ÀS 12H
 09h Aula do verbo · 12h carrossel + stories · 19h vídeo da noite. Vale a partir de 05/12 (avisos 8h29 = aula, 11h29 = carrossel + stories).
 Motivo: a aula é o formato que mais puxa alcance; a Aula 11 às 9h (30/11) foi a melhor da semana.
+
+## CENA QUE ENSINA (04/12/2026, pedido do usuário — ref. "Speak Fast")
+Vídeos de filme/série enviados pelo usuário viram aula: normal → devagar → "Sua vez! Repete" → transição, por fala; sem faixa do
+produto no meio; no fim a imagem cheia (story) do Eagle Primeira Classe sobe. `cena.json` → `scripts/montar_cena.py` (template
+`templates/cena.html`). Detalhes na bíblia (references/formatos.md).

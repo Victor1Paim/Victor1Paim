@@ -71,7 +71,7 @@ Idioma com o usuário: português do Brasil, direto e curto. Trabalhar dentro de
 - Fim do vídeo: **CTA de engajamento** (segue + comenta) e depois o **CTA do produto** (clipe `pc_*`).
 - **SEM chamada no meio** (derrubou views). `montar_cta_produto.py anexar posts/<post> <variante>` já faz só o final.
 - Variantes: `pc_mae`, `pc_ja_tentou`, `pc_viagem`, `pc_nao_so_prova` — **diferentes nos 2 vídeos do dia**.
-- Meme já tem a faixa do produto (não anexar CTA).
+- Meme já tem a faixa do produto (não anexar CTA). Cena que ensina já termina na imagem cheia do produto (não anexar CTA).
 
 ### Legenda (todo post)
 1 linha do tema · 1 pedido de comentário/seguir · 1 linha do Primeira Classe do público · 5 hashtags.
@@ -95,6 +95,7 @@ Idioma com o usuário: português do Brasil, direto e curto. Trabalhar dentro de
 | Lista 12 | `lista.json` + `falas.json` | vozes → `recortar_whisper.py` → `montar_lista12.py` → CTA |
 | ABC | `abc.json` | modelo `posts/2026-11-29_abc-na-rua` |
 | Meme | `meme.json` | `scripts/montar_meme.py` |
+| Cena que ensina (filme/série) | `cena.json` | `scripts/montar_cena.py` |
 | Caderno | `caderno.json` | `scripts/carrossel_caderno.py` |
 | Repita | slides + capa gerada | `scripts/carrossel_tt.py` |
 | Iniciante × Nativo | `nativo.json` | `scripts/carrossel_nativo.py` |

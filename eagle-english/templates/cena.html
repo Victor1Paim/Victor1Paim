@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<!-- "CENA QUE ENSINA" (04/12, ref. do usuário "Speak Fast"): camada transparente 1080x1920 por cima da cena.
+     modo "fala": título em 2 tarjas (vermelha + azul) no topo, selo do estado (▶ normal / 🐢 devagar / 🗣️ sua vez),
+     tradução amarela por cima da cena e cartão branco com pronúncia (vermelha) + inglês (palavras da vez sublinhadas).
+     modo "cta": imagem cheia (tamanho story) do Eagle Primeira Classe, que sobe no fim do vídeo. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,600;0,700;0,800;0,900;1,700;1,800&display=swap">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:1080px; height:1920px; overflow:hidden; font-family:"Poppins", sans-serif; background:transparent; }
+  .tit { position:absolute; top:262px; left:0; right:0; display:flex; flex-direction:column; align-items:center; gap:6px; }
+  .tit span { font-weight:800; font-size:56px; line-height:1.15; color:#fff; padding:2px 22px; border-radius:12px; }
+  .tit .a { background:#E8262B; } .tit .b { background:#1E88E5; }
+  .selo { position:absolute; left:50%; transform:translateX(-50%); font-weight:800; font-size:40px; color:#111; background:#FFD21F;
+          padding:6px 26px; border-radius:40px; box-shadow:0 6px 18px rgba(0,0,0,.35); white-space:nowrap; }
+  .selo.lento { background:#7CFC9A; } .selo.vez { background:#fff; }
+  .pt { position:absolute; left:40px; right:40px; text-align:center; font-weight:800; font-size:50px; line-height:1.2; color:#FFE14D;
+        -webkit-text-stroke:9px #000; paint-order:stroke fill; }
+  .card { position:absolute; left:48px; right:48px; background:#fff; border-radius:26px; padding:26px 30px 30px; text-align:center;
+          box-shadow:0 12px 34px rgba(0,0,0,.45); }
+  .pron { color:#E8262B; font-weight:800; font-style:italic; font-size:50px; line-height:1.15; }
+  .en { color:#111; font-weight:800; font-size:58px; line-height:1.18; margin-top:8px; }
+  .cta { position:absolute; inset:0; background:linear-gradient(#f3e9d2,#e9dcc0 62%,#b98a55 62%,#a87a48); }
+  .cta .arroba { position:absolute; top:150px; left:50%; transform:translateX(-50%); background:#0B1F4B; color:#fff; font-weight:700;
+                 font-size:34px; padding:8px 28px; border-radius:30px; display:flex; gap:14px; align-items:center; }
+  .cta .arroba img { width:44px; height:44px; border-radius:50%; }
+  .cta .lousa { position:absolute; top:250px; left:70px; right:70px; height:900px; background:radial-gradient(#3f6b52,#2b4d3b);
+                border:22px solid #8a5a2b; border-radius:14px; box-shadow:0 14px 0 #6d4420, 0 30px 50px rgba(0,0,0,.3);
+                display:flex; flex-direction:column; align-items:center; padding-top:60px; }
+  .cta .nome { background:#FFD95A; color:#1d2a20; font-weight:900; font-size:56px; padding:6px 30px; border-radius:10px; }
+  .cta ul { list-style:none; margin-top:44px; }
+  .cta li { color:#fff; font-weight:700; font-size:54px; line-height:1.6; }
+  .cta li b { color:#FFD95A; }
+  .cta .pub { color:#fff; font-weight:600; font-size:40px; text-align:center; margin:30px 60px 0; line-height:1.3; }
+  .cta .prod { position:absolute; top:1180px; left:50%; transform:translateX(-50%); width:560px; border-radius:22px; box-shadow:0 18px 40px rgba(0,0,0,.35); }
+  .cta .link { position:absolute; top:1660px; left:50%; transform:translateX(-50%); background:#E8262B; color:#fff; font-weight:900; font-size:70px;
+               padding:10px 46px; border-radius:18px; white-space:nowrap; box-shadow:0 10px 24px rgba(0,0,0,.3); }
+  .cta .sub { position:absolute; top:1790px; left:0; right:0; text-align:center; color:#fff; font-weight:700; font-size:34px; }
+</style></head><body><div id="c"></div>
+<script>
+const d = window.DADOS || {modo:"fala", titulo:["Inglês com filmes 🎬","(fala de nativo)"], estado:"normal", y:450, h:700,
+  pt:"Com licença, senhor.", pron:"ekskiúz mi, sâr", en:"Excuse me, sir."};
+const esc = s => String(s ?? "").replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+let h = "";
+if (d.modo === "fala") {
+  const selo = {normal:["▶ Velocidade normal",""], lento:["🐢 Agora devagar","lento"], vez:["🗣️ Sua vez! Repete","vez"]}[d.estado];
+  h = `<div class="tit"><span class="a">${esc(d.titulo[0])}</span><span class="b">${esc(d.titulo[1])}</span></div>
+       <div class="selo ${selo[1]}" style="top:${d.y + 24}px">${selo[0]}</div>
+       <div class="pt" id="pt">${esc(d.pt)}</div>
+       <div class="card" id="card" style="bottom:${1920 - Math.min(d.y + d.h - 20, 1500)}px"><div class="pron">${esc(d.pron)}</div><div class="en">${esc(d.en)}</div></div>`;
+} else {
+  h = `<div class="cta"><div class="arroba"><img src="${d.logo}">@eagle.english.br</div>
+       <div class="lousa"><div class="nome">Eagle Primeira Classe</div>
+         <ul><li>✓ <b>10 aulas</b> curtinhas</li><li>✓ <b>2.100 frases</b> prontas</li><li>✓ <b>pronúncia</b> escrita</li><li>✓ <b>áudios</b> pra treinar</li></ul>
+         <div class="pub">${esc(d.texto)}</div></div>
+       <img class="prod" src="${d.produto}">
+       <div class="link">👆 LINK NA BIO</div><div class="sub">Pagamento único ou até 3x no cartão</div></div>`;
+}
+document.getElementById("c").innerHTML = h;
+document.fonts.ready.then(() => {
+  const p = document.getElementById("pt");
+  const k = document.getElementById("card");
+  if (p) p.style.top = ((k ? k.offsetTop : d.y + d.h) - 22 - p.offsetHeight) + "px";   // tradução logo acima do cartão, crescendo para cima
+  document.body.dataset.pronto = "1";
+});
+</script></body></html>

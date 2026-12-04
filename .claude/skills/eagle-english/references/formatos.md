@@ -38,9 +38,14 @@ Vídeo do usuário no Drive → baixar (`https://drive.usercontent.google.com/do
 fora do git) → `meme.json` (clipe, ini, fim, gancho com *negrito*, faixa do público, crop se veio de outra página) →
 `python3 scripts/montar_meme.py posts/<post>`. Legenda com crédito ao autor + linha do Primeira Classe + #memesdeingles.
 
-## Cena de filme (19h qui)
-Formato a montar quando chegar o 1º vídeo (tela dividida: cena em cima, personagem/lousa embaixo repetindo com pronúncia e
-tradução, voz Achird). Sem vídeo: ABC no lugar.
+## Cena que ensina (19h qui = cena de filme; também nos memes de série) — 04/12, pedido do usuário (ref. "Speak Fast")
+Vídeo de filme/série que o usuário mandar vira AULA, não só meme: `cena.json` (clipe, crop só da cena — nunca texto/interface de
+outra página —, `titulo` em 2 tarjas, `lento` 0.65, `falas` [{ini, fim, en, pron, pt, foco 0–1}], `cta` = frase do público) →
+`python3 scripts/montar_cena.py posts/<post>`. Cada fala: normal → 🐢 devagar (mesma fala a 0,65x) → "🗣️ Sua vez! Repete" (pausa
+congelada) → whoosh para a próxima. Cena grande (quadrada, `foco` escolhe o lado de quem fala), tradução amarela, cartão branco com
+pronúncia vermelha + inglês. SEM faixa durante o vídeo: no fim a IMAGEM CHEIA do Eagle Primeira Classe (tamanho story) sobe.
+Escolher 3–5 falas curtas (A1/A2); fala longa demais → `"vez": false`. Tempos das palavras: Whisper `small.en` com word_timestamps.
+Exemplos: posts/2026-12-10_cena-01-plataforma, 2026-12-15_meme-07-fala-rapido, 2026-12-17_cena-02-up. Sem vídeo: ABC no lugar.
 
 ## Carrosséis (09h)
 - **Caderno**: `caderno.json` → `python3 scripts/carrossel_caderno.py posts/<post>`.
