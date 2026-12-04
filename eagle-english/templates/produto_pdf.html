@@ -38,6 +38,8 @@ h2 { font-weight: 800; font-size: 64px; text-align: center; margin: 0 0 14px; le
 .frase .en { font-weight: 800; font-size: 30px; line-height: 1.2; }
 .frase .pt { font-size: 23px; color: #333; margin-top: 2px; }
 .frase .pr { font-size: 22px; color: var(--red); font-weight: 700; margin-top: 2px; }
+.compacta .frase { padding: 10px 20px; margin-bottom: 10px; } .compacta .frase .en { font-size: 28px; } .compacta .frase .pt { font-size: 21px; } .compacta .frase .pr { font-size: 20px; }
+.frase .ref { font-size: 19px; font-weight: 800; color: #fff; background: var(--navy); display: inline-block; padding: 2px 12px; border-radius: 8px; margin-bottom: 6px; letter-spacing: .5px; }
 .grupo { color: var(--red); font-weight: 800; font-size: 28px; margin: 18px 0 10px; letter-spacing: .5px; }
 .cola .frase { padding: 7px 18px; margin-bottom: 8px; border-width: 3px; }
 .cola h2 { font-size: 58px; margin-bottom: 4px; } .cola .sub { margin-bottom: 18px; }
@@ -68,7 +70,7 @@ const C = ["#E63946", "#0B1F4B", "#d99a00", "#0e9f5c", "#7b3fb0", "#e0670b", "#0
 const esc = s => String(s).replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
 function titulo(t, d) { if (!d || !t.includes(d)) return esc(t); const i = t.lastIndexOf(d); return esc(t.slice(0, i)) + '<span class="r">' + esc(d) + '</span>' + esc(t.slice(i + d.length)); }
 function rodape(nome, n) { return `<div class="marca">@eagle.english.br</div><div class="rodape"><a href="#sumario">◀ SUMÁRIO</a><span>${esc(nome)}</span><b>pág. ${n}</b></div>`; }
-function frase(f, k, ck) { return `<div class="frase">${ck ? '<div class="ck"></div>' : `<div class="n">${k}</div>`}<div><div class="en">${esc(f.en)}</div><div class="pt">${esc(f.pt)}</div><div class="pr">/${esc(f.pron)}/</div></div></div>`; }
+function frase(f, k, ck) { return `<div class="frase">${ck ? '<div class="ck"></div>' : `<div class="n">${k}</div>`}<div>${f.ref ? `<div class="ref">${esc(f.ref)}</div>` : ""}<div class="en">${esc(f.en)}</div><div class="pt">${esc(f.pt)}</div><div class="pr">/${esc(f.pron)}/</div></div></div>`; }
 
 function render(D) {
   const out = []; let n = 0;
