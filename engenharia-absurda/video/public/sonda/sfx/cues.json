@@ -1,0 +1,349 @@
+{
+ "dir": "public/sonda/sfx",
+ "cues": [
+  {
+   "s": "espaco",
+   "t": 0.0,
+   "fim": 6.95,
+   "alvo": -32,
+   "fi": 0.4,
+   "fo": 0.3,
+   "_": "gancho: espaço"
+  },
+  {
+   "s": "atrito",
+   "t": 0.0,
+   "fim": 6.95,
+   "alvo": -27,
+   "fi": 0.8,
+   "fo": 0.4,
+   "_": "a sonda já brilhando"
+  },
+  {
+   "s": "sala90",
+   "t": 6.9,
+   "fim": 14.5,
+   "alvo": -31,
+   "fi": 0.15,
+   "fo": 0.15,
+   "ss": 3,
+   "_": "sala A"
+  },
+  {
+   "s": "whoosh-sobe",
+   "t": 14.1,
+   "alvo": -23,
+   "fi": 0.02,
+   "fo": 0.2,
+   "_": "whip pan A→B (14,45)"
+  },
+  {
+   "s": "sala90",
+   "t": 14.45,
+   "fim": 17.65,
+   "alvo": -31,
+   "fi": 0.1,
+   "fo": 0.2,
+   "ss": 8,
+   "_": "sala B"
+  },
+  {
+   "s": "assobio",
+   "t": 16.25,
+   "alvo": -27,
+   "fi": 0.05,
+   "fo": 0.4,
+   "_": "'ninguém percebeu': assobia"
+  },
+  {
+   "s": "whoosh-digital",
+   "t": 17.3,
+   "alvo": -23,
+   "fi": 0.02,
+   "fo": 0.2,
+   "_": "zoom-through no monitor (17,6)"
+  },
+  {
+   "s": "espaco",
+   "t": 17.6,
+   "fim": 29.05,
+   "alvo": -33,
+   "fi": 0.2,
+   "fo": 0.3,
+   "ss": 4
+  },
+  {
+   "s": "propulsor",
+   "t": 18.07,
+   "alvo": -24,
+   "fi": 0.005,
+   "fo": 0.3,
+   "_": "disparo 1 do propulsor"
+  },
+  {
+   "s": "propulsor",
+   "t": 19.57,
+   "alvo": -24,
+   "fi": 0.005,
+   "fo": 0.3,
+   "_": "disparo 2 do propulsor"
+  },
+  {
+   "s": "propulsor",
+   "t": 20.97,
+   "alvo": -24,
+   "fi": 0.005,
+   "fo": 0.3,
+   "_": "disparo 3 do propulsor"
+  },
+  {
+   "s": "propulsor",
+   "t": 22.27,
+   "alvo": -24,
+   "fi": 0.005,
+   "fo": 0.3,
+   "_": "disparo 4 do propulsor"
+  },
+  {
+   "s": "carimbo",
+   "t": 19.77,
+   "alvo": -25,
+   "fi": 0.01,
+   "fo": 0.3,
+   "_": "×4,45 (punch-in)"
+  },
+  {
+   "s": "linha",
+   "t": 23.55,
+   "fim": 28.9,
+   "alvo": -29,
+   "fi": 0.1,
+   "fo": 0.5,
+   "_": "as rotas sendo desenhadas"
+  },
+  {
+   "s": "sala90",
+   "t": 29.0,
+   "fim": 35.55,
+   "alvo": -32,
+   "fi": 0.15,
+   "fo": 0.2,
+   "ss": 1
+  },
+  {
+   "s": "suspense",
+   "t": 30.1,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.6,
+   "_": "a navegação desconfia (30,16)"
+  },
+  {
+   "s": "suspense",
+   "t": 34.52,
+   "alvo": -28,
+   "fi": 0.02,
+   "fo": 0.6,
+   "_": "'não foi feita'"
+  },
+  {
+   "s": "whoosh-sobe",
+   "t": 35.35,
+   "alvo": -23,
+   "fi": 0.02,
+   "fo": 0.2,
+   "_": "máscara do GPS abre (35,5)"
+  },
+  {
+   "s": "carro",
+   "t": 36.2,
+   "fim": 43.0,
+   "alvo": -30,
+   "fi": 0.3,
+   "fo": 0.4,
+   "_": "carrinho seguindo as placas"
+  },
+  {
+   "s": "pop",
+   "t": 37.05,
+   "alvo": -29,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "placa 1 (milhas)"
+  },
+  {
+   "s": "pop",
+   "t": 37.72,
+   "alvo": -30,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "placa 2"
+  },
+  {
+   "s": "pop",
+   "t": 38.39,
+   "alvo": -30,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "placa 3"
+  },
+  {
+   "s": "errado",
+   "t": 41.95,
+   "alvo": -25,
+   "fi": 0.01,
+   "fo": 0.3,
+   "_": "cidade errada (42,57)"
+  },
+  {
+   "s": "espaco",
+   "t": 43.7,
+   "fim": 53.45,
+   "alvo": -32,
+   "fi": 0.2,
+   "fo": 0.2,
+   "ss": 8
+  },
+  {
+   "s": "impacto",
+   "t": 46.11,
+   "alvo": -23,
+   "fi": 0.05,
+   "fo": 0.4,
+   "_": "57 km (punch-in 46,87)"
+  },
+  {
+   "s": "alerta",
+   "t": 49.55,
+   "alvo": -27,
+   "fi": 0.01,
+   "fo": 0.2,
+   "_": "linha do mínimo: 80 km"
+  },
+  {
+   "s": "entrada",
+   "t": 51.75,
+   "fim": 53.45,
+   "alvo": -21,
+   "fi": 0.03,
+   "fo": 0.15,
+   "_": "dentro da atmosfera + tremor (51,83)"
+  },
+  {
+   "s": "sinal",
+   "t": 53.4,
+   "fim": 53.78,
+   "alvo": -27,
+   "fi": 0.01,
+   "fo": 0.03,
+   "_": "telemetria bipando"
+  },
+  {
+   "s": "reta",
+   "t": 53.75,
+   "fim": 55.4,
+   "alvo": -30,
+   "fi": 0.01,
+   "fo": 0.6,
+   "_": "o sinal vira linha reta (match cut na régua)"
+  },
+  {
+   "s": "carimbo",
+   "t": 55.97,
+   "alvo": -25,
+   "fi": 0.01,
+   "fo": 0.3,
+   "_": "US$ 125 MI"
+  },
+  {
+   "s": "pop",
+   "t": 59.23,
+   "alvo": -27,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "1 lbf = 4,45 N"
+  },
+  {
+   "s": "espaco",
+   "t": 62.2,
+   "fim": 66.6,
+   "alvo": -33,
+   "fi": 0.3,
+   "fo": 1.2,
+   "ss": 2,
+   "_": "volta ao gancho sob o CTA"
+  },
+  {
+   "s": "whoosh-sobe",
+   "t": 61.85,
+   "alvo": -23,
+   "fi": 0.02,
+   "fo": 0.2,
+   "_": "Engenheiro entra pelo canto"
+  },
+  {
+   "s": "pop",
+   "t": 62.25,
+   "alvo": -27,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "ERRO DE CONTA"
+  },
+  {
+   "s": "carimbo",
+   "t": 62.48,
+   "alvo": -27,
+   "fi": 0.01,
+   "fo": 0.3,
+   "_": "OU FALTOU CONFERIR?"
+  },
+  {
+   "s": "cta-curte",
+   "t": 62.85,
+   "alvo": -25,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "chip CONTA"
+  },
+  {
+   "s": "cta-curte",
+   "t": 63.97,
+   "alvo": -25,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "chip CONFERIR"
+  },
+  {
+   "s": "pop",
+   "t": 64.95,
+   "alvo": -28,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "COMENTA O PORQUÊ"
+  },
+  {
+   "s": "pop",
+   "t": 65.35,
+   "alvo": -29,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "ícone curte"
+  },
+  {
+   "s": "cta-segue",
+   "t": 65.52,
+   "alvo": -26,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "ícone segue"
+  },
+  {
+   "s": "cta-manda",
+   "t": 65.68,
+   "alvo": -25,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "ícone manda"
+  }
+ ]
+}

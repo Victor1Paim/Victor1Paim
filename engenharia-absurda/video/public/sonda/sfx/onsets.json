@@ -1,0 +1,102 @@
+{
+ "alerta": {
+  "onset": 0.0,
+  "pico": 1.47,
+  "dur": 1.48
+ },
+ "assobio": {
+  "onset": 0.11,
+  "pico": 1.5,
+  "dur": 2.0
+ },
+ "atrito": {
+  "onset": 0.11,
+  "pico": 2.46,
+  "dur": 7.0
+ },
+ "carimbo": {
+  "onset": 0.0,
+  "pico": 0.0,
+  "dur": 0.8
+ },
+ "carro": {
+  "onset": 0.0,
+  "pico": 2.01,
+  "dur": 3.0
+ },
+ "cta-curte": {
+  "onset": 0.0,
+  "pico": 0.0,
+  "dur": 0.68
+ },
+ "cta-manda": {
+  "onset": 0.0,
+  "pico": 0.08,
+  "dur": 0.8
+ },
+ "cta-segue": {
+  "onset": 0.0,
+  "pico": 0.0,
+  "dur": 0.8
+ },
+ "entrada": {
+  "onset": 0.0,
+  "pico": 0.58,
+  "dur": 3.0
+ },
+ "errado": {
+  "onset": 0.0,
+  "pico": 0.62,
+  "dur": 1.0
+ },
+ "espaco": {
+  "onset": 0.0,
+  "pico": 11.52,
+  "dur": 15.0
+ },
+ "impacto": {
+  "onset": 0.27,
+  "pico": 0.76,
+  "dur": 1.48
+ },
+ "linha": {
+  "onset": 0.02,
+  "pico": 2.34,
+  "dur": 3.0
+ },
+ "pop": {
+  "onset": 0.01,
+  "pico": 0.03,
+  "dur": 0.48
+ },
+ "propulsor": {
+  "onset": 0.0,
+  "pico": 0.09,
+  "dur": 1.0
+ },
+ "sala90": {
+  "onset": 2.68,
+  "pico": 9.66,
+  "dur": 15.0
+ },
+ "sinal": {
+  "onset": 0.0,
+  "pico": 0.52,
+  "dur": 3.0
+ },
+ "suspense": {
+  "onset": 0.0,
+  "pico": 0.02,
+  "dur": 2.0
+ },
+ "whoosh-digital": {
+  "onset": 0.0,
+  "pico": 0.26,
+  "dur": 1.0
+ },
+ "whoosh-sobe": {
+  "onset": 0.15,
+  "pico": 0.37,
+  "dur": 0.8
+ }
+}

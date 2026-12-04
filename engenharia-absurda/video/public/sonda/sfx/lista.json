@@ -1,0 +1,15 @@
+[
+ {"nome":"espaco","texto":"Deep space ambience: very low soft rumble and faint electronic hum of a spacecraft, calm and vast. No voices, no music.","dur":15,"loop":true},
+ {"nome":"atrito","texto":"Spacecraft starting to skim a planet atmosphere: rising airy roar with crackling heat and rattling metal, building tension.","dur":7},
+ {"nome":"sala90","texto":"1990s mission control room ambience: computer fans humming, CRT monitor whine, occasional keyboard typing and soft beeps. No voices, no speech, no music.","dur":15,"loop":true},
+ {"nome":"assobio","texto":"A person casually whistling a short innocent tune, two seconds, cartoon.","dur":2},
+ {"nome":"whoosh-digital","texto":"Fast digital whoosh diving into a computer screen, short glitchy swoosh.","dur":1},
+ {"nome":"propulsor","texto":"Small spacecraft thruster firing one short hissing puff burst in space.","dur":1},
+ {"nome":"linha","texto":"Soft electronic drawing sound, a line being traced on a radar screen, gentle rising synth tone.","dur":3},
+ {"nome":"suspense","texto":"Short low ominous suspense sting, a single deep note with tension, cinematic, no music melody.","dur":2},
+ {"nome":"carro","texto":"Small cartoon car driving along, light engine putter, playful.","dur":3,"loop":true},
+ {"nome":"errado","texto":"Short cartoon wrong-answer buzzer, comedic, two quick tones down.","dur":1},
+ {"nome":"alerta","texto":"Mission control warning beep, three short urgent electronic beeps.","dur":1.5},
+ {"nome":"entrada","texto":"Violent atmospheric entry: roaring fiery wind, deep rumble and metal shaking, intense.","dur":3},
+ {"nome":"sinal","texto":"Telemetry beeping regularly, then the signal is lost into a long continuous flat monitor tone.","dur":3}
+]
