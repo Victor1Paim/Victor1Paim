@@ -68,3 +68,8 @@ Numa máquina com GPU nada disso é necessário.
 - Duração, 1080×1920, 30 fps; loudness −14 LUFS / pico ≤ −1,5 dBTP.
 - Folha de contato de 1 quadro/s; olhar cada corte e cada troca de expressão.
 - Fatos conferidos; fonte no comentário fixado.
+
+## Resolução final (decisão do dono, 04/12/2026)
+- Vídeos 001–004: 1080×1920. **A partir da série do Banco Central (005): 1440×2560** — render com
+  `scripts/render-blocos.sh <Comp> <pasta> "<blocos>" 1.3333` (≈1,8× o tempo). Qualidade acima de prazo:
+  nunca baixar resolução, antisserrilhado ou efeitos para ganhar tempo. Quadros de teste podem ser em escala menor.
