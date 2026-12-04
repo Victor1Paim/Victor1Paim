@@ -78,7 +78,15 @@ transição), Real Engineering (órbita/aproximação revelando componentes), An
 causal e volta ao conjunto), The B1M (barras e grades legíveis), Mark Rober (replay da ação em velocidades
 diferentes com seta), TED-Ed (metáfora visual, duplicação para escala).
 
-## Transições temáticas do canal (`video/src/lib/Transicoes.tsx`, desde 04/12/2026)
+## Transições temáticas de sobreposição (`video/src/lib/Transicoes.tsx`): **NÃO são o padrão**
+
+**Decisão do dono (04/12/2026):** o canal mantém a linguagem dos vídeos de referência — um vídeo único e fluido,
+câmera sempre em movimento, trocas de cenário limpas **dentro do mundo 3D** (atravessar uma nuvem/fumaça que existe
+na cena, seguir o objeto em movimento, algo do cenário passando na frente da lente, corte no movimento, match cut).
+As transições de sobreposição abaixo (cartelas que cobrem a tela) ficam só **para teste**, quando o dono pedir.
+Os sons pares continuam úteis como som do evento real (passar por nuvem, fumaça, água…).
+
+### Catálogo (só para teste)
 Contam como "transição estilizada" na cota (2–4 por vídeo). Cobrem a tela no quadro do corte (n = 10 q de cada
 lado) e revelam a cena seguinte; traço de desenho, sem flash. Demo: composição `TransicoesDemo`
 (`out/transicoes-demo.mp4`). Som par na biblioteca, com o **pico alinhado ao corte** (t = corte − pico do som).

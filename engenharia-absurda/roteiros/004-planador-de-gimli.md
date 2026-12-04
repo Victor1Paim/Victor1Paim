@@ -1,8 +1,9 @@
 # 004 — O avião que ficou sem combustível no ar (Planador de Gimli, 1983)
 
-Formato: História Real Absurda · alvo **55–62 s** · voz: Gemini Puck · status: **v1 para aprovação** (04/12/2026)
-Abre a **Semana 1** do calendário. Regras: `references/retencao.md` e `references/montagem.md` (transição temática
-**nuvem**, efeito de destaque, plateia).
+Formato: História Real Absurda · alvo **55–62 s** · voz: Gemini Puck · status: **aprovado** (04/12/2026)
+Abre a **Semana 1** do calendário. Regras: `references/retencao.md` e `references/montagem.md`. **Sem transições de sobreposição**
+(decisão do dono): trocas fluidas como nos vídeos de referência — câmera em movimento contínuo atravessando o cenário,
+corte no movimento, objeto do próprio cenário passando na frente. Efeito de destaque e plateia mantidos.
 
 ## Fatos e fontes (conferidos em 04/12/2026)
 
@@ -26,21 +27,22 @@ Texto na tela no 1º quadro: **"SEM COMBUSTÍVEL A 12 KM"**.
 | # | Narração | Imagem · câmera · montagem |
 |---|---|---|
 | 1 | Esse avião ficou sem combustível a doze mil metros de altura… com sessenta e nove pessoas dentro. | O 767 voando sobre nuvens, motores parando (hélices não: jato; o ronco some). Push-in. Texto do 1º quadro. |
-| 2 | Em mil novecentos e oitenta e três, o Canadá estava trocando libras por quilos. E aquele avião, novinho, era todo em quilos. | **Transição nuvem** para o pátio do aeroporto: caminhão de combustível, régua de medir o tanque, papel com "1,77". |
+| 2 | Em mil novecentos e oitenta e três, o Canadá estava trocando libras por quilos. E aquele avião, novinho, era todo em quilos. | A câmera **mergulha pelas nuvens 3D da própria cena** e o corte acontece dentro da nuvem; abre no pátio do aeroporto: caminhão de combustível, régua de medir o tanque, papel com "1,77". |
 | 3 | Precisavam de vinte e dois mil quilos de combustível. Fizeram a conta com o número em libras… e decolaram com menos da metade. | Medidor do tanque: barra cheia (planejado) x barra pela metade (real); punch-in em "½". |
 | 4 | Lá em cima, os dois motores apagaram. E o painel apagou junto. | Cabine: alarme, telas pretas; **efeito de destaque** (motor apagando; a voz baixa). Tremor curto. |
-| 5 | Mas o comandante voava de planador nas horas vagas. E o copiloto conhecia uma pista antiga ali perto: Gimli. | **Transição nuvem**; os dois pilotos (o comandante com cara de planador, o copiloto apontando no mapa). |
+| 5 | Mas o comandante voava de planador nas horas vagas. E o copiloto conhecia uma pista antiga ali perto: Gimli. | Corte no movimento (o avião inclina; a câmera segue a inclinação para dentro da cabine); os dois pilotos (o comandante com cara de planador, o copiloto apontando no mapa). |
 | 6 | O problema: a pista tinha virado autódromo… e naquele dia tinha corrida. | Vista de cima: pista de arrancada com carrinhos e plateia; **plateia "aaah"** quando a sombra do avião passa. |
 | 7 | Chegando alto e rápido demais, ele virou o avião de lado, igual planador, pra frear no ar. | Avião em glissada (de lado), vento; inserto: esquiador freando com o esqui de lado. |
 | 8 | Tocou o chão, o nariz arrastou na pista… e todo mundo saiu vivo. | Pouso: pneus, faísca no nariz, para a poucos metros dos carrinhos; **plateia comemora** (palmas). |
 | 9 | Faltou combustível por uma conta… e sobrou piloto. | Volta ao gancho: o avião parado na pista, nuvens ao fundo. |
 | 10 | **CTA:** Quem salvou o voo: o piloto ou a sorte? Comenta o porquê. | CTA por cima da última cena; chips **PILOTO** e **SORTE**; "COMENTA O PORQUÊ". |
 
-Montagem: 2 transições temáticas **nuvem** + 1 match cut (barra do tanque → horizonte) + 1 whip; impactos: punch-in
-"½", tremor dos motores, destaque no pouso. Nenhum flash.
+Montagem: câmera sempre em movimento, trocas fluidas dentro do mundo (atravessar nuvem 3D, seguir o movimento do avião,
+wipe pela asa/cauda passando na frente, match cut barra do tanque → horizonte); impactos: punch-in "½", tremor dos
+motores, destaque no pouso. Nenhum flash, nenhuma transição de sobreposição.
 
 Sons (já na biblioteca): `aviacao/cabine-aviao`, `aviacao/alarme-cabine`, `aviacao/motor-apagando` (destaque),
-`aviacao/planeio-vento`, `aviacao/pouso-pneus` (destaque), `transicoes/trans-nuvem`, `plateia/plateia-aaah`,
+`aviacao/planeio-vento`, `aviacao/pouso-pneus` (destaque), `transicoes/trans-nuvem` (só como som de passar pela nuvem), `plateia/plateia-aaah`,
 `plateia/palmas-ovacao`, `ambiente/rua1930`→ trocar por som de autódromo (gerar: motores de kart, plateia de
 corrida), `graficos-ui/pop`, `graficos-ui/carimbo`.
 
