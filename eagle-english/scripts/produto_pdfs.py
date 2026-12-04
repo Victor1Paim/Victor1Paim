@@ -20,10 +20,14 @@ def F(M, mapa, i):
     return {"en": f["en"], "pt": f["pt"], "pron": f["pron"]}
 
 
-def doc_mapas(M, base):
+def doc_mapas(M, base, faixa=None, desc="15 mapas para revisar o inglês da viagem e a gramática que mais trava a fala",
+              uso="Mapas 11 a 15 são de viagem: salve no celular antes de embarcar."):
+    """faixa=(ini, fim) 1-based: gera só esses mapas, renumerados (04/12: funil da Cakto divide gramática × viagem)."""
     mm = json.load(open(base / "fonte" / "mapas_mentais.json"))
+    if faixa:
+        mm = mm[faixa[0] - 1:faixa[1]]
     pags = [{"tipo": "capa", "pill": "RESUMOS DE 1 PÁGINA", "titulo": "MAPAS MENTAIS", "destaque": "MENTAIS",
-             "desc": "15 mapas para revisar o inglês da viagem e a gramática que mais trava a fala",
+             "desc": desc,
              "forte": "Um tema por página. Olhe, leia em voz alta, revise antes de dormir."},
             None,
             {"tipo": "texto", "titulo": "COMO USAR", "destaque": "USAR", "rodape": "Como usar",
@@ -31,7 +35,7 @@ def doc_mapas(M, base):
              "caixas": [{"t": "OLHE O CENTRO", "p": "1 min: entenda o tema antes dos detalhes."},
                         {"t": "LEIA CADA RAMO EM VOZ ALTA", "p": "3 min: um ramo por vez, sempre com os exemplos."},
                         {"t": "TAMPE E LEMBRE", "p": "2 min: cubra um ramo e tente dizer os exemplos sem olhar."},
-                        {"t": "USE NA VIAGEM", "p": "Mapas 11 a 15 são de viagem: salve no celular antes de embarcar."}]}]
+                        {"t": "USE NA VIAGEM" if faixa != (1, 10) else "REVISE TODO DIA", "p": uso}]}]
     itens = []
     for k, m in enumerate(mm, 1):
         ramos = []
@@ -121,7 +125,11 @@ def doc_caderno(M, base):
 
 
 DOCS = {"caderno": ("09_Caderno_de_Exercicios_das_Aulas.pdf", doc_caderno), "mapas": ("06_Mapas_Mentais_Eagle.pdf", doc_mapas), "cola": ("07_Cola_de_Viagem.pdf", doc_cola),
-        "checklist": ("08_Checklist_Antes_de_Embarcar.pdf", doc_checklist)}
+        "checklist": ("08_Checklist_Antes_de_Embarcar.pdf", doc_checklist),
+        "mapas_gram": ("06_Mapas_Mentais_Gramatica.pdf", lambda M, b: doc_mapas(M, b, (1, 10),
+                       "10 mapas da gramática que mais trava a fala", "Escolha 1 mapa por dia e revise antes de dormir.")),
+        "mapas_viagem": ("10_Mapas_Mentais_de_Viagem.pdf", lambda M, b: doc_mapas(M, b, (11, 15),
+                         "5 mapas para aeroporto, hotel, restaurante, transporte e emergência", "Salve no celular antes de embarcar."))}
 
 
 def main():
