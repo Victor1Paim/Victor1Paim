@@ -444,3 +444,7 @@ produto no meio; no fim a imagem cheia (story) do Eagle Primeira Classe sobe. `c
   de 04/12 (Lista 12 mediana 6,6 mil views; Aula 2,5 mil; ABC/Meme 1,7 mil; carrosséis especiais < 1 mil).
 - **Teste de horário da aula (04/12, pedido do usuário):** dia do mês ímpar = aula 9h + vídeo da noite 19h; par = vídeo 9h + aula 19h. Depois de ~2 semanas comparar
   as aulas da manhã × noite (views, salvos, comentários) e fixar o horário vencedor.
+- **Funil na Cakto (04/12):** 5 produtos criados (IDs em docs/FUNIL_OFERTA.md). Os 100 áudios e a Cola/Checklist/Mapas de viagem saíram da Primeira
+  Classe e foram para o Kit Viagem (order bump). CTA trocado (pedido do usuário): "áudios pra treinar" → "mapas mentais" (lousa do pc_viagem, fala c2
+  regerada, imagem final da Cena que ensina) e mockup `assets/meme/produto.png` = "10 aulas + 7 materiais" (sem Cola/Checklist). Refeitos: cenas 01/02,
+  meme-07 e memes 04/05/06. Nunca mais prometer áudio na Primeira Classe.
