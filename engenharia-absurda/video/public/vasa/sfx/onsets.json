@@ -1,0 +1,167 @@
+{
+ "afunda": {
+  "onset": 0.09,
+  "pico": 0.8,
+  "dur": 5.0
+ },
+ "agua-entra": {
+  "onset": 0.0,
+  "pico": 0.45,
+  "dur": 4.0
+ },
+ "agua-loop": {
+  "onset": 0.0,
+  "pico": 4.13,
+  "dur": 6.0
+ },
+ "apito": {
+  "onset": 0.0,
+  "pico": 0.19,
+  "dur": 1.48
+ },
+ "canoa": {
+  "onset": 0.01,
+  "pico": 0.05,
+  "dur": 3.0
+ },
+ "carimbo": {
+  "onset": 0.0,
+  "pico": 0.0,
+  "dur": 0.8
+ },
+ "corrida": {
+  "onset": 0.0,
+  "pico": 1.19,
+  "dur": 5.0
+ },
+ "cta-curte": {
+  "onset": 0.0,
+  "pico": 0.0,
+  "dur": 0.68
+ },
+ "cta-manda": {
+  "onset": 0.0,
+  "pico": 0.08,
+  "dur": 0.8
+ },
+ "cta-segue": {
+  "onset": 0.0,
+  "pico": 0.0,
+  "dur": 0.8
+ },
+ "escorre": {
+  "onset": 0.0,
+  "pico": 0.25,
+  "dur": 3.48
+ },
+ "fanfarra": {
+  "onset": 0.0,
+  "pico": 0.97,
+  "dur": 2.48
+ },
+ "guindaste": {
+  "onset": 0.0,
+  "pico": 0.12,
+  "dur": 4.0
+ },
+ "impacto": {
+  "onset": 0.27,
+  "pico": 0.76,
+  "dur": 1.48
+ },
+ "lancamento": {
+  "onset": 0.0,
+  "pico": 0.76,
+  "dur": 3.0
+ },
+ "mar": {
+  "onset": 0.0,
+  "pico": 12.73,
+  "dur": 22.0
+ },
+ "multidao-espanto": {
+  "onset": 0.0,
+  "pico": 0.5,
+  "dur": 2.48
+ },
+ "multidao-murmurio": {
+  "onset": 0.0,
+  "pico": 3.21,
+  "dur": 10.0
+ },
+ "multidao-vivas": {
+  "onset": 0.02,
+  "pico": 1.52,
+  "dur": 5.0
+ },
+ "museu": {
+  "onset": 0.0,
+  "pico": 13.07,
+  "dur": 15.0
+ },
+ "ouro": {
+  "onset": 0.0,
+  "pico": 0.19,
+  "dur": 1.48
+ },
+ "parada": {
+  "onset": 0.0,
+  "pico": 0.4,
+  "dur": 1.48
+ },
+ "pop": {
+  "onset": 0.01,
+  "pico": 0.03,
+  "dur": 0.48
+ },
+ "portinholas": {
+  "onset": 0.0,
+  "pico": 0.57,
+  "dur": 2.0
+ },
+ "rangido-balanco": {
+  "onset": 0.39,
+  "pico": 5.38,
+  "dur": 9.0
+ },
+ "salva": {
+  "onset": 0.0,
+  "pico": 0.09,
+  "dur": 3.48
+ },
+ "sino": {
+  "onset": 0.0,
+  "pico": 0.0,
+  "dur": 3.0
+ },
+ "tchibum": {
+  "onset": 0.0,
+  "pico": 0.08,
+  "dur": 1.48
+ },
+ "traco": {
+  "onset": 0.0,
+  "pico": 0.86,
+  "dur": 1.2
+ },
+ "velas": {
+  "onset": 0.2,
+  "pico": 2.32,
+  "dur": 4.0
+ },
+ "vento1": {
+  "onset": 0.13,
+  "pico": 1.5,
+  "dur": 4.0
+ },
+ "vento2": {
+  "onset": 0.29,
+  "pico": 3.17,
+  "dur": 5.0
+ },
+ "whoosh-sobe": {
+  "onset": 0.15,
+  "pico": 0.37,
+  "dur": 0.8
+ }
+}

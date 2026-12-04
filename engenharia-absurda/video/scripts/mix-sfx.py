@@ -21,7 +21,7 @@ for i, c in enumerate(cfg["cues"], 1):
     g = c["alvo"] - L
     fo = c.get("fo", 0.4)
     fl.append(f'[{i}:a]atrim={ss}:{ss+length},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,'
-              f'volume={g:.2f}dB,afade=t=in:d={c.get("fi",0.15)},afade=t=out:st={max(0,length-fo):.2f}:d={fo},'
+              f'volume={g:.2f}dB,afade=t=in:d={max(0.005, c.get("fi", 0.15))},afade=t=out:st={max(0,length-fo):.2f}:d={max(0.005, fo)},'
               f'adelay={int(c["t"]*1000)}:all=1[c{i}]')
     labels.append(f"[c{i}]")
 n = len(labels)

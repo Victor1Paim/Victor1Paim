@@ -57,3 +57,12 @@ Regras do usuário (inegociáveis): **áudio limpo, sem sons desnecessários, se
 - Alvos que funcionaram no Vasa: leitos (mar, murmúrio, museu) −31 a −33 LUFS; impactos (vento, água, vivas,
   naufrágio) −20 a −22; corrida −22. Efeito só onde a cena mostra a fonte; insertos 2D ficam sem leito.
 - Conferir: transcrição faster-whisper idêntica à da versão sem efeitos; loudness final −14 ±0,5.
+
+### Efeitos cena a cena (001 v4) — o método
+1. Listar todo acontecimento visível com o quadro exato (story.ts/world.ts/overlays: STOP, estalos, flashes,
+   `linha2`, `ouro`, puffs, splashes, insertos, ícones do CTA) e conferir em folha de quadros a 10 fps.
+2. Um efeito próprio para cada ação (portinholas abrindo ≠ canhão ≠ vento); leitos só onde a cena mostra a fonte.
+3. Medir onde o som começa e onde bate o pico em cada arquivo (`onsets.json`) e posicionar o pico no quadro.
+4. Ambientes com "murmúrio" podem trazer palavras: passar o faster-whisper (com VAD) em todo efeito; pedir "no voices".
+5. Folha `out/v001/sincronia-sfx.png`: quadro do acontecimento + forma de onda só dos efeitos (−1 a +1,5 s).
+6. Armadilha do ffmpeg: `afade` com d=0 vira fade de 1 s e apaga sons curtos — mínimo 5 ms.

@@ -1,6 +1,6 @@
 # Post 001 — Vasa
 
-Vídeo: `video/out/v001/vasa-001-final-v3.mp4` (65,7 s, −13,9 LUFS, 0 quadros em mosaico; correções do QA + efeitos sonoros ElevenLabs) (Drive: Engenharia Absurda — Produções / 001) · Capa: `posts/001-vasa-capa.png` (cena do 2º vento; gerar com `npx remotion still src/index.ts capa-cena`)
+Vídeo: `video/out/v001/vasa-001-final-v4.mp4` (65,7 s, −13,9 LUFS, 0 quadros em mosaico; correções do QA + efeitos cena a cena) (Drive: Engenharia Absurda — Produções / 001) · Capa: `posts/001-vasa-capa.png` (cena do 2º vento; gerar com `npx remotion still src/index.ts capa-cena`)
 
 ## TikTok
 ```

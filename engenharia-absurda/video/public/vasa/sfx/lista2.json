@@ -1,0 +1,23 @@
+[
+ {"nome":"rangido-balanco","texto":"Large wooden sailing ship hull creaking and groaning rhythmically as it rolls side to side at the dock, ropes stretching, no water splash, no music.","dur":9},
+ {"nome":"apito","texto":"Boatswain's pipe whistle, one short shrill commanding call on a ship deck.","dur":1.5,"inf":0.7},
+ {"nome":"parada","texto":"Group of sailors skidding to a sudden stop on a wooden deck, boots scuffing planks, then silence.","dur":1.5},
+ {"nome":"lancamento","texto":"Big wooden ship launched: heavy hull sliding off wooden rails with a deep rumble into the water, large splash and wave.","dur":3},
+ {"nome":"fanfarra","texto":"Short royal brass fanfare, two baroque trumpets, triumphant, outdoors, about two seconds.","dur":2.5,"inf":0.6},
+ {"nome":"portinholas","texto":"Row of heavy wooden gunport hatches flipping open fast one after another with wooden clacks, followed by cannons rolling out on wooden carriages with a thunk.","dur":2,"inf":0.7},
+ {"nome":"ouro","texto":"Bright golden shimmer sparkle, magical twinkling chime swell, short, cartoon.","dur":1.5},
+ {"nome":"salva","texto":"Distant ceremonial cannon salute: about ten cannon shots fired in rapid succession across a harbor, booming echoes.","dur":3.5},
+ {"nome":"velas","texto":"Large canvas sails flapping and snapping in strong wind, ropes creaking.","dur":4},
+ {"nome":"agua-loop","texto":"Continuous heavy sea water gushing and pouring into a wooden ship through open holes, churning splashes.","dur":6,"loop":true},
+ {"nome":"whoosh-sobe","texto":"Quick cartoon whoosh swipe, a card sliding up fast, clean, no music.","dur":0.8},
+ {"nome":"canoa","texto":"Small wooden canoe wobbling on calm water, gentle sloshing and creaky wood, cartoon.","dur":3},
+ {"nome":"carimbo","texto":"Heavy cartoon stamp thud impact, punchy and short.","dur":0.8},
+ {"nome":"tchibum","texto":"Cartoon splash: a person and canoe tipping over and falling into water, big splash.","dur":1.5},
+ {"nome":"traco","texto":"Quick marker drawing a dashed line on paper, short swooshy scribble.","dur":1.2},
+ {"nome":"pop","texto":"Single clean cartoon pop, bubbly, short.","dur":0.5},
+ {"nome":"impacto","texto":"Cinematic transition: reverse whoosh into a deep boom hit, short.","dur":1.5},
+ {"nome":"escorre","texto":"Water pouring and streaming off a large wreck being lifted from the sea, dripping cascades.","dur":3.5},
+ {"nome":"cta-curte","texto":"Cute short UI pop with a soft ding, like button, cheerful.","dur":0.7},
+ {"nome":"cta-segue","texto":"Bright short UI chime confirmation, two notes rising, cheerful.","dur":0.8},
+ {"nome":"cta-manda","texto":"Quick paper airplane swoosh send sound, short UI.","dur":0.8}
+]

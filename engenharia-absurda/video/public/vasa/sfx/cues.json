@@ -3,108 +3,321 @@
  "cues": [
   {
    "s": "mar",
-   "t": 0,
+   "t": 0.0,
    "fim": 36.6,
-   "alvo": -31,
+   "alvo": -32,
    "fi": 0.6,
-   "fo": 0.5
+   "fo": 0.3,
+   "_": "planos 1-8: mar no porto e no mar aberto"
+  },
+  {
+   "s": "rangido-balanco",
+   "t": 0.0,
+   "fim": 9.0,
+   "alvo": -27,
+   "fi": 0.8,
+   "fo": 0.5,
+   "_": "planos 1-2: casco rangendo com o balanço que cresce"
   },
   {
    "s": "corrida",
-   "t": 0.2,
-   "fim": 5.0,
+   "t": 0.15,
+   "fim": 8.4,
    "alvo": -22,
-   "fo": 0.5
+   "fi": 0.2,
+   "fo": 0.25,
+   "_": "marinheiros correm de um lado ao outro até STOP=8,35"
+  },
+  {
+   "s": "apito",
+   "t": 7.85,
+   "alvo": -26,
+   "fo": 0.3,
+   "_": "almirante levanta o braço (mandaram − LEAD)"
+  },
+  {
+   "s": "parada",
+   "t": 8.0,
+   "alvo": -24,
+   "fo": 0.4,
+   "_": "a corrida trava em 8,35 (pico do arrasto em 8,4)"
+  },
+  {
+   "s": "lancamento",
+   "t": 9.0,
+   "alvo": -22,
+   "fo": 0.8,
+   "_": "flash 9,03: lançaram ao mar"
   },
   {
    "s": "sino",
-   "t": 9.05,
-   "alvo": -23,
-   "fo": 0.8
+   "t": 9.15,
+   "alvo": -27,
+   "fo": 1.0
+  },
+  {
+   "s": "multidao-vivas",
+   "t": 9.1,
+   "fim": 11.4,
+   "alvo": -27,
+   "fi": 0.2,
+   "fo": 0.4,
+   "_": "plano 3: cais e marinheiros acenando"
   },
   {
    "s": "multidao-murmurio",
-   "t": 11.3,
+   "t": 11.4,
    "fim": 23.0,
    "alvo": -33,
-   "fi": 0.8,
-   "fo": 0.3
+   "fi": 0.3,
+   "fo": 0.3,
+   "_": "planos 4-5: o rei no cais com a multidão"
+  },
+  {
+   "s": "fanfarra",
+   "t": 12.75,
+   "alvo": -29,
+   "fi": 0.05,
+   "fo": 0.6,
+   "_": "o rei abre o braço em 'orgulho'"
+  },
+  {
+   "s": "portinholas",
+   "t": 16.3,
+   "alvo": -21,
+   "fi": 0.02,
+   "fo": 0.5,
+   "_": "2ª fileira de portinholas abre em 'muitos canhões' (16,33-16,83)"
+  },
+  {
+   "s": "ouro",
+   "t": 21.0,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.5,
+   "_": "estátuas douradas aparecem (21,13)"
   },
   {
    "s": "multidao-murmurio",
    "t": 23.0,
    "fim": 27.1,
-   "alvo": -28,
+   "alvo": -29,
    "fi": 0.2,
-   "fo": 0.6,
+   "fo": 0.5,
    "ss": 3
   },
   {
    "s": "multidao-vivas",
-   "t": 23.1,
+   "t": 23.05,
    "fim": 27.1,
-   "alvo": -24,
-   "fo": 0.8
+   "alvo": -26,
+   "fi": 0.15,
+   "fo": 0.6,
+   "_": "plano 6: cais lotado"
+  },
+  {
+   "s": "salva",
+   "t": 24.15,
+   "alvo": -23,
+   "fi": 0.02,
+   "fo": 0.8,
+   "_": "11 fumaças de canhão a partir de 24,2"
   },
   {
    "s": "vento1",
-   "t": 27.4,
+   "t": 27.35,
    "alvo": -21,
-   "fi": 0.3,
-   "fo": 0.8
+   "fi": 0.2,
+   "fo": 0.8,
+   "_": "1ª rajada: traços de vento 27,5-29,1"
+  },
+  {
+   "s": "velas",
+   "t": 27.6,
+   "fim": 31.0,
+   "alvo": -26,
+   "fi": 0.4,
+   "fo": 0.6,
+   "_": "velas estalando enquanto deita e volta"
   },
   {
    "s": "vento2",
-   "t": 31.4,
+   "t": 31.0,
    "alvo": -20,
-   "fi": 0.3,
-   "fo": 0.8
+   "fi": 0.2,
+   "fo": 0.8,
+   "_": "2ª rajada 31,2"
+  },
+  {
+   "s": "rangido-balanco",
+   "t": 32.2,
+   "fim": 36.6,
+   "alvo": -25,
+   "fi": 0.4,
+   "fo": 0.3,
+   "ss": 4,
+   "_": "deita 38° e não volta"
   },
   {
    "s": "agua-entra",
-   "t": 33.8,
+   "t": 33.85,
    "fim": 36.6,
    "alvo": -21,
-   "fo": 0.5
+   "fi": 0.05,
+   "fo": 0.3,
+   "_": "água pelas portinholas (33,93)"
+  },
+  {
+   "s": "whoosh-sobe",
+   "t": 36.25,
+   "alvo": -21,
+   "fi": 0.02,
+   "fo": 0.2,
+   "_": "inserto 2D sobe (36,5)"
+  },
+  {
+   "s": "canoa",
+   "t": 38.15,
+   "fim": 41.7,
+   "alvo": -25,
+   "fi": 0.2,
+   "fo": 0.3,
+   "_": "canoa aparece e balança"
+  },
+  {
+   "s": "carimbo",
+   "t": 39.55,
+   "alvo": -24,
+   "fi": 0.01,
+   "fo": 0.3,
+   "_": "PESO LÁ EM CIMA"
+  },
+  {
+   "s": "tchibum",
+   "t": 41.55,
+   "alvo": -23,
+   "fi": 0.02,
+   "fo": 0.4,
+   "_": "a canoa vira (41,0-41,9)"
   },
   {
    "s": "mar",
    "t": 42.0,
-   "fim": 49.8,
-   "alvo": -31,
-   "fi": 0.5,
-   "fo": 0.6,
+   "fim": 46.3,
+   "alvo": -32,
+   "fi": 0.3,
+   "fo": 0.3,
    "ss": 5
   },
   {
    "s": "afunda",
    "t": 42.0,
    "fim": 46.3,
-   "alvo": -21,
-   "fi": 0.3,
-   "fo": 0.7
+   "alvo": -22,
+   "fi": 0.2,
+   "fo": 0.6,
+   "_": "plano 10: afunda"
   },
   {
    "s": "multidao-espanto",
    "t": 42.4,
-   "alvo": -29,
+   "alvo": -30,
    "fo": 0.6
   },
   {
+   "s": "traco",
+   "t": 42.3,
+   "alvo": -28,
+   "fi": 0.05,
+   "fo": 0.3,
+   "_": "linha tracejada da régua 42,3-43,6"
+  },
+  {
+   "s": "pop",
+   "t": 44.68,
+   "alvo": -26,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "≈ 1,3 km"
+  },
+  {
+   "s": "impacto",
+   "t": 45.55,
+   "alvo": -22,
+   "fi": 0.05,
+   "fo": 0.5,
+   "_": "batida no flash 46,3"
+  },
+  {
+   "s": "pop",
+   "t": 46.55,
+   "alvo": -26,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "1961"
+  },
+  {
+   "s": "escorre",
+   "t": 46.35,
+   "fim": 49.8,
+   "alvo": -24,
+   "fi": 0.1,
+   "fo": 0.5,
+   "_": "casco sobe escorrendo"
+  },
+  {
    "s": "guindaste",
-   "t": 46.4,
+   "t": 46.5,
    "fim": 49.8,
    "alvo": -28,
    "fi": 0.3,
-   "fo": 0.6
+   "fo": 0.5
   },
   {
    "s": "museu",
    "t": 49.8,
-   "fim": 60.0,
-   "alvo": -33,
-   "fi": 0.6,
-   "fo": 2.5
+   "fim": 58.0,
+   "alvo": -34,
+   "fi": 0.5,
+   "fo": 2.0,
+   "_": "museu, some no CTA"
+  },
+  {
+   "s": "whoosh-sobe",
+   "t": 55.35,
+   "alvo": -21,
+   "fi": 0.02,
+   "fo": 0.2,
+   "_": "cartão do CTA sobe (55,63)"
+  },
+  {
+   "s": "cta-curte",
+   "t": 56.05,
+   "alvo": -23,
+   "fi": 0.0,
+   "fo": 0.2
+  },
+  {
+   "s": "cta-segue",
+   "t": 59.15,
+   "alvo": -23,
+   "fi": 0.0,
+   "fo": 0.2
+  },
+  {
+   "s": "pop",
+   "t": 59.45,
+   "alvo": -27,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "@engenharia.absurda"
+  },
+  {
+   "s": "cta-manda",
+   "t": 61.25,
+   "alvo": -23,
+   "fi": 0.0,
+   "fo": 0.2
   }
  ]
 }
