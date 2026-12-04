@@ -1,31 +1,53 @@
 # 003 — A sonda perdida por uma unidade de medida (Mars Climate Orbiter, 1999)
 
-Formato: História Real Absurda · alvo ~65 s · voz: Gemini Puck · status: **rascunho para aprovação**
+Formato: História Real Absurda · alvo **55–62 s** · voz: Gemini Puck · status: **v2 para aprovação** (04/12/2026)
+Regras aplicadas: `references/retencao.md` e `references/montagem.md` da bíblia (gancho 0–3 s com texto no 1º quadro,
+revelação a cada 5–8 s, ~130 palavras/min, CTA curto com escolha + justificativa, cota de transições e impactos).
 
-## Fatos e fontes (conferidos em 03/12/2026)
+## Fatos e fontes (conferidos em 04/12/2026)
 
 | Fato | Fontes |
 |---|---|
-| Mars Climate Orbiter, da NASA, perdida ao chegar a Marte em 23/09/1999, depois de ~9 meses de viagem | Relatório da Mishap Investigation Board (Fase I, 10/11/1999); Physics Today |
-| Causa: o software em solo (da fabricante) gerava os dados de impulso dos ajustes de rota em libra-força·segundo; o software de navegação esperava newton·segundo, como mandava a especificação | Relatório da MIB; NASA Safety Message (2009) |
-| 1 libra-força = 4,45 N → cada ajuste era subestimado 4,45 vezes | Relatório da MIB |
-| A sonda passou muito mais perto de Marte do que o planejado (~57 km em vez de ~140–150 km) e provavelmente foi destruída na atmosfera | Relatório da MIB (57 km); confirmar 140 km na 2ª fonte |
-| Custo: "US$ 125 milhões" aparece em fontes secundárias, não confirmado — **narrar "mais de cem milhões"** só se uma fonte da NASA confirmar; senão, cortar o valor | — |
+| Mars Climate Orbiter (NASA/JPL), lançada em dez/1998; perdida na chegada a Marte em 23/09/1999, após ~9 meses e meio de viagem | Relatório Fase I da Mishap Investigation Board (MIB, 10/11/1999); JPL (nota de 30/09/1999) |
+| Causa raiz: um arquivo do software de solo ("Small Forces", da fabricante) gerava o impulso dos disparos em **libra-força·segundo**; a navegação esperava **newton·segundo**, como mandava a especificação | MIB Fase I; NASA Safety Message (2009) |
+| 1 lbf = 4,45 N → o efeito real de cada disparo era **4,45 vezes maior** do que a navegação calculava (o roteiro v1 dizia "mais fraco": **errado**, corrigido) | MIB Fase I; IEEE Spectrum |
+| A navegação desconfiou da rota; a manobra de contingência TCM-5 foi discutida e não foi executada; a MIB diz que ela poderia ter salvado a missão | MIB Fase I; NASA APPEL (história) |
+| Na chegada, a sonda passou a ~57 km da superfície; o mínimo para sobreviver era ~80 km | NASA APPEL; MIB Fase I |
+| Custo da sonda: ~US$ 125 milhões (missão Mars Surveyor 98 inteira: US$ 327,6 milhões) | Guinness World Records; IEEE Spectrum; NASA (orçamento MS98) — usar "125 milhões de dólares" só para a sonda |
+| Não dizer: "um estagiário esqueceu a conversão" ou "a NASA usou polegadas": a falha foi de interface entre equipes **e** de verificação | MIB Fase I |
 
-## Roteiro (≈145 palavras + CTA)
+## Roteiro v2 (≈130 palavras + CTA de 11)
 
-| # | Batida | Narração | Imagem |
+Texto na tela no 1º quadro: **"PERDIDA POR UMA UNIDADE"**.
+
+| # | Tempo | Narração | Imagem · câmera · montagem |
 |---|---|---|---|
-| 1 | Gancho | A NASA mandou uma sonda pra Marte… e perdeu ela por causa de uma régua. | Sonda chegando a Marte; uma régua gigante atravessa o quadro |
-| 2 | Contexto | Foram nove meses de viagem. Duas equipes cuidavam da rota: uma fazia as contas no sistema métrico, em newtons. A outra mandava os números em libras. | Duas salas de controle lado a lado; placas "N" e "lb" |
-| 3 | O erro | Ninguém percebeu. Cada pequeno ajuste de rota saía quatro vezes e meia mais fraco do que o computador achava. | Motor da sonda dando um "puff" pequeno; gráfico da rota desviando aos poucos |
-| 4 | Escalada | Um erro pequeno… repetido durante meses. | Rota tracejada se afastando cada vez mais do caminho certo |
-| 5 | Analogia | É como seguir o GPS em milhas achando que é quilômetro. Em cada curva você erra só um pouquinho… até parar na cidade errada. | Inserto: carrinho seguindo placas, terminando no lugar errado |
-| 6 | Virada | Quando chegou, em vez de passar a uns cento e quarenta quilômetros de Marte, passou a cinquenta e sete. Dentro da atmosfera. | Sonda raspando a atmosfera, brilho de atrito, linhas de calor |
-| 7 | Consequência | E sumiu. | Sinal do rádio virando linha reta na sala de controle |
-| 8 | Fecho | Uma das máquinas mais avançadas do planeta… derrubada por uma conversão que cabe na régua da escola. | A régua do gancho volta, agora com "1 lb = 4,45 N" |
-| 9 | **CTA** | Curte se você já errou uma conta por causa de unidade, segue o Engenharia Absurda e manda pro amigo que diz que matemática não serve pra nada. | Cartão do Engenheiro: curte, segue, manda; @engenharia.absurda |
+| 1 | 0–4 s | Essa sonda viajou nove meses até Marte… e se perdeu por causa de uma unidade de medida. | Sonda chegando, Marte enorme atrás, brilho de atrito já começando (consequência em andamento). **Push-in** sutil. Texto do 1º quadro. |
+| 2 | 4–11 s | Em mil novecentos e noventa e nove, duas equipes cuidavam da rota. Uma mandava a força dos ajustes em libras. A outra lia em newtons. | Duas salas de controle: placa **"lb"** num lado, **"N"** no outro. **Whip pan** de uma sala para a outra (transição estilizada 1). |
+| 3 | 11–17 s | Ninguém percebeu. Cada empurrãozinho do motor saía quatro vezes e meia mais forte do que o computador achava. | **Zoom-through** no jato do propulsor (2), saindo no espaço; rótulo "×4,45" com **punch-in** (impacto 1). |
+| 4 | 17–25 s | Um erro pequeno… repetido por meses. A rota foi descendo, descendo. A navegação até desconfiou. Uma manobra de correção foi discutida… e não foi feita. | Vista de cima: rota planejada (tracejada) x real (sólida) se afastando aos poucos (**escala antes do movimento**). Corte para a sala: um navegador franzindo a testa; colega dá de ombros. |
+| 5 | 25–33 s | É como seguir um GPS em milhas achando que é quilômetro. Cada curva erra só um pouquinho… até você parar na cidade errada. | Inserto 2D (máscara geométrica, transição 3): carrinho seguindo placas, chegando à "cidade errada". |
+| 6 | 33–41 s | Na chegada, em vez de passar alto, ela passou a cinquenta e sete quilômetros da superfície. O mínimo pra sobreviver era oitenta. | Volta ao 3D: régua de altitude ao lado de Marte; marcador "80 km" e a sonda descendo até "57 km" (**punch-in** no número, impacto 2). |
+| 7 | 41–45 s | Dentro da atmosfera. E nunca mais deu sinal. | Sonda brilhando no atrito (**tremor** curto, impacto 3); corte seco para o monitor: o sinal vira linha reta. Silêncio de 0,5 s. |
+| 8 | 45–51 s | Uma sonda de cento e vinte e cinco milhões de dólares… perdida numa conversão que cabe na régua da escola. | **Match cut** da linha reta do monitor para a régua da escola (transição 4) com "1 lbf = 4,45 N"; volta ao gancho: a sonda do 1º plano. |
+| 9 | 51–55 s | **CTA:** Foi erro de conta ou de quem não conferiu? Comenta o porquê. | CTA por cima da última cena: "ERRO DE CONTA / OU FALTOU CONFERIR?", chips **ERRO DE CONTA** e **FALTOU CONFERIR**, "COMENTA O PORQUÊ", Engenheiro no canto, ícones e @. |
 
-Fontes: [Relatório da Mishap Investigation Board](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf) ·
+Cotas de montagem: 4 transições estilizadas (whip, zoom-through, máscara, match cut), 3 impactos (2 punch-ins e
+1 tremor), **nenhum flash**. Planos de 1,5–3 s nos diagramas; mudança visual a cada 3–6 s.
+
+Elenco: duas equipes (camisa de manga curta + gravata, anos 90; crachás "lb" e "N"), um navegador desconfiado, o
+Engenheiro só no CTA. Cenários novos: espaço/Marte (esfera pintada com atmosfera), sala de controle dos anos 90
+(monitores de tubo, mesas em fileira), a sonda (corpo de caixa dourada, painel solar de um lado só).
+
+## Posts (rascunho)
+- Capa: "A NASA PERDEU UMA SONDA" + tarja "POR CAUSA DE UMA UNIDADE"; sonda brilhando contra Marte + detalhe da régua
+  "1 lbf = 4,45 N".
+- Legenda: "Nove meses de viagem até Marte. Perdida por uma conversão de unidade 📏"
+- YouTube: "Mars Climate Orbiter: a sonda que a NASA perdeu por uma unidade 📏 #shorts"
+
+Fontes: [Relatório Fase I da MIB](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf) ·
 [NASA Safety Message 2009](https://sma.nasa.gov/docs/default-source/safety-messages/safetymessage-2009-08-01-themarsclimateorbitermishap.pdf) ·
-[Physics Today](https://physicstoday.aip.org/news/mars-climate-orbiter-lost)
+[NASA APPEL (história)](https://appel.nasa.gov/2010/02/14/aa_2-9_sf_history-html/) ·
+[JPL, 30/09/1999](https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/) ·
+[IEEE Spectrum](https://spectrum.ieee.org/why-the-mars-probe-went-off-course) ·
+[Guinness World Records](https://www.guinnessworldrecords.com/world-records/101255-most-expensive-metric-imperial-conversion-error)
