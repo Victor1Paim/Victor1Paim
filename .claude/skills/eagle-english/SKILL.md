@@ -38,7 +38,7 @@ Idioma com o usuário: português do Brasil, direto e curto. Trabalhar dentro de
 
 | Hora | O quê | Rodízio |
 |---|---|---|
-| **09h** | **Aula do verbo** (série "1 verbo por dia · 100 dias") | fixo (grade nova de 04/12: aula às 9h, carrossel às 12h) |
+| **09h / 19h** | **Aula do verbo** (série "1 verbo por dia · 100 dias") e **vídeo da noite** TROCAM de horário (teste de 04/12): dia do mês **ímpar** = aula 9h + vídeo 19h · **par** = vídeo 9h + aula 19h | comparar views/salvos das aulas da manhã × noite depois de ~2 semanas e fixar o melhor |
 | **12h** | Carrossel + **até 3 stories** do infoproduto | seg/sex **Caderno** · ter/sáb **Repita** · qui **Vocabulário com emoji** · qua/dom **especial em rodízio** (Não confunda → Pronúncia ✗/✓ → A pronúncia é igual → Iniciante × Nativo; cada um a cada ~15 dias) |
 | **19h** | Vídeo da noite | seg/qua/sex **Lista 12** · dom **Caderno falado** · ter/sáb **Meme ou Cena que ensina** · qui **Cena que ensina** (sem vídeo do usuário → Lista 12). ABC fica de reserva. |
 

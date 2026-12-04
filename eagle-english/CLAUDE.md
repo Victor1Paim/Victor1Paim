@@ -442,3 +442,5 @@ produto no meio; no fim a imagem cheia (story) do Eagle Primeira Classe sobe. `c
 - **Grade reorganizada (04/12, aprovada):** 3 posts/dia. 19h seg/qua/sex Lista 12 · dom Caderno falado · ter/sáb Meme/Cena · qui Cena
   (sem vídeo → Lista 12); ABC de reserva. 12h seg/sex Caderno · ter/sáb Repita · qui Vocabulário · qua/dom especial em rodízio. Motivo: relatório
   de 04/12 (Lista 12 mediana 6,6 mil views; Aula 2,5 mil; ABC/Meme 1,7 mil; carrosséis especiais < 1 mil).
+- **Teste de horário da aula (04/12, pedido do usuário):** dia do mês ímpar = aula 9h + vídeo da noite 19h; par = vídeo 9h + aula 19h. Depois de ~2 semanas comparar
+  as aulas da manhã × noite (views, salvos, comentários) e fixar o horário vencedor.

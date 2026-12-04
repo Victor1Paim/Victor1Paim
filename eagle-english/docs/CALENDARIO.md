@@ -78,7 +78,7 @@ Os antigos com mascote (sorvete, prova de comidas, passeio, grande/pequeno etc.)
 | sex 18/12 | Aula 29 · BRING | Lista 12: no salão/barbearia | CADERNO #7 | 🎬 🎬 🎬 |
 | sáb 19/12 | Aula 30 · BEGIN | 19h CENA/MEME (pedir vídeo até 17/12; sem vídeo: Lista 12 rotina da noite) | REPITA #10 | 🎬 🎬 🎬 |
 | dom 20/12 | Aula 31 | Caderno falado #4 | NÃO CONFUNDA #3 | 🎬 🎬 🎬 |
-(GRADE NOVA a partir de 05/12, reorganizada em 04/12 pelos números: 09h Aula · 12h carrossel + stories · 19h vídeo da noite. 19h: seg/qua/sex
+(GRADE NOVA a partir de 05/12, reorganizada em 04/12 pelos números: 12h carrossel + stories; AULA e VÍDEO DA NOITE alternam (teste): dia ímpar = aula 9h + vídeo 19h, dia par = vídeo 9h + aula 19h. 19h: seg/qua/sex
 LISTA 12 · dom CADERNO FALADO · ter/sáb MEME ou CENA QUE ENSINA · qui CENA QUE ENSINA (sem vídeo do usuário → Lista 12). ABC saiu da grade
 (fica de reserva). 12h: seg/sex CADERNO · ter/sáb REPITA · qui VOCABULÁRIO COM EMOJI · qua/dom ESPECIAL em rodízio (Não confunda → Pronúncia
 → A pronúncia é igual → Iniciante × Nativo), cada um a cada ~15 dias. Memes/cenas prontos NÃO se refazem. CTA de produto da Aula ≠ do
