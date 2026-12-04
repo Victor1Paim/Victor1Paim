@@ -12,7 +12,7 @@ import { InkPass, noInkFallback } from "./ink";
 import { LensBlur } from "./lensblur";
 import { GradeEffect, GRADES, GRADE_STRENGTH } from "./grade";
 import { TOTAL, FLASHES, FPS, W, SHOTS, dofAt, shotAt, clamp01 } from "./story";
-import { Legenda, Flash, CTA, Inserto, estalo, at, tinta, C, MONT, Palavra } from "../../lib/overlays";
+import { Legenda, Flash, CTAPergunta, Inserto, estalo, at, tinta, C, MONT, Palavra } from "../../lib/overlays";
 import { Mascote } from "../../marca/Marca";
 import palavras from "../../../public/indiana/palavras.json";
 
@@ -111,7 +111,7 @@ export const Indiana: React.FC = () => {
   const semAudio = (getInputProps() as { mudo?: boolean }).mudo;
   return (
     <AbsoluteFill style={{ background: "#cfe3f2" }}>
-      {id !== 12 || f < SHOTS[11].a + 10 ? (
+      {true ? (
         <ThreeCanvas width={1080} height={1920} {...(dprOverride() ? { dpr: dprOverride() } : {})} shadows
           gl={{ antialias: false, stencil: false, powerPreference: "high-performance", toneMappingExposure: 1.0 }} camera={{ fov: 40, near: 0.05, far: 1500 }}>
           <Inner />
@@ -122,7 +122,8 @@ export const Indiana: React.FC = () => {
       {id === 6 ? <><Rotulo f={f} em={W.lado} texto="30 m" sub="pro lado" />{f >= at(W.quarenta) ? <Rotulo f={f} em={W.quarenta} texto="40 cm/h" top={1350} cor="#ffffff" /> : null}</> : null}
       {id === 9 ? <MesaCopo f={f} /> : null}
       {id === 10 ? <Rotulo f={f} em={W.mes} texto="1 mês" sub="e nenhuma ligação caiu" /> : null}
-      <CTA f={f} inicio={SHOTS[11].a} curte={W.curte} segue={W.segue} manda={W.manda} final={W.trocar} />
+      <CTAPergunta f={f} inicio={SHOTS[11].a} linhas={["VOCÊ TRABALHARIA", "NUM PRÉDIO ANDANDO?"]} chips={["SIM", "NEM PENSAR"]}
+        t={{ pergunta: W.voce, duvida: W.andando, comenta: W.comenta, manda: W.manda, alvo: W.colega, final: W.trocar }} />
       <Flash f={f} em={FLASHES} />
       <Legenda f={f} palavras={palavras as Palavra[]} />
       {semAudio ? null : <Audio src={staticFile("indiana/voz.wav")} />}

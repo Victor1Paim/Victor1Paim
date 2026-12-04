@@ -3,7 +3,7 @@
 import { curva, NomeCurva } from "../../lib/curvas";
 
 export const FPS = 30;
-export const TOTAL = 2109;
+export const TOTAL = 2065; // 68,8 s (CTA novo)
 export const D0 = 0; // chão da rua
 export type V3 = [number, number, number];
 export const clamp01 = (x: number) => Math.max(0, Math.min(1, x));
@@ -18,7 +18,7 @@ export const W = {
   arquitetos: 19.1, nao: 20.4, muda: 21.4, toneladas: 23.7, rolos: 25.3, macacos: 25.8, primeiro: 26.8, sul: 28.8, giraram: 30.1, graus: 31.0,
   mais: 32.6, lado: 34.0, quarenta: 34.8, hora: 36.3, devagar: 37.3, sentia: 38.9, passarela: 40.2, porta: 42.4, fora: 43.8,
   sabe: 44.7, mesa: 46.2, copo: 46.9, devagar2: 49.1, tranco: 50.0, derrama: 50.8, mes: 52.5, meia: 53.6, ligacao: 55.1, caiu: 55.7,
-  mudaram: 56.2, sem: 58.9, mesa2: 60.4, curte: 61.3, segue: 64.5, manda: 66.3, trocar: 68.2,
+  mudaram: 56.2, sem: 58.9, mesa2: 60.4, voce: 61.25, andando: 62.94, comenta: 63.96, manda: 65.24, colega: 65.6, trocar: 67.0,
 };
 export const LEAD = 2;
 
@@ -36,7 +36,7 @@ export const SHOTS: ShotDef[] = [
   { id: 9, a: F(44.3), b: F(51.7), lugar: "rua" },    // inserto: mesa e copo (2D por cima)
   { id: 10, a: F(51.7), b: F(54.6), lugar: "rua" },   // aéreo: a meia-volta inteira em segundos
   { id: 11, a: F(54.6), b: F(60.9), lugar: "sala" },  // nenhuma ligação caiu; todos nas mesas
-  { id: 12, a: F(60.9), b: TOTAL, lugar: "sala" },    // CTA (2D por cima)
+  { id: 12, a: F(60.9), b: TOTAL, lugar: "sala" },    // CTA por cima do escritório (a cena continua)
 ];
 export const shotAt = (f: number) => SHOTS.find((s) => f >= s.a && f < s.b) ?? SHOTS[SHOTS.length - 1];
 export const FLASHES = [F(51.7)];
@@ -102,14 +102,14 @@ const CAMS: Record<number, Key[]> = {
     { f: F(31.7) + 2, dur: 140, curva: "pico_suave", pos: [40, 80, 75], look: [-20, 0, 16], fov: 46 },
   ],
   7: [
-    { f: F(36.7), dur: 1, curva: "linear", pos: S(-1.3, 1.18, 1.95), look: S(-0.5, 0.84, 0.75), fov: 34 },
-    { f: F(36.7) + 2, dur: 90, curva: "pico_suave", pos: S(-1.1, 1.12, 1.7), look: S(-0.5, 0.85, 0.75), fov: 30 },
+    { f: F(36.7), dur: 1, curva: "linear", pos: S(-0.95, 1.32, 1.5), look: S(-0.5, 0.84, 0.72), fov: 32 },
+    { f: F(36.7) + 2, dur: 90, curva: "pico_suave", pos: S(-0.85, 1.26, 1.36), look: S(-0.5, 0.85, 0.72), fov: 28 },
   ],
   8: [
-    { f: F(39.9), dur: 1, curva: "linear", pos: [5, 2.0, 24], look: [-4.5, 1.6, 16], fov: 42 },
-    { f: F(39.9) + 2, dur: 120, curva: "pico_suave", pos: [4, 2.1, 22.5], look: [-4.5, 1.6, 16], fov: 40 },
+    { f: F(39.9), dur: 1, curva: "linear", pos: [6, 3.6, 25], look: [-3.5, 1.4, 16], fov: 42 },
+    { f: F(39.9) + 2, dur: 120, curva: "pico_suave", pos: [5, 3.4, 23.5], look: [-3.5, 1.4, 16], fov: 40 },
   ],
-  9: [{ f: F(44.3), dur: 1, curva: "linear", pos: [4, 2.1, 22.5], look: [-4.5, 1.6, 16], fov: 40 }],
+  9: [{ f: F(44.3), dur: 1, curva: "linear", pos: [5, 3.4, 23.5], look: [-3.5, 1.4, 16], fov: 40 }],
   10: [
     { f: F(51.7), dur: 1, curva: "linear", pos: [60, 90, 80], look: [-12, 0, 10], fov: 46 },
     { f: F(51.7) + 2, dur: 85, curva: "freio", pos: [48, 82, 74], look: [-14, 0, 12], fov: 44 },
@@ -118,7 +118,8 @@ const CAMS: Record<number, Key[]> = {
     { f: F(54.6), dur: 1, curva: "linear", pos: S(-2.2, 1.4, 1.2), look: S(0.6, 1.2, -1.2), fov: 38 },
     { f: F(W.mudaram) - 10, dur: 40, curva: "pico", pos: S(-5.4, 2.2, 3.8), look: S(1.5, 1.0, -1.6), fov: 54 },
   ],
-  12: [{ f: F(60.9), dur: 1, curva: "linear", pos: S(-5.4, 2.2, 3.8), look: S(1.5, 1.0, -1.6), fov: 54 }],
+  12: [{ f: F(60.9), dur: 1, curva: "linear", pos: S(-5.4, 2.2, 3.8), look: S(1.5, 1.0, -1.6), fov: 54 },
+    { f: F(60.9) + 2, dur: 230, curva: "pico_suave", pos: S(-4.6, 2.0, 3.2), look: S(1.8, 1.1, -1.6), fov: 50 }],
 };
 export const camAt = (f: number): Cam => { const s = shotAt(f); return creep(keyed(CAMS[s.id], f), f, s.a + 6); };
 export const dofAt = (f: number) => ({ cInf: ({ 1: 10, 2: 4, 3: 4, 4: 13, 5: 6, 6: 0, 7: 15, 8: 9, 9: 9, 10: 0, 11: 10, 12: 10 } as Record<number, number>)[shotAt(f).id] ?? 6 });

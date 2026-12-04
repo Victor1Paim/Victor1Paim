@@ -90,3 +90,65 @@ export const Inserto: React.FC<{ f: number; inicio: number; children: React.Reac
     </AbsoluteFill>
   );
 };
+
+// ---------------- CTA padrão do canal (desde o 001 v5): por cima da cena, que continua rodando ----------------
+// Pergunta da história em 2 linhas → chips de resposta para comentar → curte/segue/manda + @. Tempos em segundos.
+export type CTAPerguntaProps = {
+  f: number; inicio: number; linhas: [string, string]; chips: [string, string];
+  t: { pergunta: number; duvida: number; comenta: number; manda: number; alvo: number; final: number };
+};
+const IconeCTA: React.FC<{ tipo: "curte" | "segue" | "manda"; k: number; tt: number; toque: number }> = ({ tipo, k, tt, toque }) => {
+  const pulo = k ? 1 + 0.05 * Math.sin(tt * 9 + (tipo === "segue" ? 1 : tipo === "manda" ? 2 : 0)) - 0.14 * toque : 0;
+  const cor = tipo === "curte" ? C.alerta : tipo === "segue" ? C.capacete : "#ffffff";
+  const rot = { curte: "CURTE", segue: "SEGUE", manda: "MANDA" }[tipo];
+  return (
+    <div style={{ width: 176, textAlign: "center", transform: `scale(${k * pulo})`, opacity: k ? 1 : 0 }}>
+      <svg width={150} height={150} viewBox="0 0 100 100">
+        <circle cx={50} cy={50} r={44} fill={C.planta} stroke={C.tinta} strokeWidth={6} />
+        {tipo === "curte" ? <path d="M50 78 L22 50 A14 14 0 0 1 50 32 A14 14 0 0 1 78 50 Z" fill={cor} stroke={C.tinta} strokeWidth={5} strokeLinejoin="round" /> : null}
+        {tipo === "segue" ? <g fill={cor} stroke={C.tinta} strokeWidth={5}><circle cx={44} cy={38} r={12} /><path d="M22 76 Q22 56 44 56 Q66 56 66 76 Z" /><path d="M70 30 V54 M58 42 H82" strokeWidth={9} stroke={C.tinta} /><path d="M70 30 V54 M58 42 H82" strokeWidth={5} stroke={cor} /></g> : null}
+        {tipo === "manda" ? <path d="M24 70 Q30 40 62 38 V24 L84 48 L62 72 V58 Q40 56 24 70 Z" fill={cor} stroke={C.tinta} strokeWidth={5} strokeLinejoin="round" /> : null}
+      </svg>
+      <div style={{ fontFamily: MONT, fontWeight: 800, fontSize: 34, color: cor, textShadow: tinta(5), marginTop: -4 }}>{rot}</div>
+    </div>
+  );
+};
+const ChipCTA: React.FC<{ txt: string; cor: string; k: number; tt: number; fase: number }> = ({ txt, cor, k, tt, fase }) => (
+  <div style={{ transform: `scale(${k * (1 + 0.07 * Math.max(0, Math.sin(tt * 7 + fase)))}) rotate(${fase ? 4 : -4}deg)`, opacity: k ? 1 : 0,
+    background: cor, border: `8px solid ${C.tinta}`, borderRadius: 34, padding: "6px 40px", boxShadow: `0 10px 0 ${C.tinta}`,
+    fontFamily: MONT, fontWeight: 800, fontSize: txt.length > 5 ? 72 : 96, color: "#ffffff", textShadow: tinta(6), letterSpacing: -2, whiteSpace: "nowrap" }}>{txt}</div>
+);
+export const CTAPergunta: React.FC<CTAPerguntaProps> = ({ f, inicio, linhas, chips, t: T }) => {
+  if (f < inicio - 4) return null;
+  const tt = f / FPS;
+  const sobe = curva("freio", clamp01((f - (inicio - 4)) / 12)), fundo = clamp01((f - inicio) / 10);
+  const expr: Expr = tt > T.final - 0.1 ? "smug" : tt > T.comenta - 0.1 ? "grin" : tt > T.duvida - 0.1 ? "suspicious" : "smile";
+  const kq = estalo(f, at(T.pergunta)), kq2 = estalo(f, at(T.pergunta) + 7);
+  const sim = estalo(f, at(T.comenta)), nao = estalo(f, at(T.comenta) + 5), dica = estalo(f, at(T.comenta) + 10);
+  const ic = [0, 5, 10].map((d) => estalo(f, at(T.manda) + d));
+  const toque = Math.max(0, 1 - Math.abs(f - at(T.alvo)) / 4);
+  const l2 = linhas[1].length > 11 ? Math.round(118 * 11 / linhas[1].length) : 118;
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(10,12,30,.62) 0%, rgba(10,12,30,.25) 34%, rgba(10,12,30,0) 48%)", opacity: fundo }} />
+      <div style={{ position: "absolute", top: 150, width: "100%", textAlign: "center", fontFamily: MONT, fontWeight: 800, lineHeight: 0.95 }}>
+        <div style={{ fontSize: 84, color: "#ffffff", textShadow: tinta(7), transform: `scale(${kq})` }}>{linhas[0]}</div>
+        <div style={{ fontSize: l2, color: C.capacete, textShadow: tinta(10), letterSpacing: -3, transform: `scale(${kq2})` }}>{linhas[1]}</div>
+      </div>
+      <div style={{ position: "absolute", top: 470, width: "100%", display: "flex", justifyContent: "center", gap: 50 }}>
+        <ChipCTA txt={chips[0]} cor="#2fa84f" k={sim} tt={tt} fase={0} />
+        <ChipCTA txt={chips[1]} cor={C.alerta} k={nao} tt={tt} fase={Math.PI} />
+      </div>
+      <div style={{ position: "absolute", top: 660, width: "100%", textAlign: "center", fontFamily: MONT, fontWeight: 800, fontSize: 56, color: "#ffffff", textShadow: tinta(6), transform: `scale(${dica})` }}>COMENTA AÍ</div>
+      <div style={{ position: "absolute", left: -30, top: 1230 + (1 - sobe) * 720, width: 560, height: 690 }}>
+        <Mascote w={560} h={690} expr={expr} janela={[90, 90, 420]} opts={{ wave: tt > T.comenta ? 0.5 + 0.5 * Math.sin(tt * 6) : undefined, headTilt: tt > T.duvida && tt < T.comenta ? -0.12 : 0 }} />
+      </div>
+      <div style={{ position: "absolute", left: 480, top: 1400, display: "flex", gap: 8 }}>
+        <IconeCTA tipo="curte" k={ic[0]} tt={tt} toque={0} />
+        <IconeCTA tipo="segue" k={ic[1]} tt={tt} toque={0} />
+        <IconeCTA tipo="manda" k={ic[2]} tt={tt} toque={toque} />
+      </div>
+      <div style={{ position: "absolute", left: 470, width: 600, top: 1660, textAlign: "center", fontFamily: MONT, fontWeight: 800, fontSize: 50, color: "#ffffff", textShadow: tinta(6), transform: `scale(${estalo(f, at(T.final))})` }}>@engenharia.absurda</div>
+    </AbsoluteFill>
+  );
+};

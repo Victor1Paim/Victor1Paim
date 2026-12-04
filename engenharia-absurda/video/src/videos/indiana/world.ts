@@ -72,7 +72,7 @@ const PASSANTE: Outfit[] = [cast("cidadao").o, cast("cidada").o, { ...cast("cida
 
 export class World {
   root = new THREE.Group();
-  private predio = new THREE.Group(); private fantasma = new THREE.Group(); private passarela = new THREE.Group();
+  private predio = new THREE.Group(); private teto = new THREE.Group(); private fantasma = new THREE.Group(); private passarela = new THREE.Group();
   private janela!: THREE.Texture;
   private pool = new Pool(); private actors: Actor[] = []; private fxs: Fx[] = [];
   private hemi: THREE.HemisphereLight; private sun: THREE.DirectionalLight;
@@ -108,7 +108,7 @@ export class World {
     const b = new Batch();
     const cobble = lam("cobbleHD", () => ({ map: cobbleHD() }));
     const calcada = lam("calcadaHD", () => ({ map: stoneHD("calcadaHD", ["#cfc8bb", "#c6bfb2", "#d6cfc3", "#bdb6a9"], "#9a9384") }));
-    const terra = lam("terreno", () => ({ map: stoneHD("terrenoHD", ["#b9a07a", "#ad946f", "#c2a984", "#a68c68"], "#8a7456") }));
+    const terra = lam("terreno", () => ({ map: stoneHD("terrenoHD", ["#a7a39b", "#9d998f", "#b0aca3", "#96928a"], "#7c786f") }));
     const madeira = lam("beamHD", () => ({ map: beamHD() }));
     b.add(quadUp(-200, 200, 24, 40, 100, 4, 0.0), cobble);                       // rua (eixo x) à frente do prédio
     b.add(quadUp(-200, 200, 20, 24, 100, 1, 0.02), calcada);                     // calçada do lado do prédio
@@ -169,7 +169,10 @@ export class World {
     // passarela de madeira presa à porta (anda junto com o prédio)
     const pa = new Batch();
     pa.add(boxGeo(V(-1.6, 0.05, z1 + 0.3), V(1.6, 0.6, z1 + 7), 1), madeira);
-    for (const s of [-1, 1]) pa.add(boxGeo(V(s * 1.6 - 0.07, 0.6, z1 + 0.3), V(s * 1.6 + 0.07, 1.6, z1 + 7)), madeira);
+    for (const s of [-1, 1]) {
+      pa.add(boxGeo(V(s * 1.6 - 0.06, 1.55, z1 + 0.3), V(s * 1.6 + 0.06, 1.65, z1 + 7)), madeira);           // corrimão
+      for (let zz = z1 + 0.5; zz <= z1 + 7; zz += 1.3) pa.add(boxGeo(V(s * 1.6 - 0.05, 0.6, zz - 0.05), V(s * 1.6 + 0.05, 1.6, zz + 0.05)), madeira);
+    }
     pa.build(this.passarela); this.predio.add(this.passarela);
     // o "prédio novo" que a empresa queria: fantasma tracejado, maior, no mesmo terreno
     const fg = new THREE.BoxGeometry(BW + 8, 62, BD + 6).translate(0, 31, 0);
@@ -180,25 +183,31 @@ export class World {
 
     // ---- a sala das telefonistas (em SALA) ----
     const sb = new Batch(), [sx, , sz] = SALA;
-    const piso = lam("pisoSala", () => ({ map: planksHD(), color: "#b07a4a" }));
-    const parede = lam("paredeSala", () => ({ map: stoneHD("paredeSala", ["#efe3c8", "#e8dcc0", "#f2e8d0", "#e2d5b8"], "#d2c4a6") }));
+    const piso = lam("pisoSala", () => ({ map: planksHD(), color: "#b07a4a", side: THREE.DoubleSide }));
+    const parede = lam("paredeSala", () => ({ map: stoneHD("paredeSala", ["#efe3c8", "#e8dcc0", "#f2e8d0", "#e2d5b8"], "#d2c4a6"), side: THREE.DoubleSide }));
     const mesaM = lam("mesaSala", () => ({ map: beamHD(), color: "#8a5a34" }));
     sb.add(boxGeo(V(sx - 8, -0.1, sz - 4), V(sx + 8, 0, sz + 6), 2), piso);
     sb.add(boxGeo(V(sx - 8, 0, sz - 3.2), V(sx + 8, 3.6, sz - 3.0), 2), parede);                      // parede da janela
     for (const s of [-1, 1]) sb.add(boxGeo(V(sx + s * 8 - 0.1, 0, sz - 3.2), V(sx + s * 8 + 0.1, 3.6, sz + 6), 2), parede);
-    sb.add(boxGeo(V(sx - 8, 3.6, sz - 3.2), V(sx + 8, 3.8, sz + 6), 2), parede);                      // teto
+    const tb = new Batch(); tb.add(boxGeo(V(sx - 8.2, 3.55, sz - 3.4), V(sx + 8.2, 3.8, sz + 9), 2), parede); // teto (passa da câmera)
+    tb.build(this.teto); R.add(this.teto);
+    for (const s2 of [-1, 1]) sb.add(boxGeo(V(sx + s2 * 8 - 0.1, 0, sz + 6), V(sx + s2 * 8 + 0.1, 3.6, sz + 9), 2), parede);
     for (const zr of [-1.2, 0.9]) for (let x = -5.4; x <= 5.4; x += 2.7) {
       sb.add(boxGeo(V(sx + x - 1.1, 0.72, sz + zr - 0.45), V(sx + x + 1.1, 0.78, sz + zr + 0.45)), mesaM);
       for (const [dx, dz] of [[-1, -0.38], [1, -0.38], [-1, 0.38], [1, 0.38]]) sb.add(boxGeo(V(sx + x + dx - 0.04, 0, sz + zr + dz - 0.04), V(sx + x + dx + 0.04, 0.72, sz + zr + dz + 0.04)), mesaM);
-      sb.add(boxGeo(V(sx + x - 0.15, 0.78, sz + zr + 0.1), V(sx + x + 0.15, 0.9, sz + zr + 0.3)), preto); // telefone
-      sb.add(cyl(0.05, 0.05, 0.25, V(sx + x + 0.05, 0.9, sz + zr + 0.2), V(sx + x + 0.05, 1.15, sz + zr + 0.2), 8), preto);
+      // telefone de castiçal: base redonda, haste, bocal; o fone pendurado ao lado
+      sb.add(cyl(0.075, 0.06, 0.03, V(sx + x + 0.3, 0.78, sz + zr + 0.2), V(sx + x + 0.3, 0.81, sz + zr + 0.2), 16), preto);
+      sb.add(cyl(0.018, 0.018, 0.26, V(sx + x + 0.3, 0.81, sz + zr + 0.2), V(sx + x + 0.3, 1.07, sz + zr + 0.2), 8), preto);
+      sb.add(cyl(0.03, 0.045, 0.06, V(sx + x + 0.3, 1.07, sz + zr + 0.2), V(sx + x + 0.3, 1.1, sz + zr + 0.26), 12), preto);
+      sb.add(cyl(0.022, 0.03, 0.12, V(sx + x + 0.37, 0.92, sz + zr + 0.2), V(sx + x + 0.37, 1.04, sz + zr + 0.2), 10), preto);
     }
     sb.add(new THREE.PlaneGeometry(4.2, 1.6).translate(sx + 5.6, 1.9, sz - 2.95), lam("painelTel", () => ({ map: painelTex() }))); // mesa de comutação na parede
     // xícara de café (plano 7) sobre a mesa da frente
     const louca = lam("louca", () => ({ color: "#f4f1ea" }));
     const cafe = lam("cafe", () => ({ color: "#5a3420" }));
-    sb.add(cyl(0.045, 0.055, 0.1, V(sx - 0.5, 0.78, sz + 0.75), V(sx - 0.5, 0.88, sz + 0.75), 20), louca);
-    sb.add(new THREE.CircleGeometry(0.048, 20).rotateX(-Math.PI / 2).translate(sx - 0.5, 0.872, sz + 0.75), cafe);
+    sb.add(cyl(0.035, 0.05, 0.08, V(sx - 0.5, 0.786, sz + 0.75), V(sx - 0.5, 0.866, sz + 0.75), 24), louca);
+    sb.add(new THREE.TorusGeometry(0.022, 0.007, 8, 16).translate(sx - 0.5 + 0.055, 0.83, sz + 0.75), louca); // asa
+    sb.add(new THREE.CircleGeometry(0.044, 24).rotateX(-Math.PI / 2).translate(sx - 0.5, 0.868, sz + 0.75), cafe); // café acima da tampa
     sb.add(new THREE.CylinderGeometry(0.09, 0.09, 0.008, 24).translate(sx - 0.5, 0.784, sz + 0.75), louca);
     sb.build(R);
     // janelas: a rua pintada, sem luz (MeshBasic), rolando quando o prédio anda
@@ -210,6 +219,7 @@ export class World {
     }
     R.traverse((o) => { if ((o as THREE.Mesh).isMesh) { o.castShadow = true; o.receiveShadow = true; } });
     this.sky.castShadow = false;
+    this.teto.traverse((o) => { o.castShadow = false; }); // o teto não faz sombra: a luz "entra pela janela"
   }
 
   private actor(i: number) { while (this.actors.length <= i) this.actors.push(new Actor(this.root)); return this.actors[i]; }
