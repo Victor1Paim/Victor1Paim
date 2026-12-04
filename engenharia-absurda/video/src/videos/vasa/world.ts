@@ -239,17 +239,21 @@ export class World {
 
     // ---- o navio ----
     const S = this.ship, sb = new Batch();
-    const hullM = lam("hullHD", () => ({ map: planksHD(), color: "#d39a62" }));
-    const deckM = lam("deckHD", () => ({ map: planksHD() }));
-    const darkWood = lam("darkWood", () => ({ map: beamHD(), color: "#c08a55" }));
-    const red = lam("vasaRed", () => ({ color: C.vermelhoCasco }));
+    const hullM = lam("hullHD", () => ({ map: planksHD(), color: "#d39a62", side: THREE.DoubleSide }));
+    const deckM = lam("deckHD", () => ({ map: planksHD(), side: THREE.DoubleSide }));
+    const darkWood = lam("darkWood", () => ({ map: beamHD(), color: "#c08a55", side: THREE.DoubleSide }));
+    const red = lam("vasaRed", () => ({ color: C.vermelhoCasco, side: THREE.DoubleSide }));
     const black = lam("portDark", () => ({ color: "#1a120c" }));
-    const gold = twoTone(new THREE.MeshPhongMaterial({ color: C.ouro, specular: "#fff1b0", shininess: 50 }), 0.15);
+    const gold = twoTone(new THREE.MeshPhongMaterial({ color: C.ouro, specular: "#fff1b0", shininess: 50, side: THREE.DoubleSide }), 0.15);
     const iron = twoTone(new THREE.MeshPhongMaterial({ color: "#3d414c", specular: "#8a8a8a", shininess: 60 }), 0.15);
     const blue = lam("sternHD", () => ({ map: sternTex() }));
     const canvasM = lam("lona", () => ({ map: sailTex(), side: THREE.DoubleSide }));
     const ropeM = lam("corda", () => ({ color: "#8a6a44" }));
     for (const s of [1, -1] as const) sb.add(hullGeo(s), hullM);
+    // roda de proa e espelho de popa: fecham as pontas do casco (antes ficava uma fresta e a proa "sumia")
+    sb.add(solidoCasco(22.0, 22.6, -4.4, DECK + 1.15, 1.02), hullM);
+    sb.add(boxGeo(V(22.3, -4.4, -0.5), V(23.1, DECK + 1.5, 0.5)), darkWood);
+    sb.add(solidoCasco(-24.0, -23.6, -4.4, DECK + 1.15, 1.0), hullM);
     // convés principal e tombadilho
     const deck = new THREE.BufferGeometry(), dp: number[] = [], du: number[] = [], di: number[] = [];
     const xs: number[] = []; for (let x = -24; x <= 22.6; x += 0.6) xs.push(Math.min(22.6, x));
