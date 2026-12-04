@@ -4,6 +4,7 @@ import { BridgeShort, BRIDGE_FRAMES } from "./videos/bridge/Bridge";
 import { VasaTeste, VASA_FRAMES } from "./videos/vasa-teste/Vasa";
 import { Vasa001, VASA001_FRAMES } from "./videos/vasa/Vasa001";
 import { Indiana, INDIANA_FRAMES } from "./videos/indiana/Indiana";
+import { CapaIndiana } from "./videos/indiana/Capa";
 import { Avatar, LogoMarca, Capa, CapaYouTube, CapaCena } from "./marca/Marca";
 import { FichaElenco, FichaExpressoes, FichaTransicoes, FichaMovimento, FichaPaletas, FichaCurvas } from "./biblioteca/Biblioteca";
 
@@ -19,6 +20,7 @@ export const RemotionRoot: React.FC = () => (
     <Still id="marca-logo" component={LogoMarca} width={1600} height={600} />
     <Still id="marca-capa" component={Capa} width={1080} height={1920} />
     <Still id="capa-cena" component={CapaCena} width={1080} height={1920} />
+    <Still id="capa-indiana" component={CapaIndiana} width={1080} height={1920} />
     <Still id="marca-youtube" component={CapaYouTube} width={2560} height={1440} />
     {/* biblioteca visual: npm run biblioteca */}
     <Still id="bib-elenco" component={FichaElenco} width={1200} height={2050} />
