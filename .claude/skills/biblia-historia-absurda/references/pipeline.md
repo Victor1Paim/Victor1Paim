@@ -73,3 +73,7 @@ Numa máquina com GPU nada disso é necessário.
 - Vídeos 001–004: 1080×1920. **A partir da série do Banco Central (005): 1440×2560** — render com
   `scripts/render-blocos.sh <Comp> <pasta> "<blocos>" 1.3333` (≈1,8× o tempo). Qualidade acima de prazo:
   nunca baixar resolução, antisserrilhado ou efeitos para ganhar tempo. Quadros de teste podem ser em escala menor.
+
+## Um vídeo por vez (decisão do dono, 04/12/2026)
+- Nunca produzir dois vídeos ao mesmo tempo: enquanto um renderiza, não gerar quadros de teste nem render de outro
+  (disputam o processador e atrasam os dois). Pode-se escrever roteiro, pesquisar e gerar voz/sons em paralelo.
