@@ -121,6 +121,13 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `tick-tock` | 3.0 s | 2.6 s |  | biblioteca (lista de desejos) | Clock ticking fast, tense countdown. |
 | `traco` | 1.2 s | 0.86 s |  | vasa | Quick marker drawing a dashed line on paper, short swooshy scribble. |
 
+## trilhas (2)
+
+| nome | dur | pico | loop | origem | descrição |
+|---|---|---|---|---|---|
+| `tensao-1` | 75.05 s | 63.85 s |  | biblioteca (lista de desejos) | [ElevenLabs Music, 75 s] Tense true-crime documentary underscore: low pulsing synth bass, ticking percussion,  |
+| `tensao-2` | 75.05 s | 42.57 s |  | biblioteca (lista de desejos) | [ElevenLabs Music, 75 s] Tense heist investigation underscore: muted piano ostinato, cinematic drones, heartbe |
+
 ## plateia (14)
 
 | nome | dur | pico | loop | origem | descrição |
