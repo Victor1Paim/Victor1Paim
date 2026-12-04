@@ -1,0 +1,265 @@
+{
+ "dir": "public",
+ "cues": [
+  {
+   "s": "sfx/aviacao/jato-passa",
+   "t": 0.2,
+   "alvo": -30,
+   "fi": 0.3,
+   "fo": 1.0,
+   "_": "gancho: o 767 em cruzeiro"
+  },
+  {
+   "s": "sfx/agua-vento-fogo/vento-forte",
+   "t": 0.0,
+   "fim": 7.0,
+   "alvo": -37,
+   "fi": 0.5,
+   "fo": 0.3
+  },
+  {
+   "s": "sfx/transicoes/trans-nuvem",
+   "t": 6.35,
+   "alvo": -25,
+   "fi": 0.05,
+   "fo": 0.3,
+   "_": "a câmera mergulha na nuvem (corte 7,0)"
+  },
+  {
+   "s": "sfx/obras/hidraulico",
+   "t": 7.0,
+   "fim": 24.0,
+   "alvo": -36,
+   "fi": 0.6,
+   "fo": 0.4,
+   "_": "pátio: bomba do caminhão-tanque"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 7.49,
+   "alvo": -28,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "1983"
+  },
+  {
+   "s": "gimli/sfx/pagina-papel",
+   "t": 10.6,
+   "alvo": -27,
+   "fi": 0.01,
+   "fo": 0.2,
+   "_": "o papel com a conta"
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 10.69,
+   "alvo": -26,
+   "fi": 0.01,
+   "fo": 0.3,
+   "_": "LIBRAS → QUILOS"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 16.69,
+   "alvo": -28,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "medidor: PRECISAVA"
+  },
+  {
+   "s": "sfx/graficos-ui/errado",
+   "t": 21.4,
+   "alvo": -27,
+   "fi": 0.01,
+   "fo": 0.3,
+   "_": "medidor: LEVOU (menos)"
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 23.09,
+   "alvo": -25,
+   "fi": 0.01,
+   "fo": 0.3,
+   "_": "MENOS DA METADE (punch-in)"
+  },
+  {
+   "s": "sfx/aviacao/jato-passa",
+   "t": 23.9,
+   "alvo": -24,
+   "fi": 0.1,
+   "fo": 0.5,
+   "_": "plano 4: o avião passa"
+  },
+  {
+   "s": "sfx/aviacao/motor-apagando",
+   "t": 25.3,
+   "alvo": -22,
+   "fi": 0.05,
+   "fo": 0.6,
+   "destaque": true,
+   "baixa": -6,
+   "_": "os motores apagaram (destaque)"
+  },
+  {
+   "s": "sfx/aviacao/planeio-vento",
+   "t": 26.8,
+   "fim": 36.3,
+   "alvo": -31,
+   "fi": 0.4,
+   "fo": 0.3,
+   "_": "cabine em silêncio, só o vento"
+  },
+  {
+   "s": "sfx/aviacao/alarme-cabine",
+   "t": 27.2,
+   "alvo": -27,
+   "fi": 0.01,
+   "fo": 0.4,
+   "_": "o painel apaga + alarme"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 35.57,
+   "alvo": -27,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "GIMLI"
+  },
+  {
+   "s": "gimli/sfx/autodromo",
+   "t": 36.3,
+   "fim": 41.75,
+   "alvo": -28,
+   "fi": 0.15,
+   "fo": 0.3,
+   "_": "o autódromo em dia de corrida"
+  },
+  {
+   "s": "sfx/plateia/plateia-aaah",
+   "t": 40.9,
+   "alvo": -23,
+   "fi": 0.01,
+   "fo": 0.4,
+   "destaque": true,
+   "_": "a plateia vê o avião (pausa após 'corrida')"
+  },
+  {
+   "s": "sfx/aviacao/planeio-vento",
+   "t": 41.7,
+   "fim": 48.15,
+   "alvo": -27,
+   "fi": 0.2,
+   "fo": 0.3,
+   "ss": 3,
+   "_": "glissada: só o vento"
+  },
+  {
+   "s": "gimli/sfx/autodromo",
+   "t": 48.1,
+   "fim": 61.9,
+   "alvo": -31,
+   "fi": 0.2,
+   "fo": 1.5,
+   "ss": 4
+  },
+  {
+   "s": "sfx/aviacao/pouso-pneus",
+   "t": 48.1,
+   "alvo": -22,
+   "fi": 0.01,
+   "fo": 0.4,
+   "destaque": true,
+   "baixa": -6,
+   "_": "tocou o chão (48,4)"
+  },
+  {
+   "s": "gimli/sfx/guardrail-arrasta",
+   "t": 49.5,
+   "fim": 52.2,
+   "alvo": -25,
+   "fi": 0.05,
+   "fo": 0.6,
+   "_": "o nariz arrasta"
+  },
+  {
+   "s": "sfx/plateia/palmas-ovacao",
+   "t": 52.45,
+   "alvo": -25,
+   "fi": 0.1,
+   "fo": 1.2,
+   "_": "todo mundo vivo: plateia aplaude"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 56.53,
+   "alvo": -27,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "QUEM SALVOU O VOO"
+  },
+  {
+   "s": "sfx/transicoes/whoosh-sobe",
+   "t": 56.15,
+   "alvo": -23,
+   "fi": 0.02,
+   "fo": 0.2,
+   "_": "Engenheiro entra pelo canto"
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 56.76,
+   "alvo": -27,
+   "fi": 0.01,
+   "fo": 0.3,
+   "_": "O PILOTO OU A SORTE?"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-curte",
+   "t": 58.1,
+   "alvo": -25,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "chip PILOTO"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-curte",
+   "t": 59.18,
+   "alvo": -25,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "chip SORTE"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 60.06,
+   "alvo": -28,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "COMENTA O PORQUÊ"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 60.5,
+   "alvo": -29,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "ícone curte"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-segue",
+   "t": 60.67,
+   "alvo": -26,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "ícone segue"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-manda",
+   "t": 60.83,
+   "alvo": -25,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "ícone manda"
+  }
+ ]
+}
