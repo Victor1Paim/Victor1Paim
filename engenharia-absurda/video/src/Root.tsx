@@ -5,6 +5,7 @@ import { VasaTeste, VASA_FRAMES } from "./videos/vasa-teste/Vasa";
 import { Vasa001, VASA001_FRAMES } from "./videos/vasa/Vasa001";
 import { Indiana, INDIANA_FRAMES } from "./videos/indiana/Indiana";
 import { CapaIndiana } from "./videos/indiana/Capa";
+import { Sonda, SONDA_FRAMES } from "./videos/sonda/Sonda";
 import { Avatar, LogoMarca, Capa, CapaYouTube, CapaCena } from "./marca/Marca";
 import { FichaElenco, FichaExpressoes, FichaTransicoes, FichaMovimento, FichaPaletas, FichaCurvas } from "./biblioteca/Biblioteca";
 
@@ -13,6 +14,7 @@ export const RemotionRoot: React.FC = () => (
     {/* referência da skill cartoon-3d-short (não publicar) */}
     <Composition id="BridgeShort" component={BridgeShort} durationInFrames={BRIDGE_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Indiana002" component={Indiana} durationInFrames={INDIANA_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="Sonda003" component={Sonda} durationInFrames={SONDA_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Vasa001" component={Vasa001} durationInFrames={VASA001_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="VasaTeste" component={VasaTeste} durationInFrames={VASA_FRAMES} fps={30} width={1080} height={1920} />
     {/* marca do canal: npm run marca */}
