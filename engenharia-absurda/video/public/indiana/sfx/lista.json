@@ -1,0 +1,16 @@
+[
+ {"nome":"escritorio","texto":"1930s telephone exchange office room tone: switchboard cable plugs clicking, soft distant telephone bells, papers shuffling, quiet. No voices, no speech, no music.","dur":15,"loop":true},
+ {"nome":"rua1930","texto":"1930s city street ambience: old cars passing slowly, distant vintage car horn, footsteps on sidewalk, light breeze. No voices, no music.","dur":15,"loop":true},
+ {"nome":"fantasma","texto":"Soft magical shimmer swell, a transparent shape materializing, airy whoosh, short.","dur":1.5},
+ {"nome":"linha-cai","texto":"Old telephone line going dead: a short click followed by a flat disconnected tone, short.","dur":1},
+ {"nome":"ideia","texto":"Bright cartoon idea ding, light bulb moment, short.","dur":0.8},
+ {"nome":"macaco","texto":"Heavy screw jacks being cranked, metal ratcheting clicks and a deep strain of a massive structure, steel rollers creaking.","dur":4},
+ {"nome":"predio-anda","texto":"Massive building slowly rolling on steel rollers: deep low rumble, heavy grinding, timber beams creaking under huge weight.","dur":8,"loop":true},
+ {"nome":"relogio","texto":"Old wall clock ticking steadily in a quiet room.","dur":4,"loop":true},
+ {"nome":"passos-tabua","texto":"One person walking calmly on a wooden plank walkway, hollow footsteps on boards, slight creak.","dur":4},
+ {"nome":"mesa-arrasta","texto":"Wooden table being pushed slowly across a floor, gentle scraping, cartoon.","dur":3},
+ {"nome":"copo","texto":"Water sloshing gently in a glass, tiny wobble, no spill.","dur":1.2},
+ {"nome":"acerto","texto":"Cheerful success chime, short positive ding-ding, cartoon UI.","dur":1},
+ {"nome":"giro-rapido","texto":"Fast cinematic whoosh with a deep rumble swelling and settling, a huge object spinning around quickly.","dur":2.5},
+ {"nome":"telefone-toca","texto":"Vintage 1930s desk telephone bell ringing twice, then the receiver picked up with a click.","dur":2.5}
+]

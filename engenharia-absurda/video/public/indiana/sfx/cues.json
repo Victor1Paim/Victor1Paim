@@ -1,0 +1,414 @@
+{
+ "dir": "public/indiana/sfx",
+ "cues": [
+  {
+   "s": "escritorio",
+   "t": 0.0,
+   "fim": 6.35,
+   "alvo": -31,
+   "fi": 0.5,
+   "fo": 0.3,
+   "_": "plano 1: sala das telefonistas"
+  },
+  {
+   "s": "rua1930",
+   "t": 0.0,
+   "fim": 6.35,
+   "alvo": -40,
+   "fi": 0.5,
+   "fo": 0.3,
+   "_": "rua passando na janela, bem baixo"
+  },
+  {
+   "s": "rua1930",
+   "t": 6.3,
+   "fim": 22.65,
+   "alvo": -31,
+   "fi": 0.15,
+   "fo": 0.3,
+   "ss": 2,
+   "_": "planos 2-4: rua de Indianápolis"
+  },
+  {
+   "s": "fantasma",
+   "t": 12.53,
+   "alvo": -25,
+   "fi": 0.05,
+   "fo": 0.4,
+   "_": "prédio novo fantasma aparece (12,63)"
+  },
+  {
+   "s": "pop",
+   "t": 15.52,
+   "alvo": -29,
+   "fi": 0.0,
+   "fo": 0.15,
+   "_": "telefone 1 aparece"
+  },
+  {
+   "s": "linha-cai",
+   "t": 15.72,
+   "alvo": -27,
+   "fi": 0.0,
+   "fo": 0.25,
+   "_": "telefone 1 cortado"
+  },
+  {
+   "s": "pop",
+   "t": 15.77,
+   "alvo": -29,
+   "fi": 0.0,
+   "fo": 0.15,
+   "_": "telefone 2 aparece"
+  },
+  {
+   "s": "linha-cai",
+   "t": 15.97,
+   "alvo": -27,
+   "fi": 0.0,
+   "fo": 0.25,
+   "_": "telefone 2 cortado"
+  },
+  {
+   "s": "pop",
+   "t": 16.22,
+   "alvo": -29,
+   "fi": 0.0,
+   "fo": 0.15,
+   "_": "telefone 3 aparece"
+  },
+  {
+   "s": "linha-cai",
+   "t": 16.42,
+   "alvo": -27,
+   "fi": 0.0,
+   "fo": 0.25,
+   "_": "telefone 3 cortado"
+  },
+  {
+   "s": "pop",
+   "t": 16.47,
+   "alvo": -29,
+   "fi": 0.0,
+   "fo": 0.15,
+   "_": "telefone 4 aparece"
+  },
+  {
+   "s": "linha-cai",
+   "t": 16.67,
+   "alvo": -27,
+   "fi": 0.0,
+   "fo": 0.25,
+   "_": "telefone 4 cortado"
+  },
+  {
+   "s": "pop",
+   "t": 17.02,
+   "alvo": -29,
+   "fi": 0.0,
+   "fo": 0.15,
+   "_": "telefone 5 aparece"
+  },
+  {
+   "s": "linha-cai",
+   "t": 17.22,
+   "alvo": -27,
+   "fi": 0.0,
+   "fo": 0.25,
+   "_": "telefone 5 cortado"
+  },
+  {
+   "s": "pop",
+   "t": 17.22,
+   "alvo": -29,
+   "fi": 0.0,
+   "fo": 0.15,
+   "_": "telefone 6 aparece"
+  },
+  {
+   "s": "linha-cai",
+   "t": 17.42,
+   "alvo": -27,
+   "fi": 0.0,
+   "fo": 0.25,
+   "_": "telefone 6 cortado"
+  },
+  {
+   "s": "ideia",
+   "t": 20.33,
+   "alvo": -25,
+   "fi": 0.0,
+   "fo": 0.3,
+   "_": "arquiteto: 'não derruba' (braço 20,35)"
+  },
+  {
+   "s": "pop",
+   "t": 21.3,
+   "alvo": -28,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "'muda de lugar': executivo em choque"
+  },
+  {
+   "s": "rua1930",
+   "t": 22.6,
+   "fim": 36.75,
+   "alvo": -36,
+   "fi": 0.2,
+   "fo": 0.4,
+   "ss": 7
+  },
+  {
+   "s": "macaco",
+   "t": 22.6,
+   "fim": 26.6,
+   "alvo": -23,
+   "fi": 0.1,
+   "fo": 0.5,
+   "_": "plano 5: rolos e macacos de perto"
+  },
+  {
+   "s": "carimbo",
+   "t": 23.6,
+   "alvo": -24,
+   "fi": 0.01,
+   "fo": 0.3,
+   "_": "11.000 t"
+  },
+  {
+   "s": "predio-anda",
+   "t": 26.6,
+   "fim": 31.6,
+   "alvo": -22,
+   "fi": 0.5,
+   "fo": 0.4,
+   "_": "empurram pro sul (26,8-29,4) e giram (30,0-31,5)"
+  },
+  {
+   "s": "pop",
+   "t": 28.7,
+   "alvo": -27,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "↓ SUL"
+  },
+  {
+   "s": "carimbo",
+   "t": 30.96,
+   "alvo": -25,
+   "fi": 0.01,
+   "fo": 0.3,
+   "_": "90°"
+  },
+  {
+   "s": "predio-anda",
+   "t": 32.2,
+   "fim": 36.5,
+   "alvo": -23,
+   "fi": 0.4,
+   "fo": 0.6,
+   "ss": 3,
+   "_": "plano 6: 30 m pro lado (32,4-36,3)"
+  },
+  {
+   "s": "pop",
+   "t": 33.88,
+   "alvo": -27,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "30 m"
+  },
+  {
+   "s": "pop",
+   "t": 34.74,
+   "alvo": -27,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "40 cm/h"
+  },
+  {
+   "s": "escritorio",
+   "t": 36.7,
+   "fim": 39.95,
+   "alvo": -36,
+   "fi": 0.15,
+   "fo": 0.3,
+   "ss": 5,
+   "_": "plano 7: café parado"
+  },
+  {
+   "s": "relogio",
+   "t": 36.7,
+   "fim": 39.95,
+   "alvo": -27,
+   "fi": 0.15,
+   "fo": 0.3
+  },
+  {
+   "s": "rua1930",
+   "t": 39.9,
+   "fim": 44.35,
+   "alvo": -32,
+   "fi": 0.15,
+   "fo": 0.3,
+   "ss": 9,
+   "_": "plano 8: passarela"
+  },
+  {
+   "s": "passos-tabua",
+   "t": 40.0,
+   "fim": 44.0,
+   "alvo": -25,
+   "fi": 0.1,
+   "fo": 0.4,
+   "_": "funcionário anda na passarela"
+  },
+  {
+   "s": "whoosh-sobe",
+   "t": 44.05,
+   "alvo": -23,
+   "fi": 0.02,
+   "fo": 0.2,
+   "_": "inserto 2D sobe (44,3)"
+  },
+  {
+   "s": "mesa-arrasta",
+   "t": 46.45,
+   "fim": 51.6,
+   "alvo": -27,
+   "fi": 0.2,
+   "fo": 0.4,
+   "_": "empurra a mesa devagar"
+  },
+  {
+   "s": "copo",
+   "t": 49.6,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "o copo balança no 'tranco'"
+  },
+  {
+   "s": "acerto",
+   "t": 50.72,
+   "alvo": -24,
+   "fi": 0.0,
+   "fo": 0.3,
+   "_": "✓ não derrama"
+  },
+  {
+   "s": "giro-rapido",
+   "t": 51.55,
+   "alvo": -21,
+   "fi": 0.05,
+   "fo": 0.6,
+   "_": "flash 51,7 + meia-volta inteira em segundos"
+  },
+  {
+   "s": "rua1930",
+   "t": 51.7,
+   "fim": 54.65,
+   "alvo": -35,
+   "fi": 0.2,
+   "fo": 0.3,
+   "ss": 4
+  },
+  {
+   "s": "carimbo",
+   "t": 52.44,
+   "alvo": -25,
+   "fi": 0.01,
+   "fo": 0.3,
+   "_": "1 mês"
+  },
+  {
+   "s": "escritorio",
+   "t": 54.6,
+   "fim": 68.8,
+   "alvo": -32,
+   "fi": 0.3,
+   "fo": 1.5,
+   "_": "planos 11-12: sala; continua sob o CTA"
+  },
+  {
+   "s": "telefone-toca",
+   "t": 54.62,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.4,
+   "_": "telefone toca e é atendido em 'ligação' (55,1)"
+  },
+  {
+   "s": "whoosh-sobe",
+   "t": 60.7,
+   "alvo": -23,
+   "fi": 0.02,
+   "fo": 0.2,
+   "_": "Engenheiro entra pelo canto"
+  },
+  {
+   "s": "pop",
+   "t": 61.18,
+   "alvo": -27,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "VOCÊ TRABALHARIA"
+  },
+  {
+   "s": "carimbo",
+   "t": 61.41,
+   "alvo": -27,
+   "fi": 0.01,
+   "fo": 0.3,
+   "_": "NUM PRÉDIO ANDANDO?"
+  },
+  {
+   "s": "cta-curte",
+   "t": 63.89,
+   "alvo": -24,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "chip SIM"
+  },
+  {
+   "s": "pop",
+   "t": 64.06,
+   "alvo": -25,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "chip NEM PENSAR"
+  },
+  {
+   "s": "pop",
+   "t": 65.17,
+   "alvo": -28,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "ícone curte"
+  },
+  {
+   "s": "cta-segue",
+   "t": 65.34,
+   "alvo": -25,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "ícone segue"
+  },
+  {
+   "s": "cta-manda",
+   "t": 65.5,
+   "alvo": -24,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "ícone manda (toque em 'colega')"
+  },
+  {
+   "s": "pop",
+   "t": 66.93,
+   "alvo": -29,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "@engenharia.absurda"
+  }
+ ]
+}

@@ -109,6 +109,15 @@ const dprOverride = () => (getInputProps() as { post?: { dpr?: number } }).post?
 export const Indiana: React.FC = () => {
   const f = useCurrentFrame(), id = shotAt(f).id;
   const semAudio = (getInputProps() as { mudo?: boolean }).mudo;
+  const limpo = (getInputProps() as { limpo?: boolean }).limpo; // quadro para capa: só a cena 3D
+  if (limpo) return (
+    <AbsoluteFill style={{ background: "#cfe3f2" }}>
+      <ThreeCanvas width={1080} height={1920} {...(dprOverride() ? { dpr: dprOverride() } : {})} shadows
+        gl={{ antialias: false, stencil: false, powerPreference: "high-performance", toneMappingExposure: 1.0 }} camera={{ fov: 40, near: 0.05, far: 1500 }}>
+        <Inner />
+      </ThreeCanvas>
+    </AbsoluteFill>
+  );
   return (
     <AbsoluteFill style={{ background: "#cfe3f2" }}>
       {true ? (

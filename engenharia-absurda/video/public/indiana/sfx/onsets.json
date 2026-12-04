@@ -1,0 +1,107 @@
+{
+ "acerto": {
+  "onset": 0.0,
+  "pico": 0.03,
+  "dur": 1.0
+ },
+ "carimbo": {
+  "onset": 0.0,
+  "pico": 0.0,
+  "dur": 0.8
+ },
+ "copo": {
+  "onset": 0.0,
+  "pico": 0.37,
+  "dur": 1.2
+ },
+ "cta-curte": {
+  "onset": 0.0,
+  "pico": 0.0,
+  "dur": 0.68
+ },
+ "cta-manda": {
+  "onset": 0.0,
+  "pico": 0.08,
+  "dur": 0.8
+ },
+ "cta-segue": {
+  "onset": 0.0,
+  "pico": 0.0,
+  "dur": 0.8
+ },
+ "escritorio": {
+  "onset": 0.12,
+  "pico": 0.52,
+  "dur": 15.0
+ },
+ "fantasma": {
+  "onset": 0.1,
+  "pico": 0.51,
+  "dur": 1.48
+ },
+ "giro-rapido": {
+  "onset": 0.14,
+  "pico": 0.4,
+  "dur": 2.48
+ },
+ "ideia": {
+  "onset": 0.0,
+  "pico": 0.0,
+  "dur": 0.8
+ },
+ "impacto": {
+  "onset": 0.27,
+  "pico": 0.76,
+  "dur": 1.48
+ },
+ "linha-cai": {
+  "onset": 0.0,
+  "pico": 0.0,
+  "dur": 1.0
+ },
+ "macaco": {
+  "onset": 0.0,
+  "pico": 1.56,
+  "dur": 4.0
+ },
+ "mesa-arrasta": {
+  "onset": 0.0,
+  "pico": 0.36,
+  "dur": 3.0
+ },
+ "passos-tabua": {
+  "onset": 0.26,
+  "pico": 0.31,
+  "dur": 4.0
+ },
+ "pop": {
+  "onset": 0.01,
+  "pico": 0.03,
+  "dur": 0.48
+ },
+ "predio-anda": {
+  "onset": 0.0,
+  "pico": 6.93,
+  "dur": 8.0
+ },
+ "relogio": {
+  "onset": 0.09,
+  "pico": 1.45,
+  "dur": 4.0
+ },
+ "rua1930": {
+  "onset": 0.0,
+  "pico": 0.53,
+  "dur": 15.0
+ },
+ "telefone-toca": {
+  "onset": 0.0,
+  "pico": 0.35,
+  "dur": 2.48
+ },
+ "whoosh-sobe": {
+  "onset": 0.15,
+  "pico": 0.37,
+  "dur": 0.8
+ }
+}
