@@ -39,6 +39,10 @@ AULAS = {
              e1=("I feel good.", "ái fíl gúd", "Eu me sinto bem."), e2=("How do you feel?", "ráu du iú fíl?", "Como você se sente?"),
              ep=("I felt sick.", "ái félt sík", "Eu passei mal."), pt10="eu passei mal",
              prox="Aula 16, o verbo LOOK 👀", dica="\"Look!\" é o jeito rápido de dizer \"Olha!\".", com="I felt sick"),
+    16: dict(data="2026-12-05", v="LOOK", sig="olhar", SIG="OLHAR", pv="lúk", p="LOOKED", pp="lúkt", cta="pc_mae", fundo=38,
+             e1=("Look at this!", "lúk ét dhís!", "Olha isso!"), e2=("You look tired.", "iú lúk táierd", "Você parece cansado."),
+             ep=("I looked everywhere.", "ái lúkt évriuér", "Procurei em todo lugar."), pt10="procurei em todo lugar",
+             prox="Aula 17, o verbo NEED 🙏", dica="\"I need help\" é \"Preciso de ajuda\".", com="I looked everywhere"),
 }
 
 
