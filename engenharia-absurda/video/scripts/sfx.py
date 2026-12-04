@@ -1,10 +1,17 @@
-"""Gera efeitos sonoros na ElevenLabs (chave injetada pelo proxy do ambiente).
-Uso: python3 scripts/sfx.py public/vasa/sfx  < lista.json   (lista: [{nome, texto, dur, loop?}])"""
+"""Efeitos sonoros: PRIMEIRO procura na biblioteca do canal (public/sfx, ver CATALOGO.md) e só gera na ElevenLabs
+(chave injetada pelo proxy) o que não existir lá. Sem chave, tudo vem da biblioteca e o que faltar é listado.
+Uso: python3 scripts/sfx.py public/<video>/sfx < lista.json   (lista: [{nome, texto, dur, loop?, gerar?}])
+Na lista, "nome" pode ser um nome da biblioteca (ex.: "whoosh-sobe"); "gerar": true força um som novo.
+Depois da produção: python3 scripts/biblioteca-sfx.py (os sons novos entram na biblioteca)."""
 import json, sys, os, urllib.request
 dest = sys.argv[1]; os.makedirs(dest, exist_ok=True)
+import shutil
+cat = json.load(open("public/sfx/catalogo.json")) if os.path.exists("public/sfx/catalogo.json") else {}
 for it in json.load(sys.stdin):
     out = os.path.join(dest, it["nome"] + ".mp3")
     if os.path.exists(out): print("já existe", out); continue
+    if it["nome"] in cat and not it.get("gerar"):
+        shutil.copy2(os.path.join("public", cat[it["nome"]]["arquivo"]), out); print("da biblioteca", out); continue
     body = {"text": it["texto"], "duration_seconds": it["dur"], "prompt_influence": it.get("inf", 0.5),
             "model_id": "eleven_text_to_sound_v2"}
     if it.get("loop"): body["loop"] = True

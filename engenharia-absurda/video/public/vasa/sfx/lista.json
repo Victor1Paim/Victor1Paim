@@ -1,14 +1,65 @@
 [
- {"nome":"mar","texto":"Calm harbor ambience: gentle sea waves lapping against a wooden hull and stone quay, soft distant seagulls, light breeze. No music, no voices.","dur":22,"loop":true},
- {"nome":"corrida","texto":"Several sailors running barefoot and in boots across a wooden ship deck, fast hurried footsteps on planks, wood creaks. No voices.","dur":5},
- {"nome":"multidao-murmurio","texto":"Large outdoor crowd murmuring excitedly at a harbor festival, 17th century, distant, no music.","dur":10,"loop":true},
- {"nome":"multidao-vivas","texto":"Big crowd cheering and applauding at a harbor as a ship departs, festive shouts, outdoors, no music.","dur":5},
- {"nome":"sino","texto":"Old ship bell rung three times on deck, outdoors near the sea.","dur":3},
- {"nome":"vento1","texto":"Sudden strong gust of wind filling large canvas sails with a deep whoosh, wooden ship hull and masts creaking under strain.","dur":4},
- {"nome":"vento2","texto":"Violent gust of wind slamming canvas sails, heavy wooden ship groaning and creaking loudly as it heels over, ropes straining.","dur":5},
- {"nome":"agua-entra","texto":"Sea water rushing and gushing into open gunports of a wooden ship, heavy splashing torrent.","dur":4},
- {"nome":"afunda","texto":"Wooden ship sinking: deep water gurgling, large air bubbles rising, muffled creaks, the sea closing over.","dur":5},
- {"nome":"multidao-espanto","texto":"Crowd on a harbor gasping in shock, scattered horrified cries, outdoors, short.","dur":2.5},
- {"nome":"museu","texto":"Quiet large museum hall room tone, soft distant footsteps and faint indistinct murmurs of visitors echoing, calm.","dur":15,"loop":true},
- {"nome":"guindaste","texto":"Old salvage crane winch cranking and heavy chains clinking, water dripping off a lifted wreck, outdoors at sea.","dur":4}
+ {
+  "nome": "mar",
+  "texto": "Calm harbor ambience: gentle sea waves lapping against a wooden hull and stone quay, soft distant seagulls, light breeze. No music, no voices.",
+  "dur": 22,
+  "loop": true
+ },
+ {
+  "nome": "corrida",
+  "texto": "Several sailors running barefoot and in boots across a wooden ship deck, fast hurried footsteps on planks, wood creaks. No voices.",
+  "dur": 5
+ },
+ {
+  "nome": "multidao-murmurio",
+  "texto": "Large outdoor crowd murmuring excitedly at a harbor festival, 17th century, distant, no music.",
+  "dur": 10,
+  "loop": true
+ },
+ {
+  "nome": "multidao-vivas",
+  "texto": "Big crowd cheering and applauding at a harbor as a ship departs, festive shouts, outdoors, no music.",
+  "dur": 5
+ },
+ {
+  "nome": "sino",
+  "texto": "Old ship bell rung three times on deck, outdoors near the sea.",
+  "dur": 3
+ },
+ {
+  "nome": "vento1",
+  "texto": "Sudden strong gust of wind filling large canvas sails with a deep whoosh, wooden ship hull and masts creaking under strain.",
+  "dur": 4
+ },
+ {
+  "nome": "vento2",
+  "texto": "Violent gust of wind slamming canvas sails, heavy wooden ship groaning and creaking loudly as it heels over, ropes straining.",
+  "dur": 5
+ },
+ {
+  "nome": "agua-entra",
+  "texto": "Sea water rushing and gushing into open gunports of a wooden ship, heavy splashing torrent.",
+  "dur": 4
+ },
+ {
+  "nome": "afunda",
+  "texto": "Wooden ship sinking: deep water gurgling, large air bubbles rising, muffled creaks, the sea closing over.",
+  "dur": 5
+ },
+ {
+  "nome": "multidao-espanto",
+  "texto": "Crowd on a harbor gasping in shock, scattered horrified cries, outdoors, short.",
+  "dur": 2.5
+ },
+ {
+  "nome": "museu",
+  "texto": "Large quiet museum hall room tone: soft distant footsteps echoing on a wooden floor, gentle air hum and spacious reverb. No voices, no speech, no music.",
+  "dur": 12,
+  "loop": true
+ },
+ {
+  "nome": "guindaste",
+  "texto": "Old salvage crane winch cranking and heavy chains clinking, water dripping off a lifted wreck, outdoors at sea.",
+  "dur": 4
+ }
 ]

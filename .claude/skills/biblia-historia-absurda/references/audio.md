@@ -66,3 +66,14 @@ Regras do usuário (inegociáveis): **áudio limpo, sem sons desnecessários, se
 4. Ambientes com "murmúrio" podem trazer palavras: passar o faster-whisper (com VAD) em todo efeito; pedir "no voices".
 5. Folha `out/v001/sincronia-sfx.png`: quadro do acontecimento + forma de onda só dos efeitos (−1 a +1,5 s).
 6. Armadilha do ffmpeg: `afade` com d=0 vira fade de 1 s e apaga sons curtos — mínimo 5 ms.
+
+### Biblioteca de efeitos (low cost) — desde 04/12/2026
+- Todo efeito gerado vai para `video/public/sfx/<categoria>/` com catálogo (`catalogo.json` + `CATALOGO.md`:
+  descrição, duração, pico, loop, vídeo de origem). Categorias: ambiente, pessoas, agua-vento-fogo,
+  maquinas-estruturas, transicoes, graficos-ui.
+- **Ordem de uso num vídeo novo:** 1) procurar no `CATALOGO.md`; 2) só o que faltar entra na `lista.json` para gerar;
+  `scripts/sfx.py` já copia da biblioteca quando o nome existe e só chama a ElevenLabs para o resto.
+- **Depois de cada produção:** `python3 scripts/biblioteca-sfx.py` (idempotente; não duplica arquivos iguais).
+- Sem chave da ElevenLabs: o canal segue só com a biblioteca; som que faltar → sintetizar com ffmpeg (ex.: bipe
+  contínuo `sine=880`) ou adaptar um parecido (trecho, velocidade, filtro).
+- Nos cues, usar direto: `"dir": "public/sfx"`, `"s": "transicoes/whoosh-sobe"`.
