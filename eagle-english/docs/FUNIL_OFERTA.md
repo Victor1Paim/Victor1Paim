@@ -28,3 +28,20 @@ sem prometer fluência. Conferir cada versículo palavra por palavra com a fonte
 2. Produzir o Eagle Fé (PDFs + áudios) na pasta privada do estúdio (repo público não recebe material do produto).
 3. Montar na Kiwify: central + order bump + upsell + downsell; ajustar `pagina/oferta.html`, `config.js`,
    `respostas_instagram.json` (preço/curso) e as linhas pc_* da bíblia.
+
+## PRODUTOS CRIADOS NA CAKTO (04/12/2026, via MCP, aprovado pelo usuário)
+
+| Papel | Produto | Preço | short_id | Oferta | Checkout |
+|---|---|---|---|---|---|
+| Central | Eagle Primeira Classe | R$ 29,90 | TUd9VhT | kaye7ja | pay.cakto.com.br/kaye7ja |
+| Order bump | Kit Viagem Eagle | R$ 9,90 | ATayLhu | 32cdxtt | pay.cakto.com.br/32cdxtt |
+| Upsell | Eagle Fé: Inglês para Cristãos | R$ 27,90 | 4ib2si5 | io4msai | pay.cakto.com.br/io4msai |
+| Downsell | Eagle Fé Essencial | R$ 12,90 | 4yaB3FY | 3c4yx5t | pay.cakto.com.br/3c4yx5t |
+| Entrada | Eagle Bagagem de Mão | R$ 14,90 | AGofJjm | sopjrwp | pay.cakto.com.br/sopjrwp |
+
+- Order bump ligado: Kit Viagem no checkout da Primeira Classe (bump 6on6UXc, "Sim, quero o Kit Viagem").
+- A API devolveu os 5 como "active" (mesmo pedindo waiting_config) e SEM entrega de conteúdo: subir o material no painel antes de divulgar.
+- Falta no painel: entrega (área de membros/arquivos) de cada produto; aba Upsell/Downsell da Primeira Classe → página de upsell (Eagle Fé)
+  com o botão do "Gerador de Upsell"; recusou → página de downsell (Eagle Fé Essencial).
+- Falta produzir o material do Eagle Fé (pasta privada do estúdio, versículos só KJV/WEB conferidos palavra por palavra).
+- Os links pay.cakto.com.br/<oferta> seguem o padrão da Cakto; conferir no painel antes de usar na página.
