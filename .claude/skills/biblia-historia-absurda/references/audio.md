@@ -71,8 +71,11 @@ Regras do usuário (inegociáveis): **áudio limpo, sem sons desnecessários, se
 - Todo efeito gerado vai para `video/public/sfx/<categoria>/` com catálogo (`catalogo.json` + `CATALOGO.md`:
   descrição, duração, pico, loop, vídeo de origem). Categorias: ambiente, pessoas, agua-vento-fogo,
   maquinas-estruturas, transicoes, graficos-ui.
-- **Ordem de uso num vídeo novo:** 1) procurar no `CATALOGO.md`; 2) só o que faltar entra na `lista.json` para gerar;
-  `scripts/sfx.py` já copia da biblioteca quando o nome existe e só chama a ElevenLabs para o resto.
+- **Enquanto a chave da ElevenLabs durar (decisão do dono, 04/12/2026):** gerar normalmente efeitos novos e
+  específicos para cada cena (nome próprio na `lista.json`), sem forçar reaproveitamento, e salvar tudo na
+  biblioteca ao fim de cada produção. Reusar da biblioteca só quando o som existente servir igual.
+- **Quando a chave acabar:** 1) procurar no `CATALOGO.md`; 2) adaptar/sintetizar o que faltar. `scripts/sfx.py` já
+  copia da biblioteca quando o nome existe e só chama a ElevenLabs para o resto.
 - **Depois de cada produção:** `python3 scripts/biblioteca-sfx.py` (idempotente; não duplica arquivos iguais).
 - Sem chave da ElevenLabs: o canal segue só com a biblioteca; som que faltar → sintetizar com ffmpeg (ex.: bipe
   contínuo `sine=880`) ou adaptar um parecido (trecho, velocidade, filtro).
