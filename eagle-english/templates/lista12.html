@@ -27,28 +27,41 @@
   .timer { position:absolute; left:828px; top:640px; width:58px; height:560px; border-radius:30px; border:7px solid #fff;
            background:rgba(255,255,255,.25); box-shadow:0 0 0 4px rgba(0,0,0,.55), 0 6px 18px rgba(0,0,0,.4); overflow:hidden; }
   .timer i { position:absolute; left:0; right:0; bottom:0; border-radius:22px; }
+  /* versão com tradução ao lado + personagem no canto (04/12): lista mais compacta e cronômetro deitado */
+  body.trad ol { top:585px; left:90px; }
+  body.trad li { font-size:54px; line-height:60px; height:60px; width:max-content; }
+  body.trad li .pt { color:#8BF58B; font-size:42px; -webkit-text-stroke:9px #000; }
+  body.trad li.novo .pt { color:#FFFFFF; }
+  body.trad .timer { left:110px; top:532px; width:820px; height:34px; border-width:5px; }
+  body.trad .timer i { top:0; bottom:0; right:auto; height:auto !important; border-radius:14px; }
 </style></head>
 <body>
 <div id="c"></div>
 <script>
 const d = window.DADOS || {selo:"@eagle.english.br", palavra:"DIZ", itens:["Sit down","Stand up","","","","","","","","","",""], novo:1, timer:0.6};
 const esc = s => String(s ?? "").replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+if (d.trad) document.body.classList.add("trad");
 if (d.fundo) { document.body.classList.add("opaco"); document.body.style.backgroundImage = `url('${d.fundo}')`; }
 let h = d.fundo ? `<div id="veu"></div>` : "";
 h += `<div class="selo">${esc(d.selo)}</div>`;
 if (d.titulo) h += `<div class="tit">${esc(d.titulo).replace(/\n/g, "<br>")}</div>`;
 else if (d.palavra) h += `<div class="pal" id="pal">${esc(d.palavra)}</div>`;
 if (d.sub) h += `<div class="sub">${esc(d.sub)}</div>`;
-h += "<ol>" + d.itens.map((x, i) => `<li class="${i === d.novo ? "novo" : ""}">${i + 1}) ${esc(x)}</li>`).join("") + "</ol>";
+h += "<ol>" + d.itens.map((x, i) => `<li class="${i === d.novo ? "novo" : ""}">${i + 1}) ${esc(x)}` +
+  (d.trad && x && d.trad[i] ? ` <span class="pt">= ${esc(d.trad[i])}</span>` : "") + `</li>`).join("") + "</ol>";
 if (d.timer != null) {
   const f = Math.max(0, Math.min(1, d.timer));           // 0 = vazio, 1 = cheio (tempo esgotado)
   const cor = f < 0.66 ? "#FDDF33" : "#E8174F";
-  h += `<div class="timer"><i style="height:${(f * 100).toFixed(1)}%;background:${cor}"></i></div>`;
+  h += d.trad ? `<div class="timer"><i style="width:${(f * 100).toFixed(1)}%;background:${cor}"></i></div>`
+              : `<div class="timer"><i style="height:${(f * 100).toFixed(1)}%;background:${cor}"></i></div>`;
 }
 document.getElementById("c").innerHTML = h;
 document.fonts.ready.then(() => {
   const p = document.getElementById("pal");                // palavra comprida: diminui até caber
   if (p) { let s = 112; while (p.scrollWidth > p.clientWidth && s > 60) { s -= 6; p.style.fontSize = s + "px"; } }
+  if (d.trad) for (const li of document.querySelectorAll("li")) {   // linha com tradução: encolhe até caber em 840 px
+    let f = 54; while (li.scrollWidth > 840 && f > 34) { f -= 2; li.style.fontSize = f + "px";
+      const pt = li.querySelector(".pt"); if (pt) pt.style.fontSize = Math.round(f * 0.78) + "px"; } }
   document.body.dataset.pronto = "1";
 });
 </script>

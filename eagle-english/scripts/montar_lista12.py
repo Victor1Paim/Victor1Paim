@@ -12,9 +12,12 @@ posts/<post>/lista.json:
   "capa": "Como se diz…\\nem inglês? 🤔",
   "itens": [{"en": "Sit down", "q": "q1", "r": "r1"}, …],          # q/r = ids em falas.json (áudio em audio/<id>.wav)
   "reganchos": {"3": "rg1", "6": "rg2", "11": "rg3"},             # fala tocada DEPOIS do item N
-  "cta": "cta" }
+  "cta": "cta",
+  "repetir": 2,          # (04/12) resposta em inglês falada N vezes, para fixar
+  "traducao": true,      # (04/12) tradução ("pt" do item) ao lado da resposta na lista
+  "personagem": true }   # (04/12, pedido do usuário) personagem próprio (jeans) no canto narrando: boca pelo volume da voz
 """
-import json, os, re, subprocess, sys
+import json, math, os, re, subprocess, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -41,6 +44,67 @@ def palavras(modelo, arq, texto, lingua):
     return [(t, d * i / n, d * (i + 1) / n) for i, t in enumerate(tx)]
 
 
+def camada_personagem(v, sons, total, timers, resp, tique):
+    """Personagem no canto (templates/personagem_canto.html, 300x580) a 15 qps: boca pelo volume da voz, gestos suaves enquanto
+    fala, pensando no cronômetro, joinha depois da resposta; aponta para a lista só na 1ª fala e na última resposta."""
+    from montar_abc import envelope
+    qps = 15
+    env = envelope([(a, t, vol, a != tique) for a, t, vol in sons], total, 1 / qps)
+    nq = int(total * qps)
+    def base(x, k):
+        falando = env[max(0, k - 2):k + 2].max() > 0.02
+        if any(a <= x < b for a, b in timers):
+            return "pensando"
+        if falando and (x < timers[0][0] or resp[-1][0] <= x < resp[-1][1]):
+            return "aponta"
+        if any(b <= x < b + 0.9 for _, b in resp):
+            return "feliz"
+        if falando:
+            return ["fala1", "fala3", "fala2", "fala4"][int(x / 0.9) % 4]
+        return "neutro"
+    poses = [base(k / qps, k) for k in range(nq)]
+    estados, ant, atual, ini = [], "neutro", None, 0
+    for k, p in enumerate(poses):
+        if p != atual:
+            ant = atual or "neutro"; atual = p; ini = k
+        kk = min(1.0, (k - ini) / (0.4 * qps)); kk = round(kk * kk * (3 - 2 * kk), 2)
+        e = env[k]; boca = 0 if e < 0.03 else (1 if (e > 0.09 and k % 4 < 2) else 2 if k % 4 < 3 else 1)
+        x = k / qps
+        estados.append({"pose": p, "pose_ant": ant if kk < 1 else p, "k": kk, "boca": boca,
+                        "piscar": (x % 3.3) < 0.14 and p != "feliz", "balanco": round(1.3 * math.sin(x * 1.7) * 4) / 4,
+                        "aponta": 0.15})
+    q = v / "quadros_p"; q.mkdir(parents=True, exist_ok=True)
+    for x in q.glob("*.png"):
+        x.unlink()
+    unicos, seq = {}, []
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as pw:
+        cam = os.environ.get("CHROMIUM_PATH")
+        nav = pw.chromium.launch(executable_path=cam) if cam else pw.chromium.launch()
+        pg = nav.new_page(viewport={"width": 300, "height": 580})
+        pg.goto((PROJ / "templates" / "personagem_canto.html").as_uri()); pg.wait_for_function("window.pronto === true")
+        for st in estados:
+            key = json.dumps(st, sort_keys=True)
+            if key not in unicos:
+                unicos[key] = q / f"p{len(unicos):05d}.png"
+                pg.evaluate("s => window.render(s)", st)
+                pg.screenshot(path=str(unicos[key]), omit_background=True)
+            seq.append(unicos[key])
+        nav.close()
+    print(f"  personagem: {nq} quadros, {len(unicos)} únicos")
+    lst = v / "_pers.txt"
+    with open(lst, "w") as f:
+        for arq in seq:
+            f.write(f"file '{arq}'\nduration {1 / qps:.5f}\n")
+        f.write(f"file '{seq[-1]}'\n")
+    out = v / "_pers.mov"
+    sh("-f", "concat", "-safe", "0", "-i", str(lst), "-vf", f"fps={FPS},format=argb", "-c:v", "qtrle", str(out))
+    lst.unlink()
+    for x in q.glob("*.png"):
+        x.unlink()
+    return out
+
+
 def main(pasta):
     post = (PROJ / pasta).resolve() if not Path(pasta).is_absolute() else Path(pasta)
     cfg = json.loads((post / "lista.json").read_text())
@@ -52,13 +116,17 @@ def main(pasta):
     itens = cfg["itens"]; n = len(itens); cont = cfg.get("contagem", 2.5)
     sons, falas_t, timers, revela, trechos = [], [], [], [], []
 
+    cache = {}
     def falar(fid, t, texto=None):
         a = aud(fid); d = dur(a)
         f = falas[fid]
         sons.append((a, t, 1.0))
-        for w, s, e in palavras(modelo, a, texto or f["texto"], f["lingua"]):
+        if fid not in cache:
+            cache[fid] = palavras(modelo, a, texto or f["texto"], f["lingua"])
+        for w, s, e in cache[fid]:
             falas_t.append((t + s, t + e, w))
         return d
+    rep = int(cfg.get("repetir", 1)); resp = []   # resp: (início, fim) de cada resposta (todas as repetições)
 
     t = 0.15
     for i, it in enumerate(itens):
@@ -69,7 +137,13 @@ def main(pasta):
             sons.append((fx["tique"], t + k * cont / round(cont), 0.45))
         t += cont
         revela.append(t)
-        t += falar(it["r"], t, it["en"]) + cfg.get("respiro", 0.55)
+        r0 = t
+        for j in range(rep):
+            t += falar(it["r"], t, it["en"])
+            if j < rep - 1:
+                t += 0.6
+        resp.append((r0, t))
+        t += cfg.get("respiro", 0.55)
         trechos.append((t0, t))
         rg = cfg.get("reganchos", {}).get(str(i + 1))
         if rg:
@@ -95,8 +169,13 @@ def main(pasta):
             if a <= x < b:
                 tim = round((x - a) / (b - a) * 20) / 20
         novo = nrev - 1 if nrev and x - revela[nrev - 1] < 1.2 else -1
-        return {"selo": cfg.get("selo", "@eagle.english.br"), "palavra": palavra_em(x),
-                "itens": [itens[k]["en"] if k < nrev else "" for k in range(n)], "novo": novo, "timer": tim}
+        if nrev and x < resp[nrev - 1][1] + 0.3:
+            novo = nrev - 1
+        e = {"selo": cfg.get("selo", "@eagle.english.br"), "palavra": palavra_em(x),
+             "itens": [itens[k]["en"] if k < nrev else "" for k in range(n)], "novo": novo, "timer": tim}
+        if cfg.get("traducao"):
+            e["trad"] = [it.get("pt", "") for it in itens]
+        return e
     passo = 1 / 15
     segs = []
     for k in range(int(total / passo) + 1):
@@ -128,6 +207,8 @@ def main(pasta):
         sh("-ss", "3", "-i", str(clipes_fundo(cfg)[0]), "-frames:v", "1", "-vf", "scale=1080:1920", str(cap))
         dc = {"selo": cfg.get("selo", "@eagle.english.br"), "titulo": cfg.get("capa", "Como se diz…\nem inglês?"),
               "itens": [""] * n, "novo": -1, "timer": None, "fundo": cap.as_uri(), "sub": cfg.get("capa_sub", "")}
+        if cfg.get("traducao"):
+            dc["trad"] = [""] * n
         pg2 = nav.new_page(viewport={"width": 1080, "height": 1920})
         pg2.add_init_script(f"window.DADOS = {json.dumps(dc, ensure_ascii=False)};")
         pg2.goto((PROJ / "templates" / "lista12.html").as_uri()); pg2.wait_for_selector("body[data-pronto='1']")
@@ -144,6 +225,7 @@ def main(pasta):
     for _x in q.glob("*.png"):   # libera disco: os quadros já viraram a camada .mov
         _x.unlink()
     bg = trilha_fundo(post, cfg, trechos, total)
+    pers = camada_personagem(v, sons, total, timers, resp, fx["tique"]) if cfg.get("personagem") else None
 
     # ÁUDIO: falas + tiques, loudness -14 LUFS em duas passadas
     ent, fil = [], []
@@ -163,10 +245,13 @@ def main(pasta):
        "alimiter=limit=0.84:level=false", "-ar", "48000", "-ac", "2", str(audio))
 
     final = v / "final.mp4"
-    sh("-i", str(bg), "-i", str(ov), "-i", str(audio), "-filter_complex", "[0:v]eq=brightness=-0.07:saturation=1.08[b];[b][1:v]overlay=0:0:shortest=1,format=yuv420p[v]",
+    ent_p = ["-i", str(pers)] if pers else []
+    fc = "[0:v]eq=brightness=-0.07:saturation=1.08[b];[b][1:v]overlay=0:0:shortest=1" + (
+        "[c];[c][3:v]overlay=650:1225:eof_action=pass" if pers else "") + ",format=yuv420p[v]"
+    sh("-i", str(bg), "-i", str(ov), "-i", str(audio), *ent_p, "-filter_complex", fc,
        "-map", "[v]", "-map", "2:a", "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-c:a", "aac", "-b:a", "192k",
        "-t", f"{total:.3f}", "-movflags", "+faststart", str(final))
-    for x in (bruto, audio, ov, bg, lista):
+    for x in (bruto, audio, ov, bg, lista, *( [pers] if pers else [] )):
         x.unlink(missing_ok=True)
     sh("-i", str(final), "-vf", f"fps=1/{max(1, total / 24):.3f},scale=270:480,tile=6x4", "-frames:v", "1", str(v / "contato.jpg"))
     r = subprocess.run(["ffmpeg", "-nostdin", "-i", str(final), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
