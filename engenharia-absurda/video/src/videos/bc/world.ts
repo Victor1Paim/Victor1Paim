@@ -134,7 +134,7 @@ export class World {
       for (const x of [-4, 3]) b.add(boxGeo(V(ox + CASA_X + x - 1, 1.2, 21.9), V(ox + CASA_X + x + 1, 2.6, 22.0)), lam("janelaCasa", () => ({ color: "#3b5a7a" })));
       const pc = new THREE.Mesh(new THREE.PlaneGeometry(9, 1.4), lam("placaGrama", () => ({ map: placa("placaGrama", "GRAMA SINTÉTICA", "#2f7d32") })));
       pc.position.set(ox + CASA_X, 3.4, 21.85); pc.rotation.y = Math.PI; g.add(pc);
-      for (let i = 0; i < 6; i++) b.add(cyl(0.38, 0.38, 1.6, V(ox + CASA_X + 2 + (i % 3) * 0.85, 0.38 + Math.floor(i / 3) * 0.7, 23.0), V(ox + CASA_X + 2 + (i % 3) * 0.85, 0.38 + Math.floor(i / 3) * 0.7, 24.6), 16), verdeGrama);
+      for (let i = 0; i < 6; i++) b.add(cyl(0.38, 0.38, 1.6, V(ox + CASA_X + 2 + (i % 3) * 0.85, 0.53 + Math.floor(i / 3) * 0.7, 19.6), V(ox + CASA_X + 2 + (i % 3) * 0.85, 0.53 + Math.floor(i / 3) * 0.7, 21.2), 16), verdeGrama); // rolos de grama na calçada, na frente da casa
       // vizinhança
       for (let i = 0; i < 12; i++) { const x = -150 + i * 26; if (Math.abs(x - CASA_X) > 14) house(b, ox + x, 30, Math.PI, 11, 10, 7 + (i % 3) * 3, i, 0); }
       for (let i = 0; i < 8; i++) { const x = -160 + i * 40; if (Math.abs(x - BC_X) > 40) house(b, ox + x, -40, 0, 16, 14, 14 + (i % 3) * 5, i + 3, 0); }
@@ -208,7 +208,7 @@ export class World {
       for (let x = -5; x <= 5; x += 2.5) b.add(boxGeo(V(ox + x - 0.04, 0, -4.84), V(ox + x + 0.04, 4, -4.8)), preto); // juntas de aço
       b.build(g); const teto = new THREE.Group(); tb.build(teto); teto.traverse((o) => { o.castShadow = false; }); g.add(teto);
       const db = new Batch();
-      for (let i = 0; i < 4; i++) for (let j = 0; j < 3; j++) for (let h = 0; h < 4; h++) db.add(boxGeo(V(ox - 4.5 + i * 2.4, 0.1 + h * 0.36, -4 + j * 1.4), V(ox - 3.0 + i * 2.4, 0.44 + h * 0.36, -3.2 + j * 1.4)), notas);
+      for (let i = 0; i < 4; i++) for (let j = 0; j < 3; j++) { db.add(boxGeo(V(ox - 4.6 + i * 2.4, 0, -4.1 + j * 1.4), V(ox - 2.9 + i * 2.4, 0.12, -3.1 + j * 1.4)), lam("paleteBC", () => ({ color: "#8a6a4a" }))); for (let a = 0; a < 3; a++) for (let c = 0; c < 4; c++) for (let h = 0; h < 5; h++) db.add(boxGeo(V(ox - 4.5 + i * 2.4 + a * 0.52, 0.12 + h * 0.14, -4.0 + j * 1.4 + c * 0.22), V(ox - 4.02 + i * 2.4 + a * 0.52, 0.25 + h * 0.14, -3.8 + j * 1.4 + c * 0.22)), notas); }
       db.build(this.dinheiroCofre); g.add(this.dinheiroCofre);
       // o buraco no piso (parte 2): disco escuro + borda de entulho
       const bb = new Batch();

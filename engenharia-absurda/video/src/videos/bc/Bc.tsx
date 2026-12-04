@@ -78,7 +78,7 @@ const Parte1: React.FC<{ f: number }> = ({ f }) => {
   return (
     <>
       {(id === "1a" || id === "1b") ? <div style={{ position: "absolute", top: 220, width: "100%", textAlign: "center", fontFamily: MONT, fontWeight: 800, lineHeight: 0.95 }}>
-        <div style={{ fontSize: 132, color: C.capacete, textShadow: tinta(11), letterSpacing: -3, transform: `scale(${punch(f, at(W1.milhoes), 30, 1.12)})` }}>R$ 164 MILHÕES</div>
+        <div style={{ fontSize: 108, color: C.capacete, textShadow: tinta(10), letterSpacing: -3, transform: `scale(${punch(f, at(W1.milhoes), 30, 1.12)})` }}>R$ 164 MILHÕES</div>
         <div style={{ fontSize: 66, color: "#fff", textShadow: tinta(7), opacity: f >= at(W1.sem) ? 1 : 0 }}>SEM PASSAR PELA PORTA</div>
       </div> : null}
       {id === "2" ? <Calendario f={f} em={at(W1.ano)} topo="ANO" numero="2005" sub="FORTALEZA" /> : null}
@@ -90,7 +90,7 @@ const Parte1: React.FC<{ f: number }> = ({ f }) => {
         <Carimbo f={f} em={at(W1.luz)} texto="✓ LUZ" cor="#2f9e44" y={400} tam={70} giro={4} />
         <Carimbo f={f} em={at(W1.ar)} texto="✓ AR-CONDICIONADO" cor="#2f9e44" y={540} tam={64} giro={-4} />
       </> : null}
-      {id === "8" ? <><Calendario f={f} em={at(W1.tres)} topo="ABRIL → AGOSTO" numero="3 MESES" escala={0.8} /><Carimbo f={f} em={at(W1.ninguem)} texto="NINGUÉM PERCEBEU" y={640} tam={72} /></> : null}
+      {id === "8" ? <><Calendario f={f} em={at(W1.tres)} topo="ABRIL → AGOSTO" numero="3 MESES" escala={0.8} /><Carimbo f={f} em={at(W1.ninguem)} texto="NINGUÉM PERCEBEU" y={780} tam={72} /></> : null}
       {id === "9" ? <Rot f={f} em={W1.dificil} ate={37.2} texto="O MAIS DIFÍCIL" cor="#ffffff" /> : null}
       {id === "10" ? <><Rot f={f} em={W1.cofre} ate={42.7} texto="O COFRE" sub="concreto revestido de aço" /><Mira f={f} em={at(W1.cofre)} x={430} y={1010} r={150} /></> : null}
       {id === "11" ? <Rot f={f} em={W1.maior} ate={48.2} texto="O MAIOR FURTO" sub="da história do Brasil" /> : null}
@@ -109,7 +109,7 @@ const Parte2: React.FC<{ f: number }> = ({ f }) => {
     <>
       {id === "1" ? <Cartela f={f} em={0} parte="PARTE 2" sub="O FIM DE SEMANA" y={240} /> : null}
       {id === "2" ? <Rot f={f} em={W2.nove} ate={8.4} texto="9 HORAS" sub="carregando notas pelo túnel" k={punch(f, at(W2.nove), 30, 1.12)} /> : null}
-      {id === "3" ? <Rot f={f} em={W2.milhoes} ate={11.9} texto="R$ 164 MILHÕES" /> : null}
+      {id === "3" ? <Rot f={f} em={W2.milhoes} ate={11.9} texto="R$ 164 MILHÕES" tam={108} /> : null}
       {id === "4" ? <Calendario f={f} em={at(W2.segunda)} topo="SEGUNDA" numero="8/8" sub="2005" /> : null}
       {id === "5" ? <Carimbo f={f} em={at(W2.buraco)} texto="UM BURACO" y={300} /> : null}
       {id === "7" ? <Rot f={f} em={W2.absurda} ate={25.0} texto="O MAIS ABSURDO" cor="#ffffff" /> : null}
