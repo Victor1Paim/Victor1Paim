@@ -1,6 +1,6 @@
 # Post 002 — Indiana Bell
 
-Vídeo: `video/out/v002/indiana-002-final.mp4` (68,8 s) (Drive: Engenharia Absurda — Produções / 002) · Capa: `posts/002-indiana-capa.png`
+Vídeo: `video/out/v002/indiana-002-final.mp4` (66,6 s; CTA curto: "Você mudaria o prédio de lugar ou construiria outro? Comenta o porquê.") (Drive: Engenharia Absurda — Produções / 002) · Capa: `posts/002-indiana-capa.png`
 (aéreo do prédio girado + seta de 90° + detalhe do café parado; gerar com `npx remotion still src/index.ts capa-indiana ../posts/002-indiana-capa.png`)
 
 ## TikTok

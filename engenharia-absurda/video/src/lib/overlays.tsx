@@ -96,6 +96,10 @@ export const Inserto: React.FC<{ f: number; inicio: number; children: React.Reac
 export type CTAPerguntaProps = {
   f: number; inicio: number; linhas: [string, string]; chips: [string, string];
   t: { pergunta: number; duvida: number; comenta: number; manda: number; alvo: number; final: number };
+  /** quando cada chip entra (s); padrão: os dois em "comenta" (5 q entre eles) */
+  chipsEm?: [number, number];
+  /** texto abaixo dos chips (padrão "COMENTA AÍ") */
+  dica?: string;
 };
 const IconeCTA: React.FC<{ tipo: "curte" | "segue" | "manda"; k: number; tt: number; toque: number }> = ({ tipo, k, tt, toque }) => {
   const pulo = k ? 1 + 0.05 * Math.sin(tt * 9 + (tipo === "segue" ? 1 : tipo === "manda" ? 2 : 0)) - 0.14 * toque : 0;
@@ -115,16 +119,16 @@ const IconeCTA: React.FC<{ tipo: "curte" | "segue" | "manda"; k: number; tt: num
 };
 const ChipCTA: React.FC<{ txt: string; cor: string; k: number; tt: number; fase: number }> = ({ txt, cor, k, tt, fase }) => (
   <div style={{ transform: `scale(${k * (1 + 0.07 * Math.max(0, Math.sin(tt * 7 + fase)))}) rotate(${fase ? 4 : -4}deg)`, opacity: k ? 1 : 0,
-    background: cor, border: `8px solid ${C.tinta}`, borderRadius: 34, padding: "6px 40px", boxShadow: `0 10px 0 ${C.tinta}`,
-    fontFamily: MONT, fontWeight: 800, fontSize: txt.length > 5 ? 72 : 96, color: "#ffffff", textShadow: tinta(6), letterSpacing: -2, whiteSpace: "nowrap" }}>{txt}</div>
+    background: cor, border: `8px solid ${C.tinta}`, borderRadius: 30, padding: txt.length > 8 ? "6px 26px" : "6px 36px", boxShadow: `0 10px 0 ${C.tinta}`,
+    fontFamily: MONT, fontWeight: 800, fontSize: txt.length > 8 ? 56 : txt.length > 5 ? 72 : 96, color: "#ffffff", textShadow: tinta(6), letterSpacing: -2, whiteSpace: "nowrap" }}>{txt}</div>
 );
-export const CTAPergunta: React.FC<CTAPerguntaProps> = ({ f, inicio, linhas, chips, t: T }) => {
+export const CTAPergunta: React.FC<CTAPerguntaProps> = ({ f, inicio, linhas, chips, t: T, chipsEm, dica = "COMENTA AÍ" }) => {
   if (f < inicio - 4) return null;
   const tt = f / FPS;
   const sobe = curva("freio", clamp01((f - (inicio - 4)) / 12)), fundo = clamp01((f - inicio) / 10);
   const expr: Expr = tt > T.final - 0.1 ? "smug" : tt > T.comenta - 0.1 ? "grin" : tt > T.duvida - 0.1 ? "suspicious" : "smile";
   const kq = estalo(f, at(T.pergunta)), kq2 = estalo(f, at(T.pergunta) + 7);
-  const sim = estalo(f, at(T.comenta)), nao = estalo(f, at(T.comenta) + 5), dica = estalo(f, at(T.comenta) + 10);
+  const sim = estalo(f, chipsEm ? at(chipsEm[0]) : at(T.comenta)), nao = estalo(f, chipsEm ? at(chipsEm[1]) : at(T.comenta) + 5), kd = estalo(f, chipsEm ? at(T.comenta) : at(T.comenta) + 10);
   const ic = [0, 5, 10].map((d) => estalo(f, at(T.manda) + d));
   const toque = Math.max(0, 1 - Math.abs(f - at(T.alvo)) / 4);
   const l2 = linhas[1].length > 11 ? Math.round(118 * 11 / linhas[1].length) : 118;
@@ -135,11 +139,11 @@ export const CTAPergunta: React.FC<CTAPerguntaProps> = ({ f, inicio, linhas, chi
         <div style={{ fontSize: 84, color: "#ffffff", textShadow: tinta(7), transform: `scale(${kq})` }}>{linhas[0]}</div>
         <div style={{ fontSize: l2, color: C.capacete, textShadow: tinta(10), letterSpacing: -3, transform: `scale(${kq2})` }}>{linhas[1]}</div>
       </div>
-      <div style={{ position: "absolute", top: 470, width: "100%", display: "flex", justifyContent: "center", gap: 50 }}>
+      <div style={{ position: "absolute", top: 470, width: "100%", display: "flex", justifyContent: "center", alignItems: "center", gap: 34 }}>
         <ChipCTA txt={chips[0]} cor="#2fa84f" k={sim} tt={tt} fase={0} />
         <ChipCTA txt={chips[1]} cor={C.alerta} k={nao} tt={tt} fase={Math.PI} />
       </div>
-      <div style={{ position: "absolute", top: 660, width: "100%", textAlign: "center", fontFamily: MONT, fontWeight: 800, fontSize: 56, color: "#ffffff", textShadow: tinta(6), transform: `scale(${dica})` }}>COMENTA AÍ</div>
+      <div style={{ position: "absolute", top: 660, width: "100%", textAlign: "center", fontFamily: MONT, fontWeight: 800, fontSize: 56, color: "#ffffff", textShadow: tinta(6), transform: `scale(${kd})` }}>{dica}</div>
       <div style={{ position: "absolute", left: -30, top: 1230 + (1 - sobe) * 720, width: 560, height: 690 }}>
         <Mascote w={560} h={690} expr={expr} janela={[90, 90, 420]} opts={{ wave: tt > T.comenta ? 0.5 + 0.5 * Math.sin(tt * 6) : undefined, headTilt: tt > T.duvida && tt < T.comenta ? -0.12 : 0 }} />
       </div>

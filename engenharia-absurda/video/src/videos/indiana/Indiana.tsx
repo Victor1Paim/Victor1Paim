@@ -131,8 +131,9 @@ export const Indiana: React.FC = () => {
       {id === 6 ? <><Rotulo f={f} em={W.lado} texto="30 m" sub="pro lado" />{f >= at(W.quarenta) ? <Rotulo f={f} em={W.quarenta} texto="40 cm/h" top={1350} cor="#ffffff" /> : null}</> : null}
       {id === 9 ? <MesaCopo f={f} /> : null}
       {id === 10 ? <Rotulo f={f} em={W.mes} texto="1 mês" sub="e nenhuma ligação caiu" /> : null}
-      <CTAPergunta f={f} inicio={SHOTS[11].a} linhas={["VOCÊ TRABALHARIA", "NUM PRÉDIO ANDANDO?"]} chips={["SIM", "NEM PENSAR"]}
-        t={{ pergunta: W.voce, duvida: W.andando, comenta: W.comenta, manda: W.manda, alvo: W.colega, final: W.trocar }} />
+      <CTAPergunta f={f} inicio={SHOTS[11].a} linhas={["MUDAR DE LUGAR", "OU FAZER OUTRO?"]} chips={["MUDAR", "FAZER OUTRO"]}
+        chipsEm={[W.lugar2, W.outro]} dica="COMENTA O PORQUÊ"
+        t={{ pergunta: W.voce, duvida: W.voce + 0.6, comenta: W.comenta, manda: W.porque, alvo: W.porque + 0.6, final: W.porque + 0.3 }} />
       <Flash f={f} em={FLASHES} />
       <Legenda f={f} palavras={palavras as Palavra[]} />
       {semAudio ? null : <Audio src={staticFile("indiana/voz.wav")} />}

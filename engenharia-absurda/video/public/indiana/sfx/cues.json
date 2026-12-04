@@ -324,10 +324,10 @@
   {
    "s": "escritorio",
    "t": 54.6,
-   "fim": 68.8,
+   "fim": 66.6,
    "alvo": -32,
    "fi": 0.3,
-   "fo": 1.5,
+   "fo": 1.2,
    "_": "planos 11-12: sala; continua sob o CTA"
   },
   {
@@ -352,7 +352,7 @@
    "alvo": -27,
    "fi": 0.0,
    "fo": 0.2,
-   "_": "VOCÊ TRABALHARIA"
+   "_": "MUDAR DE LUGAR"
   },
   {
    "s": "carimbo",
@@ -360,52 +360,60 @@
    "alvo": -27,
    "fi": 0.01,
    "fo": 0.3,
-   "_": "NUM PRÉDIO ANDANDO?"
+   "_": "OU FAZER OUTRO?"
   },
   {
    "s": "cta-curte",
-   "t": 63.89,
-   "alvo": -24,
-   "fi": 0.0,
-   "fo": 0.2,
-   "_": "chip SIM"
-  },
-  {
-   "s": "pop",
-   "t": 64.06,
+   "t": 62.45,
    "alvo": -25,
    "fi": 0.0,
    "fo": 0.2,
-   "_": "chip NEM PENSAR"
+   "_": "chip MUDAR ('lugar')"
+  },
+  {
+   "s": "cta-curte",
+   "t": 64.07,
+   "alvo": -25,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "chip FAZER OUTRO ('outro')"
   },
   {
    "s": "pop",
-   "t": 65.17,
+   "t": 64.79,
    "alvo": -28,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "COMENTA O PORQUÊ"
+  },
+  {
+   "s": "pop",
+   "t": 65.23,
+   "alvo": -29,
    "fi": 0.0,
    "fo": 0.2,
    "_": "ícone curte"
   },
   {
    "s": "cta-segue",
-   "t": 65.34,
-   "alvo": -25,
+   "t": 65.4,
+   "alvo": -26,
    "fi": 0.0,
    "fo": 0.2,
    "_": "ícone segue"
   },
   {
    "s": "cta-manda",
-   "t": 65.5,
-   "alvo": -24,
+   "t": 65.57,
+   "alvo": -25,
    "fi": 0.0,
    "fo": 0.2,
-   "_": "ícone manda (toque em 'colega')"
+   "_": "ícone manda"
   },
   {
    "s": "pop",
-   "t": 66.93,
-   "alvo": -29,
+   "t": 65.53,
+   "alvo": -30,
    "fi": 0.0,
    "fo": 0.2,
    "_": "@engenharia.absurda"

@@ -3,7 +3,7 @@
 import { curva, NomeCurva } from "../../lib/curvas";
 
 export const FPS = 30;
-export const TOTAL = 2065; // 68,8 s (CTA novo)
+export const TOTAL = 1998; // 66,6 s (CTA curto: pergunta com justificativa)
 export const D0 = 0; // chão da rua
 export type V3 = [number, number, number];
 export const clamp01 = (x: number) => Math.max(0, Math.min(1, x));
@@ -18,7 +18,7 @@ export const W = {
   arquitetos: 19.1, nao: 20.4, muda: 21.4, toneladas: 23.7, rolos: 25.3, macacos: 25.8, primeiro: 26.8, sul: 28.8, giraram: 30.1, graus: 31.0,
   mais: 32.6, lado: 34.0, quarenta: 34.8, hora: 36.3, devagar: 37.3, sentia: 38.9, passarela: 40.2, porta: 42.4, fora: 43.8,
   sabe: 44.7, mesa: 46.2, copo: 46.9, devagar2: 49.1, tranco: 50.0, derrama: 50.8, mes: 52.5, meia: 53.6, ligacao: 55.1, caiu: 55.7,
-  mudaram: 56.2, sem: 58.9, mesa2: 60.4, voce: 61.25, andando: 62.94, comenta: 63.96, manda: 65.24, colega: 65.6, trocar: 67.0,
+  mudaram: 56.2, sem: 58.9, mesa2: 60.4, voce: 61.25, lugar2: 62.52, outro: 64.14, comenta: 64.86, porque: 65.3,
 };
 export const LEAD = 2;
 
