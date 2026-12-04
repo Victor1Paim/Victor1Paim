@@ -11,9 +11,19 @@
 6. Flash branco de 4 q (0,9→0,1) no corte de virada; partículas e linhas de som em cartões 2D pintados (`Fx`).
 7. Transições: deslize/push-in > dissolvência curta (6–8 q) > corte seco na pausa.
 8. Fecho: volta à imagem do gancho; a câmera desacelera (`freio`) mas não congela; sem fade para preto.
-8b. **CTA final (obrigatório, ~4 s):** fala própria da história pedindo curtir, seguir e compartilhar ("manda pra
-    quem…"), com o cartão do Engenheiro: mascote reagindo + ícones de coração, seguir e compartilhar entrando em
-    estalo (3 q) um por palavra + @ do canal. A legenda continua de uma palavra.
+8b. **CTA final (obrigatório, ~6 s; modelo do 001 v5).** O que as referências fazem (conferido em 04/12/2026): a
+    voz NÃO pede nada; a história termina na piada e, nos últimos ~3 s, um texto fixo ("COMMENT ZERO") cobre o terço
+    de cima enquanto a cena continua — isca de comentário. Nós adaptamos:
+    - a cena final **continua rodando** por baixo (sem cartão de tela cheia; uma faixa escura no alto para leitura);
+    - fala curta: **pergunta da história** + pedido de comentário + "manda pro amigo que…" (ex. 001: "Você teria
+      embarcado no Vasa? Comenta aí! E manda pro amigo que sempre diz: vai dar certo!");
+    - no alto: a pergunta em 2 linhas (branco + amarelo), estalo palavra a palavra; abaixo, **chips SIM/NÃO**
+      (ou as duas respostas da história) balançando, e "COMENTA AÍ";
+    - o **Engenheiro** sobe pelo canto inferior esquerdo, reage (sorriso → desconfiado na pergunta → grin no
+      "comenta" → smug no final) e acena;
+    - ícones **curte/segue/manda** em estalo (5 q entre eles) no "manda"; o de mandar "afunda" no "amigo"; @ no fim;
+    - sons: whoosh na entrada do Engenheiro, pop/carimbo na pergunta, ding nos chips, um som por ícone.
+    A legenda continua de uma palavra.
 9. **Nunca** copiar: cartão "COMMENT …" (o nosso CTA é outro), marca d'água da referência, histórias ou enquadramentos dela.
    Nossa marca: discreta e fixa (a definir).
 

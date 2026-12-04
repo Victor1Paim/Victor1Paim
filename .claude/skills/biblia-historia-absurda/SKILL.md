@@ -28,9 +28,10 @@ Leia esta página inteira antes de produzir; abra a referência do tema que vai 
 9. **Legenda de uma palavra:** Montserrat ExtraBold branca, sombra, ~61 % da altura, entra com estalo de 3 q.
 10. **Áudio limpo:** voz tratada (−14 LUFS, pico −1,5 dBTP), sem efeito gratuito, cortes só nas pausas, nada de
     estalo nas junções. → `references/audio.md`
-11. **Fecho volta ao gancho** e o vídeo termina com o **CTA do canal** (curtir, seguir, compartilhar): uma fala
-    própria de cada história, dita pela voz, sobre o cartão final do Engenheiro (~4 s). Nunca o "COMMENT…" da
-    referência; sem moral.
+11. **Fecho volta ao gancho** e o vídeo termina com o **CTA do canal** (~6 s) **por cima da última cena, que
+    continua rodando** (nunca cartão de tela cheia): uma **pergunta da história** para comentar (ex.: "Você teria
+    embarcado? Comenta aí") + "manda pro amigo que…"; o Engenheiro entra pelo canto, chips SIM/NÃO, ícones
+    curte/segue/manda e o @. Nunca o "COMMENT ZERO" da referência; sem moral. → `references/encenacao.md` 8b
 12. **Copiar a fórmula, nunca a obra:** histórias, personagens, enquadramentos e marca da referência não entram.
 
 ## Onde está cada coisa

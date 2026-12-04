@@ -276,48 +276,83 @@
   {
    "s": "museu",
    "t": 49.8,
-   "fim": 58.0,
+   "fim": 63.2,
    "alvo": -34,
    "fi": 0.5,
-   "fo": 2.0,
-   "_": "museu, some no CTA"
+   "fo": 1.2,
+   "_": "museu: continua por baixo do CTA"
   },
   {
    "s": "whoosh-sobe",
-   "t": 55.35,
-   "alvo": -21,
+   "t": 55.55,
+   "alvo": -23,
    "fi": 0.02,
    "fo": 0.2,
-   "_": "cartão do CTA sobe (55,63)"
-  },
-  {
-   "s": "cta-curte",
-   "t": 56.05,
-   "alvo": -23,
-   "fi": 0.0,
-   "fo": 0.2
-  },
-  {
-   "s": "cta-segue",
-   "t": 59.15,
-   "alvo": -23,
-   "fi": 0.0,
-   "fo": 0.2
+   "_": "Engenheiro entra pelo canto (55,8)"
   },
   {
    "s": "pop",
-   "t": 59.45,
+   "t": 56.05,
    "alvo": -27,
    "fi": 0.0,
    "fo": 0.2,
-   "_": "@engenharia.absurda"
+   "_": "VOCÊ TERIA"
+  },
+  {
+   "s": "carimbo",
+   "t": 56.28,
+   "alvo": -27,
+   "fi": 0.01,
+   "fo": 0.3,
+   "_": "EMBARCADO?"
+  },
+  {
+   "s": "cta-curte",
+   "t": 58.52,
+   "alvo": -24,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "chip SIM"
+  },
+  {
+   "s": "pop",
+   "t": 58.69,
+   "alvo": -25,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "chip NÃO"
+  },
+  {
+   "s": "pop",
+   "t": 59.79,
+   "alvo": -28,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "ícone curte"
+  },
+  {
+   "s": "cta-segue",
+   "t": 59.96,
+   "alvo": -25,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "ícone segue"
   },
   {
    "s": "cta-manda",
-   "t": 61.25,
-   "alvo": -23,
+   "t": 60.13,
+   "alvo": -24,
    "fi": 0.0,
-   "fo": 0.2
+   "fo": 0.2,
+   "_": "ícone manda (toque em 'amigo')"
+  },
+  {
+   "s": "pop",
+   "t": 61.32,
+   "alvo": -29,
+   "fi": 0.0,
+   "fo": 0.2,
+   "_": "@engenharia.absurda"
   }
  ]
 }

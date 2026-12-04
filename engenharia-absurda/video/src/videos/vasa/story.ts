@@ -3,7 +3,7 @@
 import { curva, NomeCurva } from "../../lib/curvas";
 
 export const FPS = 30;
-export const TOTAL = 1971; // 65,7 s
+export const TOTAL = 1897; // 63,2 s (CTA novo: pergunta + comentário)
 export const D0 = 1.6; // cais sobre a água (m)
 export const DECK = 4.2; // convés no referencial do navio
 export const QDECK = 7.4; // tombadilho
@@ -20,7 +20,7 @@ export const W = {
   era: 11.6, vasa: 12.0, orgulho: 12.9, rei: 13.6, rei2: 15.0, muitos: 16.4, dois: 19.1, estatuas: 21.2, alto: 22.8,
   estreia: 24.2, estocolmo: 24.9, cais: 26.4, vento: 28.0, deitou1: 29.2, voltou: 30.5, segundo: 31.7, deitou2: 32.6, agua: 34.0,
   canoa: 38.2, peso: 39.6, virar: 41.4, afundou: 42.5, quilometro: 44.9, trezentos: 46.6, fundo: 49.2,
-  hoje: 50.0, milhao: 50.7, navio: 53.2, lugar: 55.5, curte: 56.1, segue: 59.2, manda: 61.3, vai: 63.6, fim: 64.3,
+  hoje: 50.0, milhao: 50.7, navio: 53.2, lugar: 55.5, voce: 56.12, vasa2: 57.61, comenta: 58.59, manda: 59.87, amigo: 60.25, vai: 61.39, fim: 62.14,
 };
 export const LEAD = 2;
 const L = LEAD / FPS;
@@ -41,7 +41,7 @@ export const SHOTS: ShotDef[] = [
   { id: 10, a: 1260, b: 1389, light: "day", ride: false, lugar: "mar", velas: true }, // afunda (aéreo)
   { id: 11, a: 1389, b: 1494, light: "day", ride: false, lugar: "mar", velas: false }, // 1961
   { id: 12, a: 1494, b: 1677, light: "day", ride: false, lugar: "museu", velas: false }, // museu
-  { id: 13, a: 1677, b: TOTAL, light: "day", ride: false, lugar: "museu", velas: false }, // CTA (2D por cima)
+  { id: 13, a: 1677, b: TOTAL, light: "day", ride: false, lugar: "museu", velas: false }, // CTA por cima do museu (a cena continua)
 ];
 export const shotAt = (f: number) => SHOTS.find((s) => f >= s.a && f < s.b) ?? SHOTS[SHOTS.length - 1];
 export const FLASHES = [271, 1389]; // flash branco de 4 q: lançamento e "333 anos depois"

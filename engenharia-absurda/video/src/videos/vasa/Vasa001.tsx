@@ -16,7 +16,7 @@ import { GradeEffect, GRADES, GRADE_STRENGTH, gradeFor } from "./grade";
 import { TOTAL, FLASHES, FPS, W, LEAD, SHOTS, dofAt, shotAt, clamp01 } from "./story";
 import { curva } from "../../lib/curvas";
 import { IDENTIDADE, RAIOX } from "../../lib/paletas";
-import { Planta, Mascote } from "../../marca/Marca";
+import { Mascote } from "../../marca/Marca";
 import palavras from "../../../public/vasa/palavras.json";
 
 export const VASA001_FRAMES = TOTAL;
@@ -141,38 +141,62 @@ const Data1961: React.FC<{ f: number }> = ({ f }) => {
   );
 };
 
-// ---------------- cartão do CTA (plano 13) ----------------
-const Icone: React.FC<{ tipo: "curte" | "segue" | "manda"; k: number; t: number }> = ({ tipo, k, t }) => {
-  const pulo = k ? 1 + 0.05 * Math.sin(t * 9) : 0;
+// ---------------- CTA (plano 13): por cima da cena, como as referências ----------------
+// Pergunta da história ("Você teria embarcado?") → SIM/NÃO para comentar → curte/segue/manda + @ → "vai dar certo".
+// A cena do museu continua rodando por baixo; nada cobre a tela inteira.
+const Icone: React.FC<{ tipo: "curte" | "segue" | "manda"; k: number; t: number; toque: number }> = ({ tipo, k, t, toque }) => {
+  const pulo = k ? 1 + 0.05 * Math.sin(t * 9 + (tipo === "segue" ? 1 : tipo === "manda" ? 2 : 0)) - 0.14 * toque : 0;
   const cor = tipo === "curte" ? C.alerta : tipo === "segue" ? C.capacete : "#ffffff";
   const rot = { curte: "CURTE", segue: "SEGUE", manda: "MANDA" }[tipo];
   return (
-    <div style={{ width: 280, textAlign: "center", transform: `scale(${k * pulo})`, opacity: k ? 1 : 0 }}>
-      <svg width={190} height={190} viewBox="0 0 100 100">
+    <div style={{ width: 176, textAlign: "center", transform: `scale(${k * pulo})`, opacity: k ? 1 : 0 }}>
+      <svg width={150} height={150} viewBox="0 0 100 100">
         <circle cx={50} cy={50} r={44} fill={C.planta} stroke={C.tinta} strokeWidth={6} />
         {tipo === "curte" ? <path d="M50 78 L22 50 A14 14 0 0 1 50 32 A14 14 0 0 1 78 50 Z" fill={cor} stroke={C.tinta} strokeWidth={5} strokeLinejoin="round" /> : null}
         {tipo === "segue" ? <g fill={cor} stroke={C.tinta} strokeWidth={5}><circle cx={44} cy={38} r={12} /><path d="M22 76 Q22 56 44 56 Q66 56 66 76 Z" /><path d="M70 30 V54 M58 42 H82" strokeWidth={9} stroke={C.tinta} /><path d="M70 30 V54 M58 42 H82" strokeWidth={5} stroke={cor} /></g> : null}
         {tipo === "manda" ? <path d="M24 70 Q30 40 62 38 V24 L84 48 L62 72 V58 Q40 56 24 70 Z" fill={cor} stroke={C.tinta} strokeWidth={5} strokeLinejoin="round" /> : null}
       </svg>
-      <div style={{ fontFamily: MONT, fontWeight: 800, fontSize: 58, color: cor, textShadow: tinta(6), marginTop: -6 }}>{rot}</div>
+      <div style={{ fontFamily: MONT, fontWeight: 800, fontSize: 34, color: cor, textShadow: tinta(5), marginTop: -4 }}>{rot}</div>
     </div>
   );
 };
+const Chip: React.FC<{ txt: string; cor: string; k: number; t: number; fase: number }> = ({ txt, cor, k, t, fase }) => (
+  <div style={{ transform: `scale(${k * (1 + 0.07 * Math.max(0, Math.sin(t * 7 + fase)))}) rotate(${fase ? 4 : -4}deg)`, opacity: k ? 1 : 0,
+    background: cor, border: `8px solid ${C.tinta}`, borderRadius: 34, padding: "6px 46px", boxShadow: `0 10px 0 ${C.tinta}`,
+    fontFamily: MONT, fontWeight: 800, fontSize: 96, color: "#ffffff", textShadow: tinta(6), letterSpacing: -2 }}>{txt}</div>
+);
 const CTA: React.FC<{ f: number }> = ({ f }) => {
-  const s = SHOTS[12], t = f / FPS, sobe = curva("freio", clamp01((f - s.a) / 9));
-  const expr = t > W.vai - 0.1 ? "smug" : t > W.manda - 0.1 ? "grin" : "laugh";
+  const s = SHOTS[12], t = f / FPS;
+  const sobe = curva("freio", clamp01((f - (s.a - 4)) / 12)); // Engenheiro entra pelo canto
+  const fundo = clamp01((f - s.a) / 10);
+  const expr = t > W.vai - 0.1 ? "smug" : t > W.comenta - 0.1 ? "grin" : t > W.vasa2 - 0.1 ? "suspicious" : "smile";
+  const kq = estalo(f, at(W.voce)), kq2 = estalo(f, at(W.voce) + 7);
+  const sim = estalo(f, at(W.comenta)), nao = estalo(f, at(W.comenta) + 5), dica = estalo(f, at(W.comenta) + 10);
+  const ic = [0, 5, 10].map((d) => estalo(f, at(W.manda) + d));
+  const toqueManda = Math.max(0, 1 - Math.abs(f - at(W.amigo)) / 4);
   return (
-    <AbsoluteFill style={{ transform: `translateY(${(1 - sobe) * 1920}px)` }}>
-      <Planta w={1080} h={1920} />
-      <div style={{ position: "absolute", left: 90, top: 120, width: 900, height: 1000 }}>
-        <Mascote w={900} h={1000} expr={expr} janela={[60, 90, 480]} opts={{ wave: t > W.curte ? 0.5 + 0.5 * Math.sin(t * 6) : undefined }} />
+    <AbsoluteFill>
+      {/* faixa escura no alto para leitura (a cena segue por baixo) */}
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(10,12,30,.62) 0%, rgba(10,12,30,.25) 34%, rgba(10,12,30,0) 48%)", opacity: fundo }} />
+      <div style={{ position: "absolute", top: 150, width: "100%", textAlign: "center", fontFamily: MONT, fontWeight: 800, lineHeight: 0.95 }}>
+        <div style={{ fontSize: 84, color: "#ffffff", textShadow: tinta(7), transform: `scale(${kq})` }}>VOCÊ TERIA</div>
+        <div style={{ fontSize: 118, color: C.capacete, textShadow: tinta(10), letterSpacing: -3, transform: `scale(${kq2})` }}>EMBARCADO?</div>
       </div>
-      <div style={{ position: "absolute", top: 1300, width: "100%", display: "flex", justifyContent: "center", gap: 30 }}>
-        <Icone tipo="curte" k={estalo(f, at(W.curte))} t={t} />
-        <Icone tipo="segue" k={estalo(f, at(W.segue))} t={t} />
-        <Icone tipo="manda" k={estalo(f, at(W.manda))} t={t} />
+      <div style={{ position: "absolute", top: 470, width: "100%", display: "flex", justifyContent: "center", gap: 60 }}>
+        <Chip txt="SIM" cor="#2fa84f" k={sim} t={t} fase={0} />
+        <Chip txt="NÃO" cor={C.alerta} k={nao} t={t} fase={Math.PI} />
       </div>
-      <div style={{ position: "absolute", top: 1680, width: "100%", textAlign: "center", fontFamily: MONT, fontWeight: 800, fontSize: 64, color: "#ffffff", textShadow: tinta(6), transform: `scale(${estalo(f, at(W.segue) + 8)})` }}>@engenharia.absurda</div>
+      <div style={{ position: "absolute", top: 660, width: "100%", textAlign: "center", fontFamily: MONT, fontWeight: 800, fontSize: 56, color: "#ffffff", textShadow: tinta(6), transform: `scale(${dica})` }}>COMENTA AÍ</div>
+      {/* o Engenheiro no canto, dentro da cena */}
+      <div style={{ position: "absolute", left: -30, top: 1230 + (1 - sobe) * 720, width: 560, height: 690 }}>
+        <Mascote w={560} h={690} expr={expr} janela={[90, 90, 420]} opts={{ wave: t > W.comenta ? 0.5 + 0.5 * Math.sin(t * 6) : undefined, headTilt: t > W.vasa2 && t < W.comenta ? -0.12 : 0 }} />
+      </div>
+      <div style={{ position: "absolute", left: 480, top: 1400, display: "flex", gap: 8 }}>
+        <Icone tipo="curte" k={ic[0]} t={t} toque={0} />
+        <Icone tipo="segue" k={ic[1]} t={t} toque={0} />
+        <Icone tipo="manda" k={ic[2]} t={t} toque={toqueManda} />
+      </div>
+      <div style={{ position: "absolute", left: 470, width: 600, top: 1660, textAlign: "center", fontFamily: MONT, fontWeight: 800, fontSize: 50, color: "#ffffff", textShadow: tinta(6), transform: `scale(${estalo(f, at(W.vai))})` }}>@engenharia.absurda</div>
     </AbsoluteFill>
   );
 };
@@ -205,7 +229,7 @@ export const Vasa001: React.FC = () => {
   const limpo = (getInputProps() as { limpo?: boolean }).limpo; // quadro para capa: sem legenda nem flash
   return (
     <AbsoluteFill style={{ background: "#cfe3f2" }}>
-      {id !== 13 || f < SHOTS[12].a + 10 ? (
+      {true ? (
         <ThreeCanvas width={1080} height={1920} {...(dprOverride() ? { dpr: dprOverride() } : {})} shadows
           gl={{ antialias: false, stencil: false, powerPreference: "high-performance", toneMappingExposure: 1.0 }} camera={{ fov: 40, near: 0.2, far: 1500 }}>
           <Inner />
@@ -214,7 +238,7 @@ export const Vasa001: React.FC = () => {
       {id === 9 ? <RaioX f={f} /> : null}
       {id === 10 ? <Regua f={f} /> : null}
       {id === 11 ? <Data1961 f={f} /> : null}
-      {id === 13 || (id === 12 && f >= SHOTS[12].a - 9) ? <CTA f={f} /> : null}
+      {id === 13 || (id === 12 && f >= SHOTS[12].a - 4) ? <CTA f={f} /> : null}
       {!limpo && flash > 0 && <AbsoluteFill style={{ background: "#ffffff", opacity: flash }} />}
       {limpo ? null : <Legenda />}
       {semAudio ? null : <Audio src={staticFile("vasa/voz.wav")} />}
