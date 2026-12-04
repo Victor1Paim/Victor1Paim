@@ -38,8 +38,8 @@ Idioma com o usuário: português do Brasil, direto e curto. Trabalhar dentro de
 
 | Hora | O quê | Rodízio |
 |---|---|---|
-| **09h** | Carrossel | seg **Caderno** ↔ **Vocabulário com emoji** (semana sim/não) · ter/sáb **Iniciante × Nativo** · qua **Não confunda** · qui **Pronúncia ✗/✓** · sex **A pronúncia é igual** · dom **Repita** |
-| **12h** | **Aula do verbo** (série "1 verbo por dia · 100 dias") + **até 3 stories** do infoproduto | fixo |
+| **09h** | **Aula do verbo** (série "1 verbo por dia · 100 dias") | fixo (grade nova de 04/12: aula às 9h, carrossel às 12h) |
+| **12h** | Carrossel + **até 3 stories** do infoproduto | seg **Caderno** ↔ **Vocabulário com emoji** (semana sim/não) · ter/sáb **Iniciante × Nativo** · qua **Não confunda** · qui **Pronúncia ✗/✓** · sex **A pronúncia é igual** · dom **Repita** |
 | **19h** | Vídeo da noite | seg/sex **Lista 12** · qua/dom **ABC** · ter/sáb **MEME** · qui **CENA DE FILME** |
 
 - Meme e Cena de filme dependem de vídeo do usuário no Drive (pasta `1bDdwI7LxWN0vpy09SYi7ZbdvAW43dMlL`).
@@ -104,7 +104,7 @@ Idioma com o usuário: português do Brasil, direto e curto. Trabalhar dentro de
 Na nuvem (4 núcleos): rodar a fila **em sequência num script em segundo plano**, nunca em paralelo.
 `CHROMIUM_PATH=/opt/pw-browsers/chromium`.
 
-### Stories (no máximo 3/dia, todos para o Primeira Classe, postados juntos às 12h)
+### Stories (no máximo 3/dia, todos para o Primeira Classe, postados juntos às 12h, com o carrossel)
 1. **Dor** do público do dia + adesivo **ENQUETE** (espaço vazio no frame).
 2. **Solução** (aula curtinha, frase pronta, pronúncia escrita).
 3. **Pedido** + adesivo **LINK**, alternando **quiz** e **oferta** a cada dia.

@@ -69,7 +69,7 @@ def main(pasta):
             # inglês em cima (se quebrar linha, cresce para cima) e tradução embaixo, sem encavalar
             linhas.append(f"Dialogue: 0,{t(a)},{t(b)},en,{{\\pos(540,{Y + H - (95 if pt else 40)})}}{en}")
             if pt:
-                linhas.append(f"Dialogue: 0,{t(a)},{t(b)},pt,{{\\pos(540,{Y + H - 30})}}{pt}")
+                linhas.append(f"Dialogue: 0,{t(a)},{t(b)},pt,{{\\an8\\pos(540,{Y + H - 88})}}{pt}")  # tradução cresce para BAIXO
         ass.write_text("\n".join(linhas))
         filtros.append(f"[c]ass={ass}[d]"); ultimo = "d"
     sh("-ss", f"{ini:.2f}", "-t", f"{dur:.2f}", "-i", str(post / c["clipe"]), "-loop", "1", "-i", str(tmp / "base.png"),

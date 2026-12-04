@@ -430,3 +430,7 @@ depois de o usuário decidir como (aprovar antes ou automático). Se o token sum
     produto central/upsell (nossos mapas mentais + MP3 já existentes podem virar a "trilha por nível").
 - Créditos dos memes 05/12, 08/12 e 12/12: o usuário aprovou como estão.
 - **REORGANIZAÇÃO DO INFOPRODUTO INICIADA (03/12):** plano em `docs/FUNIL_OFERTA.md`. Upsell 1 escolhido pelo usuário: "Inglês para cristãos" (orações, versículos em domínio público KJV/WEB, mapas da fé, devocional, hinos PD). Material do produto vai para a pasta privada do estúdio, nunca para este repo público.
+
+## GRADE NOVA (04/12/2026, pedido do usuário): AULA ÀS 9H, CARROSSEL ÀS 12H
+09h Aula do verbo · 12h carrossel + stories · 19h vídeo da noite. Vale a partir de 05/12 (avisos 8h29 = aula, 11h29 = carrossel + stories).
+Motivo: a aula é o formato que mais puxa alcance; a Aula 11 às 9h (30/11) foi a melhor da semana.

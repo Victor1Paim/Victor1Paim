@@ -1,0 +1,41 @@
+{
+ "clipe": "brutos/serie03.mp4",
+ "ini": 0,
+ "fim": 12.9,
+ "crop": "720:464:0:192",
+ "gancho": "Como pedir *informação* em inglês (até na estação de trem 🚂):",
+ "legendas": [
+  [
+   0.0,
+   1.9,
+   "Excuse me, sir.",
+   "Com licença, senhor."
+  ],
+  [
+   1.9,
+   4.2,
+   "Can you tell me where I might find platform 9 ¾?",
+   "Pode me dizer onde fica a plataforma 9 ¾?"
+  ],
+  [
+   4.2,
+   6.8,
+   "Think you're being funny, do you?",
+   "Acha que está sendo engraçado, é?"
+  ],
+  [
+   6.8,
+   10.0,
+   "It's the same every year, packed with muggles.",
+   "Todo ano é a mesma coisa, lotado de trouxas."
+  ],
+  [
+   10.0,
+   12.9,
+   "Come on. Platform 9 ¾, this way.",
+   "Vamos. Plataforma 9 ¾, por aqui."
+  ]
+ ],
+ "faixa": "Vai viajar? Aprenda a pedir ajuda sem travar: aula curtinha + pronúncia escrita",
+ "faixa_em": 0.45
+}
