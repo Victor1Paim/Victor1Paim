@@ -6,6 +6,7 @@ import React from "react";
 import { AbsoluteFill, Audio, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame, interpolate } from "remotion";
 import { loadFont } from "@remotion/fonts";
 import { curva } from "./curvas";
+import { Figurinha, Cartao, Estrelas, Seta, GanchoMensagem } from "./Figuras";
 
 loadFont({ family: "Montserrat", url: staticFile("Montserrat-ExtraBold.woff2"), weight: "800" });
 export const FPS = 30;
@@ -22,7 +23,12 @@ export type Efeito =
   | { tipo: "gancho"; ate: number; linhas: string[]; destaque: string }
   | { tipo: "local"; de: number; ate: number; texto: string }
   | { tipo: "anel"; v: number; pontos: number[][]; rotulo: string }
-  | { tipo: "enquete"; v: number; t: number };
+  | { tipo: "enquete"; v: number; t: number }
+  | { tipo: "fig"; v: number; t: number; dur: number; emoji: string; x: number; y: number; tam?: number; rot?: number }
+  | { tipo: "cartao"; v: number; t: number; dur: number; qual: "rio" | "osaka"; x: number; y: number; rot?: number }
+  | { tipo: "estrelas"; v: number; t: number; x: number; y: number }
+  | { tipo: "seta"; v: number; t: number; dur: number; x: number; y: number; texto: string }
+  | { tipo: "mensagem"; ate: number; nome: string; texto: string; emoji?: string };
 export type StoryProps = { segs: Seg[]; efeitos: Efeito[]; palavras: Record<number, Palavra[]>; destaques: string[]; trocas: Record<string, string> };
 
 const N = 7; // quadros de cada metade da transição (montagem.md: whip 4–8 q, zoom-through 6–12 q)
@@ -128,6 +134,10 @@ export const Story: React.FC<StoryProps> = ({ segs, efeitos, palavras, destaques
     e.tipo === "selo" ? [{ f0: mapa(L, e.v, e.t) ?? -999, ate: 1.14, dur: Math.round((e.ate - e.t) * FPS) }] : []));
   const sons: { f0: number; arq: string; vol: number }[] = [];
   L.forEach((s, i) => { const p = L[i + 1]; if (p && p.entra === "whip") sons.push({ f0: p.ini - 8, arq: "whoosh.mp3", vol: 0.28 }); });
+  efeitos.forEach((e) => {
+    if (e.tipo === "cartao" || e.tipo === "estrelas") sons.push({ f0: mapa(L, e.v, e.t) ?? -999, arq: "pop.mp3", vol: 0.25 });
+    if (e.tipo === "mensagem") sons.push({ f0: 16, arq: "pop.mp3", vol: 0.22 });
+  });
   efeitos.forEach((e) => { if (e.tipo === "selo") sons.push({ f0: mapa(L, e.v, e.t) ?? -999, arq: "pop.mp3", vol: 0.35 }); });
 
   return (
@@ -212,6 +222,19 @@ export const Story: React.FC<StoryProps> = ({ segs, efeitos, palavras, destaques
             </AbsoluteFill>
           );
         }
+        if (e.tipo === "fig" || e.tipo === "cartao" || e.tipo === "seta") {
+          const f0 = mapa(L, e.v, e.t);
+          if (f0 === null) return null;
+          const f1 = f0 + Math.round(e.dur * 30);
+          return <AbsoluteFill key={i}>{e.tipo === "fig" ? <Figurinha f={f} f0={f0} f1={f1} emoji={e.emoji} x={e.x} y={e.y} tam={e.tam} rot={e.rot} />
+            : e.tipo === "cartao" ? <Cartao f={f} f0={f0} f1={f1} qual={e.qual} x={e.x} y={e.y} rot={e.rot} />
+            : <Seta f={f} f0={f0} f1={f1} x={e.x} y={e.y} texto={e.texto} />}</AbsoluteFill>;
+        }
+        if (e.tipo === "estrelas") {
+          const f0 = mapa(L, e.v, e.t);
+          return f0 === null ? null : <AbsoluteFill key={i}><Estrelas f={f} f0={f0} x={e.x} y={e.y} /></AbsoluteFill>;
+        }
+        if (e.tipo === "mensagem") return <GanchoMensagem key={i} f={f} ate={Math.round(e.ate * 30)} nome={e.nome} texto={e.texto} emoji={e.emoji} />;
         return null;
       })}
       <Legenda f={f} itens={itens} destaques={destaques} />
