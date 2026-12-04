@@ -262,7 +262,7 @@ def main(pasta):
            "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(tmp))
         tmp.replace(final)
         r = subprocess.run(["ffmpeg", "-nostdin", "-i", str(final), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
-    print(f"ok -> {final.relative_to(PROJ)}  ({total:.1f} s, {r[r.rindex('I:'):].split()[1]} LUFS)")
+    print(f"ok -> {final}  ({total:.1f} s, {r[r.rindex('I:'):].split()[1]} LUFS)")
 
 
 if __name__ == "__main__":
