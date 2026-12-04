@@ -77,3 +77,26 @@ Kurzgesagt (progressão de escala guiada pela narração), The Infographics Show
 transição), Real Engineering (órbita/aproximação revelando componentes), Animagraffs (vista explodida em ordem
 causal e volta ao conjunto), The B1M (barras e grades legíveis), Mark Rober (replay da ação em velocidades
 diferentes com seta), TED-Ed (metáfora visual, duplicação para escala).
+
+## Transições temáticas do canal (`video/src/lib/Transicoes.tsx`, desde 04/12/2026)
+Contam como "transição estilizada" na cota (2–4 por vídeo). Cobrem a tela no quadro do corte (n = 10 q de cada
+lado) e revelam a cena seguinte; traço de desenho, sem flash. Demo: composição `TransicoesDemo`
+(`out/transicoes-demo.mp4`). Som par na biblioteca, com o **pico alinhado ao corte** (t = corte − pico do som).
+
+| Tipo | Para histórias de | Som (`public/sfx/…`) |
+|---|---|---|
+| `nuvem` | aviação, céu, voo, clima | `transicoes/trans-nuvem` |
+| `fumaca` | guerra, explosão, incêndio, fábrica | `transicoes/trans-fumaca` |
+| `planta` | obra, projeto, "como foi feito", arquiteto | `transicoes/trans-papel` |
+| `warp` | espaço, foguete, salto no tempo | `transicoes/trans-warp` |
+| `onda` | navio, mar, ponte sobre água, enchente | `transicoes/trans-agua` |
+| `engrenagem` | máquinas, motores, invenções, fábrica | `transicoes/trans-engrenagem` |
+
+Regra: uma família temática por vídeo (ex.: Semana da Guerra = `fumaca`), no máximo 2 tipos diferentes no mesmo
+vídeo; nunca duas transições temáticas seguidas sem um corte seco entre elas.
+
+## Plateia (sons em `public/sfx/plateia/`)
+Para dar reação humana à história: `plateia-oooh` (revelação impressionante), `plateia-aaah` (susto/virada),
+`plateia-risada`/`risadinha` (ironia do fecho), `palmas-*`/`plateia-comemora` (inauguração, sucesso, recorde),
+`plateia-vaia` (plano absurdo), `plateia-tambor` (antes de um número), `plateia-tensao`/`silencio` (suspense).
+Sempre por baixo da voz (alvo −28 a −24 LUFS) ou como destaque numa pausa; no máximo 2 reações de plateia por vídeo.

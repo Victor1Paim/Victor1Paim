@@ -1,0 +1,22 @@
+[
+ {"nome":"palmas-poucas","cat":"plateia","texto":"Small group of people clapping politely, about ten people, indoor room. No voices.","dur":4},
+ {"nome":"palmas-auditorio","cat":"plateia","texto":"Big theater audience applause, enthusiastic clapping building and fading. No voices, no music.","dur":6},
+ {"nome":"palmas-ovacao","cat":"plateia","texto":"Huge standing ovation: thunderous applause with whistles and cheers, stadium-like. No words, no music.","dur":6},
+ {"nome":"vivas-multidao","cat":"plateia","texto":"Excited crowd cheering and hooting in celebration, outdoors, wordless. No music.","dur":4},
+ {"nome":"plateia-oooh","cat":"plateia","texto":"Audience reacting with a long amazed 'oooh' together, wordless, impressed.","dur":3},
+ {"nome":"plateia-aaah","cat":"plateia","texto":"Crowd gasping in shock together, sharp collective inhale, wordless.","dur":2},
+ {"nome":"plateia-risada","cat":"plateia","texto":"Studio audience laughing warmly together, wordless laughter, then settling.","dur":4},
+ {"nome":"plateia-risadinha","cat":"plateia","texto":"A few people chuckling softly, light amused laughter, wordless.","dur":3},
+ {"nome":"plateia-vaia","cat":"plateia","texto":"Crowd booing and groaning in disappointment, playful, wordless.","dur":3},
+ {"nome":"plateia-tensao","cat":"plateia","texto":"Audience murmuring tensely, low anxious crowd chatter, indistinct and wordless.","dur":8,"loop":true},
+ {"nome":"plateia-silencio","cat":"plateia","texto":"Large audience in suspenseful silence: a few coughs, chairs creaking, quiet breathing. No voices.","dur":6,"loop":true},
+ {"nome":"plateia-comemora","cat":"plateia","texto":"Crowd erupting in celebration: cheers, applause and whistles all at once, wordless, short burst.","dur":4},
+ {"nome":"plateia-aww","cat":"plateia","texto":"Audience going 'awww' in sympathy together, soft and wordless.","dur":2.5},
+ {"nome":"plateia-tambor","cat":"plateia","texto":"Drumroll on a snare drum building suspense, ending with a cymbal crash.","dur":4},
+ {"nome":"trans-nuvem","cat":"transicoes","texto":"Airy whoosh of flying fast through a cloud, soft wind rush, short.","dur":1.2},
+ {"nome":"trans-fumaca","cat":"transicoes","texto":"Thick smoke billowing past the camera with a muffled rumble whoosh, short.","dur":1.2},
+ {"nome":"trans-papel","cat":"transicoes","texto":"Large blueprint paper unrolling and snapping flat, paper swoosh, short.","dur":1},
+ {"nome":"trans-warp","cat":"transicoes","texto":"Sci-fi warp jump: rising whoosh then a soft boom, stars stretching, short.","dur":1.5},
+ {"nome":"trans-agua","cat":"transicoes","texto":"Big wave splash washing across the screen, water whoosh, short.","dur":1.2},
+ {"nome":"trans-engrenagem","cat":"transicoes","texto":"Mechanical gears turning quickly and locking with a clunk, short.","dur":1}
+]

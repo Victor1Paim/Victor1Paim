@@ -79,7 +79,7 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `sino` | 3.0 s | 0.0 s |  | vasa | Old ship bell rung three times on deck, outdoors near the sea. |
 | `telefone-toca` | 2.48 s | 0.35 s |  | indiana | Vintage 1930s desk telephone bell ringing twice, then the receiver picked up with a click. |
 
-## transicoes (8)
+## transicoes (14)
 
 | nome | dur | pico | loop | origem | descrição |
 |---|---|---|---|---|---|
@@ -89,6 +89,12 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `impacto` | 1.48 s | 0.76 s |  | vasa | Cinematic transition: reverse whoosh into a deep boom hit, short. |
 | `reverse-whoosh` | 1.0 s | 0.34 s |  | biblioteca (lista de desejos) | Reverse whoosh sucking in, short, clean. |
 | `riser` | 2.0 s | 1.11 s |  | biblioteca (lista de desejos) | Rising tension riser whoosh building up for two seconds, ends abruptly. |
+| `trans-agua` | 1.2 s | 0.22 s |  | biblioteca (lista de desejos) | Big wave splash washing across the screen, water whoosh, short. |
+| `trans-engrenagem` | 1.0 s | 0.12 s |  | biblioteca (lista de desejos) | Mechanical gears turning quickly and locking with a clunk, short. |
+| `trans-fumaca` | 1.2 s | 0.3 s |  | biblioteca (lista de desejos) | Thick smoke billowing past the camera with a muffled rumble whoosh, short. |
+| `trans-nuvem` | 1.2 s | 0.11 s |  | biblioteca (lista de desejos) | Airy whoosh of flying fast through a cloud, soft wind rush, short. |
+| `trans-papel` | 1.0 s | 0.4 s |  | biblioteca (lista de desejos) | Large blueprint paper unrolling and snapping flat, paper swoosh, short. |
+| `trans-warp` | 1.48 s | 0.0 s |  | biblioteca (lista de desejos) | Sci-fi warp jump: rising whoosh then a soft boom, stars stretching, short. |
 | `whoosh-digital` | 1.0 s | 0.26 s |  | sonda | Fast digital whoosh diving into a computer screen, short glitchy swoosh. |
 | `whoosh-sobe` | 0.8 s | 0.37 s |  | vasa | Quick cartoon whoosh swipe, a card sliding up fast, clean, no music. |
 
@@ -111,6 +117,25 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `suspense` | 2.0 s | 0.02 s |  | sonda | Short low ominous suspense sting, a single deep note with tension, cinematic, no music melody. |
 | `tick-tock` | 3.0 s | 2.6 s |  | biblioteca (lista de desejos) | Clock ticking fast, tense countdown. |
 | `traco` | 1.2 s | 0.86 s |  | vasa | Quick marker drawing a dashed line on paper, short swooshy scribble. |
+
+## plateia (14)
+
+| nome | dur | pico | loop | origem | descrição |
+|---|---|---|---|---|---|
+| `palmas-auditorio` | 6.0 s | 2.19 s |  | biblioteca (lista de desejos) | Big theater audience applause, enthusiastic clapping building and fading. No voices, no music. |
+| `palmas-ovacao` | 6.0 s | 0.41 s |  | biblioteca (lista de desejos) | Huge standing ovation: thunderous applause with whistles and cheers, stadium-like. No words, no music. |
+| `palmas-poucas` | 4.0 s | 2.91 s |  | biblioteca (lista de desejos) | Small group of people clapping politely, about ten people, indoor room. No voices. |
+| `plateia-aaah` | 2.0 s | 0.28 s |  | biblioteca (lista de desejos) | Crowd gasping in shock together, sharp collective inhale, wordless. |
+| `plateia-aww` | 2.48 s | 0.33 s |  | biblioteca (lista de desejos) | Audience going 'awww' in sympathy together, soft and wordless. |
+| `plateia-comemora` | 4.0 s | 1.2 s |  | biblioteca (lista de desejos) | Crowd erupting in celebration: cheers, applause and whistles all at once, wordless, short burst. |
+| `plateia-oooh` | 3.0 s | 0.59 s |  | biblioteca (lista de desejos) | Audience reacting with a long amazed 'oooh' together, wordless, impressed. |
+| `plateia-risada` | 4.0 s | 1.17 s |  | biblioteca (lista de desejos) | Studio audience laughing warmly together, wordless laughter, then settling. |
+| `plateia-risadinha` | 3.0 s | 0.81 s |  | biblioteca (lista de desejos) | A few people chuckling softly, light amused laughter, wordless. |
+| `plateia-silencio` | 6.0 s | 5.83 s | sim | biblioteca (lista de desejos) | Large audience in suspenseful silence: a few coughs, chairs creaking, quiet breathing. No voices. |
+| `plateia-tambor` | 4.0 s | 2.32 s |  | biblioteca (lista de desejos) | Drumroll on a snare drum building suspense, ending with a cymbal crash. |
+| `plateia-tensao` | 8.0 s | 5.94 s | sim | biblioteca (lista de desejos) | Audience murmuring tensely, low anxious crowd chatter, indistinct and wordless. |
+| `plateia-vaia` | 3.0 s | 0.36 s |  | biblioteca (lista de desejos) | Crowd booing and groaning in disappointment, playful, wordless. |
+| `vivas-multidao` | 4.0 s | 2.8 s |  | biblioteca (lista de desejos) | Excited crowd cheering and hooting in celebration, outdoors, wordless. No music. |
 
 ## aviacao (12)
 

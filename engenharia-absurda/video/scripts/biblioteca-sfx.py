@@ -44,7 +44,7 @@ for f in sorted(glob.glob(f"{BASE}/*/sfx/*.mp3")) + sorted(glob.glob(f"{LIB}/_de
 json.dump(dict(sorted(cat.items())), open(f"{LIB}/catalogo.json", "w"), ensure_ascii=False, indent=1)
 linhas = ["# Biblioteca de efeitos sonoros", "", "Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json`, ponha `\"dir\": \"public/sfx\"` e",
           "`\"s\": \"<categoria>/<nome>\"` (ex.: `transicoes/whoosh-sobe`). Pico = onde o som bate mais forte (alinhe ao quadro do evento).", ""]
-for c in list(CAT) + ["aviacao", "guerra", "espaco", "materiais", "obras", "outros"]:
+for c in list(CAT) + ["plateia", "aviacao", "guerra", "espaco", "materiais", "obras", "outros"]:
     itens = [(k, v) for k, v in cat.items() if v["categoria"] == c]
     if not itens: continue
     linhas += [f"## {c} ({len(itens)})", "", "| nome | dur | pico | loop | origem | descrição |", "|---|---|---|---|---|---|"]
