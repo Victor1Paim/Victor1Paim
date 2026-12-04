@@ -46,3 +46,14 @@ Regras do usuário (inegociáveis): **áudio limpo, sem sons desnecessários, se
 ## Credenciais
 - OpenAI: segredo do ambiente antigo `Victor1Paim` (Bearer). Sem créditos em 03/12/2026.
 - Gemini: variável `GEMINI_API_KEY` no ambiente `Victor1Paim-gemini`, enviada em `x-goog-api-key`. Nunca commitar a chave.
+
+## Efeitos sonoros (ElevenLabs) — desde o 001 v3
+- Gerar: lista `public/<video>/sfx/lista.json` → `python3 scripts/sfx.py public/<video>/sfx < lista.json`
+  (modelo `eleven_text_to_sound_v2`; chave injetada pelo proxy em api.elevenlabs.io — nunca no repositório;
+  a chave é a que começa com `sk_`, não o ID de 64 caracteres). Pedir sempre "no music, no voices".
+- Mixar: `cues.json` (efeito, início, fim, alvo LUFS, fades) → `python3 scripts/mix-sfx.py cues.json in.mp4 out.mp4`.
+  Vídeo copiado (sem re-render). Cada efeito nivelado ao seu alvo; o leito abaixa sozinho sob a voz
+  (sidechain ratio 3, release 350 ms); voz +1 dB; limiter 0,84 → total ≈ −14 LUFS.
+- Alvos que funcionaram no Vasa: leitos (mar, murmúrio, museu) −31 a −33 LUFS; impactos (vento, água, vivas,
+  naufrágio) −20 a −22; corrida −22. Efeito só onde a cena mostra a fonte; insertos 2D ficam sem leito.
+- Conferir: transcrição faster-whisper idêntica à da versão sem efeitos; loudness final −14 ±0,5.
