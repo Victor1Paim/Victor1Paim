@@ -129,6 +129,23 @@ export const TAKOYAKI_NOTA_2: StoryProps = {
   ],
 };
 
+// Story final do takoyaki: ordem natural (apresenta o bolinho → pede → prova → nota → polvo → pergunta final)
+export const TAKOYAKI_COMPLETO: StoryProps = {
+  ...TAKOYAKI,
+  efeitos: [
+    { tipo: "mensagem", ate: 2.6, nome: "bolinho de polvo no Japão", texto: "Você teria coragem?", emoji: "🐙" },
+    { tipo: "local", de: 2.9, ate: 6.0, texto: "OSAKA, JAPÃO" },
+    { tipo: "fig", v: 1, t: 3.9, dur: 0.95, emoji: "🐙", x: 840, y: 560, tam: 220 },
+    { tipo: "fig", v: 1, t: 6.7, dur: 1.7, emoji: "🏆", x: 830, y: 520, tam: 200 },
+    { tipo: "fig", v: 1, t: 15.1, dur: 1.0, emoji: "🤔", x: 830, y: 560, tam: 200 },
+    { tipo: "punch", v: 1, t: 15.15, ate: 1.12, dur: 0.9 },
+    { tipo: "selo", v: 2, t: 12.15, ate: 14.4, linhas: ["NOTA", "8,5"], topo: 600 },
+    { tipo: "estrelas", v: 2, t: 12.2, x: 865, y: 745 },
+    { tipo: "fig", v: 2, t: 18.5, dur: 2.0, emoji: "🐙", x: 830, y: 520, tam: 220 },
+    { tipo: "enquete", v: 1, t: 19.8 },
+  ],
+};
+
 export const Root: React.FC = () => (
   <>
     <Composition id="Takoyaki" component={Story} durationInFrames={duracao(TAKOYAKI.segs)} fps={FPS} width={1080} height={1920} defaultProps={TAKOYAKI} />
@@ -137,5 +154,6 @@ export const Root: React.FC = () => (
     <Composition id="TakoyakiNota" component={Story} durationInFrames={duracao(TAKOYAKI_NOTA.segs)} fps={FPS} width={1080} height={1920} defaultProps={TAKOYAKI_NOTA} />
     <Composition id="OsakaRio2" component={Story} durationInFrames={duracao(OSAKA_RIO_2.segs)} fps={FPS} width={1080} height={1920} defaultProps={OSAKA_RIO_2} />
     <Composition id="TakoyakiNota2" component={Story} durationInFrames={duracao(TAKOYAKI_NOTA_2.segs)} fps={FPS} width={1080} height={1920} defaultProps={TAKOYAKI_NOTA_2} />
+    <Composition id="TakoyakiCompleto" component={Story} durationInFrames={duracao(TAKOYAKI_COMPLETO.segs)} fps={FPS} width={1080} height={1920} defaultProps={TAKOYAKI_COMPLETO} />
   </>
 );
