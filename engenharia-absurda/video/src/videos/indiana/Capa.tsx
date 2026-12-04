@@ -8,7 +8,7 @@ const C = IDENTIDADE.cores, MONT = "Montserrat";
 const sombra = (px: number) => `0 ${px}px 0 ${C.tinta}`;
 
 export const CapaIndiana: React.FC<{ titulo?: string; destaque?: string; selo?: string }> = ({
-  titulo = "GIRARAM UM PRÉDIO", destaque = "COM 600 DENTRO", selo = "E O CAFÉ NEM MEXEU",
+  titulo = "GIRARAM UM PRÉDIO COM", destaque = "600 PESSOAS DENTRO", selo = "E O CAFÉ NEM MEXEU",
 }) => (
   <AbsoluteFill style={{ background: "#1d4f91" }}>
     <Img src={staticFile("capas/indiana-1000.png")} style={{ position: "absolute", inset: 0, width: 1080, height: 1920, objectFit: "cover" }} />
@@ -23,7 +23,7 @@ export const CapaIndiana: React.FC<{ titulo?: string; destaque?: string; selo?: 
     {/* título */}
     <div style={{ position: "absolute", top: 290, width: "100%", textAlign: "center", fontFamily: MONT, fontWeight: 800, lineHeight: 0.95, letterSpacing: -2 }}>
       <div style={{ fontSize: 118, color: "#ffffff", textShadow: sombra(8), padding: "0 40px" }}>{titulo}</div>
-      <div style={{ display: "inline-block", fontSize: 104, color: C.tinta, background: C.capacete, padding: "4px 28px 10px", marginTop: 24, transform: "rotate(-3deg)", boxShadow: sombra(10), border: `6px solid ${C.tinta}`, whiteSpace: "nowrap" }}>{destaque}</div>
+      <div style={{ display: "inline-block", fontSize: Math.min(104, Math.round(1420 / destaque.length)), color: C.tinta, background: C.capacete, padding: "4px 28px 10px", marginTop: 24, transform: "rotate(-3deg)", boxShadow: sombra(10), border: `6px solid ${C.tinta}`, whiteSpace: "nowrap" }}>{destaque}</div>
     </div>
     {/* detalhe: o café parado */}
     <div style={{ position: "absolute", right: 50, top: 1220, width: 400, height: 400, borderRadius: "50%", overflow: "hidden", border: `12px solid ${C.tinta}`, boxShadow: "0 14px 0 rgba(0,0,0,.35)" }}>
