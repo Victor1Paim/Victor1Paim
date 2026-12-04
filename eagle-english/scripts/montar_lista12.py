@@ -126,7 +126,7 @@ def main(pasta):
         for w, s, e in cache[fid]:
             falas_t.append((t + s, t + e, w))
         return d
-    rep = int(cfg.get("repetir", 1)); resp = []   # resp: (início, fim) de cada resposta (todas as repetições)
+    rep = int(cfg.get("repetir", 2)); resp = []   # resp: (início, fim) de cada resposta (todas as repetições)
 
     t = 0.15
     for i, it in enumerate(itens):
@@ -173,7 +173,7 @@ def main(pasta):
             novo = nrev - 1
         e = {"selo": cfg.get("selo", "@eagle.english.br"), "palavra": palavra_em(x),
              "itens": [itens[k]["en"] if k < nrev else "" for k in range(n)], "novo": novo, "timer": tim}
-        if cfg.get("traducao"):
+        if cfg.get("traducao", True):
             e["trad"] = [it.get("pt", "") for it in itens]
         return e
     passo = 1 / 15
@@ -207,7 +207,7 @@ def main(pasta):
         sh("-ss", "3", "-i", str(clipes_fundo(cfg)[0]), "-frames:v", "1", "-vf", "scale=1080:1920", str(cap))
         dc = {"selo": cfg.get("selo", "@eagle.english.br"), "titulo": cfg.get("capa", "Como se diz…\nem inglês?"),
               "itens": [""] * n, "novo": -1, "timer": None, "fundo": cap.as_uri(), "sub": cfg.get("capa_sub", "")}
-        if cfg.get("traducao"):
+        if cfg.get("traducao", True):
             dc["trad"] = [""] * n
         pg2 = nav.new_page(viewport={"width": 1080, "height": 1920})
         pg2.add_init_script(f"window.DADOS = {json.dumps(dc, ensure_ascii=False)};")
@@ -225,7 +225,7 @@ def main(pasta):
     for _x in q.glob("*.png"):   # libera disco: os quadros já viraram a camada .mov
         _x.unlink()
     bg = trilha_fundo(post, cfg, trechos, total)
-    pers = camada_personagem(v, sons, total, timers, resp, fx["tique"]) if cfg.get("personagem") else None
+    pers = camada_personagem(v, sons, total, timers, resp, fx["tique"]) if cfg.get("personagem", True) else None
 
     # ÁUDIO: falas + tiques, loudness -14 LUFS em duas passadas
     ent, fil = [], []

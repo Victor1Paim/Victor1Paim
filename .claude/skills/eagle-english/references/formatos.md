@@ -17,6 +17,9 @@ Rodar tudo em fila num script bash em segundo plano (`nohup bash fila.sh > fila.
 
 ## Lista 12 (19h seg/sex) — modelo `posts/2026-12-04_lista12-emocoes`
 1. `lista.json`: 12 itens `{en, pt, q, r}`, tema único, `contagem` 2.0, `respiro` 0.4, `reganchos` 3/6/11, `cta`, `fundo_inicio`.
+   **Formato novo (04/12, aprovado):** `"personagem": true` (personagem jeans no canto inferior direito narrando),
+   `"repetir": 2` (resposta falada 2x) e `"traducao": true` (tradução `pt` ao lado da resposta; cronômetro deitado).
+   São o padrão do script; `false`/`1` voltam ao modelo antigo.
 2. `falas.json`: `perguntas_pt` (todas numa fala), `respostas_en` (todas numa fala, modelo lite), `rg1..3`, `cta`, e
    `q1..q12`/`r1..r12` com `"recorte": true`.
 3. Fila:
@@ -27,7 +30,7 @@ python3 scripts/recortar_whisper.py $P/audio/respostas_en.wav en $P/audio/r "<re
 python3 scripts/montar_lista12.py $P
 python3 scripts/montar_cta_produto.py anexar $P <pc_variante>
 ```
-4. Conferir as 12 respostas no Whisper `base.en`. Sem personagem.
+4. Conferir as 12 respostas no Whisper `base.en`. Fundo sempre o mar (Maldivas). Vídeo fica ~1 min 45 s + CTA.
 
 ## ABC (19h qua/dom) — modelo `posts/2026-11-29_abc-na-rua`
 `abc.json` (3 rodadas, opções A/B/C, certa variando de letra, erradas = tradução literal plausível) + `falas.json` →

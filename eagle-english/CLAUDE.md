@@ -448,3 +448,10 @@ produto no meio; no fim a imagem cheia (story) do Eagle Primeira Classe sobe. `c
   Classe e foram para o Kit Viagem (order bump). CTA trocado (pedido do usuário): "áudios pra treinar" → "mapas mentais" (lousa do pc_viagem, fala c2
   regerada, imagem final da Cena que ensina) e mockup `assets/meme/produto.png` = "10 aulas + 7 materiais" (sem Cola/Checklist). Refeitos: cenas 01/02,
   meme-07 e memes 04/05/06. Nunca mais prometer áudio na Primeira Classe.
+
+## LISTA 12 NOVA (04/12/2026, pedido e aprovação do usuário — manda sobre "Lista 12 = SEMPRE SEM PERSONAGEM")
+Personagem próprio (jeans) pequeno no canto inferior direito narrando (boca pelo volume, pensando no cronômetro, joinha depois da
+resposta; aponta só na 1ª fala e na última resposta), resposta em inglês falada 2x e tradução em verde ao lado de cada linha
+("I'm fine. = estou bem"), cronômetro deitado embaixo da palavra; fundo de mar mantido. Padrão do `montar_lista12.py`
+(`personagem`/`repetir`/`traducao` no lista.json; `false`/`1` voltam ao antigo). Template do canto: `templates/personagem_canto.html`.
+Primeiro publicado: Lista 12 Emoções (04/12, 19h).

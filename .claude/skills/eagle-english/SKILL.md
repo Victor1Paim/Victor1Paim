@@ -56,7 +56,7 @@ Idioma com o usuário: português do Brasil, direto e curto. Trabalhar dentro de
 - **Pronúncia escrita simples**: minúsculas, sem hífen, acento só para guiar ("ái fíl gúd", "uók", "mêibi nékst táim").
 - Toda frase em inglês ganha a tradução em português.
 - Contradições/dicas têm que ser verdadeiras. No ABC, as erradas são traduções literais plausíveis ("I'm delayed").
-- Personagem próprio (SVG, roupa **jeans**) no Verbo, ABC, Nativo e stories. **Lista 12 nunca tem personagem.**
+- Personagem próprio (SVG, roupa **jeans**) no Verbo, ABC, Nativo e stories. **Lista 12 (04/12): personagem pequeno no canto narrando + resposta 2x + tradução ao lado, fundo de mar.**
 - Capas não revelam respostas.
 
 ### Voz (regra fixa)
