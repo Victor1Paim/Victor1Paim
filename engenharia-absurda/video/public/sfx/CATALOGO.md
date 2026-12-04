@@ -3,10 +3,11 @@
 Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json`, ponha `"dir": "public/sfx"` e
 `"s": "<categoria>/<nome>"` (ex.: `transicoes/whoosh-sobe`). Pico = onde o som bate mais forte (alinhe ao quadro do evento).
 
-## ambiente (12)
+## ambiente (13)
 
 | nome | dur | pico | loop | origem | descrição |
 |---|---|---|---|---|---|
+| `autodromo` | 12.0 s | 10.09 s | sim | gimli | Small racetrack on race day: go-karts buzzing around in the distance, crowd chatter and cheering on bleachers, |
 | `carro` | 3.0 s | 2.01 s | sim | sonda | Small cartoon car driving along, light engine putter, playful. |
 | `cidade-antiga` | 12.0 s | 8.89 s | sim | biblioteca (lista de desejos) | 19th century city street: horse carriages on cobblestones, distant bells. No voices. |
 | `escritorio` | 15.0 s | 0.52 s | sim | indiana | 1930s telephone exchange office room tone: switchboard cable plugs clicking, soft distant telephone bells, pap |
@@ -60,12 +61,13 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `vento1` | 4.0 s | 1.5 s |  | vasa | Sudden strong gust of wind filling large canvas sails with a deep whoosh, wooden ship hull and masts creaking  |
 | `vento2` | 5.0 s | 3.17 s |  | vasa | Violent gust of wind slamming canvas sails, heavy wooden ship groaning and creaking loudly as it heels over, r |
 
-## maquinas-estruturas (14)
+## maquinas-estruturas (15)
 
 | nome | dur | pico | loop | origem | descrição |
 |---|---|---|---|---|---|
 | `alerta` | 1.48 s | 1.47 s |  | sonda | Mission control warning beep, three short urgent electronic beeps. |
 | `fanfarra` | 2.48 s | 0.97 s |  | vasa | Short royal brass fanfare, two baroque trumpets, triumphant, outdoors, about two seconds. |
+| `guardrail-arrasta` | 4.0 s | 0.68 s |  | gimli | Heavy airplane nose scraping along asphalt and a metal guardrail, grinding metal screech with sparks, slowing  |
 | `guindaste` | 4.0 s | 0.12 s |  | vasa | Old salvage crane winch cranking and heavy chains clinking, water dripping off a lifted wreck, outdoors at sea |
 | `macaco` | 4.0 s | 1.56 s |  | indiana | Heavy screw jacks being cranked, metal ratcheting clicks and a deep strain of a massive structure, steel rolle |
 | `mesa-arrasta` | 3.0 s | 0.36 s |  | indiana | Wooden table being pushed slowly across a floor, gentle scraping, cartoon. |
@@ -98,7 +100,7 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `whoosh-digital` | 1.0 s | 0.26 s |  | sonda | Fast digital whoosh diving into a computer screen, short glitchy swoosh. |
 | `whoosh-sobe` | 0.8 s | 0.37 s |  | vasa | Quick cartoon whoosh swipe, a card sliding up fast, clean, no music. |
 
-## graficos-ui (15)
+## graficos-ui (16)
 
 | nome | dur | pico | loop | origem | descrição |
 |---|---|---|---|---|---|
@@ -113,6 +115,7 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `linha` | 3.0 s | 2.34 s |  | sonda | Soft electronic drawing sound, a line being traced on a radar screen, gentle rising synth tone. |
 | `linha-cai` | 1.0 s | 0.0 s |  | indiana | Old telephone line going dead: a short click followed by a flat disconnected tone, short. |
 | `ouro` | 1.48 s | 0.19 s |  | vasa | Bright golden shimmer sparkle, magical twinkling chime swell, short, cartoon. |
+| `pagina-papel` | 1.0 s | 0.17 s |  | gimli | Paper note being snapped and shown, quick paper rustle, short. |
 | `pop` | 0.48 s | 0.03 s |  | vasa | Single clean cartoon pop, bubbly, short. |
 | `suspense` | 2.0 s | 0.02 s |  | sonda | Short low ominous suspense sting, a single deep note with tension, cinematic, no music melody. |
 | `tick-tock` | 3.0 s | 2.6 s |  | biblioteca (lista de desejos) | Clock ticking fast, tense countdown. |
