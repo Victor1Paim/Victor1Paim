@@ -17,6 +17,10 @@
    pedaço e vira pontilhado — erro do Vasa 001).
 11. Superestruturas (castelos, cabines) seguem a curva do casco; caixa reta mais larga que o casco aparece "colada".
 12. Câmera sempre ≥ 1,5 m de cordas, mastros e amuradas (atravessar cordame = erro do Vasa 001).
+13. **Superfícies finas (casco, muretas, conveses) com `side: DoubleSide`** e pontas fechadas (roda de proa,
+    espelho de popa): senão somem quando vistas pelo avesso (erro do Vasa 001).
+14. **Nunca duas superfícies na mesma altura** (piso sobre estrutura): a de baixo termina alguns cm antes, senão
+    pisca de um quadro para o outro (z-fighting).
 9. Cuidado com objeto colado na lente (cabrestante do Vasa): checar cada câmera com fotograma de 0,5×.
 
 ## Observações da referência
