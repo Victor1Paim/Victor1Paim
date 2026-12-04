@@ -7,6 +7,7 @@ import { Indiana, INDIANA_FRAMES } from "./videos/indiana/Indiana";
 import { CapaIndiana } from "./videos/indiana/Capa";
 import { Sonda, SONDA_FRAMES } from "./videos/sonda/Sonda";
 import { Gimli, GIMLI_FRAMES } from "./videos/gimli/Gimli";
+import { Bc1, Bc2, BC1_FRAMES, BC2_FRAMES } from "./videos/bc/Bc";
 import { TransicoesDemo, TRANS_DEMO_FRAMES } from "./lib/Transicoes";
 import { useCurrentFrame } from "remotion";
 const Demo: React.FC = () => <TransicoesDemo f={useCurrentFrame()} />;
@@ -19,6 +20,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="BridgeShort" component={BridgeShort} durationInFrames={BRIDGE_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Indiana002" component={Indiana} durationInFrames={INDIANA_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="TransicoesDemo" component={Demo} durationInFrames={TRANS_DEMO_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="BcParte1" component={Bc1} durationInFrames={BC1_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="BcParte2" component={Bc2} durationInFrames={BC2_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Gimli004" component={Gimli} durationInFrames={GIMLI_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Sonda003" component={Sonda} durationInFrames={SONDA_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Vasa001" component={Vasa001} durationInFrames={VASA001_FRAMES} fps={30} width={1080} height={1920} />
