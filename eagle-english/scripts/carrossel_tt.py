@@ -29,8 +29,8 @@ def main(pasta):
         x.unlink()
     from playwright.sync_api import sync_playwright
     with sync_playwright() as pw:
-        cam = os.environ.get("CHROMIUM_PATH")
-        nav = pw.chromium.launch(executable_path=cam) if cam else pw.chromium.launch()
+        cam = os.environ.get("CHROMIUM_PATH", "/opt/pw-browsers/chromium")
+        nav = pw.chromium.launch(executable_path=cam) if os.path.isfile(cam) else pw.chromium.launch()
         for i, s in enumerate(slides, inicio):
             pg = nav.new_page(viewport={"width": 1080, "height": 1440})
             pg.add_init_script(f"window.DADOS = {json.dumps(s, ensure_ascii=False)};")
