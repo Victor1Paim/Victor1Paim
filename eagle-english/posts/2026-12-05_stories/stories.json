@@ -1,0 +1,20 @@
+{
+ "dia": "sáb 05/12",
+ "tipo_cta": "viagem (link oferta)",
+ "frases": [],
+ "fundo_inicio": 43,
+ "frames": [
+  {
+   "html": "<div class='t' style='top:330px;font-size:76px'>No restaurante<br>lá fora, você<br><span class='am'>pede sozinho</span>? 🍔✈️</div><div class='vazio' style='top:720px;height:380px;border:none;color:transparent'></div>",
+   "personagem": {"pose": "pensando", "pes": 1880, "largura": 280}
+  },
+  {
+   "html": "<div class='selo'>CHEGUE FALANDO ✅</div><div class='t' style='top:430px;font-size:64px'>Leve na <span class='am'>bagagem</span>:</div><div class='caixa c-am' style='top:580px;font-size:52px'>frase pronta pra cada situação</div><div class='caixa c-pr' style='top:720px;font-size:52px'>pronúncia escrita do jeito que se lê</div><div class='caixa c-br' style='top:860px;font-size:52px'>aula curtinha, no celular</div><div class='caixa c-mr' style='top:1020px;font-size:46px'>Eagle Primeira Classe ✈️</div>",
+   "personagem": {"pose": "confiante", "pes": 1880, "largura": 260}
+  },
+  {
+   "html": "<div class='t' style='top:340px;font-size:70px'>Pagamento único,<br><span class='am'>sem mensalidade</span> 🦅</div><div class='t' style='top:600px;font-size:48px'>Veja tudo que vem no curso</div><div class='vazio' style='top:760px;height:200px;border:none;color:transparent'></div>",
+   "personagem": {"pose": "feliz", "pes": 1880, "largura": 280}
+  }
+ ]
+}
