@@ -1,0 +1,79 @@
+# Montagem: transições, câmera e impacto
+
+Fonte: pesquisa "Direção, montagem e implementação para vídeos curtos verticais de engenharia animada" (Manus,
+04/12/2026; original em `engenharia-absurda/pesquisa/`). Os números são **pontos de partida para testar**, não
+benchmarks comprovados. A 30 fps, 1 q = 33 ms. Implementação: `video/src/lib/montagem.ts`.
+
+## Regras decididas
+1. **Corte seco é o padrão.** Corte na pausa da fala quando muda a ideia, **no pico do gesto** quando a ação conduz
+   (testar ±1–3 q). Transição estilizada só quando acrescenta orientação, contraste ou sentido.
+2. **Cota por vídeo de 60 s:** 2–4 transições estilizadas, 1–3 acentos de impacto (freeze, câmera lenta, punch-in
+   ou tremor) e **no máximo 1 flash** (fotossensibilidade). Em cada impacto, no máximo 2 sinais juntos
+   (ex.: tremor + texto em estalo; nunca tremor + flash + aberração + linhas + texto).
+3. **Duração dos planos:** 15–45 q (0,5–1,5 s) em sequência rápida; 45–90 q (1,5–3 s) quando a ação ou o diagrama
+   pede leitura. Variar; nunca cortar num intervalo fixo. Mudança de linguagem visual (escala, direção, composição,
+   diagrama ou silêncio visual) a cada 3–6 s; não precisa ser efeito.
+4. **Gramática de plano:** geral vertical para situar → inteiro/médio para a ação → detalhe para o mecanismo →
+   reação/subjetivo para a consequência. Contra-plongée = poder/escala; plongée = fragilidade.
+5. **Escala antes do movimento:** coisa gigante sempre com pessoa ou objeto conhecido no mesmo quadro, linhas
+   verticais e primeiro plano; tilt/grua até revelar; parar o movimento o bastante para ler.
+6. **Geografia:** manter eixo (180°), direção de tela e linha de olhar entre planos; cruzar o eixo só de propósito.
+   Eye trace: o ponto de interesse do plano seguinte começa perto de onde o anterior terminou.
+7. **Vertical de verdade:** compor em 9:16 (não recortar horizontal); sujeito e texto na faixa central; nada de
+   panorâmica lateral longa que deixa o sujeito escapar; sem FOV extremo em rosto; legenda nunca sobre a ação
+   essencial.
+8. **J-cut / L-cut:** o som (ambiente ou fala) da cena seguinte entra 6–15 q antes do corte (J), ou o da anterior
+   continua 6–15 q depois (L). Em vez de transição visual, muitas vezes basta isso.
+9. **Fato x visualização:** diagrama que é esquemático leva rótulo ("esquema"); não desenhar mecanismo, força ou
+   número sem fonte.
+10. **Determinismo:** todo estado deriva do quadro (nada de relógio ou deltas acumulados); mudar FOV →
+    `updateProjectionMatrix()`.
+
+## Catálogo de transições (30 fps)
+| Técnica | Quando | Duração / curva | Risco |
+|---|---|---|---|
+| Corte seco / no movimento | padrão; no pico do gesto | instantâneo, ajustar ±1–3 q | pose ou direção incoerente confunde |
+| Match cut | ligar forma, cor, posição, escala ou movimento (ex.: xícara → prédio visto de cima) | forma legível 2–4 q de cada lado | sem alinhamento parece erro |
+| Whip pan (chicote) | ligar lugares com energia | acelera 4–8 q, corta no borrão máximo, desacelera 4–8 q (ease-in cúbico / ease-out) | direção e velocidade dos dois planos precisam bater |
+| Zoom-through | entrar num objeto e sair na cena seguinte | aproxima 6–12 q até ocluir, revela e desacelera 6–12 q | atravessar geometria (near-plane) |
+| Wipe por objeto em 1º plano | algo da cena cobre a tela (poste, viga, pessoa) | oclusão 6–15 q | objeto sem motivo chama atenção |
+| Máscara geométrica | troca de capítulo/insert | 6–15 q | enfeite sem função |
+| Morph | duas formas com pontos correspondentes | 8–20 q | forma "derrete" |
+| Smash cut | contraste brusco (calmo → caos) | corte seco após pausa | perde força se repetido |
+| Flash | acento de impacto | pico 1–2 q | fotossensibilidade: 1 por vídeo no máximo |
+| Glitch | quebra de realidade | 2–6 q | atrapalha texto/rosto |
+
+## Movimentos de câmera (pontos de partida)
+| Movimento | Comunica | Parâmetros |
+|---|---|---|
+| Tilt / grua vertical | altura, escala | tilt 20–45° ou grua 0,5–1,5 m em 48–72 q |
+| Push-in | atenção, descoberta | avança 5–12 % da distância em 24–48 q, ease-in/out |
+| Pull-back | revelar contexto/escala | recua 10–20 % em 36–72 q, desacelera no fim |
+| Travelling lateral | paralaxe, acompanhar | 5–15 % da largura em 24–48 q |
+| Órbita / arco | mudar a relação espacial | 15–45° em 48–96 q |
+| Dolly zoom (Vertigo) | desorientação proposital (a virada) | dolly 5–10 % da distância com zoom que compensa |
+| Câmera na mão | urgência | ±0,2–0,7° e 0,2–1 % do quadro, envelope curto |
+| Subjetiva (POV) | alinhar o olhar com a ação | 24–48 q como insert |
+| Lente | — | equivalente 35–50 mm (FOV vertical ~27–38° no 9:16) para médio/close; 24–28 mm (~46–53°) para escala |
+
+## Impacto
+- **Punch-in:** mola de 1 → 1,18 (zoom da câmera), com limite; usar na reação ou no número.
+- **Tremor:** determinístico, `exp(−idade/τ)`, 2 senos de frequência fixa, deslocamento limitado; zera depois da
+  janela (≈ 7 q, como na lei 7).
+- **Freeze:** 4–8 q entre preparação e resultado. **Câmera lenta / speed ramp:** acelera no deslocamento,
+  desacelera no ponto que informa.
+- Aberração cromática e linhas de velocidade são acento, nunca tratamento contínuo.
+
+## Receita (molde) de 60 s
+0–3 s pergunta visual em andamento (push-in sutil) → 3–7 s situar com escala (tilt/grua) → 7–12 s plano médio do
+mecanismo (segurar para ler) → 12–18 s diagrama em camadas (corte guiado pela fala) → 18–24 s vista de cima,
+estados inicial e final (órbita curta ou whip motivado) → 24–31 s número com punch-in → 31–39 s o movimento
+principal (speed ramp moderado) → 39–46 s detalhe (zoom-through só com continuidade) → 46–52 s comparação
+antes/depois (corte simples, tempo de leitura) → 52–57 s recapitulação em 3 batidas (J/L cut) → 57–60 s fecho
+com câmera quieta e pergunta.
+
+## Referências de montagem (só o princípio, nunca a obra)
+Kurzgesagt (progressão de escala guiada pela narração), The Infographics Show (máscaras geométricas como
+transição), Real Engineering (órbita/aproximação revelando componentes), Animagraffs (vista explodida em ordem
+causal e volta ao conjunto), The B1M (barras e grades legíveis), Mark Rober (replay da ação em velocidades
+diferentes com seta), TED-Ed (metáfora visual, duplicação para escala).
