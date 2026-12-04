@@ -89,7 +89,14 @@ const blocos = (ps: Palavra[]) => {
     const liga = /^(a|o|as|os|de|da|do|um|uma|don|e|que|pra|com|no|na|em|se|é|tem|essa|esse)$/i.test(p.w); // não termina bloco em palavra de ligação
     if (!prox || cur.length >= 5 || (cur.length >= 4 && !liga) || /[.,!?]$/.test(p.w) || (prox.a - p.b > 0.3 && !liga)) { out.push(cur); cur = []; }
   });
-  return out;
+  // bloco de uma palavra curta (ex.: o "1" de "número 1") gruda no anterior quando vem logo depois
+  const junto: Palavra[][] = [];
+  for (const b of out) {
+    const ant = junto[junto.length - 1];
+    if (ant && b.length === 1 && b[0].w.replace(/[.,!?]/g, "").length <= 3 && b[0].a - ant[ant.length - 1].b < 0.4) ant.push(b[0]);
+    else junto.push(b);
+  }
+  return junto;
 };
 const Legenda: React.FC<{ f: number; itens: { ini: number; fim: number; ws: string[] }[]; destaques: string[] }> = ({ f, itens, destaques }) => {
   const it = itens.find((x) => f >= x.ini && f < x.fim);

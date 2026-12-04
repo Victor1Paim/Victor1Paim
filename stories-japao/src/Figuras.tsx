@@ -120,16 +120,16 @@ export const GanchoMensagem: React.FC<{ f: number; ate: number; nome: string; te
   const letras = digitando ? 0 : Math.min(texto.length, Math.floor((f - 16) * 2.2));
   return (
     <AbsoluteFill style={{ top: 280, alignItems: "center" }}>
-      <div style={{ opacity: 1 - sai, transform: `translateY(${(1 - ent) * 90 - sai * 50}px) scale(${0.85 + 0.15 * ent})`, width: 860 }}>
-        <div style={{ fontFamily: MONT, fontWeight: 800, fontSize: 28, color: "#fff", opacity: 0.9, marginLeft: 30, marginBottom: 8, textShadow: "0 2px 4px rgba(0,0,0,.6)" }}>{nome}</div>
+      <div style={{ opacity: 1 - sai, transform: `translateY(${(1 - ent) * 90 - sai * 50}px) scale(${0.85 + 0.15 * ent})`, maxWidth: 980 }}>
+        <div style={{ fontFamily: MONT, fontWeight: 800, fontSize: 38, color: "#fff", opacity: 0.95, marginLeft: 30, marginBottom: 8, textShadow: "0 2px 4px rgba(0,0,0,.6)" }}>{nome}</div>
         <div style={{ display: "inline-block", background: "#fff", borderRadius: 44, borderBottomLeftRadius: 10, padding: digitando ? "26px 36px" : "24px 38px",
-          boxShadow: "0 10px 24px rgba(0,0,0,.35)", fontFamily: MONT, fontWeight: 800, fontSize: 56, color: "#141217", letterSpacing: -1, maxWidth: 900, whiteSpace: "nowrap" }}>
+          boxShadow: "0 10px 24px rgba(0,0,0,.35)", fontFamily: MONT, fontWeight: 800, fontSize: 56, color: "#141217", letterSpacing: -1, whiteSpace: "nowrap" }}>
           {digitando ? (
             <span style={{ display: "flex", gap: 14 }}>
               {[0, 1, 2].map((i) => <span key={i} style={{ width: 22, height: 22, borderRadius: 11, background: "#8a8a93", transform: `translateY(${Math.sin(f / 3 - i * 0.9) * 6}px)` }} />)}
             </span>
           ) : (
-            <>{texto.slice(0, letras)}{letras >= texto.length && emoji ? <span style={{ fontFamily: EMOJI }}> {emoji}</span> : null}</>
+            <>{texto.slice(0, letras)}{letras >= texto.length && emoji ? <span style={{ fontFamily: EMOJI, fontSize: "0.85em" }}> {emoji}</span> : null}</>
           )}
         </div>
       </div>
