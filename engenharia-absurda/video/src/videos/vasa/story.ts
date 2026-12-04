@@ -123,9 +123,9 @@ const F = (s: number) => Math.round(s * FPS);
 const CAMS: Record<number, Key[]> = {
   // 1: no referencial do navio
   1: [
-    { f: 0, dur: 1, curva: "linear", pos: [-12.6, DECK + 2.0, 3.9], look: [-3, DECK + 1.1, -1.2], fov: 48 },
-    { f: 18, dur: 40, curva: "pico", pos: [-13.0, DECK + 6.4, 4.3], look: [-4.5, DECK + 0.5, -0.6], fov: 52 },
-    { f: 95, dur: 50, curva: "pico_suave", pos: [-12.5, DECK + 2.7, -4.0], look: [-3.5, DECK + 1.0, 1.0], fov: 48 },
+    { f: 0, dur: 1, curva: "linear", pos: [-11.0, DECK + 2.0, 2.8], look: [-2, DECK + 1.1, -1.2], fov: 50 },
+    { f: 18, dur: 40, curva: "pico", pos: [-11.0, DECK + 6.4, 2.6], look: [-3.5, DECK + 0.5, -0.6], fov: 56 },
+    { f: 95, dur: 50, curva: "pico_suave", pos: [-11.0, DECK + 2.7, -2.8], look: [-2.5, DECK + 1.0, 1.0], fov: 50 },
   ],
   2: [
     { f: 150, dur: 1, curva: "linear", pos: [30, 19, 10], look: [-10, 5.5, 0], fov: 40 },

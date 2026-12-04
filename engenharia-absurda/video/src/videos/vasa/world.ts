@@ -50,6 +50,32 @@ const halfB = (x: number) => {
 };
 /** seção: [y, fator de boca] da quilha à borda (tumblehome: mais larga em y=2 que no convés) */
 const SEC: [number, number][] = [[-4.4, 0.04], [-3.4, 0.42], [-2.0, 0.78], [0, 0.97], [2.0, 1.0], [DECK, 0.9], [DECK + 1.15, 0.86]];
+const secK = (y: number) => {
+  for (let i = 0; i < SEC.length - 1; i++) if (y <= SEC[i + 1][0]) { const k = (y - SEC[i][0]) / (SEC[i + 1][0] - SEC[i][0]); return SEC[i][1] + (SEC[i + 1][1] - SEC[i][1]) * k; }
+  return SEC[SEC.length - 1][1];
+};
+/** faixa contínua colada no costado entre y0 e y1 (uma peça só: o contorno não desenha segmentos) */
+const faixaGeo = (side: 1 | -1, y0: number, y1: number, x0 = -23.6, x1 = 22.2, off = 0.04) => {
+  const pos: number[] = [], uv: number[] = [], idx: number[] = [];
+  const xs: number[] = []; for (let x = x0; x <= x1 + 1e-6; x += 0.4) xs.push(Math.min(x1, x));
+  xs.forEach((x, i) => { for (const y of [y0, y1]) { pos.push(x, y, side * (halfB(x) * secK(y) + off)); uv.push(i / 4, y); } });
+  for (let i = 0; i < xs.length - 1; i++) { const a = i * 2; if (side > 0) idx.push(a, a + 2, a + 1, a + 1, a + 2, a + 3); else idx.push(a, a + 1, a + 2, a + 1, a + 3, a + 2); }
+  const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute("uv", new THREE.Float32BufferAttribute(uv, 2));
+  g.setIndex(idx); g.computeVertexNormals(); return g;
+};
+/** sólido que segue a boca do casco (castelos): de x0 a x1, largura halfB(x)*k, de y0 a y1 */
+const solidoCasco = (x0: number, x1: number, y0: number, y1: number, k: number) => {
+  const xs: number[] = []; for (let x = x0; x <= x1 + 1e-6; x += 0.5) xs.push(Math.min(x1, x));
+  const pos: number[] = [], idx: number[] = [];
+  xs.forEach((x) => { const w = halfB(x) * k; pos.push(x, y0, -w, x, y1, -w, x, y1, w, x, y0, w); });
+  for (let i = 0; i < xs.length - 1; i++) { const a = i * 4, b = a + 4; for (let j = 0; j < 3; j++) idx.push(a + j, b + j, a + j + 1, a + j + 1, b + j, b + j + 1); }
+  const n = (xs.length - 1) * 4; idx.push(0, 1, 2, 0, 2, 3, n, n + 2, n + 1, n, n + 3, n + 2);
+  const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); g.setIndex(idx);
+  const ng = g.toNonIndexed(); ng.computeVertexNormals();
+  const p = ng.attributes.position as THREE.BufferAttribute, uvs: number[] = [];
+  for (let i = 0; i < p.count; i++) uvs.push(p.getX(i) / 1.2, (p.getY(i) + p.getZ(i)) / 1.2);
+  ng.setAttribute("uv", new THREE.Float32BufferAttribute(uvs, 2)); return ng;
+};
 const hullGeo = (side: 1 | -1) => {
   const xs: number[] = []; for (let x = -24; x <= 22.6 + 1e-6; x += 0.6) xs.push(Math.min(22.6, x));
   const pos: number[] = [], uv: number[] = [], idx: number[] = [];
@@ -122,7 +148,7 @@ const vento = (p: Pen, v: number) => {
   }
 };
 /** 30 marinheiros: posição no navio (x) e fileira; z vem da corrida */
-const CREW = Array.from({ length: 30 }, (_, i) => ({ i, x: -11.2 + (i % 10) * 1.0 + Math.floor(i / 10) * 0.33 + (hh(i, 1) - 0.5) * 0.3, lane: Math.floor(i / 10), lag: hh(i, 4) * 0.22 + Math.floor(i / 10) * 0.06 }));
+const CREW = Array.from({ length: 30 }, (_, i) => ({ i, x: -9.6 + (i % 10) * 0.95 + Math.floor(i / 10) * 0.33 + (hh(i, 1) - 0.5) * 0.3, lane: Math.floor(i / 10), lag: hh(i, 4) * 0.22 + Math.floor(i / 10) * 0.06 }));
 
 export class World {
   root = new THREE.Group();
@@ -187,7 +213,7 @@ export class World {
 
     // ---- cais e cidade ----
     const b = new Batch();
-    const cobble = lam("cobbleHD", () => ({ map: cobbleHD() }));
+    const cobble = lam("cobbleHD", () => ({ map: cobbleHD(), color: "#a9a69f" }));
     const wall = lam("caisHD", () => ({ map: stoneHD("caisHD", ["#c9bcaa", "#bfb19f", "#d1c5b4", "#b8aa97"], "#958776") }));
     const timber = lam("beamHD", () => ({ map: beamHD() }));
     b.add(quadUp(-160, 160, 13, 60, 80, 23.5, D0 + 0.01), cobble);
@@ -209,7 +235,7 @@ export class World {
     for (let x = -50; x <= 50; x += 10) for (const zz of [-24, 24]) mb.add(boxGeo(V(x - 0.5, -4.6, zz - 0.5), V(x + 0.5, 40, zz + 0.5), 2), paredeM); // pilares
     // passarelas de visitação com guarda-corpo, nos dois lados
     for (const zz of [-11.5, 11.5]) { mb.add(boxGeo(V(-40, 1.0, zz - 1.4), V(40, 1.3, zz + 1.4), 2), pisoM); mb.add(boxGeo(V(-40, 1.3, zz - (zz > 0 ? 1.4 : -1.3) - 0.05), V(40, 2.4, zz - (zz > 0 ? 1.4 : -1.3) + 0.05), 1), paredeM); }
-    mb.build(this.museu); this.museu.visible = false; R.add(this.museu);
+    mb.build(this.museu, false); this.museu.visible = false; R.add(this.museu);
 
     // ---- o navio ----
     const S = this.ship, sb = new Batch();
@@ -239,11 +265,11 @@ export class World {
       g.setAttribute("position", new THREE.Float32BufferAttribute(p, 3)); g.setAttribute("uv", new THREE.Float32BufferAttribute(u, 2)); g.setIndex(ii); g.computeVertexNormals();
       sb.add(g, darkWood);
       // corrimão dourado no topo da amurada
-      for (let i = 0; i < xs.length - 1; i += 1) sb.add(boxGeo(V(xs[i], DECK + 1.12, s * halfB(xs[i]) * 0.87 - 0.16), V(xs[i + 1], DECK + 1.24, s * halfB(xs[i]) * 0.87 + 0.04)), gold);
+      sb.add(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(xs.map((x) => V(x, DECK + 1.2, s * (halfB(x) * 0.87 - 0.06)))), 120, 0.08, 6, false), gold); // corrimão contínuo
     }
     // castelo de popa (tombadilho) e painel da popa
     const wq = halfB(-20) * 0.86;
-    sb.add(boxGeo(V(-24.2, DECK, -wq), V(-15.5, QDECK, wq), 1.2), darkWood);
+    sb.add(boxGeo(V(-24.2, DECK, -wq), V(-15.5, QDECK - 0.06, wq), 1.2), darkWood); // abaixo do assoalho (sem z-fighting)
     sb.add(boxGeo(V(-24.3, QDECK - 0.05, -wq), V(-15.5, QDECK, wq), 2.4), deckM);
     const gb = new Batch(); // ouro da popa: grupo próprio para "aparecer" no plano 5
     gb.add(boxGeo(V(-24.6, 0.8, -3.6), V(-24.2, QDECK + 1.6, 3.6), 0), blue); // painel da popa (pintado)
@@ -255,9 +281,14 @@ export class World {
     for (let k = -2; k <= 2; k++) { gb.add(boxGeo(V(-24.9, QDECK + 2.0, k * 1.4 - 0.32), V(-24.3, QDECK + 3.3 + (k === 0 ? 0.8 : 0), k * 1.4 + 0.32)), gold); gb.add(new THREE.SphereGeometry(0.36, 10, 8).translate(-24.6, QDECK + 3.6 + (k === 0 ? 0.8 : 0), k * 1.4), gold); }
     gb.build(this.goldG); S.add(this.goldG); this.goldMat = gold as THREE.MeshPhongMaterial;
     // castelo de proa baixo + gurupés + figura de proa (leão dourado = bloco)
-    sb.add(boxGeo(V(15.5, DECK, -halfB(17) * 0.85), V(21, DECK + 1.6, halfB(17) * 0.85), 1.2), darkWood);
+    sb.add(solidoCasco(15.5, 21, DECK, DECK + 1.6, 0.86), darkWood); // castelo de proa seguindo o casco
     sb.add(cyl(0.45, 0.22, 16, V(20.5, DECK + 1.2, 0), V(34, DECK + 7.5, 0)), darkWood);
-    sb.add(boxGeo(V(22.2, DECK - 1.6, -0.55), V(25.5, DECK + 0.5, 0.55)), gold);
+    { // leão dourado da proa: corpo, cabeça, juba e patas
+      const corpo = new THREE.CapsuleGeometry(0.55, 2.2, 6, 12); corpo.rotateZ(Math.PI / 2 - 0.5); corpo.translate(23.6, DECK - 0.4, 0); sb.add(corpo, gold);
+      sb.add(new THREE.SphereGeometry(0.62, 16, 12).translate(25.0, DECK + 0.55, 0), gold);
+      sb.add(new THREE.TorusGeometry(0.62, 0.26, 8, 18).rotateY(Math.PI / 2).translate(24.85, DECK + 0.55, 0), gold);
+      for (const z of [-0.35, 0.35]) sb.add(new THREE.CapsuleGeometry(0.16, 0.7, 4, 8).rotateZ(-0.6).translate(24.7, DECK - 0.5, z), gold);
+    }
     // portinholas: duas fileiras, tampas vermelhas abertas para cima, bocas de canhão
     const ub = new Batch(); // 2ª fileira: grupo próprio para "brotar" no plano 5
     for (const s of [1, -1]) for (const [y0, y1] of [[1.0, 1.75], [2.7, 3.45]]) for (let x = -13; x <= 13; x += 2.6) {
@@ -268,11 +299,7 @@ export class World {
     }
     ub.build(this.upper); S.add(this.upper);
     // faixa dourada e vermelha no costado
-    for (const s of [1, -1]) for (let i = 0; i < xs.length - 1; i++) {
-      const z0 = s * halfB(xs[i]) * 0.99;
-      sb.add(boxGeo(V(xs[i], 4.0, z0 - 0.05), V(xs[i + 1], 4.25, z0 + 0.05)), gold);
-      sb.add(boxGeo(V(xs[i], 0.25, s * halfB(xs[i]) * 0.97 - 0.05), V(xs[i + 1], 0.45, s * halfB(xs[i]) * 0.97 + 0.05)), red);
-    }
+    for (const s of [1, -1] as const) { sb.add(faixaGeo(s, 3.95, 4.25), gold); sb.add(faixaGeo(s, 0.22, 0.48), red); } // faixas contínuas
     // escotilhas, cabrestante, rolos de corda
     for (const x of [5]) { sb.add(boxGeo(V(x - 1.1, DECK, -1.0), V(x + 1.1, DECK + 0.35, 1.0), 0.6), darkWood); sb.add(boxGeo(V(x - 0.9, DECK + 0.35, -0.8), V(x + 0.9, DECK + 0.38, 0.8)), black); }
     sb.add(cyl(0.55, 0.45, 1.2, V(7, DECK, -3.3), V(7, DECK + 1.2, -3.3), 12), darkWood);
@@ -362,7 +389,7 @@ export class World {
     K.sky.c.forEach((h, i) => untone(h, su["c" + i].value));
     const e = K.sky.e.map((d) => THREE.MathUtils.degToRad(d)); su.e.value.set(e[1], e[2], e[3], e[4]);
     this.sky.position.copy(cam.position);
-    if (museu) { untone("#2a2530", this.fog.color); this.fog.near = 25; this.fog.far = 140; } else { untone(L.fog, this.fog.color); this.fog.near = 40; this.fog.far = 420; }
+    if (museu) { untone("#4a4050", this.fog.color); this.fog.near = 40; this.fog.far = 220; } else { untone(L.fog, this.fog.color); this.fog.near = 40; this.fog.far = 420; }
     scene.fog = this.fog; scene.background = null;
     for (const m of this.clouds) m.lookAt(cam.position.x, m.position.y, cam.position.z);
     const Wu = this.WU, wc = K.water;
@@ -465,7 +492,7 @@ export class World {
     }
     if (id === 4 || id === 5) {
       // o rei: convencido; abre o braço para o navio em "orgulho"; ri em "muitos canhões"; sorrisão no ouro
-      const [kx, kz] = id === 4 ? [3.4, 15.2] : [-1.5, 14.6];
+      const [kx, kz] = id === 4 ? [3.4, 15.2] : [4.0, 19.5];
       const rex: Expr = id === 4 ? (t > W.orgulho - lead ? "grin" : "smug") : t > W.estatuas - lead ? "grin" : t > W.muitos - lead ? "laugh" : "smug";
       const wave = id === 4 ? clamp01((t - (W.orgulho - lead)) / 0.3) : 0.7 + 0.3 * Math.sin(t * 5);
       out.places.push(person(cam, { i: 400, o: REI.o, okey: "rei" }, kx, D0, kz, { side: false, mirror: false }, { expr: rex, mode: "stand", wave, blink: lidAt(t, 400, [W.orgulho, W.muitos, W.estatuas]), look: -1 }, { expr: rex }));
