@@ -437,14 +437,14 @@ export class World {
       for (let i = 0; i < 5; i++) { const x = RUA[0] + CASA_X - 20 + ((t * 1.3 + i * 9) % 40); p(100 + i, VIZINHO[i % 3], `viz${i % 3}`, x, 0.15, 12.5 + (i % 2) * 1.6, i % 2 ? "whistle" : "neutral", { look: 1 }); }
       if (parte === 2 && id === "8") { // as três visitas à porta da casa
         const quem: [number, Outfit, string][] = [[W2.pm, PM, "pm"], [W2.energia, ELETRICISTA, "elet"], [W2.vigilancia, FISCAL, "fisc"]];
-        quem.forEach(([tq, o, k], i) => { if (t > tq - 0.6 && t < tq + 2.6) p(110 + i, o, k, RUA[0] + CASA_X - 1.2 + i * 0.1, 0.15, 21.0, t > W2.ninguem - lead ? "smile" : "neutral", { look: 0 }); });
-        p(115, CAVADOR[0], "dono", RUA[0] + CASA_X + 1.0, 0.15, 21.2, t > W2.ninguem - lead ? "smug" : "smile", { look: -1 });
+        quem.forEach(([tq, o, k], i) => { if (t > tq - 0.6 && t < tq + 2.6) p(110 + i, o, k, RUA[0] + CASA_X - 2.45 + i * 0.05, 0.15, 20.9, t > W2.ninguem - lead ? "smile" : "neutral", { look: 0 }); });
+        p(115, CAVADOR[0], "dono", RUA[0] + CASA_X - 1.35, 0.15, 21.25, t > W2.ninguem - lead ? "smug" : "smile", { look: -1 });
       }
       if (parte === 2 && (id === "4" || id === "11")) for (let i = 0; i < 4; i++) p(120 + i, BANCARIO[i % 2], `banc${i % 2}`, RUA[0] + BC_X - 6 + i * 3.6, 0.15, -21, "neutral");
     }
     if (s.lugar === "quarto") {
-      if (parte === 1) p(130, CAVADOR[0], "cav0", QUARTO[0] - 0.9, 0, 0.6, t > W1.pa - lead ? "stern" : "suspicious", { look: 1 });
-      else if (id === "3") { p(131, CAVADOR[1], "cav1", QUARTO[0] - 1.2, 0, 0.8, "grin"); p(132, CAVADOR[2], "cav2", QUARTO[0] + 0.4, 0, 1.4, "laugh"); }
+      if (parte === 1) p(130, CAVADOR[0], "cav0", QUARTO[0] - 0.25, 0, 1.35, t > W1.pa - lead ? "stern" : "suspicious", { look: 1 });
+      else if (id === "3") { p(131, CAVADOR[1], "cav1", QUARTO[0] - 0.7, 0, 1.6, "grin"); p(132, CAVADOR[2], "cav2", QUARTO[0] + 0.5, 0, 1.75, "laugh"); }
     }
     if (s.lugar === "tunel") {
       const ox = TUNEL[0];
@@ -452,11 +452,11 @@ export class World {
       if (parte === 1 && id === "12") for (let i = 0; i < 3; i++) p(143 + i, CAVADOR[i % 3], `cav${i}`, ox + 1.6 + i * 1.1, 0, (i - 1) * 0.4, t > W1.semana - lead ? "smug" : "suspicious", { look: 0 }, 0.92);
       if (parte === 2 && id === "1") p(146, CAVADOR[2], "cav2", ox + 0.6, 0, 0.3, "stern", {}, 0.92);
       if (parte === 2 && id === "2") for (let i = 0; i < 6; i++) p(150 + i, CAVADOR[i % 3], `cav${i % 3}`, ox + 22 + i * 4.5, 0, (i % 2 ? 0.3 : -0.3), i % 3 ? "grin" : "stern", { look: -1, wave: 0.4 + 0.3 * Math.sin(t * 6 + i) }, 0.92);
-      if (parte === 2 && id === "6") for (let i = 0; i < 2; i++) p(160 + i, PF, "pf", ox + 14 + i * 2 + (t - 18.2) * 2.4, 0, (i ? 0.3 : -0.3), "suspicious", { look: -1 }, 0.92);
+      if (parte === 2 && id === "6") for (let i = 0; i < 2; i++) p(160 + i, PF, "pf", ox + 14 + i * 2 + (t - 18.2) * 2.4, 0, (i ? 0.3 : 0.36), "suspicious", { look: -1 }, 0.92);
     }
     if (s.lugar === "cofre") {
-      if (parte === 2 && id === "5") for (let i = 0; i < 3; i++) p(170 + i, BANCARIO[i % 2], `banc${i % 2}`, COFRE[0] - 2.4 + i * 2.2, 0, 2.6, t > W2.buraco - lead ? (i % 2 ? "shock" : "nervous") : "neutral", { look: 0 });
-      if (parte === 2 && id === "12") for (let i = 0; i < 2; i++) p(175 + i, PF, "pf", COFRE[0] - 1.5 + i * 3, 0, 2.2, "stern");
+      if (parte === 2 && id === "5") for (let i = 0; i < 3; i++) p(170 + i, BANCARIO[i % 2], `banc${i % 2}`, COFRE[0] + [-2.7, 2.4, 1.5][i], 0, [1.3, 1.7, 3.4][i], t > W2.buraco - lead ? (i % 2 ? "shock" : "nervous") : "neutral", { look: 0 });
+      if (parte === 2 && id === "12") for (let i = 0; i < 2; i++) p(175 + i, PF, "pf", COFRE[0] + (i ? 2.2 : -2.3), 0, i ? 2.6 : 3.0, "stern");
     }
     if (s.lugar === "estrada") {
       p(180, PRF, "prf", ESTRADA[0] + 7.2, 0, 3.0, t > W2.tres - lead ? "shock" : "suspicious", { look: -1 });
