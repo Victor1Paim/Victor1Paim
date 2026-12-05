@@ -409,7 +409,7 @@ depois de o usuário decidir como (aprovar antes ou automático). Se o token sum
   A mídia precisa estar commitada e com push (usa raw.githubusercontent).
 - Token novo (03/12, usuário do sistema "Conversions API System User", validade Nunca) já tem instagram_manage_insights e ads_management.
   Página do Facebook "English Eagle" id 1468837552975125. NUNCA clicar/pedir "Anular tokens" (derruba o token em uso).
-- **Conta de anúncios (03/12):** act_1176198348135834 "Eagle English BR" (BRL, America/Sao_Paulo, ativa, R$ 0 gasto, orçamento mínimo diário R$ 5,62). Sem campanhas e SEM Pixel ligado a ela ainda. Campanhas: criar sempre PAUSADAS e só ativar com o "aprovado" do usuário.
+- **Conta de anúncios (03/12):** act_1176198348135834 "Eagle English BR" (BRL, America/Sao_Paulo, ativa, R$ 0 gasto, orçamento mínimo diário R$ 5,62). Sem campanhas. **Pixel (05/12): 2778028599303901 "Eagle English BR"**, criado pela API nesta conta; instalado no site (PageView, ViewContent, Lead no quiz) e a colar em cada produto da Cakto (InitiateCheckout + Purchase saem da Cakto; o site NÃO dispara InitiateCheckout pra não duplicar). Token da API de Conversões: gerar no Gerenciador de Eventos e colar só no painel da Cakto (nunca no chat/repo). Campanhas: criar sempre PAUSADAS e só ativar com o "aprovado" do usuário.
 - **Webhook no Vercel (03/12, PAUSADO a pedido do usuário):** `api/instagram.js` no projeto eagle-viagem (branch estudio-ofertas, pasta
   ofertas/projetos/eagle-english/pagina; deploy `npx vercel@latest deploy --prod --yes` de /home/user/estudio-ofertas/...). Env no Vercel:
   IG_VERIFY_TOKEN (cópia em <scratchpad>/ig_verify.token), META_PAGE_TOKEN (ok). App da Meta "Eagle Automação" id **2765025143967753**;

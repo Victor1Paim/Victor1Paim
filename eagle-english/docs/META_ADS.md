@@ -65,7 +65,7 @@ produto aparecendo no celular, CTA único. Feitos com IA (pessoa e cenas) — d�
 ## 5. O que precisa estar pronto ANTES de ligar (checklist)
 - [ ] Gerenciador de Negócios + conta de anúncios + forma de pagamento (usuário).
 - [ ] Instagram @eagle.english.br conectado à conta de anúncios (usuário).
-- [ ] **Pixel**: criar no Gerenciador de Eventos e mandar o ID (usuário) → eu coloco no site (`/` e `/oferta`, eventos PageView,
+- [x] **Pixel** 2778028599303901 criado (05/12, API). Antes: criar no Gerenciador de Eventos e mandar o ID (usuário) → eu coloco no site (`/` e `/oferta`, eventos PageView,
       ViewContent, Lead no fim do quiz) e o usuário cola o mesmo ID na Kiwify (Produto → Pixel), que dispara InitiateCheckout e Purchase.
 - [ ] Verificar o domínio na Meta (eagle-viagem.vercel.app ou domínio próprio — domínio próprio é melhor para anúncio).
 - [ ] Order bump na Kiwify (decisão do usuário: qual produto e preço).
