@@ -455,3 +455,10 @@ resposta; aponta só na 1ª fala e na última resposta), resposta em inglês fal
 ("I'm fine. = estou bem"), cronômetro deitado embaixo da palavra; fundo de mar mantido. Padrão do `montar_lista12.py`
 (`personagem`/`repetir`/`traducao` no lista.json; `false`/`1` voltam ao antigo). Template do canto: `templates/personagem_canto.html`.
 Primeiro publicado: Lista 12 Emoções (04/12, 19h).
+
+## ENTREGA DOS INFOPRODUTOS NO DRIVE (05/12/2026, pedido do usuário)
+Pasta do Drive do usuário com 1 subpasta por produto (Bagagem de mão, Eagle fé, Eagle fé essencial, Eagle primeira classe, Kit viagem).
+**Áudios SEMPRE em blocos (ZIP), nunca avulsos**, para facilitar o upload na Cakto: cada ZIP ≤ ~7,3 MB (limite do conector: 10 MB/chamada),
+nome `Audios_<Produto>_<n>_de_<N>_mapas_<a>-<b>.zip`, em subpasta "Áudios em pacotes (ZIP)". Kit Viagem: 100 áudios → 6 ZIPs (feito).
+Eagle Fé / Essencial: mesma regra quando os áudios ficarem prontos. Vídeo acima do limite: não comprimir; avisar e mandar o original
+ao usuário (SendUserFile), que sobe ele mesmo. Nada de arquivo de produto no repo (público).
