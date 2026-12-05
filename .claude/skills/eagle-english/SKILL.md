@@ -36,6 +36,17 @@ Idioma com o usuário: português do Brasil, direto e curto. Trabalhar dentro de
 
 ## 2. Grade diária (3 posts + stories)
 
+> **SEMANA DE TESTE 06–12/12 (plano do Muse, aceito em 05/12) — manda sobre a grade abaixo até 12/12:**
+> 1 Reel por dia às **18h30**, ~50 s (teto 55 s), **1 ideia por Reel**, pronúncia escrita na tela no 1º segundo.
+> Sem carrossel, sem Aula, nunca 2 posts no mesmo dia. Stories do produto seguem às 12h. Roteiro de cada dia em
+> `docs/CALENDARIO.md` (erro comum · escola × vida real · pares mínimos · imigração · tradução literal · TOP 5 · Natal).
+> Montagem: `montar_verbo.py` com `"selo"` (ex.: "ERRO COMUM 1/3") e `"capa"` próprios (modelo
+> `posts/2026-12-06_erro-comum-1-idade`); TOP 5 pode usar `montar_lista12.py` com `"decrescente"`. Sem clipe de produto.
+> Palavra-chave VIAGEM (09 e 11/12): o direct do robô manda as 9 frases prometidas + quiz — as frases dos vídeos têm
+> que ser exatamente as do `respostas_instagram.json`. Aviso às 17h59; publicação 18h30 com "aprovado".
+> **Julgar depois de 12/12**: mediana dos 7 Reels × linha de base 24/11–05/12 (n = 23: views 1.898, tempo médio 14 s,
+> skip 52%, follows 7). Prontos adiados (Aula 17 em diante, Caderno falado #2, Não confunda #2, Cena 01) voltam em 13/12.
+
 | Hora | O quê | Rodízio |
 |---|---|---|
 | **09h / 19h** | **Aula do verbo** (série "1 verbo por dia · 100 dias") e **vídeo da noite** TROCAM de horário (teste de 04/12): dia do mês **ímpar** = aula 9h + vídeo 19h · **par** = vídeo 9h + aula 19h | comparar views/salvos das aulas da manhã × noite depois de ~2 semanas e fixar o melhor |

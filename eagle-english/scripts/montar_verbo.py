@@ -96,7 +96,7 @@ def main(pasta):
     v = post / "video"; q = v / "quadros"; q.mkdir(parents=True, exist_ok=True)
     for x in q.glob("*.png"):
         x.unlink()
-    aula = f"AULA {cfg['aula']}"
+    aula = cfg.get("selo") or f"AULA {cfg['aula']}"   # (05/12) outros Reels de 1 ideia usam "selo" no lugar de "AULA N"
     from playwright.sync_api import sync_playwright
     with sync_playwright() as pw:
         cam = os.environ.get("CHROMIUM_PATH")
@@ -135,9 +135,11 @@ def main(pasta):
         cap = v / "_capa_fundo.jpg"
         sh("-ss", "3", "-i", str(clipes_fundo(cfg)[0]), "-frames:v", "1", "-vf", "scale=1080:1920", str(cap))
         st = estado(int(0.5 * FPS)); st.update(fundo=cap.as_uri(), legenda=[], pose="aponta", pose_ant="aponta", aponta=0.75, k=1, boca=0,
-                                               caixas=[{"t": cfg["verbo"], "cor": "am", "g": True},
-                                                       {"t": cfg["significado"], "cor": "br"},
-                                                       {"t": "1 verbo por dia · 100 dias", "cor": "vm"}])
+                                               caixas=[{"t": c[0], "cor": c[1], "g": "g" in c[2:], "min": "min" in c[2:]} for c in cfg["capa"]]
+                                               if cfg.get("capa") else   # (05/12) capa própria: [["texto", "cor", "g"?], …]
+                                               [{"t": cfg["verbo"], "cor": "am", "g": True},
+                                                {"t": cfg["significado"], "cor": "br"},
+                                                {"t": "1 verbo por dia · 100 dias", "cor": "vm"}])
         pg.evaluate("s => window.render(s)", st); pg.wait_for_timeout(300); pg.screenshot(path=str(v / "capa.png")); cap.unlink()
         nav.close()
 

@@ -63,13 +63,15 @@ Os antigos com mascote (sorvete, prova de comidas, passeio, grande/pequeno etc.)
 | qui 03/12 | Aula 14 · TELL | 19h ABC #7 (na farmácia; no lugar da cena de filme, sem vídeo no Drive) | PRONÚNCIA ✗/✓ #1 (pronto) | ✅ ✅ ✅ |
 | sex 04/12 | Aula 15 · FEEL | Lista 12: emoções | A PRONÚNCIA É IGUAL #1 (pronto) | ✅ ✅ ✅ |
 | sáb 05/12 | Aula 16 · LOOK | 19h MEME 04 (Chaves, pronto) | INICIANTE × NATIVO #2 | ✅ ✅ ✅ |
-| dom 06/12 | Aula 17 · NEED (19h, 54 s sem clipe de produto) | 09h Caderno falado #2 (em casa, 44 s sem clipe) | NÃO CONFUNDA #2 + stories (prontos) | ✅ ✅ ✅ |
-| seg 07/12 | Aula 18 · FIND | VIAGEM #1 (teste 05/12): "Você sabe responder o agente da imigração?" 6 perguntas do agente + resposta curta, ≤ 60 s | CADERNO #4 | 🎬 🎬 🎬 |
-| ter 08/12 | Aula 19 · LEAVE | 19h VIAGEM #2: "Você sabe fazer o check-in no hotel?" 6 falas da recepção + resposta, ≤ 60 s (meme 05 na reserva) | REPITA #7 | 🎬 🎬 🎬 |
-| qua 09/12 | Aula 20 · PUT | Lista 12: frases de mãe | PRONÚNCIA ✗/✓ #2 | 🎬 🎬 🎬 |
-| qui 10/12 | Aula 21 · BUY | 19h CENA 01 (plataforma, pronto: posts/2026-12-10_cena-01-plataforma) | REPITA (qui, 05/12: Repita salva mais; emoji vira especial) | 🎬 ✅ 🎬 |
-| sex 11/12 | Aula 22 · EAT | TOP 5 #1 (teste): "5 frases pra usar na ceia de Natal" contagem 5→1 + autoteste, ≤ 55 s | CADERNO #5 | 🎬 🎬 🎬 |
-| sáb 12/12 | Aula 23 · DRINK | 19h LISTA 12: respostas pra "How are you?" (autoteste; meme 06 na reserva) | REPITA #8 | 🎬 🎬 🎬 |
+| **SEMANA DE TESTE 06–12/12 (plano Muse de 05/12): 1 Reel por dia às 18h30, ~50 s, 1 ideia, pronúncia escrita no 1º segundo. SEM carrossel, SEM aula, SEM 2 posts no mesmo dia. Stories do produto continuam (12h).** | | | |
+| dom 06/12 | 18h30 ERRO COMUM 1/3: "I have 30 years" ❌ → "I'm 30 years old" ✅ (posts/2026-12-06_erro-comum-1-idade) · CTA comentar a idade em inglês | — | stories (prontos) | 🎬 |
+| seg 07/12 | 18h30 ESCOLA × VIDA REAL: "I do not know" → "I dunno" (ái dânôu) · CTA comentar ARONÔU | — | stories | 🎬 |
+| ter 08/12 | 18h30 PARES MÍNIMOS (quiz, pausa e responde): THREE × TREE ("thrí" × "trí"; troquei beach × bitch: palavrão na tela/voz derruba entrega e foge do tom família) · CTA ACERTEI/ERREI | — | stories | 🎬 |
+| qua 09/12 | 18h30 GUIA DE SITUAÇÃO: imigração — "What's the purpose of your trip?" → "I'm here on vacation." + "I'll stay for ten days." + "I'm staying at a hotel." ≤ 55 s · CTA palavra-chave VIAGEM (direct manda as frases) | — | stories | 🎬 |
+| qui 10/12 | 18h30 TRADUÇÃO LITERAL: "I have a doubt" ❌ → "I have a question" ✅ · CTA comentar QUESTION | — | stories | 🎬 |
+| sex 11/12 | 18h30 TOP 5 frases de viagem (5→1): Is it far? · How much is this? · Where is the station? · Where can I get a taxi? · Could you speak slowly, please? (troquei as que já usamos: bathroom, can I have, I need help) · CTA VIAGEM | — | stories | 🎬 |
+| sáb 12/12 | 18h30 NATAL, 1 frase de uso: responder "Merry Christmas!" com "Merry Christmas to you too!" (méri krísmâs tu iú tú) + "Happy holidays!" — "Merry Christmas" sozinho já saiu em 15/11 · CTA comentar NATAL + marcar alguém | — | stories | 🎬 |
+| (Prontos que ficam para depois do teste: Aula 17 NEED, Caderno falado #2, Não confunda #2, Cena 01. A série de aulas desliza 7 dias: Aula 17 em 13/12. A grade de 13/12 em diante só volta depois de julgar o teste, com os números de 13/12.) | | | |
 | dom 13/12 | Aula 24 · SLEEP | Caderno falado #3 | A PRONÚNCIA É IGUAL #2 | 🎬 🎬 🎬 |
 | seg 14/12 | Aula 25 · READ | TOP 5 #2: "5 frases que salvam qualquer viagem" contagem 5→1, ≤ 55 s | CADERNO #6 | 🎬 🎬 🎬 |
 | ter 15/12 | Aula 26 · MEET | 19h MEME 07 (fala rápido, Cena que ensina, pronto: posts/2026-12-15_meme-07-fala-rapido) | REPITA #9 | 🎬 ✅ 🎬 |

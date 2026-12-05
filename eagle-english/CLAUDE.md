@@ -472,3 +472,12 @@ ao usuário (SendUserFile), que sobe ele mesmo. Nada de arquivo de produto no re
 - 06/12: Aula 17 (54 s) e Caderno falado #2 (44 s) trocados para a versão sem clipe (a com clipe ficou como final_com_cta.mp4, fora do git).
 - 05/12 (2ª rodada Muse): confirma duração (Aula 4 de 68 s no próprio pico fez 4,9 mil views; r = -0,86 duração × views). Carrossel: Repita é o que mais salva; Iniciante × Nativo saiu do rodízio; quinta 12h vira Repita. Horário manhã × noite sem diferença (teste segue); seguidores online com pico 18h–21h. Horas do Muse vêm em -08:00 (somar 5h).
 - 05/12 (tendências do nicho, Muse): testes VIAGEM (situação real, pergunta do agente + resposta) em 07 e 08/12 e TOP 5 (contagem 5→1) em 11 e 14/12; Ano Novo 16/12 como frase de uso. Regras na skill, seção 3B. Avaliar em 19/12.
+
+## 05/12 (noite) — Semana de teste 06–12/12 (plano de 7 dias do Muse)
+- Aceito o plano: 1 Reel/dia às 18h30 (pico de seguidores online 18–21h), ~50 s, 1 ideia, pronúncia escrita no 1º
+  segundo; carrosséis e aulas pausados na semana; nada de 2 posts no mesmo dia; meme fora.
+- Ajustes nossos ao plano: pares mínimos THREE × TREE no lugar de beach × bitch (palavrão); frases já usadas trocadas
+  (Merry Christmas sozinho, Where is the bathroom, Can I have, I need help, How old are you); pronúncia no nosso padrão
+  ("ái rév", "áim târti íers ôuld"); VIAGEM no direct entrega as 9 frases dos vídeos de 09 e 11/12 + quiz.
+- Montagem do formato "1 ideia": montar_verbo.py ganhou "selo" e "capa" (Dia 1 = posts/2026-12-06_erro-comum-1-idade).
+- Julgar após 12/12 contra a linha de base de 24/11–05/12 (n = 23 Reels: views 1.898, tempo médio 14 s, skip 52%, follows 7).
