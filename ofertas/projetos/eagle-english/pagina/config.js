@@ -27,7 +27,7 @@ window.EAGLE = {
   aulasLiberadasEm: "", // [PREENCHER se ainda não estiverem prontas]
 
   // Pixel da Meta (só o número do ID, ex.: "1234567890"). Vazio = sem pixel.
-  pixelMeta: "",
+  pixelMeta: "2778028599303901",   // criado 05/12 na conta act_1176198348135834
 
   // Parcelamento comum do cartão (juros pagos pelo cliente; Parcelamento Inteligente DESLIGADO em 05/12) e desconto no Pix
   parcelasAvancado: 5,      // R$ 29,90 → 5x de R$ 5,98

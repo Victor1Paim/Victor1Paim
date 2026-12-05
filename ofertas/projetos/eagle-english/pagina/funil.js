@@ -22,8 +22,6 @@
     !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
     fbq("init", C.pixelMeta); fbq("track", "PageView");
     if (document.body.dataset.ev) fbq("track", document.body.dataset.ev);
-    document.querySelectorAll("[data-checkout]").forEach(a => a.addEventListener("click", () =>
-      fbq("track", "InitiateCheckout", { value: num(a.dataset.valor || 0), currency: "BRL" })));
   }
   // Se o snippet do "Gerador de Upsell" da Cakto estiver colado em .up-cakto, ele substitui o botão de checkout
   const ck = document.querySelector(".up-cakto");
