@@ -1,9 +1,10 @@
 // 005 — Série "Plano Absurdo": o túnel do Banco Central (partes 1 e 2). 3D (world.ts + story.ts) + camadas 2D da
 // referência 4 no nosso traço: rótulo-chave por batida, calendário, carimbos, mira, relógio, cartela de parte, barras,
 // CTA e legenda. Sem cartelas de transição: trocas no corte e dentro do mundo.
-import React, { useMemo } from "react";
+import React, { useEffect, useMemo, useState } from "react";
+import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import * as THREE from "three";
-import { AbsoluteFill, Audio, staticFile, useCurrentFrame, getInputProps } from "remotion";
+import { AbsoluteFill, Audio, staticFile, useCurrentFrame, getInputProps, delayRender, continueRender } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
 import { EffectComposer } from "@react-three/postprocessing";
@@ -23,10 +24,10 @@ export const BC1_FRAMES = TOTAL1;
 export const BC2_FRAMES = TOTAL2;
 const fwd = new THREE.Vector3();
 
-const Inner: React.FC<{ parte: 1 | 2 }> = ({ parte }) => {
+const Inner: React.FC<{ parte: 1 | 2; glb: THREE.Object3D | null }> = ({ parte, glb }) => {
   const f = useCurrentFrame();
   const { camera, scene } = useThree();
-  const world = useMemo(() => new World(), []);
+  const world = useMemo(() => { const w = new World(); if (glb) w.usarTunelGlb(glb); return w; }, [glb]);
   const fx = useMemo(() => {
     const bloom = new BloomEffect({ blendFunction: BlendFunction.ADD, intensity: 0.6, luminanceThreshold: 0.95, luminanceSmoothing: 0.2, mipmapBlur: true, levels: 6, radius: 0.6 });
     const mip = bloom.mipmapBlurPass, setSize = mip.setSize.bind(mip);
@@ -136,10 +137,20 @@ const Serie: React.FC<{ parte: 1 | 2 }> = ({ parte }) => {
   const f = useCurrentFrame();
   const props = getInputProps() as { mudo?: boolean; limpo?: boolean };
   const s = shotOf(parte === 1 ? SHOTS1 : SHOTS2, f);
-  const cena = (
+  // teste do Blender: {"tunelGlb": true} troca o túnel por código pelo modelo public/modelos/tunel.glb
+  const usarGlb = !!(getInputProps() as { tunelGlb?: boolean }).tunelGlb;
+  const [glb, setGlb] = useState<THREE.Object3D | null>(null);
+  const [handle] = useState(() => (usarGlb ? delayRender("tunel.glb") : null));
+  useEffect(() => {
+    if (!usarGlb || handle === null) return;
+    new GLTFLoader().load(staticFile("modelos/tunel.glb"), (g) => { setGlb(g.scene); continueRender(handle); },
+      undefined, (e) => { console.error("tunel.glb", e); continueRender(handle); });
+  }, [usarGlb, handle]);
+  const pronto = !usarGlb || glb !== null;
+  const cena = !pronto ? null : (
     <ThreeCanvas width={1080} height={1920} {...(dprOverride() ? { dpr: dprOverride() } : {})} shadows
       gl={{ antialias: false, stencil: false, powerPreference: "high-performance", toneMappingExposure: 1.0 }} camera={{ fov: 40, near: 0.05, far: 2500 }}>
-      <Inner parte={parte} />
+      <Inner parte={parte} glb={glb} />
     </ThreeCanvas>
   );
   if (props.limpo) return <AbsoluteFill style={{ background: "#141217" }}>{cena}</AbsoluteFill>;

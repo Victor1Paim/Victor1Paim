@@ -6,7 +6,7 @@ import * as THREE from "three";
 import { Batch, boxGeo, V, lam, house } from "./build";
 import { ctex, planksHD, stoneHD, beamHD, cobbleHD, facadeHD, cloudHD } from "./paint";
 import { LIGHTS, LOOK } from "./lights";
-import { TONE, CHAR, untone } from "./shade";
+import { TONE, CHAR, untone, twoTone } from "./shade";
 import { NOINK } from "./ink";
 import { Pool, Actor, Fx, Stage, begin, person, blob, lidAt, hh } from "./atores";
 import { Expr, Outfit, fxPuff } from "../../lib/toon";
@@ -267,6 +267,28 @@ export class World {
 
     R.traverse((o) => { if ((o as THREE.Mesh).isMesh) { o.castShadow = true; o.receiveShadow = true; } });
     this.sky.castShadow = false;
+  }
+
+  /** troca o túnel feito por código pelo modelo do Blender (glTF): cópias de 12 m ao longo do eixo x, materiais
+   *  convertidos para o sombreamento de dois tons da casa (o contorno vem do InkPass) */
+  usarTunelGlb(modelo: THREE.Object3D) {
+    const g = this.sets.tunel, manter = new Set<THREE.Object3D>([this.faisca, this.digital]);
+    for (const c of [...g.children]) if (!manter.has(c)) c.visible = false;
+    const cache = new Map<THREE.Material, THREE.Material>();
+    modelo.traverse((o) => {
+      const m = o as THREE.Mesh;
+      if (!m.isMesh) return;
+      const src = m.material as THREE.MeshStandardMaterial;
+      if (!cache.has(src)) {
+        const emissivo = src.emissive && src.emissive.getHex() > 0 && /lamp/i.test(src.name);
+        cache.set(src, emissivo ? new THREE.MeshBasicMaterial({ color: "#fff1b8" }) : twoTone(new THREE.MeshLambertMaterial({ map: src.map ?? null, color: src.color ?? new THREE.Color("#ffffff"), side: THREE.DoubleSide })));
+      }
+      m.material = cache.get(src)!; m.castShadow = true; m.receiveShadow = true;
+    });
+    const tamanho = new THREE.Box3().setFromObject(modelo).getSize(new THREE.Vector3()).x || 12;
+    for (let x = -1; x < 82; x += tamanho) { const c = modelo.clone(true); c.position.set(TUNEL[0] + x, 0, 0); g.add(c); }
+    // a parede de concreto do fim (o piso do cofre fica em cima dela)
+    const pb = new Batch(); pb.add(boxGeo(V(TUNEL[0] - 1.6, 0, -1.2), V(TUNEL[0] - 1.0, 2.2, 1.2)), lam("concretoCofre", () => ({ color: "#9ea1a6" }))); const pg = new THREE.Group(); pb.build(pg); g.add(pg);
   }
 
   private actor(i: number) { while (this.actors.length <= i) this.actors.push(new Actor(this.root)); return this.actors[i]; }

@@ -26,3 +26,11 @@ visual do canal calibrado (contorno de nanquim, sombra em dois tons). O render f
 ## Critérios da comparação
 Legibilidade no celular, textura da terra e da madeira, contorno de nanquim funcionando nas bordas, tempo de render
 por quadro no pipeline (não pode subir mais que ~20 %), e o quanto o modelo ajuda as próximas cenas.
+
+## Resultado (05/12/2026)
+- Modelo `tunel.glb` (32 mil triângulos, 10 materiais, 3 texturas) gerado por `tunel.py` no Blender 5.3 do dono.
+- Importado no pipeline (`World.usarTunelGlb`, prop `{"tunelGlb": true}` na série BC): materiais convertidos para o
+  sombreamento de dois tons; o contorno do InkPass funciona nas bordas do modelo.
+- **Ganho visual claro** (madeira chanfrada com veio, cascalho, teto de tábuas, ar-condicionado modelado) e **tempo de
+  render igual** (~14–17 s por quadro em meia escala, nos dois).
+- Recomendação: modelo híbrido — peças complexas e cenários "herói" no Blender (glTF), render final no pipeline.
