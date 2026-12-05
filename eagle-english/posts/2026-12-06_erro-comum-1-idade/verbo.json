@@ -13,6 +13,6 @@
   {"en": "e2", "vezes": 2, "caixas": [["I'm 30 years old ✅", "am", "min"], ["áim târti íers ôuld", "pr"], ["Eu tenho 30 anos", "br"]], "pausa": 0.5},
   {"pt": "p4", "caixas": [["I'm 30 years old ✅", "am", "min"], ["áim târti íers ôuld", "pr"]]},
   {"en": "e2", "caixas": [["I'm 30 years old ✅", "am", "min"], ["áim târti íers ôuld", "pr"], ["Eu tenho 30 anos", "br"]], "pausa": 1.6},
-  {"pt": "p5", "fim": "COMENTA EM INGLÊS 👇\n“I'm ___ years old”", "bloco": 1}
+  {"pt": "p5", "fim": "COMENTA SUA\nIDADE EM\nINGLÊS 👇", "bloco": 1}
  ]
 }
