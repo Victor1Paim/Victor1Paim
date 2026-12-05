@@ -470,3 +470,4 @@ ao usuário (SendUserFile), que sobe ele mesmo. Nada de arquivo de produto no re
 - Meme: skip 58,9%, 0 follows → saiu da grade (memes prontos em posts/_reserva_memes/). Carrossel: 97–99% das views de seguidores.
 - Regras novas na skill (seção 3A): Aula ≤ 55 s, Lista ≤ 80 s, Caderno falado ≤ 50 s; sem clipe de produto no fim dos Reels (teste de 2 semanas a partir de 06/12); produto na legenda/comentário/stories/direct.
 - 06/12: Aula 17 (54 s) e Caderno falado #2 (44 s) trocados para a versão sem clipe (a com clipe ficou como final_com_cta.mp4, fora do git).
+- 05/12 (2ª rodada Muse): confirma duração (Aula 4 de 68 s no próprio pico fez 4,9 mil views; r = -0,86 duração × views). Carrossel: Repita é o que mais salva; Iniciante × Nativo saiu do rodízio; quinta 12h vira Repita. Horário manhã × noite sem diferença (teste segue); seguidores online com pico 18h–21h. Horas do Muse vêm em -08:00 (somar 5h).

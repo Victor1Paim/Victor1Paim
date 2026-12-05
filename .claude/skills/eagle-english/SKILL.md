@@ -39,7 +39,7 @@ Idioma com o usuário: português do Brasil, direto e curto. Trabalhar dentro de
 | Hora | O quê | Rodízio |
 |---|---|---|
 | **09h / 19h** | **Aula do verbo** (série "1 verbo por dia · 100 dias") e **vídeo da noite** TROCAM de horário (teste de 04/12): dia do mês **ímpar** = aula 9h + vídeo 19h · **par** = vídeo 9h + aula 19h | comparar views/salvos das aulas da manhã × noite depois de ~2 semanas e fixar o melhor |
-| **12h** | Carrossel + **até 3 stories** do infoproduto | seg/sex **Caderno** · ter/sáb **Repita** · qui **Vocabulário com emoji** · qua/dom **especial em rodízio** (Não confunda → Pronúncia ✗/✓ → A pronúncia é igual → Iniciante × Nativo; cada um a cada ~15 dias) |
+| **12h** | Carrossel + **até 3 stories** do infoproduto | seg/sex **Caderno** · ter/qui/sáb **Repita** (o que mais salva: 77 saves, 3% das views) · qua/dom **especial em rodízio** (Não confunda → Pronúncia ✗/✓ → A pronúncia é igual). **Iniciante × Nativo saiu (05/12: 7 e 2 saves)**; Vocabulário com emoji vira especial |
 | **19h** | Vídeo da noite | seg/qua/sex **Lista 12** · dom **Caderno falado** · ter/sáb **Lista 12 de autoteste** ou **Cena que ensina** já pronta · qui **Cena que ensina** (sem vídeo → Lista 12). **Meme saiu da grade (05/12)**; memes prontos ficam em `posts/_reserva_memes/`. ABC fica de reserva. |
 
 - Meme e Cena de filme dependem de vídeo do usuário no Drive (pasta `1bDdwI7LxWN0vpy09SYi7ZbdvAW43dMlL`).
@@ -79,6 +79,12 @@ Idioma com o usuário: português do Brasil, direto e curto. Trabalhar dentro de
   (segue + comenta) continua. Não rodar `montar_cta_produto.py anexar` nos Reels.
 - Gancho: número na capa e na 1ª fala; Lista termina com o autoteste "Comenta quantas você acertou".
 - Carrossel continua às 12h para nutrir quem já segue (não conta como alcance).
+- Dados da 2ª rodada (Muse, 05/12): Aula 4 (68 s, publicada ainda no pico, 23/11) fez 4.959 views contra 17–52 mil das
+  Aulas 1–3 (51–52 s); duração × views r = -0,86 nas 16 aulas. Watch time médio das Aulas 1–3 = ~55% do vídeo; das
+  longas, 16–33%. Meta: watch time ≥ 45% do vídeo.
+- Horário: manhã × noite sem diferença nos dados (n pequeno); seguidores online têm pico 18h–21h todos os dias
+  (quarta é o maior, sexta o menor). O teste de alternância segue até ~18/12.
+- Nicho: só Reels no top; duração mediana 49 s; CTA de palavra-chave é o que puxa comentário.
 
 ### CTA nos vídeos (até 05/12; ver 3A)
 - Fim do vídeo: **CTA de engajamento** (segue + comenta) e depois o **CTA do produto** (clipe `pc_*`).
