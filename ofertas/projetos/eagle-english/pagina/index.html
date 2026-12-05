@@ -73,7 +73,7 @@ const PERFIS = {
 // onde a pessoa trava + o que destrava (ligado ao que existe no curso)
 const TRAVA = {
   frase:    ["NA HORA H", "Você sabe o que quer dizer, mas a frase não vem.", "2.100 frases prontas organizadas por situação + aulas que te fazem responder em voz alta."],
-  vergonha: ["NA PRONÚNCIA", "O medo de errar o som te faz ficar quieto.", "Pronúncia escrita do jeito que se lê em português + 100 áudios pra ouvir, repetir e conferir."],
+  vergonha: ["NA PRONÚNCIA", "O medo de errar o som te faz ficar quieto.", "Pronúncia escrita do jeito que se lê em português + 10 aulas em vídeo pra ouvir a pronúncia, repetir e responder em voz alta."],
   decoreba: ["NA DECOREBA", "Muita regra na cabeça e nenhuma frase pronta pra usar.", "Uma frase de verdade por vez, com a gramática só no essencial (em cards de 1 página)."],
   tempo:    ["NA CONSTÂNCIA", "Você começa com força e para quando a rotina aperta.", "Guia de 21 dias com 15 minutos por dia e aula curtinha: dá pra encaixar em qualquer rotina."],
 };
@@ -146,7 +146,7 @@ function resultado() {
     </ul>
     <div class="oferta-res">
       <h3>Seu plano: ${esc(C.nomeAvancado || "Eagle Primeira Classe")}</h3>
-      <ul><li>10 aulas gravadas + caderno de exercícios</li><li>2.100 frases com pronúncia escrita</li><li>100 áudios + guia de 21 dias</li></ul>
+      <ul><li>10 aulas gravadas + caderno de exercícios</li><li>2.100 frases com pronúncia escrita</li><li>Guia de 21 dias + mapas mentais de gramática</li></ul>
       <div class="pr">${preco} · pagamento único ou até 5x no cartão</div>
       ${ck ? `<a class="btn btn-green btn-block" id="comprar" href="${ck}">Quero destravar meu inglês</a>` : ""}
       <p class="mini" style="margin-top:10px">Acesso no e-mail na hora · ${C.garantiaDias || 7} dias de garantia</p>
