@@ -20,7 +20,7 @@ BASE = "*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height
 
 # ---------- 1) NOTAS ----------
 itens = ["parar de decorar regra", "frase pronta do dia a dia", "pronúncia escrita do jeito que se lê",
-         "aula curtinha: 15 min por dia", "áudio pra repetir em voz alta", "sem mensalidade (dá pra parcelar)",
+         "aula curtinha: 15 min por dia", "10 aulas em vídeo pra ouvir e repetir", "sem mensalidade (dá pra parcelar)",
          "fazer o teste de 1 minuto 👇"]
 notas = f"""<html><head>{FONTES}<style>{BASE}
 body{{background:#f2f2f2;font-family:-apple-system,'Inter',sans-serif;display:flex;align-items:center;justify-content:center}}

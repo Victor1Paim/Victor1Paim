@@ -53,7 +53,7 @@ DENTRO = [
     ("🗺️", "2.100 frases", "350 mapas visuais em 35 situações do dia a dia"),
     ("📅", "Guia de 21 dias", "treino de 15 minutos por dia"),
     ("🧠", "Cards de gramática + mapas mentais", "do to be ao present perfect, em 1 página"),
-    ("🎧", "100 áudios das frases", "ouça, repita na pausa e confira"),
+    ("🗣️", "Pronúncia escrita", "do jeito que se lê em português, em tudo"),
 ]
 
 with sync_playwright() as pw:
@@ -72,7 +72,7 @@ with sync_playwright() as pw:
     site("https://eagle-viagem.vercel.app/", "_quiz.png")
     foto(celular(d(P / "img/_site.png")), P / "img/tela.png")
     foto(celular(d(P / "img/_quiz.png")), P / "img/quiz.png")
-    foto(cartao_fim("Eagle<br><span class=am>Primeira Classe</span>", "Pagamento único ou até 3x no cartão", "Toque em Saiba mais 👇"),
+    foto(cartao_fim("Eagle<br><span class=am>Primeira Classe</span>", "Pagamento único · até 5x no cartão", "Toque em Saiba mais 👇"),
          P / "img/fim.png")
     foto(cartao_fim("Teste rápido<br><span class=am>1 minuto</span>", "Descubra o jeito mais fácil pra você", "Fazer o teste 👇"),
          P / "img/fim_quiz.png")
@@ -91,7 +91,7 @@ with sync_playwright() as pw:
                     "<div class=bt style='margin-top:30px'>Fazer o teste de 1 minuto 👇</div></div>", P / "img" / img),
              E / f"{nome}.png", 1080, 1350)
     foto(quadro("<div class=bx style='top:150px'><h1>Ainda com<br><span class=am>dúvida?</span></h1><div class='faq'>"
-                "<div>💳 <b>Dá pra parcelar?</b><br>Sim, em até 3x no cartão.</div>"
+                "<div>💳 <b>Dá pra parcelar?</b><br>Sim, em até 5x no cartão.<br>No Pix, 10% de desconto.</div>"
                 "<div>🔁 <b>Tem mensalidade?</b><br>Não. Pagamento único.</div>"
                 "<div>📩 <b>Como eu recebo?</b><br>No seu e-mail, logo após a compra.</div>"
                 "<div>🛡️ <b>E se eu não gostar?</b><br>7 dias de garantia.</div></div>"
@@ -109,7 +109,7 @@ with sync_playwright() as pw:
                     f"<h1 style='margin-top:20px'>{t}</h1><p>{s}</p><p style='opacity:.6;margin-top:60px'>{i - 1}/5</p></div>"),
              E / f"remk_dentro_{i:02d}.png", 1080, 1350)
     foto(quadro("<div class=bx style='top:330px;text-align:center'><h1>Sem mensalidade.<br><span class=am>Pagamento único</span><br>"
-                "ou até 3x no cartão.</h1><p>Acesso no e-mail na hora · 7 dias de garantia</p>"
+                "ou até 5x no cartão.</h1><p>10% de desconto no Pix</p><p>Acesso no e-mail na hora · 7 dias de garantia</p>"
                 "<div class=bt style='margin-top:50px'>Descubra onde você trava 👇</div></div>"), E / "remk_dentro_07.png", 1080, 1350)
     nav.close()
 print("ok")

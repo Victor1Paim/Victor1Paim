@@ -74,7 +74,7 @@ Público: interagiu com @eagle.english.br (30 dias) + visitou o site. Criativos:
 - **estaticos/remk_faq.png** ("Ainda com dúvida?") · utm_content=faq
 - **estaticos/remk_pra_quem.png** ("Pra quem é") · utm_content=pra_quem
 ```
-Ainda pensando? Sem mensalidade: pagamento único ou até 3x no cartão, acesso no e-mail na hora e 7 dias de garantia.
+Ainda pensando? Sem mensalidade: pagamento único, até 5x no cartão ou 10% de desconto no Pix, acesso no e-mail na hora e 7 dias de garantia.
 Faz o teste de 1 minuto e vê o jeito mais fácil pra você 👇
 ```
 
