@@ -1,7 +1,7 @@
 # Post 005 — Banco Central de Fortaleza · Parte 1 ("O túnel")
 
-Vídeo: `video/out/v005/bc-parte1-final.mp4` (1440×2560) · Capa: `posts/005-bc-parte1-capa.png`
-(o terreno em corte: avenida em cima, túnel embaixo; gerar com `npx remotion still src/index.ts capa-cena ../posts/005-bc-parte1-capa.png --props='{"fundo":"capas/bc1-720.png","titulo":"UM TÚNEL DE 80 M ATÉ O","destaque":"COFRE DO BANCO"}'`)
+Vídeo: `video/out/v005/bc-parte1-final.mp4` (1440×2560, 57,1 s, −14,5 LUFS, 0 quadros em mosaico) · Capa: `posts/005-bc-parte1-capa.png`
+(o poço no quarto da casa, onde o túnel começa; gerar com `npx remotion still src/index.ts capa-cena ../posts/005-bc-parte1-capa.png --props='{"fundo":"capas/bc1-610.png","titulo":"UM TÚNEL DE 80 M ATÉ O","destaque":"COFRE DO BANCO"}'`)
 
 Postar a parte 2 no dia seguinte (o vídeo promete "amanhã"). Fixar as duas partes juntas no perfil.
 
