@@ -218,3 +218,27 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `hidraulico` | 4.0 s | 0.02 s |  | biblioteca (lista de desejos) | Hydraulic pistons extending and retracting, pressurized hiss and mechanical clunks. |
 | `macacos-rosca` | 5.0 s | 3.53 s |  | biblioteca (lista de desejos) | Many screw jacks being turned together, ratcheting metal clicks in unison, wooden beams creaking. |
 | `solda-noite` | 5.0 s | 2.05 s |  | biblioteca (lista de desejos) | Welding at night: electric arc buzzing and crackling, sparks, quiet city behind. |
+
+## outros (19)
+
+| nome | dur | pico | loop | origem | descrição |
+|---|---|---|---|---|---|
+| `ar-condicionado-liga` | 3.0 s | 0.83 s |  | bc | Old window air conditioner switching on: mechanical clunk then fan and compressor hum rising, no voices. |
+| `avenida-tropical` | 12.0 s | 10.43 s | sim | bc | Busy tropical city avenue in daytime: cars, motorbikes and buses passing, distant horns, warm outdoor air, no  |
+| `bate-porta` | 1.48 s | 0.29 s |  | bc | Knocking on a wooden front door three times, outdoors, short. |
+| `broca-concreto` | 4.0 s | 1.71 s |  | bc | Heavy hammer drill boring into thick reinforced concrete overhead, harsh grinding and rattling, debris trickli |
+| `caminhao-freia` | 3.0 s | 0.41 s |  | bc | Big car-carrier truck braking to a stop on a highway: air brakes hiss, diesel engine idling down, metal rattli |
+| `cela-fecha` | 2.0 s | 0.0 s |  | bc | Heavy metal jail cell door slamming shut with a loud clang and lock click, echo. |
+| `cofre-ambiente` | 12.0 s | 8.02 s | sim | bc | Closed bank vault room tone at night: low ventilation hum, fluorescent light buzz, steel room, eerie quiet, no |
+| `concreto-quebra` | 3.0 s | 1.54 s |  | bc | Thick concrete slab cracking and breaking open, heavy chunks falling down into a hole with dust, no voices. |
+| `contadora-notas` | 2.48 s | 1.08 s |  | bc | Banknote counting machine rapidly riffling through a stack of bills, mechanical flutter, short. |
+| `digital-scan` | 1.48 s | 0.97 s |  | bc | Forensic fingerprint scanner: short electronic scan sweep followed by a match confirmation beep. |
+| `estrada-ambiente` | 12.0 s | 10.87 s | sim | bc | Rural highway ambience in Brazil: warm wind, distant trucks passing, cicadas and birds in the fields, no voice |
+| `macos-dinheiro` | 3.0 s | 0.64 s |  | bc | Bundles of banknotes being tossed quickly into big sacks, soft paper thuds and rustling, no voices. |
+| `pa-terra` | 3.0 s | 1.67 s |  | bc | Shovel digging into dry sandy earth, scooping and tossing dirt onto a pile, close, no voices, no music. |
+| `picareta` | 3.0 s | 0.53 s |  | bc | Pickaxe striking hard packed clay earth three times in a cramped space, dull thuds, no voices. |
+| `porta-malas` | 1.48 s | 0.9 s |  | bc | Car trunk lid unlatching with a click and swinging open with a soft creak, short. |
+| `sacos-arrastam` | 3.0 s | 1.92 s |  | bc | Heavy raffia sacks being dragged across a wooden floor, scraping and rustling, no voices. |
+| `sirene-policia` | 4.0 s | 1.63 s |  | bc | Police car siren wailing and passing by on a city street, doppler, no voices. |
+| `terra-cai` | 2.0 s | 0.24 s |  | bc | Loose dirt and gravel pouring out of a bucket onto a pile on the floor, short, no voices. |
+| `tunel-ambiente` | 12.0 s | 7.7 s | sim | bc | Cramped underground tunnel room tone: humming old window air conditioner, faint electrical buzz, distant water |

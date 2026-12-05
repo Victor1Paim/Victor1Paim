@@ -107,6 +107,18 @@
   "pico": 0.19,
   "lufs": -2.7
  },
+ "ar-condicionado-liga": {
+  "arquivo": "sfx/outros/ar-condicionado-liga.mp3",
+  "categoria": "outros",
+  "descricao": "Old window air conditioner switching on: mechanical clunk then fan and compressor hum rising, no voices.",
+  "loop": false,
+  "origem": "bc",
+  "md5": "aac481b47dd72137bd74d367205dcf07",
+  "dur": 3.0,
+  "onset": 0.01,
+  "pico": 0.83,
+  "lufs": -24.0
+ },
  "artilharia": {
   "arquivo": "sfx/guerra/artilharia.mp3",
   "categoria": "guerra",
@@ -155,6 +167,18 @@
   "pico": 10.09,
   "lufs": -14.7
  },
+ "avenida-tropical": {
+  "arquivo": "sfx/outros/avenida-tropical.mp3",
+  "categoria": "outros",
+  "descricao": "Busy tropical city avenue in daytime: cars, motorbikes and buses passing, distant horns, warm outdoor air, no voices, no music.",
+  "loop": true,
+  "origem": "bc",
+  "md5": "5e0053d7fd352da1d6597ab7d61a6aab",
+  "dur": 12.0,
+  "onset": 0.0,
+  "pico": 10.43,
+  "lufs": -19.6
+ },
  "aviao-helice-passa": {
   "arquivo": "sfx/aviacao/aviao-helice-passa.mp3",
   "categoria": "aviacao",
@@ -178,6 +202,18 @@
   "onset": 0.22,
   "pico": 0.23,
   "lufs": -12.5
+ },
+ "bate-porta": {
+  "arquivo": "sfx/outros/bate-porta.mp3",
+  "categoria": "outros",
+  "descricao": "Knocking on a wooden front door three times, outdoors, short.",
+  "loop": false,
+  "origem": "bc",
+  "md5": "fbeab1927d71c0f2a106b98c6eff159e",
+  "dur": 1.48,
+  "onset": 0.0,
+  "pico": 0.29,
+  "lufs": -14.3
  },
  "bicadas-vidro": {
   "arquivo": "sfx/pessoas/bicadas-vidro.mp3",
@@ -227,6 +263,18 @@
   "pico": 0.92,
   "lufs": -7.2
  },
+ "broca-concreto": {
+  "arquivo": "sfx/outros/broca-concreto.mp3",
+  "categoria": "outros",
+  "descricao": "Heavy hammer drill boring into thick reinforced concrete overhead, harsh grinding and rattling, debris trickling, no voices.",
+  "loop": false,
+  "origem": "bc",
+  "md5": "b0d4e01be7588a99f562a0415957dad0",
+  "dur": 4.0,
+  "onset": 0.0,
+  "pico": 1.71,
+  "lufs": -5.1
+ },
  "cabine-aviao": {
   "arquivo": "sfx/aviacao/cabine-aviao.mp3",
   "categoria": "aviacao",
@@ -250,6 +298,18 @@
   "onset": 0.0,
   "pico": 10.21,
   "lufs": -13.9
+ },
+ "caminhao-freia": {
+  "arquivo": "sfx/outros/caminhao-freia.mp3",
+  "categoria": "outros",
+  "descricao": "Big car-carrier truck braking to a stop on a highway: air brakes hiss, diesel engine idling down, metal rattling.",
+  "loop": false,
+  "origem": "bc",
+  "md5": "c57a8c6363f1e7d12e3f37e767dfdca2",
+  "dur": 3.0,
+  "onset": 0.0,
+  "pico": 0.41,
+  "lufs": -9.5
  },
  "canal-veneza": {
   "arquivo": "sfx/agua-vento-fogo/canal-veneza.mp3",
@@ -311,6 +371,18 @@
   "pico": 2.01,
   "lufs": -9.6
  },
+ "cela-fecha": {
+  "arquivo": "sfx/outros/cela-fecha.mp3",
+  "categoria": "outros",
+  "descricao": "Heavy metal jail cell door slamming shut with a loud clang and lock click, echo.",
+  "loop": false,
+  "origem": "bc",
+  "md5": "67f489ad500e8a288ce3f385d83c5f70",
+  "dur": 2.0,
+  "onset": 0.0,
+  "pico": 0.0,
+  "lufs": -8.7
+ },
  "chuva-pedacos": {
   "arquivo": "sfx/agua-vento-fogo/chuva-pedacos.mp3",
   "categoria": "agua-vento-fogo",
@@ -358,6 +430,42 @@
   "onset": 0.0,
   "pico": 1.63,
   "lufs": -12.4
+ },
+ "cofre-ambiente": {
+  "arquivo": "sfx/outros/cofre-ambiente.mp3",
+  "categoria": "outros",
+  "descricao": "Closed bank vault room tone at night: low ventilation hum, fluorescent light buzz, steel room, eerie quiet, no voices, no music.",
+  "loop": true,
+  "origem": "bc",
+  "md5": "2fe6eabf32573106c5653ab264237517",
+  "dur": 12.0,
+  "onset": 0.0,
+  "pico": 8.02,
+  "lufs": -39.7
+ },
+ "concreto-quebra": {
+  "arquivo": "sfx/outros/concreto-quebra.mp3",
+  "categoria": "outros",
+  "descricao": "Thick concrete slab cracking and breaking open, heavy chunks falling down into a hole with dust, no voices.",
+  "loop": false,
+  "origem": "bc",
+  "md5": "fadce3bdeee47ad59a1c6c16d1cbd06f",
+  "dur": 3.0,
+  "onset": 1.24,
+  "pico": 1.54,
+  "lufs": -18.3
+ },
+ "contadora-notas": {
+  "arquivo": "sfx/outros/contadora-notas.mp3",
+  "categoria": "outros",
+  "descricao": "Banknote counting machine rapidly riffling through a stack of bills, mechanical flutter, short.",
+  "loop": false,
+  "origem": "bc",
+  "md5": "547930370579b5d34f97e45fdf752f59",
+  "dur": 2.48,
+  "onset": 0.0,
+  "pico": 1.08,
+  "lufs": -11.8
  },
  "contagem-regressiva": {
   "arquivo": "sfx/espaco/contagem-regressiva.mp3",
@@ -431,6 +539,18 @@
   "pico": 0.0,
   "lufs": -18.8
  },
+ "digital-scan": {
+  "arquivo": "sfx/outros/digital-scan.mp3",
+  "categoria": "outros",
+  "descricao": "Forensic fingerprint scanner: short electronic scan sweep followed by a match confirmation beep.",
+  "loop": false,
+  "origem": "bc",
+  "md5": "b9a07f9f1ccd3d5df8e8863fef8ff667",
+  "dur": 1.48,
+  "onset": 0.0,
+  "pico": 0.97,
+  "lufs": -8.7
+ },
  "entrada": {
   "arquivo": "sfx/agua-vento-fogo/entrada.mp3",
   "categoria": "agua-vento-fogo",
@@ -490,6 +610,18 @@
   "onset": 0.0,
   "pico": 11.52,
   "lufs": -13.6
+ },
+ "estrada-ambiente": {
+  "arquivo": "sfx/outros/estrada-ambiente.mp3",
+  "categoria": "outros",
+  "descricao": "Rural highway ambience in Brazil: warm wind, distant trucks passing, cicadas and birds in the fields, no voices, no music.",
+  "loop": true,
+  "origem": "bc",
+  "md5": "cdf25e66eeea742898bdd24c0988ba04",
+  "dur": 12.0,
+  "onset": 0.0,
+  "pico": 10.87,
+  "lufs": -20.4
  },
  "estrondo-sonico": {
   "arquivo": "sfx/aviacao/estrondo-sonico.mp3",
@@ -863,6 +995,18 @@
   "pico": 0.03,
   "lufs": -23.7
  },
+ "macos-dinheiro": {
+  "arquivo": "sfx/outros/macos-dinheiro.mp3",
+  "categoria": "outros",
+  "descricao": "Bundles of banknotes being tossed quickly into big sacks, soft paper thuds and rustling, no voices.",
+  "loop": false,
+  "origem": "bc",
+  "md5": "55f4fe7bd7523c42c17d599067eca42a",
+  "dur": 3.0,
+  "onset": 0.15,
+  "pico": 0.64,
+  "lufs": -24.0
+ },
  "mar": {
   "arquivo": "sfx/ambiente/mar.mp3",
   "categoria": "ambiente",
@@ -1019,6 +1163,18 @@
   "pico": 0.19,
   "lufs": -18.4
  },
+ "pa-terra": {
+  "arquivo": "sfx/outros/pa-terra.mp3",
+  "categoria": "outros",
+  "descricao": "Shovel digging into dry sandy earth, scooping and tossing dirt onto a pile, close, no voices, no music.",
+  "loop": false,
+  "origem": "bc",
+  "md5": "c8705f6ce15ac6d657281a6918d85ff6",
+  "dur": 3.0,
+  "onset": 0.0,
+  "pico": 1.67,
+  "lufs": -20.0
+ },
  "pagina-papel": {
   "arquivo": "sfx/graficos-ui/pagina-papel.mp3",
   "categoria": "graficos-ui",
@@ -1101,6 +1257,18 @@
   "dur": 4.0,
   "onset": 0.22,
   "pico": 0.94,
+  "lufs": -17.5
+ },
+ "picareta": {
+  "arquivo": "sfx/outros/picareta.mp3",
+  "categoria": "outros",
+  "descricao": "Pickaxe striking hard packed clay earth three times in a cramped space, dull thuds, no voices.",
+  "loop": false,
+  "origem": "bc",
+  "md5": "831ac1c3d5687a83c84c81e4bc3c1fe6",
+  "dur": 3.0,
+  "onset": 0.52,
+  "pico": 0.53,
   "lufs": -17.5
  },
  "planeio-vento": {
@@ -1283,6 +1451,18 @@
   "pico": 0.03,
   "lufs": -19.9
  },
+ "porta-malas": {
+  "arquivo": "sfx/outros/porta-malas.mp3",
+  "categoria": "outros",
+  "descricao": "Car trunk lid unlatching with a click and swinging open with a soft creak, short.",
+  "loop": false,
+  "origem": "bc",
+  "md5": "254f6dc50088c8fff623f618ffb21688",
+  "dur": 1.48,
+  "onset": 0.36,
+  "pico": 0.9,
+  "lufs": -23.8
+ },
  "portinholas": {
   "arquivo": "sfx/maquinas-estruturas/portinholas.mp3",
   "categoria": "maquinas-estruturas",
@@ -1463,6 +1643,18 @@
   "pico": 0.53,
   "lufs": -23.3
  },
+ "sacos-arrastam": {
+  "arquivo": "sfx/outros/sacos-arrastam.mp3",
+  "categoria": "outros",
+  "descricao": "Heavy raffia sacks being dragged across a wooden floor, scraping and rustling, no voices.",
+  "loop": false,
+  "origem": "bc",
+  "md5": "6203433af08abfecefd87af8c1535864",
+  "dur": 3.0,
+  "onset": 0.12,
+  "pico": 1.92,
+  "lufs": -21.0
+ },
  "sala90": {
   "arquivo": "sfx/ambiente/sala90.mp3",
   "categoria": "ambiente",
@@ -1534,6 +1726,18 @@
   "onset": 0.0,
   "pico": 1.28,
   "lufs": -8.8
+ },
+ "sirene-policia": {
+  "arquivo": "sfx/outros/sirene-policia.mp3",
+  "categoria": "outros",
+  "descricao": "Police car siren wailing and passing by on a city street, doppler, no voices.",
+  "loop": false,
+  "origem": "bc",
+  "md5": "8aebf34b0ca60c2f65d5cadecad501d3",
+  "dur": 4.0,
+  "onset": 0.0,
+  "pico": 1.63,
+  "lufs": -9.9
  },
  "solda-noite": {
   "arquivo": "sfx/obras/solda-noite.mp3",
@@ -1631,6 +1835,18 @@
   "pico": 42.57,
   "lufs": -19.6
  },
+ "terra-cai": {
+  "arquivo": "sfx/outros/terra-cai.mp3",
+  "categoria": "outros",
+  "descricao": "Loose dirt and gravel pouring out of a bucket onto a pile on the floor, short, no voices.",
+  "loop": false,
+  "origem": "bc",
+  "md5": "5f9c453d781c5548c7a919a5845c6c6e",
+  "dur": 2.0,
+  "onset": 0.0,
+  "pico": 0.24,
+  "lufs": -8.8
+ },
  "tick-tock": {
   "arquivo": "sfx/graficos-ui/tick-tock.mp3",
   "categoria": "graficos-ui",
@@ -1726,6 +1942,18 @@
   "onset": 0.0,
   "pico": 0.0,
   "lufs": -20.3
+ },
+ "tunel-ambiente": {
+  "arquivo": "sfx/outros/tunel-ambiente.mp3",
+  "categoria": "outros",
+  "descricao": "Cramped underground tunnel room tone: humming old window air conditioner, faint electrical buzz, distant water drip, earthy muffled acoustics, no voices, no music.",
+  "loop": true,
+  "origem": "bc",
+  "md5": "86a57dc9536986056c6aef48ce050882",
+  "dur": 12.0,
+  "onset": 0.0,
+  "pico": 7.7,
+  "lufs": -38.8
  },
  "velas": {
   "arquivo": "sfx/agua-vento-fogo/velas.mp3",

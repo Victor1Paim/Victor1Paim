@@ -1,7 +1,7 @@
 # Post 005 — Banco Central de Fortaleza · Parte 2 ("O fim de semana")
 
-Vídeo: `video/out/v005/bc-parte2-final.mp4` (1440×2560) · Capa: `posts/005-bc-parte2-capa.png`
-(o cofre vazio com o buraco no piso; gerar com `npx remotion still src/index.ts capa-cena ../posts/005-bc-parte2-capa.png --props='{"fundo":"capas/bc2-560.png","titulo":"NA SEGUNDA, O COFRE TINHA","destaque":"UM BURACO"}'`)
+Vídeo: `video/out/v005/bc-parte2-final.mp4` (1440×2560, 68,7 s, −13,6 LUFS, 0 quadros em mosaico) · Capa: `posts/005-bc-parte2-capa.png`
+(o buraco no piso do cofre, com as paletes vazias; gerar com `npx remotion still src/index.ts capa-cena ../posts/005-bc-parte2-capa.png --props='{"fundo":"capas/bc2-535.png","titulo":"NA SEGUNDA, O COFRE TINHA","destaque":"UM BURACO"}'`)
 
 Postar um dia depois da parte 1.
 
