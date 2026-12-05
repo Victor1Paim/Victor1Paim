@@ -65,6 +65,7 @@ export class World {
   root = new THREE.Group();
   private sets: Record<string, THREE.Group> = {};
   private carros: THREE.Group[] = []; private dinheiroCofre = new THREE.Group(); private buracoCofre = new THREE.Group();
+  private tampaCofre = new THREE.Group(); private casaCodigo = new THREE.Group(); private cegonhaCodigo = new THREE.Group(); private digitalQuarto!: THREE.Mesh;
   private sacosQuarto = new THREE.Group(); private dinheiroCorte = new THREE.Group(); private faisca!: THREE.Mesh; private digital!: THREE.Mesh;
   private pool = new Pool(); private actors: Actor[] = []; private fxs: Fx[] = [];
   private hemi: THREE.HemisphereLight; private sun: THREE.DirectionalLight;
@@ -126,15 +127,17 @@ export class World {
       b.add(boxGeo(V(ox + BC_X - 6, 0, -26.05), V(ox + BC_X + 6, 4, -25.9)), preto); // entrada
       const pl = new THREE.Mesh(new THREE.PlaneGeometry(22, 2.6), lam("placaBC", () => ({ map: placa("placaBC", "BANCO CENTRAL", "#1f2a44", "#e8c45a") })));
       pl.position.set(ox + BC_X, 6, -25.8); g.add(pl);
-      // casa da grama sintética (frente para a avenida, −z)
+      // casa da grama sintética (frente para a avenida, −z) — grupo próprio: o modelo do Blender a substitui
+      const bcasa = new Batch(); { const b = bcasa;
       const parede = lam("casaParede", () => ({ map: stoneHD("casaParede", ["#e8d9b0", "#e2d2a6", "#eddfba", "#dccb9c"], "#c9b789"), side: THREE.DoubleSide }));
       b.add(boxGeo(V(ox + CASA_X - 6, 0, 22), V(ox + CASA_X + 6, 4.2, 32)), parede);
       b.add(boxGeo(V(ox + CASA_X - 6.5, 4.2, 21.5), V(ox + CASA_X + 6.5, 4.6, 32.5)), lam("telhaCasa", () => ({ color: "#b5553a" })));
       b.add(boxGeo(V(ox + CASA_X - 1.2, 0, 21.9), V(ox + CASA_X + 1.2, 2.6, 22.0)), lam("portaCasa", () => ({ color: "#5a3b2a" })));
       for (const x of [-4, 3]) b.add(boxGeo(V(ox + CASA_X + x - 1, 1.2, 21.9), V(ox + CASA_X + x + 1, 2.6, 22.0)), lam("janelaCasa", () => ({ color: "#3b5a7a" })));
       const pc = new THREE.Mesh(new THREE.PlaneGeometry(9, 1.4), lam("placaGrama", () => ({ map: placa("placaGrama", "GRAMA SINTÉTICA", "#2f7d32") })));
-      pc.position.set(ox + CASA_X, 3.4, 21.85); pc.rotation.y = Math.PI; g.add(pc);
+      pc.position.set(ox + CASA_X, 3.4, 21.85); pc.rotation.y = Math.PI; this.casaCodigo.add(pc);
       for (let i = 0; i < 6; i++) b.add(cyl(0.38, 0.38, 1.6, V(ox + CASA_X + 2 + (i % 3) * 0.85, 0.53 + Math.floor(i / 3) * 0.7, 19.6), V(ox + CASA_X + 2 + (i % 3) * 0.85, 0.53 + Math.floor(i / 3) * 0.7, 21.2), 16), verdeGrama); // rolos de grama na calçada, na frente da casa
+      } bcasa.build(this.casaCodigo); g.add(this.casaCodigo);
       // vizinhança
       for (let i = 0; i < 12; i++) { const x = -150 + i * 26; if (Math.abs(x - CASA_X) > 14) house(b, ox + x, 30, Math.PI, 11, 10, 7 + (i % 3) * 3, i, 0); }
       for (let i = 0; i < 8; i++) { const x = -160 + i * 40; if (Math.abs(x - BC_X) > 40) house(b, ox + x, -40, 0, 16, 14, 14 + (i % 3) * 5, i + 3, 0); }
@@ -235,7 +238,7 @@ export class World {
       for (let i = 0; i < 14; i++) sb.add(new THREE.SphereGeometry(0.42, 12, 10).scale(1, 0.8, 0.8).translate(ox + 1.5 + (i % 5) * 0.7, 0.3 + Math.floor(i / 5) * 0.5, -1.2 + (i % 2) * 0.5), saco);
       sb.build(this.sacosQuarto); g.add(this.sacosQuarto);
       const dg = new THREE.Mesh(new THREE.PlaneGeometry(0.5, 0.5), new THREE.MeshBasicMaterial({ map: digitalTex(), transparent: true, depthWrite: false }));
-      dg.position.set(ox + 1.8, 1.4, -1.98); dg.layers.set(NOINK); g.add(dg);
+      dg.position.set(ox + 1.8, 1.4, -1.98); dg.layers.set(NOINK); g.add(dg); this.digitalQuarto = dg;
       this.sets.quarto = g; R.add(g);
     }
 
@@ -243,7 +246,8 @@ export class World {
     { const g = new THREE.Group(), b = new Batch(), [ox] = ESTRADA;
       b.add(boxGeo(V(ox - 200, -0.2, -6), V(ox + 200, 0, 6), 40), asfalto);
       b.add(boxGeo(V(ox - 200, -0.3, -200), V(ox + 200, -0.05, 200), 40), lam("campoMinas", () => ({ color: "#8fbf5a" })));
-      // cegonha: cabine + duas plataformas com carros
+      // cegonha: cabine + duas plataformas com carros — grupo próprio: o modelo do Blender a substitui
+      const bceg = new Batch(); { const b = bceg;
       const vermelho = lam("cabineCegonha", () => ({ color: "#c8343a" })), metalC = lam("metalCegonha", () => ({ color: "#8a8f99" }));
       b.add(boxGeo(V(ox + 10, 0.8, -1.3), V(ox + 13, 3.6, 1.3)), vermelho);
       b.add(boxGeo(V(ox - 12, 0.9, -1.3), V(ox + 10, 1.1, 1.3)), metalC); b.add(boxGeo(V(ox - 12, 3.0, -1.3), V(ox + 8, 3.2, 1.3)), metalC);
@@ -259,6 +263,7 @@ export class World {
       carro(b, ox + 4, 3.2, "#5a5a66");
       b.add(boxGeo(V(ox + 5.9, 0.9, 2.5), V(ox + 6.6, 1.3, 3.9)), notas);
       b.add(boxGeo(V(ox + 6.0, 1.5, 2.4), V(ox + 6.15, 2.4, 4.0)), lam("tampaMala", () => ({ color: "#5a5a66" })));
+      } bceg.build(this.cegonhaCodigo); g.add(this.cegonhaCodigo);
       // viatura
       carro(b, ox - 20, 3.5, "#f2efe6", 0.3);
       b.add(boxGeo(V(ox - 20.6, 2.0, 3.0), V(ox - 19.4, 2.25, 4.0)), lam("giroflex", () => ({ color: "#d9534f" })));
@@ -267,6 +272,57 @@ export class World {
 
     R.traverse((o) => { if ((o as THREE.Mesh).isMesh) { o.castShadow = true; o.receiveShadow = true; } });
     this.sky.castShadow = false;
+  }
+
+  /** materiais do glTF -> sombreamento de dois tons da casa (lâmpadas viram emissivas, sem contorno) */
+  private converter(modelo: THREE.Object3D, extra?: (m: THREE.Mesh, src: THREE.MeshStandardMaterial) => THREE.Material | null) {
+    const cache = new Map<THREE.Material, THREE.Material>();
+    modelo.traverse((o) => {
+      const m = o as THREE.Mesh;
+      if (!m.isMesh) return;
+      const src = m.material as THREE.MeshStandardMaterial;
+      const ex = extra ? extra(m, src) : null;
+      if (ex) { m.material = ex; return; }
+      if (!cache.has(src)) {
+        const emissivo = src.emissive && src.emissive.getHex() > 0 && /lamp/i.test(src.name);
+        cache.set(src, emissivo ? new THREE.MeshBasicMaterial({ color: "#fff1b8" }) : twoTone(new THREE.MeshLambertMaterial({ map: src.map ?? null, color: src.color ?? new THREE.Color("#ffffff"), side: THREE.DoubleSide })));
+      }
+      m.material = cache.get(src)!; m.castShadow = true; m.receiveShadow = true;
+      if (/lamp/i.test(src.name)) { m.layers.set(NOINK); m.castShadow = false; }
+    });
+  }
+
+  private semSombra(o: THREE.Object3D | undefined) { o?.traverse((c) => { c.castShadow = false; }); }
+
+  /** troca cofre, casa (fachada + quarto) e cegonha feitos por código pelos modelos do Blender (public/modelos/*.glb) */
+  usarModelos(m: { cofre?: THREE.Object3D; casa?: THREE.Object3D; cegonha?: THREE.Object3D }) {
+    if (m.cofre) {
+      const g = this.sets.cofre, mod = m.cofre;
+      for (const c of [...g.children]) c.visible = false;
+      this.converter(mod); mod.position.set(COFRE[0], 0, 0); g.add(mod);
+      this.semSombra(mod.getObjectByName("teto"));
+      this.dinheiroCofre = (mod.getObjectByName("dinheiro") as THREE.Group) ?? this.dinheiroCofre;
+      this.buracoCofre = (mod.getObjectByName("buraco") as THREE.Group) ?? this.buracoCofre;
+      this.tampaCofre = (mod.getObjectByName("tampa_buraco") as THREE.Group) ?? this.tampaCofre;
+    }
+    if (m.casa) {
+      const casa = m.casa.getObjectByName("casa"), quarto = m.casa.getObjectByName("quarto");
+      // UV do glTF: V já vem invertido e a face é vista de −Z (U cresce para a esquerda): gira a textura 180°
+      const placaMat = lam("placaGramaGlb", () => { const t = placa("placaGramaGlb", "GRAMA SINTÉTICA", "#2f7d32", "#ffffff", 2048, 182, 120); t.flipY = false; t.wrapS = THREE.RepeatWrapping; t.repeat.x = -1; t.needsUpdate = true; return { map: t }; });
+      this.converter(m.casa, (mesh) => (mesh.name === "placa_face" ? placaMat : null));
+      if (casa) { this.casaCodigo.visible = false; casa.position.set(RUA[0] + CASA_X, 0, 27); this.sets.rua.add(casa); }
+      if (quarto) {
+        const g = this.sets.quarto;
+        for (const c of [...g.children]) if (c !== this.digitalQuarto) c.visible = false;
+        quarto.position.set(QUARTO[0], 0, 0); g.add(quarto);
+        this.semSombra(quarto.getObjectByName("quarto_teto"));
+        this.sacosQuarto = (quarto.getObjectByName("sacos") as THREE.Group) ?? this.sacosQuarto;
+      }
+    }
+    if (m.cegonha) {
+      this.cegonhaCodigo.visible = false; this.converter(m.cegonha);
+      m.cegonha.position.set(ESTRADA[0], 0, 0); this.sets.estrada.add(m.cegonha);
+    }
   }
 
   /** troca o túnel feito por código pelo modelo do Blender (glTF): cópias de 12 m ao longo do eixo x, materiais
@@ -302,7 +358,7 @@ export class World {
     // carros passando na avenida (dois sentidos)
     this.carros.forEach((c, i) => { const dir = i % 2 ? 1 : -1, v = 9 + (i % 3) * 2, x = (((t * v + i * 57) % 440) - 220) * dir; c.position.set(RUA[0] + x, 0, dir * 4.2); c.rotation.y = dir > 0 ? 0 : Math.PI; });
     // dinheiro: no cofre só na parte 1; buraco no piso só na parte 2; sacos no quarto só na parte 2
-    this.dinheiroCofre.visible = parte === 1; this.buracoCofre.visible = parte === 2;
+    this.dinheiroCofre.visible = parte === 1; this.buracoCofre.visible = parte === 2; this.tampaCofre.visible = parte === 1;
     this.dinheiroCorte.visible = parte === 1; this.sacosQuarto.visible = parte === 2 && s.id === "3";
     (this.faisca.material as THREE.MeshBasicMaterial).opacity = parte === 2 && s.id === "1" ? 0.5 + 0.5 * Math.abs(Math.sin(t * 37)) : 0;
     this.digital.visible = parte === 2 && s.id === "13";

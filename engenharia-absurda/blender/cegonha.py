@@ -246,7 +246,7 @@ salvar_grupo(g, "solto", pai=solto)
 # o porta-malas aberto (tampa levantada) e o compartimento escuro
 bt = bmesh.new()
 C.caixa(bt, (0.0, -0.78, 0.0), (0.95, 0.78, 0.05), 0.015)
-m = Matrix.Translation((1.2, 0, 0.84)) @ Matrix.Rotation(math.radians(-70), 4, "Y")
+m = Matrix.Translation((1.2, 0, 0.84)) @ Matrix.Rotation(math.radians(-108), 4, "Y")   # passa da vertical: não cobre a mala
 bmesh.ops.transform(bt, matrix=m, verts=bt.verts)
 C.objeto(cena, "tampa_mala", bt, M_CARROS["#5a5a66"], pai=solto)
 bc = bmesh.new()
@@ -255,7 +255,7 @@ C.objeto(cena, "mala", bc, M_COMPART, pai=solto)
 fundo = C.vazio(cena, "fundo_falso", pai=solto)
 bf = bmesh.new()
 C.caixa(bf, (0.0, -0.68, 0.0), (0.8, 0.68, 0.03), 0.01)            # tampa do fundo falso, de carpete, levantada
-m = Matrix.Translation((1.25, 0, 0.83)) @ Matrix.Rotation(math.radians(-62), 4, "Y")
+m = Matrix.Translation((1.25, 0, 0.83)) @ Matrix.Rotation(math.radians(-96), 4, "Y")
 bmesh.ops.transform(bf, matrix=m, verts=bf.verts)
 C.objeto(cena, "tampa_fundo", bf, M_CARPETE, pai=fundo)
 bm, bc2 = bmesh.new(), bmesh.new()

@@ -24,10 +24,11 @@ export const BC1_FRAMES = TOTAL1;
 export const BC2_FRAMES = TOTAL2;
 const fwd = new THREE.Vector3();
 
-const Inner: React.FC<{ parte: 1 | 2; glb: THREE.Object3D | null }> = ({ parte, glb }) => {
+type Modelos = { tunel?: THREE.Object3D; cofre?: THREE.Object3D; casa?: THREE.Object3D; cegonha?: THREE.Object3D };
+const Inner: React.FC<{ parte: 1 | 2; glb: Modelos | null }> = ({ parte, glb }) => {
   const f = useCurrentFrame();
   const { camera, scene } = useThree();
-  const world = useMemo(() => { const w = new World(); if (glb) w.usarTunelGlb(glb); return w; }, [glb]);
+  const world = useMemo(() => { const w = new World(); if (glb?.tunel) w.usarTunelGlb(glb.tunel); if (glb) w.usarModelos(glb); return w; }, [glb]);
   const fx = useMemo(() => {
     const bloom = new BloomEffect({ blendFunction: BlendFunction.ADD, intensity: 0.6, luminanceThreshold: 0.95, luminanceSmoothing: 0.2, mipmapBlur: true, levels: 6, radius: 0.6 });
     const mip = bloom.mipmapBlurPass, setSize = mip.setSize.bind(mip);
@@ -137,14 +138,17 @@ const Serie: React.FC<{ parte: 1 | 2 }> = ({ parte }) => {
   const f = useCurrentFrame();
   const props = getInputProps() as { mudo?: boolean; limpo?: boolean };
   const s = shotOf(parte === 1 ? SHOTS1 : SHOTS2, f);
-  // teste do Blender: {"tunelGlb": true} troca o túnel por código pelo modelo public/modelos/tunel.glb
-  const usarGlb = !!(getInputProps() as { tunelGlb?: boolean }).tunelGlb;
-  const [glb, setGlb] = useState<THREE.Object3D | null>(null);
-  const [handle] = useState(() => (usarGlb ? delayRender("tunel.glb") : null));
+  // modelos do Blender (public/modelos/*.glb): túnel, cofre, casa + quarto, cegonha. {"codigo": true} volta aos cenários
+  // feitos só por código. Os .glb carregam antes de montar o canvas (delayRender), senão o 1º quadro sai sem eles.
+  const usarGlb = !(getInputProps() as { codigo?: boolean }).codigo;
+  const [glb, setGlb] = useState<Modelos | null>(null);
+  const [handle] = useState(() => (usarGlb ? delayRender("modelos glb") : null));
   useEffect(() => {
     if (!usarGlb || handle === null) return;
-    new GLTFLoader().load(staticFile("modelos/tunel.glb"), (g) => { setGlb(g.scene); continueRender(handle); },
-      undefined, (e) => { console.error("tunel.glb", e); continueRender(handle); });
+    const nomes = ["tunel", "cofre", "casa", "cegonha"] as const, loader = new GLTFLoader(), out: Modelos = {};
+    Promise.all(nomes.map((n) => new Promise<void>((ok) => loader.load(staticFile(`modelos/${n}.glb`), (g) => { out[n] = g.scene; ok(); },
+      undefined, (e) => { console.error(`${n}.glb`, e); ok(); }))))
+      .then(() => { setGlb(out); continueRender(handle); });
   }, [usarGlb, handle]);
   const pronto = !usarGlb || glb !== null;
   const cena = !pronto ? null : (

@@ -1,0 +1,21 @@
+[
+ {"nome":"pa-terra","texto":"Shovel digging into dry sandy earth, scooping and tossing dirt onto a pile, close, no voices, no music.","dur":3},
+ {"nome":"picareta","texto":"Pickaxe striking hard packed clay earth three times in a cramped space, dull thuds, no voices.","dur":3},
+ {"nome":"tunel-ambiente","texto":"Cramped underground tunnel room tone: humming old window air conditioner, faint electrical buzz, distant water drip, earthy muffled acoustics, no voices, no music.","dur":12,"loop":true},
+ {"nome":"ar-condicionado-liga","texto":"Old window air conditioner switching on: mechanical clunk then fan and compressor hum rising, no voices.","dur":3},
+ {"nome":"broca-concreto","texto":"Heavy hammer drill boring into thick reinforced concrete overhead, harsh grinding and rattling, debris trickling, no voices.","dur":4},
+ {"nome":"concreto-quebra","texto":"Thick concrete slab cracking and breaking open, heavy chunks falling down into a hole with dust, no voices.","dur":3},
+ {"nome":"cofre-ambiente","texto":"Closed bank vault room tone at night: low ventilation hum, fluorescent light buzz, steel room, eerie quiet, no voices, no music.","dur":12,"loop":true},
+ {"nome":"macos-dinheiro","texto":"Bundles of banknotes being tossed quickly into big sacks, soft paper thuds and rustling, no voices.","dur":3},
+ {"nome":"contadora-notas","texto":"Banknote counting machine rapidly riffling through a stack of bills, mechanical flutter, short.","dur":2.5},
+ {"nome":"sacos-arrastam","texto":"Heavy raffia sacks being dragged across a wooden floor, scraping and rustling, no voices.","dur":3},
+ {"nome":"avenida-tropical","texto":"Busy tropical city avenue in daytime: cars, motorbikes and buses passing, distant horns, warm outdoor air, no voices, no music.","dur":12,"loop":true},
+ {"nome":"bate-porta","texto":"Knocking on a wooden front door three times, outdoors, short.","dur":1.5},
+ {"nome":"sirene-policia","texto":"Police car siren wailing and passing by on a city street, doppler, no voices.","dur":4},
+ {"nome":"estrada-ambiente","texto":"Rural highway ambience in Brazil: warm wind, distant trucks passing, cicadas and birds in the fields, no voices, no music.","dur":12,"loop":true},
+ {"nome":"caminhao-freia","texto":"Big car-carrier truck braking to a stop on a highway: air brakes hiss, diesel engine idling down, metal rattling.","dur":3},
+ {"nome":"porta-malas","texto":"Car trunk lid unlatching with a click and swinging open with a soft creak, short.","dur":1.5},
+ {"nome":"digital-scan","texto":"Forensic fingerprint scanner: short electronic scan sweep followed by a match confirmation beep.","dur":1.5},
+ {"nome":"cela-fecha","texto":"Heavy metal jail cell door slamming shut with a loud clang and lock click, echo.","dur":2},
+ {"nome":"terra-cai","texto":"Loose dirt and gravel pouring out of a bucket onto a pile on the floor, short, no voices.","dur":2}
+]
