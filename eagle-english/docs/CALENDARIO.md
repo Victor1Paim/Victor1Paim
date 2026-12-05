@@ -63,7 +63,7 @@ Os antigos com mascote (sorvete, prova de comidas, passeio, grande/pequeno etc.)
 | qui 03/12 | Aula 14 · TELL | 19h ABC #7 (na farmácia; no lugar da cena de filme, sem vídeo no Drive) | PRONÚNCIA ✗/✓ #1 (pronto) | ✅ ✅ ✅ |
 | sex 04/12 | Aula 15 · FEEL | Lista 12: emoções | A PRONÚNCIA É IGUAL #1 (pronto) | ✅ ✅ ✅ |
 | sáb 05/12 | Aula 16 · LOOK | 19h MEME 04 (Chaves, pronto) | INICIANTE × NATIVO #2 | ✅ ✅ ✅ |
-| dom 06/12 | Aula 17 · NEED | Caderno falado #2 | NÃO CONFUNDA #2 | 🎬 🎬 🎬 |
+| dom 06/12 | Aula 17 · NEED (19h) | 09h Caderno falado #2 (em casa, pronto) | NÃO CONFUNDA #2 + stories (prontos) | ✅ ✅ ✅ |
 | seg 07/12 | Aula 18 · FIND | Lista 12: no aeroporto | CADERNO #4 | 🎬 🎬 🎬 |
 | ter 08/12 | Aula 19 · LEAVE | 19h MEME 05 (gringo, pronto: posts/2026-12-08_meme-05-gringo) | REPITA #7 | 🎬 ✅ 🎬 |
 | qua 09/12 | Aula 20 · PUT | Lista 12: frases de mãe | PRONÚNCIA ✗/✓ #2 | 🎬 🎬 🎬 |
