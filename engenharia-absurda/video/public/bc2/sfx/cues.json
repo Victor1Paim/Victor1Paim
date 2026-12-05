@@ -1,0 +1,390 @@
+{
+ "dir": "public",
+ "cues": [
+  {
+   "s": "sfx/trilhas/tensao-2",
+   "t": 0.0,
+   "alvo": -31,
+   "fi": 1.0,
+   "fo": 2.5,
+   "fim": 68.8,
+   "_": "trilha de tensão"
+  },
+  {
+   "s": "bc/sfx/tunel-ambiente",
+   "t": 0.0,
+   "alvo": -32,
+   "fi": 0.25,
+   "fo": 0.35,
+   "fim": 8.4,
+   "_": "o túnel no fim de semana"
+  },
+  {
+   "s": "bc/sfx/broca-concreto",
+   "t": 1.9,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.3,
+   "fim": 3.05,
+   "_": "furaram o piso"
+  },
+  {
+   "s": "bc/sfx/concreto-quebra",
+   "t": 3.0,
+   "alvo": -21,
+   "fi": 0.01,
+   "fo": 0.5,
+   "_": "o piso cede",
+   "destaque": true,
+   "baixa": -5
+  },
+  {
+   "s": "sfx/transicoes/whoosh-sobe",
+   "t": 4.58,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "9 HORAS"
+  },
+  {
+   "s": "bc/sfx/macos-dinheiro",
+   "t": 6.1,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "as notas"
+  },
+  {
+   "s": "bc/sfx/contadora-notas",
+   "t": 8.45,
+   "alvo": -26,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "R$ 164 MILHÕES (o quarto cheio de sacos)"
+  },
+  {
+   "s": "bc/sfx/sacos-arrastam",
+   "t": 9.6,
+   "alvo": -30,
+   "fi": 0.02,
+   "fo": 0.3
+  },
+  {
+   "s": "bc/sfx/avenida-tropical",
+   "t": 11.9,
+   "alvo": -35,
+   "fi": 0.25,
+   "fo": 0.35,
+   "fim": 14.4,
+   "_": "segunda-feira na avenida"
+  },
+  {
+   "s": "sfx/graficos-ui/pagina-papel",
+   "t": 12.02,
+   "alvo": -26,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "calendário 8/8"
+  },
+  {
+   "s": "bc/sfx/cofre-ambiente",
+   "t": 14.4,
+   "alvo": -31,
+   "fi": 0.25,
+   "fo": 0.35,
+   "fim": 18.2,
+   "_": "abrem o cofre"
+  },
+  {
+   "s": "sfx/transicoes/boom-cinematico",
+   "t": 17.03,
+   "alvo": -20,
+   "fi": 0.01,
+   "fo": 0.8,
+   "_": "UM BURACO",
+   "destaque": true,
+   "baixa": -5
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 17.06,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.3
+  },
+  {
+   "s": "sfx/plateia/plateia-aaah",
+   "t": 17.25,
+   "alvo": -29,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "espanto"
+  },
+  {
+   "s": "bc/sfx/tunel-ambiente",
+   "t": 18.2,
+   "alvo": -33,
+   "fi": 0.25,
+   "fo": 0.35,
+   "fim": 22.4
+  },
+  {
+   "s": "bc/sfx/sirene-policia",
+   "t": 18.3,
+   "alvo": -29,
+   "fi": 0.02,
+   "fo": 0.8,
+   "_": "a polícia entra no túnel"
+  },
+  {
+   "s": "bc/sfx/avenida-tropical",
+   "t": 22.4,
+   "alvo": -36,
+   "fi": 0.25,
+   "fo": 0.35,
+   "fim": 35.5
+  },
+  {
+   "s": "sfx/graficos-ui/suspense",
+   "t": 24.3,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.5,
+   "_": "O MAIS ABSURDO"
+  },
+  {
+   "s": "bc/sfx/bate-porta",
+   "t": 26.9,
+   "alvo": -26,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "PM bate na porta"
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 27.32,
+   "alvo": -26,
+   "fi": 0.02,
+   "fo": 0.3
+  },
+  {
+   "s": "bc/sfx/bate-porta",
+   "t": 29.1,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "companhia de energia"
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 29.54,
+   "alvo": -26,
+   "fi": 0.02,
+   "fo": 0.3
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 30.44,
+   "alvo": -26,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "vigilância sanitária"
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 34.0,
+   "alvo": -23,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "NINGUÉM VIU"
+  },
+  {
+   "s": "sfx/pessoas/assobio",
+   "t": 34.4,
+   "alvo": -32,
+   "fi": 0.02,
+   "fo": 0.4
+  },
+  {
+   "s": "bc/sfx/digital-scan",
+   "t": 37.9,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "DIGITAIS"
+  },
+  {
+   "s": "bc/sfx/estrada-ambiente",
+   "t": 40.1,
+   "alvo": -33,
+   "fi": 0.25,
+   "fo": 0.35,
+   "fim": 50.1,
+   "_": "a estrada em Minas"
+  },
+  {
+   "s": "bc/sfx/caminhao-freia",
+   "t": 41.2,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "o caminhão-cegonha para na blitz"
+  },
+  {
+   "s": "sfx/transicoes/whoosh-sobe",
+   "t": 44.06,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "10 CARROS"
+  },
+  {
+   "s": "bc/sfx/porta-malas",
+   "t": 46.85,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "abrem o porta-malas"
+  },
+  {
+   "s": "sfx/transicoes/impacto",
+   "t": 47.15,
+   "alvo": -21,
+   "fi": 0.01,
+   "fo": 0.5,
+   "_": "R$ 3 MILHÕES",
+   "destaque": true,
+   "baixa": -5
+  },
+  {
+   "s": "bc/sfx/avenida-tropical",
+   "t": 50.1,
+   "alvo": -36,
+   "fi": 0.25,
+   "fo": 0.35,
+   "fim": 53.4
+  },
+  {
+   "s": "bc/sfx/cela-fecha",
+   "t": 52.2,
+   "alvo": -22,
+   "fi": 0.01,
+   "fo": 0.5,
+   "_": "119 CONDENADOS",
+   "destaque": true,
+   "baixa": -4
+  },
+  {
+   "s": "bc/sfx/cofre-ambiente",
+   "t": 53.4,
+   "alvo": -32,
+   "fi": 0.25,
+   "fo": 0.35,
+   "fim": 57.2
+  },
+  {
+   "s": "sfx/graficos-ui/linha",
+   "t": 54.05,
+   "alvo": -28,
+   "fi": 0.02,
+   "fo": 0.3,
+   "fim": 55.6,
+   "_": "as barras crescem"
+  },
+  {
+   "s": "bc/sfx/tunel-ambiente",
+   "t": 57.2,
+   "alvo": -32,
+   "fi": 0.25,
+   "fo": 0.35,
+   "fim": 62.3
+  },
+  {
+   "s": "bc/sfx/digital-scan",
+   "t": 61.08,
+   "alvo": -24,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "o dedo na parede"
+  },
+  {
+   "s": "sfx/graficos-ui/suspense",
+   "t": 61.5,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.6
+  },
+  {
+   "s": "sfx/transicoes/whoosh-sobe",
+   "t": 62.17,
+   "alvo": -23,
+   "fi": 0.02,
+   "fo": 0.2,
+   "_": "Engenheiro entra"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 62.43,
+   "alvo": -27,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "pergunta"
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 62.66,
+   "alvo": -27,
+   "fi": 0.01,
+   "fo": 0.3,
+   "_": "2ª linha"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-curte",
+   "t": 64.44,
+   "alvo": -25,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "chip 1"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-curte",
+   "t": 65.68,
+   "alvo": -25,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "chip 2"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 66.92,
+   "alvo": -28,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "comenta"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 67.38,
+   "alvo": -29,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "ícone curte"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-segue",
+   "t": 67.55,
+   "alvo": -26,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "ícone segue"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-manda",
+   "t": 67.71,
+   "alvo": -25,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "ícone manda"
+  }
+ ]
+}

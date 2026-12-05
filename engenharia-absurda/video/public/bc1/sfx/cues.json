@@ -1,0 +1,334 @@
+{
+ "dir": "public",
+ "cues": [
+  {
+   "s": "sfx/trilhas/tensao-1",
+   "t": 0.0,
+   "alvo": -31,
+   "fi": 1.0,
+   "fo": 2.5,
+   "fim": 57.2,
+   "_": "trilha de tensão (fica sob a voz)"
+  },
+  {
+   "s": "bc/sfx/avenida-tropical",
+   "t": 0.0,
+   "alvo": -35,
+   "fi": 0.25,
+   "fo": 0.35,
+   "fim": 5.8,
+   "_": "avenida em frente ao banco"
+  },
+  {
+   "s": "sfx/transicoes/impacto",
+   "t": 2.85,
+   "alvo": -21,
+   "fi": 0.01,
+   "fo": 0.5,
+   "_": "R$ 164 MILHÕES",
+   "destaque": true,
+   "baixa": -5
+  },
+  {
+   "s": "sfx/transicoes/reverse-whoosh",
+   "t": 5.35,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "a câmera afunda no asfalto"
+  },
+  {
+   "s": "bc/sfx/terra-cai",
+   "t": 6.0,
+   "alvo": -31,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "o corte revela o túnel"
+  },
+  {
+   "s": "bc/sfx/avenida-tropical",
+   "t": 8.0,
+   "alvo": -36,
+   "fi": 0.25,
+   "fo": 0.35,
+   "fim": 19.1,
+   "_": "vista aérea e a casa"
+  },
+  {
+   "s": "sfx/graficos-ui/pagina-papel",
+   "t": 8.95,
+   "alvo": -26,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "calendário 2005"
+  },
+  {
+   "s": "sfx/transicoes/whoosh-sobe",
+   "t": 14.9,
+   "alvo": -28,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "O DISFARCE"
+  },
+  {
+   "s": "sfx/pessoas/assobio",
+   "t": 16.9,
+   "alvo": -31,
+   "fi": 0.02,
+   "fo": 0.4,
+   "_": "vizinho passa assobiando"
+  },
+  {
+   "s": "bc/sfx/pa-terra",
+   "t": 19.15,
+   "alvo": -24,
+   "fi": 0.02,
+   "fo": 0.4,
+   "_": "o quarto: a pá"
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 20.38,
+   "alvo": -24,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "LÁ DENTRO"
+  },
+  {
+   "s": "bc/sfx/picareta",
+   "t": 21.2,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "cavaram"
+  },
+  {
+   "s": "sfx/transicoes/whoosh-sobe",
+   "t": 22.93,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "80 METROS"
+  },
+  {
+   "s": "bc/sfx/terra-cai",
+   "t": 24.6,
+   "alvo": -32,
+   "fi": 0.02,
+   "fo": 0.3
+  },
+  {
+   "s": "bc/sfx/tunel-ambiente",
+   "t": 26.9,
+   "alvo": -31,
+   "fi": 0.25,
+   "fo": 0.35,
+   "fim": 31.8,
+   "_": "dentro do túnel"
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 28.02,
+   "alvo": -26,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "MADEIRA"
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 28.78,
+   "alvo": -26,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "LUZ"
+  },
+  {
+   "s": "bc/sfx/ar-condicionado-liga",
+   "t": 30.2,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "ar-condicionado"
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 30.4,
+   "alvo": -26,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "AR-CONDICIONADO"
+  },
+  {
+   "s": "bc/sfx/avenida-tropical",
+   "t": 31.8,
+   "alvo": -36,
+   "fi": 0.25,
+   "fo": 0.35,
+   "fim": 35.0
+  },
+  {
+   "s": "sfx/graficos-ui/pagina-papel",
+   "t": 31.92,
+   "alvo": -26,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "3 MESES"
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 33.32,
+   "alvo": -24,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "NINGUÉM PERCEBEU"
+  },
+  {
+   "s": "bc/sfx/tunel-ambiente",
+   "t": 35.0,
+   "alvo": -32,
+   "fi": 0.25,
+   "fo": 0.35,
+   "fim": 37.2
+  },
+  {
+   "s": "sfx/graficos-ui/suspense",
+   "t": 36.1,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.5,
+   "_": "O MAIS DIFÍCIL"
+  },
+  {
+   "s": "sfx/graficos-ui/click-foco",
+   "t": 38.82,
+   "alvo": -26,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "mira no cofre"
+  },
+  {
+   "s": "sfx/transicoes/riser",
+   "t": 40.7,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.05,
+   "_": "sobe até o cofre"
+  },
+  {
+   "s": "bc/sfx/cofre-ambiente",
+   "t": 42.7,
+   "alvo": -31,
+   "fi": 0.25,
+   "fo": 0.35,
+   "fim": 48.2,
+   "_": "dentro do cofre"
+  },
+  {
+   "s": "sfx/transicoes/boom-cinematico",
+   "t": 44.3,
+   "alvo": -20,
+   "fi": 0.01,
+   "fo": 0.8,
+   "_": "O MAIOR FURTO",
+   "destaque": true,
+   "baixa": -5
+  },
+  {
+   "s": "bc/sfx/tunel-ambiente",
+   "t": 48.2,
+   "alvo": -33,
+   "fi": 0.25,
+   "fo": 0.35,
+   "fim": 50.8
+  },
+  {
+   "s": "sfx/graficos-ui/tick-tock",
+   "t": 48.28,
+   "alvo": -28,
+   "fi": 0.02,
+   "fo": 0.4,
+   "fim": 50.8,
+   "_": "1 FIM DE SEMANA"
+  },
+  {
+   "s": "sfx/graficos-ui/suspense",
+   "t": 50.9,
+   "alvo": -23,
+   "fi": 0.02,
+   "fo": 0.6,
+   "_": "PARTE 2 AMANHÃ"
+  },
+  {
+   "s": "sfx/transicoes/whoosh-sobe",
+   "t": 53.67,
+   "alvo": -23,
+   "fi": 0.02,
+   "fo": 0.2,
+   "_": "Engenheiro entra"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 54.67,
+   "alvo": -27,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "pergunta"
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 54.9,
+   "alvo": -27,
+   "fi": 0.01,
+   "fo": 0.3,
+   "_": "2ª linha"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-curte",
+   "t": 55.35,
+   "alvo": -25,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "chip 1"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-curte",
+   "t": 56.05,
+   "alvo": -25,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "chip 2"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 56.35,
+   "alvo": -28,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "comenta"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 56.45,
+   "alvo": -29,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "ícone curte"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-segue",
+   "t": 56.62,
+   "alvo": -26,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "ícone segue"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-manda",
+   "t": 56.78,
+   "alvo": -25,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "ícone manda"
+  }
+ ]
+}
