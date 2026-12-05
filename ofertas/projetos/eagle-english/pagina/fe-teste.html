@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#0B1F4B">
+<title>Qual é o seu chamado no inglês? · Eagle Fé</title>
+<meta name="description" content="Teste de 1 minuto para cristãos: descubra o que te segura no inglês e o jeito mais simples de orar, louvar e ler a Palavra em inglês.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.png" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Você já sentiu vontade de orar em inglês?"><meta property="og:description" content="Teste de 1 minuto para cristãos: descubra o seu caminho para orar, louvar e ler a Palavra em inglês.">
+<link rel="stylesheet" href="styles.css?v=17">
+<style>
+.quiz-body { --gold:#C9A227; }
+.qcard { border-top-color: var(--gold); }
+.qcard h1 em { color: var(--gold); font-style: normal; }
+.empatia{background:#fbf3dc;border-left:4px solid var(--gold);border-radius:12px;padding:10px 14px;font-size:14px;color:#3a3320;margin:0 0 14px}
+.trava-box{background:var(--navy);color:#fff;border-radius:16px;padding:16px 18px;margin:14px 0}
+.trava-box small{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);font-weight:800}
+.trava-box b{display:block;font:800 26px/1.1 "Barlow Condensed",sans-serif;margin:4px 0 6px}
+.trava-box p{margin:0;color:#dfe6f5;font-size:15px}
+.verso-q{background:#fbf6ea;border:1px solid #ecdcae;border-radius:14px;padding:14px 16px;margin:12px 0;text-align:center}
+.verso-q .en{font-weight:700;color:var(--navy)}
+.verso-q .pr{color:var(--red);font-style:italic;font-size:14px;margin:4px 0}
+.verso-q .pt{color:var(--muted);font-size:14px}
+.verso-q .ref{font-size:12px;color:var(--muted);margin-top:4px}
+.imagine{font-style:italic;color:var(--navy);background:#eef3ff;border-radius:12px;padding:12px 14px;margin:12px 0}
+.oferta-res{border:2px solid var(--gold);border-radius:18px;padding:16px;margin-top:16px;background:#fff}
+.oferta-res h3{margin:0 0 4px;color:var(--navy);font:800 26px/1.1 "Barlow Condensed",sans-serif}
+.oferta-res ul{margin:8px 0 10px;padding-left:20px;font-size:14px}
+.oferta-res .pr{font-weight:800;color:var(--navy);font-size:15px;margin-bottom:6px}
+.oferta-res .pix{font-size:14px;color:#0a7a3d;font-weight:700;margin-bottom:10px}
+.menor{border:1px dashed #c9cfdb;border-radius:14px;padding:12px 14px;margin-top:12px;font-size:14px;color:var(--muted)}
+.menor b{color:var(--navy)}
+.analise{text-align:center;padding:30px 0}.analise p{margin:8px 0;color:var(--muted);transition:color .3s}.analise p.ok{color:var(--green)}
+</style>
+</head>
+<body class="quiz-body">
+<header class="wrap marca" style="color:#fff"><img class="logo-img" src="img/logo.png" alt="" width="40" height="40"><span style="color:#fff">EAGLE <b>FÉ</b></span></header>
+<main class="quiz"><div class="qcard" id="card" aria-live="polite"></div></main>
+
+<script src="config.js?v=8"></script>
+<script>
+/* Quiz do Eagle Fé (05/12): leva ao Palavra Viva (R$ 37) e, como opção menor, ao Semente de Mostarda (R$ 12,90).
+   Regras: textos bíblicos só KJV (domínio público), tradução nossa; sem número/depoimento inventado; sem urgência falsa;
+   nunca prometer bênção, cura ou prosperidade pela compra. */
+const PERGUNTAS = [
+  { k: "obj", t: "O que acende em você a vontade de aprender inglês?", o: [
+    ["orar", "🙏 Orar e ler a Bíblia em inglês"], ["louvor", "🎶 Cantar os louvores em inglês sabendo o que estou dizendo"],
+    ["missoes", "✈️ Missões, congresso ou viagem com irmãos de outros países"], ["testemunho", "💬 Falar de Jesus com quem não fala português"],
+    ["filhos", "👨‍👩‍👧 Ensinar a Palavra em inglês pros meus filhos"] ] },
+  { k: "devo", t: "Como está o seu tempo com Deus hoje?", o: [
+    ["firme", "Tenho meu devocional quase todo dia"], ["voltar", "Quero voltar a ter constância"],
+    ["corrido", "A rotina anda corrida e o tempo com Ele fica pra depois"], ["comeco", "Estou começando a caminhar na fé"] ] },
+  { k: "nivel", t: "E o seu inglês, como está?", o: [
+    ["zero", "Quase nada"], ["palavras", "Entendo algumas palavras dos louvores"],
+    ["le", "Leio um pouco, mas travo pra falar"], ["vira", "Me viro, mas quero ganhar segurança"] ] },
+  { k: "trava", t: "O que mais te segura até hoje?", o: [
+    ["vergonha", "Vergonha de pronunciar errado, até no louvor"], ["comeco", "Não sei por onde começar"],
+    ["tempo", "Falta de tempo e de constância"], ["dificil", "Acho que inglês é difícil demais pra mim"] ] },
+  { k: "tempo", t: "Quantos minutos por dia você separaria para a Palavra em inglês?", o: [
+    ["5", "5 minutos, no começo do dia"], ["10", "10 minutos"], ["15", "15 minutos ou mais"] ] },
+  { k: "sonho", t: "Qual destes momentos tocaria mais o seu coração?", o: [
+    ["painosso", "🙏 Orar o Pai Nosso inteiro em inglês, sem travar"], ["hino", "🎶 Cantar Amazing Grace entendendo cada palavra"],
+    ["estrangeiro", "🌍 Orar junto com um irmão de outro país"], ["filho", "🥹 Ouvir meu filho dizer um versículo em inglês"] ] },
+];
+const EMPATIA = {
+  devo: { firme: "Que bênção. Levar esse tempo com Deus pro inglês deixa o estudo cheio de sentido.",
+          voltar: "Isso acontece com muita gente. Um versículo por dia, poucos minutos, ajuda a reacender esse hábito.",
+          corrido: "A rotina aperta mesmo. Por isso aqui é pouco por dia: um versículo, uma frase, e pronto.",
+          comeco: "Que alegria. Você vai aprender inglês com os textos mais conhecidos da fé, desde o começo." },
+  trava: { vergonha: "Vergonha some quando você sabe exatamente como cada palavra sai. Aqui tudo vem com a pronúncia escrita do jeito que se lê.",
+           comeco: "Começar é a parte mais difícil. O devocional de 21 dias te diz o que fazer em cada dia.",
+           tempo: "Constância nasce de pouco por dia. Ninguém precisa de horas pra começar.",
+           dificil: "Não é. Quando a frase vem com a pronúncia escrita, a tradução e o áudio, ela sai." },
+};
+const PERFIS = {
+  orar:       { nome: "Coração de oração", tit: "Você pode orar e ler a Palavra em inglês.", txt: "Não precisa ser fluente. Comece pelos versículos e orações que você já conhece em português: em inglês, com a pronúncia escrita do jeito que se lê e o áudio pra repetir.",
+                v: ["Thy word is a lamp unto my feet, and a light unto my path.", "dái uârd iz a lémp ântu mái fít, énd a láit ântu mái péth", "A tua palavra é lâmpada para os meus pés e luz para o meu caminho.", "Psalm 119:105 · KJV"] },
+  louvor:     { nome: "Adorador", tit: "Louvar sabendo o que cada palavra diz.", txt: "Quantas vezes você cantou um louvor em inglês sem saber o que estava dizendo? Com a letra, a pronúncia e a tradução lado a lado, o louvor ganha outro peso.",
+                v: ["O sing unto the LORD a new song.", "ôu sing ântu dâ lórd a niú sóng", "Cantai ao Senhor um cântico novo.", "Psalm 96:1 · KJV"] },
+  missoes:    { nome: "Enviado", tit: "Dá pra servir e se comunicar com irmãos de outros países.", txt: "No culto, no congresso ou na viagem missionária, as frases certas fazem toda a diferença: saudar, orar junto, contar o que Deus fez.",
+                v: ["Go ye into all the world, and preach the gospel to every creature.", "gôu ií íntu ól dâ uârld, énd prítch dâ góspel tu évri krítcher", "Ide por todo o mundo e pregai o evangelho a toda criatura.", "Mark 16:15 · KJV"] },
+  testemunho: { nome: "Luz para os outros", tit: "Sua história com Deus também pode ser contada em inglês.", txt: "Você não precisa de um discurso. Precisa de frases simples e verdadeiras, treinadas em voz alta, pra contar o seu testemunho sem travar.",
+                v: ["Let your light so shine before men.", "lét iór láit sôu cháin bifór mén", "Assim brilhe a vossa luz diante dos homens.", "Matthew 5:16 · KJV"] },
+  filhos:     { nome: "Semeador em casa", tit: "Você pode ensinar a Palavra em inglês aos seus filhos.", txt: "Um versículo por dia, falado junto, em poucos minutos. Seu filho aprende inglês com algo que tem valor pra família, e você aprende junto.",
+                v: ["Train up a child in the way he should go.", "trêin âp a tcháild in dâ uêi rí chud gôu", "Ensina a criança no caminho em que deve andar.", "Proverbs 22:6 · KJV"] },
+};
+const TRAVA = {
+  vergonha: ["A VERGONHA", "O medo de errar o som te faz ficar em silêncio, até no louvor.", "Pronúncia escrita do jeito que se lê em português em todos os versículos, orações e hinos, com áudio pra ouvir e repetir."],
+  comeco:   ["O PRIMEIRO PASSO", "A vontade existe, mas falta saber por onde começar.", "Devocional de 21 dias: um versículo e uma frase por dia. Você só abre e segue."],
+  tempo:    ["A CONSTÂNCIA", "Você começa com fé e para quando a rotina aperta.", "Poucos minutos por dia, junto com o seu devocional. Dá pra encaixar antes do trabalho ou antes de dormir."],
+  dificil:  ["A DÚVIDA", "Você acha que inglês não é pra você.", "Textos que você já conhece de cor em português, agora em inglês, com tradução, pronúncia escrita e áudio. Do zero."],
+};
+const IMAGINA = {
+  painosso: "Imagina fechar os olhos e orar \"Our Father, which art in heaven…\" do começo ao fim, sem travar.",
+  hino: "Imagina cantar \"Amazing grace, how sweet the sound…\" e sentir cada palavra, porque agora você entende.",
+  estrangeiro: "Imagina segurar a mão de um irmão de outro país e orar junto, cada um entendendo o outro.",
+  filho: "Imagina seu filho dizendo \"The LORD is my shepherd\" com a vozinha dele, porque vocês aprenderam juntos.",
+};
+const r = {}; let i = -1;
+const C = window.EAGLE || {};
+const card = document.getElementById("card");
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const num = v => parseFloat(String(v).replace(",", "."));
+const brl = v => v.toFixed(2).replace(".", ",");
+const comUtm = u => { if (!u) return ""; const x = new URL(u); new URLSearchParams(location.search).forEach((v, k) => { if (/^(utm_|src|sck|fbclid)/.test(k)) x.searchParams.set(k, v); }); return x.toString(); };
+
+if (C.pixelMeta) {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+  fbq("init", C.pixelMeta); fbq("track", "PageView");
+}
+
+function perfil() { return PERFIS[r.obj] ? r.obj : "orar"; }
+function abertura() {
+  card.innerHTML = `<span class="selo">Teste rápido · 1 minuto · para cristãos</span>
+    <h1 class="disp" style="margin-top:14px">Você já cantou um louvor em inglês <em>sem saber o que estava dizendo</em>? 🙏</h1>
+    <p>Responda 6 perguntas e descubra <b>o que te segura</b> e o caminho mais simples pra <b>orar, louvar e ler a Palavra em inglês</b>, mesmo começando do zero.</p>
+    <button class="btn btn-green btn-block" id="go">Descobrir o meu caminho</button>
+    <p class="mini"><a href="fe${location.search}">Prefiro ver o Palavra Viva direto →</a></p>`;
+  document.getElementById("go").onclick = () => { i = 0; pergunta(); };
+}
+function pergunta() {
+  const q = PERGUNTAS[i], ant = PERGUNTAS[i - 1];
+  const emp = ant && EMPATIA[ant.k] && EMPATIA[ant.k][r[ant.k]];
+  card.innerHTML = `<div class="prog"><i style="width:${(i / PERGUNTAS.length) * 100}%"></i></div>
+    <div class="passo-q">Pergunta ${i + 1} de ${PERGUNTAS.length}</div>
+    ${emp ? `<div class="empatia">💬 ${esc(emp)}</div>` : ""}
+    <h2 class="disp">${esc(q.t)}</h2>
+    <div class="opcoes">${q.o.map(([v, t]) => `<button class="op${r[q.k] === v ? " sel" : ""}" data-v="${v}">${esc(t)}</button>`).join("")}</div>
+    ${i > 0 ? '<button class="voltar" id="back">← Voltar</button>' : ""}`;
+  card.querySelectorAll(".op").forEach(b => b.onclick = () => {
+    r[q.k] = b.dataset.v; b.classList.add("sel");
+    setTimeout(() => { i++; i < PERGUNTAS.length ? pergunta() : analise(); }, 180);
+  });
+  const bk = document.getElementById("back"); if (bk) bk.onclick = () => { i--; pergunta(); };
+  card.querySelector(".op").focus({ preventScroll: true });
+}
+function analise() {
+  const passos = ["Lendo suas respostas…", "Encontrando o que te segura…", "Separando o versículo do seu caminho…"];
+  card.innerHTML = `<div class="prog"><i style="width:100%"></i></div><div class="analise">${passos.map(p => `<p>⏳ ${p}</p>`).join("")}</div>`;
+  const ps = card.querySelectorAll(".analise p");
+  ps.forEach((p, k) => setTimeout(() => { p.classList.add("ok"); p.textContent = "✅ " + passos[k].replace("…", ""); }, 600 * (k + 1)));
+  setTimeout(resultado, 600 * passos.length + 400);
+}
+function resultado() {
+  const p = PERFIS[perfil()], t = TRAVA[r.trava] || TRAVA.comeco;
+  const min = r.tempo === "5" ? "5 minutos" : r.tempo === "15" ? "15 minutos" : "10 minutos";
+  const pix = C.pixDesconto ? `💠 ${C.pixDesconto}% OFF no Pix: R$ ${brl(num(C.precoFe) * (1 - C.pixDesconto / 100))}` : "";
+  const ck = comUtm(C.checkoutFe), ckS = comUtm(C.checkoutFeDownsell);
+  card.innerHTML = `<div class="prog"><i style="width:100%"></i></div>
+    <span class="res-perfil">Seu caminho: ${esc(p.nome)}</span>
+    <div class="trava-box"><small>O que te segura</small><b>${t[0]}</b><p>${esc(t[1])}</p></div>
+    <h2 class="disp">${esc(p.tit)}</h2>
+    <p>${esc(p.txt)}</p>
+    <div class="verso-q"><div class="en">"${esc(p.v[0])}"</div><div class="pr">${esc(p.v[1])}</div><div class="pt">${esc(p.v[2])}</div><div class="ref">${esc(p.v[3])}</div></div>
+    <p style="font-size:14px">É assim em todo o material: o texto em inglês, como se fala e o que significa.</p>
+    <div class="imagine">${esc(IMAGINA[r.sonho] || IMAGINA.painosso)}</div>
+    <ul class="res-lista">
+      <li><b>O que te ajuda a vencer isso:</b> ${esc(t[2])}</li>
+      <li>Separe <b>${min} por dia</b> e leia em voz alta.</li>
+    </ul>
+    <div class="oferta-res">
+      <h3>Seu plano: Eagle Fé · Palavra Viva</h3>
+      <ul><li>30 versículos em inglês (KJV/WEB) com pronúncia escrita e tradução</li><li>Guia de 9 orações, do Pai Nosso à oração da noite</li><li>Devocional de 21 dias + Mapas da Fé</li><li>3 hinos clássicos e áudio de tudo</li></ul>
+      <div class="pr">R$ ${esc(C.precoFe || "37,00")} · pagamento único ou até ${C.parcelasFe || 6}x no cartão</div>
+      ${pix ? `<div class="pix">${pix}</div>` : ""}
+      ${ck ? `<a class="btn btn-green btn-block" id="comprar" href="${ck}">Quero começar com a Palavra</a>` : ""}
+      <p class="mini" style="margin-top:10px">Acesso no e-mail na hora · ${C.garantiaDias || 7} dias de garantia</p>
+    </div>
+    ${ckS ? `<div class="menor">Quer começar menor? <b>Semente de Mostarda</b>: só os 30 versículos e o Guia de Orações, com áudio, por <b>R$ 12,90</b>. <a href="${ckS}" id="semente">Começar pela semente →</a></div>` : ""}
+    <a class="btn btn-ghost btn-block" style="margin-top:12px" href="fe${location.search}">Ver tudo que vem no Palavra Viva</a>
+    <button class="voltar" id="refazer">Refazer o teste</button>`;
+  document.getElementById("refazer").onclick = () => { for (const k in r) delete r[k]; i = 0; pergunta(); };
+  if (window.fbq) fbq("track", "Lead", { content_name: "quiz_fe", content_category: perfil() });
+  try { localStorage.setItem("eagle_quiz_fe", JSON.stringify({ ...r, perfil: perfil() })); } catch (e) {}
+}
+abertura();
+</script>
+</body>
+</html>
