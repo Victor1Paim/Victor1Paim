@@ -5,7 +5,7 @@ description: Bíblia de produção do Eagle English BR (@eagle.english.br) — r
 
 # Eagle English BR — Bíblia de produção
 
-Atualizada em **03/12/2026**. Esta skill reúne as regras que valem HOJE. O histórico das decisões está em
+Atualizada em **05/12/2026** (auditoria de desempenho, seção 3A). Esta skill reúne as regras que valem HOJE. O histórico das decisões está em
 `eagle-english/CLAUDE.md` (lido de cima para baixo, a seção mais nova manda). **Se uma regra mudar, atualize esta skill
 no mesmo commit** — ela é a fonte única para não nos perdermos.
 
@@ -17,8 +17,8 @@ Idioma com o usuário: português do Brasil, direto e curto. Trabalhar dentro de
 
 - Perfil de inglês para brasileiros, nível **A1** (iniciante de verdade). Tom leve, próximo, sem professor chato.
 - Produto principal: **Eagle Primeira Classe** — inglês do jeito fácil: aula curtinha, frase pronta do dia a dia,
-  pronúncia escrita do jeito que se lê, **sem decoreba e sem mensalidade**. Pagamento único, **até 3x no cartão**
-  (nunca falar de juros). O Bagagem de Mão NÃO parcela.
+  pronúncia escrita do jeito que se lê, **sem decoreba e sem mensalidade**. Pagamento único, **até 5x no cartão
+  (juros pagos pelo cliente) ou 10% OFF no Pix**. NUNCA escrever "sem juros". O Bagagem de Mão NÃO parcela.
 - Vendemos a **solução/sentimento** ("dessa vez o inglês vai sair"), sempre puxando para o **quiz de 1 minuto**
   ("descubra onde você trava"): `https://eagle-viagem.vercel.app/` · oferta: `/oferta`.
 - Públicos (rodízio de CTA): **mãe/pai** (filho aprender sem mensalidade cara) · **já tentou** (fez cursinho e não
@@ -40,7 +40,7 @@ Idioma com o usuário: português do Brasil, direto e curto. Trabalhar dentro de
 |---|---|---|
 | **09h / 19h** | **Aula do verbo** (série "1 verbo por dia · 100 dias") e **vídeo da noite** TROCAM de horário (teste de 04/12): dia do mês **ímpar** = aula 9h + vídeo 19h · **par** = vídeo 9h + aula 19h | comparar views/salvos das aulas da manhã × noite depois de ~2 semanas e fixar o melhor |
 | **12h** | Carrossel + **até 3 stories** do infoproduto | seg/sex **Caderno** · ter/sáb **Repita** · qui **Vocabulário com emoji** · qua/dom **especial em rodízio** (Não confunda → Pronúncia ✗/✓ → A pronúncia é igual → Iniciante × Nativo; cada um a cada ~15 dias) |
-| **19h** | Vídeo da noite | seg/qua/sex **Lista 12** · dom **Caderno falado** · ter/sáb **Meme ou Cena que ensina** · qui **Cena que ensina** (sem vídeo do usuário → Lista 12). ABC fica de reserva. |
+| **19h** | Vídeo da noite | seg/qua/sex **Lista 12** · dom **Caderno falado** · ter/sáb **Lista 12 de autoteste** ou **Cena que ensina** já pronta · qui **Cena que ensina** (sem vídeo → Lista 12). **Meme saiu da grade (05/12)**; memes prontos ficam em `posts/_reserva_memes/`. ABC fica de reserva. |
 
 - Meme e Cena de filme dependem de vídeo do usuário no Drive (pasta `1bDdwI7LxWN0vpy09SYi7ZbdvAW43dMlL`).
   Sem vídeo: Meme/Cena → Lista 12. Pedir vídeos com 2 dias de antecedência. (Grade reorganizada em 04/12 pelos números: Lista 12/caderno falado e carrosséis Caderno/Repita rendem mais.)
@@ -67,7 +67,20 @@ Idioma com o usuário: português do Brasil, direto e curto. Trabalhar dentro de
   corrige em Editar ambiente → Network secrets.
 - Conferir no Whisper (en com `base.en`; se a frase afirmativa sair com "?", regerar).
 
-### CTA nos vídeos
+### 3A. Regras da auditoria de 05/12 (dados do Instagram, 28 dias)
+- O que viralizou (20–23/11): Reels com **número + promessa concreta** no 1º segundo e na capa ("12 perguntas em inglês
+  que você faz todo dia", "Aula 1 de 100: o verbo GET"), **um tema por vídeo**, **autoteste** ("comenta quantas das 12
+  você acertou") e CTA de palavra-chave. 82–98% das views vieram de NÃO seguidores; duração 51–79 s.
+- O que caiu: a partir de 24/11 entrou o clipe de produto (~17 s) no fim → Aulas de 66–76 s e Listas de 107–121 s;
+  meme (skip 58,9%, 0 seguidores ganhos); carrosséis só chegam a seguidores (97–99%), não trazem gente nova.
+- **Duração máxima**: Aula ≤ 55 s · Lista 12 ≤ 80 s (cortar exemplo/pausa antes de passar) · Caderno falado ≤ 50 s.
+- **Sem clipe de produto no fim dos Reels** (teste de 2 semanas a partir de 06/12; comparar com 24/11–05/12).
+  O produto fica na legenda, no comentário fixado, nos stories e no direct automático. O CTA de engajamento curto
+  (segue + comenta) continua. Não rodar `montar_cta_produto.py anexar` nos Reels.
+- Gancho: número na capa e na 1ª fala; Lista termina com o autoteste "Comenta quantas você acertou".
+- Carrossel continua às 12h para nutrir quem já segue (não conta como alcance).
+
+### CTA nos vídeos (até 05/12; ver 3A)
 - Fim do vídeo: **CTA de engajamento** (segue + comenta) e depois o **CTA do produto** (clipe `pc_*`).
 - **SEM chamada no meio** (derrubou views). `montar_cta_produto.py anexar posts/<post> <variante>` já faz só o final.
 - Variantes: `pc_mae`, `pc_ja_tentou`, `pc_viagem`, `pc_nao_so_prova` — **diferentes nos 2 vídeos do dia**.
@@ -162,7 +175,7 @@ Stories com adesivo são postados à mão pelo usuário.
 - Criativos prontos: `posts/anuncios-campanha-1/` (notas, lousa, quadro) e `posts/anuncios-teste-1/` (vídeos e
   estáticos de remarketing). Textos em `ANUNCIOS.md` de cada pasta. Estudo: `docs/META_ADS.md`.
 - Conta de anúncios a usar: **2381415872689410** (ainda precisa ser liberada ao usuário do sistema) — a
-  act_1176198348135834 também está visível. Falta ligar o **Pixel**.
+  act_1176198348135834 também está visível. **Pixel 2778028599303901** (05/12) no site e nos 6 produtos da Cakto; falta o token da API de Conversões (usuário cola no painel).
 - Campanha sempre criada **PAUSADA**; só ativar com o "aprovado". Marcar conteúdo de IA quando houver.
 
 ---

@@ -63,13 +63,13 @@ Os antigos com mascote (sorvete, prova de comidas, passeio, grande/pequeno etc.)
 | qui 03/12 | Aula 14 · TELL | 19h ABC #7 (na farmácia; no lugar da cena de filme, sem vídeo no Drive) | PRONÚNCIA ✗/✓ #1 (pronto) | ✅ ✅ ✅ |
 | sex 04/12 | Aula 15 · FEEL | Lista 12: emoções | A PRONÚNCIA É IGUAL #1 (pronto) | ✅ ✅ ✅ |
 | sáb 05/12 | Aula 16 · LOOK | 19h MEME 04 (Chaves, pronto) | INICIANTE × NATIVO #2 | ✅ ✅ ✅ |
-| dom 06/12 | Aula 17 · NEED (19h) | 09h Caderno falado #2 (em casa, pronto) | NÃO CONFUNDA #2 + stories (prontos) | ✅ ✅ ✅ |
+| dom 06/12 | Aula 17 · NEED (19h, 54 s sem clipe de produto) | 09h Caderno falado #2 (em casa, 44 s sem clipe) | NÃO CONFUNDA #2 + stories (prontos) | ✅ ✅ ✅ |
 | seg 07/12 | Aula 18 · FIND | Lista 12: no aeroporto | CADERNO #4 | 🎬 🎬 🎬 |
-| ter 08/12 | Aula 19 · LEAVE | 19h MEME 05 (gringo, pronto: posts/2026-12-08_meme-05-gringo) | REPITA #7 | 🎬 ✅ 🎬 |
+| ter 08/12 | Aula 19 · LEAVE | 19h LISTA 12: perguntas no hotel (autoteste; meme 05 foi para a reserva em 05/12) | REPITA #7 | 🎬 🎬 🎬 |
 | qua 09/12 | Aula 20 · PUT | Lista 12: frases de mãe | PRONÚNCIA ✗/✓ #2 | 🎬 🎬 🎬 |
 | qui 10/12 | Aula 21 · BUY | 19h CENA 01 (plataforma, pronto: posts/2026-12-10_cena-01-plataforma) | VOCABULÁRIO COM EMOJI #1 | 🎬 ✅ 🎬 |
 | sex 11/12 | Aula 22 · EAT | Lista 12: Natal | CADERNO #5 | 🎬 🎬 🎬 |
-| sáb 12/12 | Aula 23 · DRINK | 19h MEME 06 (mais ou menos, pronto: posts/2026-12-12_meme-06-mais-ou-menos) | REPITA #8 | 🎬 ✅ 🎬 |
+| sáb 12/12 | Aula 23 · DRINK | 19h LISTA 12: respostas pra "How are you?" (autoteste; meme 06 na reserva) | REPITA #8 | 🎬 🎬 🎬 |
 | dom 13/12 | Aula 24 · SLEEP | Caderno falado #3 | A PRONÚNCIA É IGUAL #2 | 🎬 🎬 🎬 |
 | seg 14/12 | Aula 25 · READ | Lista 12: na academia | CADERNO #6 | 🎬 🎬 🎬 |
 | ter 15/12 | Aula 26 · MEET | 19h MEME 07 (fala rápido, Cena que ensina, pronto: posts/2026-12-15_meme-07-fala-rapido) | REPITA #9 | 🎬 ✅ 🎬 |
@@ -78,6 +78,7 @@ Os antigos com mascote (sorvete, prova de comidas, passeio, grande/pequeno etc.)
 | sex 18/12 | Aula 29 · BRING | Lista 12: no salão/barbearia | CADERNO #7 | 🎬 🎬 🎬 |
 | sáb 19/12 | Aula 30 · BEGIN | 19h CENA/MEME (pedir vídeo até 17/12; sem vídeo: Lista 12 rotina da noite) | REPITA #10 | 🎬 🎬 🎬 |
 | dom 20/12 | Aula 31 | Caderno falado #4 | NÃO CONFUNDA #3 | 🎬 🎬 🎬 |
+(05/12, AUDITORIA: meme sai da grade (skip 58,9%, 0 seguidores ganhos); ter/sáb 19h = Lista 12 de autoteste ou Cena que ensina já pronta. Sem clipe de produto no fim dos Reels; Aula ≤ 55 s e Lista ≤ 80 s. Memes prontos em posts/_reserva_memes/.)
 (GRADE NOVA a partir de 05/12, reorganizada em 04/12 pelos números: 12h carrossel + stories; AULA e VÍDEO DA NOITE alternam (teste): dia ímpar = aula 9h + vídeo 19h, dia par = vídeo 9h + aula 19h. 19h: seg/qua/sex
 LISTA 12 · dom CADERNO FALADO · ter/sáb MEME ou CENA QUE ENSINA · qui CENA QUE ENSINA (sem vídeo do usuário → Lista 12). ABC saiu da grade
 (fica de reserva). 12h: seg/sex CADERNO · ter/sáb REPITA · qui VOCABULÁRIO COM EMOJI · qua/dom ESPECIAL em rodízio (Não confunda → Pronúncia

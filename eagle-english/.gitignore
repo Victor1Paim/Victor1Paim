@@ -18,6 +18,7 @@ posts/*/video/cenas.txt
 # pacotes de postagem (hardlinks dos posts; o roteiro entregas/<data>.md vai pro git)
 entregas/*/
 posts/*/brutos/
+posts/_reserva_memes/*/brutos/
 posts/_brutos_meme/
 posts/*/video/camadas_*/
 posts/*/img/_gemini/

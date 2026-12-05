@@ -462,3 +462,11 @@ Pasta do Drive do usuário com 1 subpasta por produto (Bagagem de mão, Eagle f�
 nome `Audios_<Produto>_<n>_de_<N>_mapas_<a>-<b>.zip`, em subpasta "Áudios em pacotes (ZIP)". Kit Viagem: 100 áudios → 6 ZIPs (feito).
 Eagle Fé / Essencial: mesma regra quando os áudios ficarem prontos. Vídeo acima do limite: não comprimir; avisar e mandar o original
 ao usuário (SendUserFile), que sobe ele mesmo. Nada de arquivo de produto no repo (público).
+
+## 05/12 — Auditoria de desempenho (Muse/Meta) e ajustes
+- Pico 20–23/11 (51,7 mil views em 22/11; +2.325 seguidores em 21/11); hoje ~10–12 mil views/dia e ~+280 seguidores/dia (normalização, não colapso). 28 dias: 297,6 mil views, 11.384 seguidores líquidos.
+- Top 5 = Reels com número + promessa no gancho (12 perguntas, Aula 1–3 de 100, 14 expressões), 51–79 s, 82–98% de não seguidores.
+- Queda coincide com o clipe de produto (~17 s) anexado desde 24/11: Aulas passaram de 51–53 s para 66–76 s; Listas para 107–121 s.
+- Meme: skip 58,9%, 0 follows → saiu da grade (memes prontos em posts/_reserva_memes/). Carrossel: 97–99% das views de seguidores.
+- Regras novas na skill (seção 3A): Aula ≤ 55 s, Lista ≤ 80 s, Caderno falado ≤ 50 s; sem clipe de produto no fim dos Reels (teste de 2 semanas a partir de 06/12); produto na legenda/comentário/stories/direct.
+- 06/12: Aula 17 (54 s) e Caderno falado #2 (44 s) trocados para a versão sem clipe (a com clipe ficou como final_com_cta.mp4, fora do git).
