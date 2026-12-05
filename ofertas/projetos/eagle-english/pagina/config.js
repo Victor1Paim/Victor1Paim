@@ -7,17 +7,20 @@ window.EAGLE = {
   nomeSimples: "Eagle Bagagem de Mão",
   nomeAvancado: "Eagle Primeira Classe",
 
-  // Checkouts da Kiwify (2 produtos separados)
-  checkoutSimples: "https://pay.kiwify.com.br/xuQpEa5",
-  checkoutAvancado: "https://pay.kiwify.com.br/4nzOEDz",
+  // Checkouts da Cakto (05/12; os da Kiwify foram aposentados)
+  checkoutSimples: "https://pay.cakto.com.br/sopjrwp_1413929",
+  checkoutAvancado: "https://pay.cakto.com.br/kaye7ja_1413923",
+  checkoutFe: "https://pay.cakto.com.br/kmeuw43_1414089",          // Eagle Fé: Palavra Viva (venda direta, anúncio)
+  checkoutFeUpsell: "https://pay.cakto.com.br/io4msai_1413927",     // Luz para o Caminho (upsell da Primeira Classe)
+  checkoutFeDownsell: "https://pay.cakto.com.br/3c4yx5t_1413928",   // Semente de Mostarda (downsell da Primeira Classe)
 
   // Preços
-  precoSimples: "14,90",
-  precoAvancadoCheio: "37",
+  precoSimples: "19,90",
+  precoAvancadoCheio: "29,90",
   precoAvancado: "29,90",
   // Lançamento: preço promocional vale para as 100 primeiras vendas (o usuário troca na Kiwify ao bater 100).
   // Para encerrar a promoção: lancamento: false  (a página passa a mostrar só R$ 37).
-  lancamento: true,
+  lancamento: false,   // 05/12: sem "100 primeiras vendas" (não há contagem real)
   textoLancamento: "Preço de lançamento para as 100 primeiras vendas",
 
   // Aulas gravadas do plano avançado: "" = já disponíveis; ou a data de liberação, ex.: "15/12"
@@ -25,6 +28,12 @@ window.EAGLE = {
 
   // Pixel da Meta (só o número do ID, ex.: "1234567890"). Vazio = sem pixel.
   pixelMeta: "",
+
+  // Parcelamento comum do cartão (juros pagos pelo cliente; Parcelamento Inteligente DESLIGADO em 05/12) e desconto no Pix
+  parcelasAvancado: 5,      // R$ 29,90 → 5x de R$ 5,98
+  parcelasFe: 6,            // R$ 37 → 6x de R$ 6,17
+  precoFe: "37,00",
+  pixDesconto: 0,           // 10 quando o Chrome ligar o "Desconto no Pix" no painel; 0 esconde o selo
 
   garantiaDias: 7,
   email: "eagleenglish.suporte12@gmail.com",

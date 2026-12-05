@@ -14,7 +14,7 @@
   if (!C.email) document.getElementById("faq-contato").querySelector("p").innerHTML =
     'Pelo Instagram <a href="' + (C.instagram || "#") + '" target="_blank" rel="noopener">@eagle.english.br</a>.';
 
-  // checkouts (repassa UTMs da URL para a Kiwify)
+  // checkouts (repassa UTMs da URL para o checkout)
   const utm = new URLSearchParams(location.search);
   [...utm.keys()].forEach(k => { if (!k.startsWith("utm_") && k !== "src") utm.delete(k); });
   document.querySelectorAll("[data-checkout]").forEach(a => {
@@ -24,10 +24,18 @@
   });
 
   // preço do avançado (lançamento só enquanto lancamento: true)
+  const num = v => parseFloat(String(v).replace(",", "."));
+  const brl = v => v.toFixed(2).replace(".", ",");
+  const preco = C.lancamento ? C.precoAvancado : C.precoAvancadoCheio;
+  const parc = n => `ou em <b>até ${n}x no cartão</b>`;
+  const pix = C.pixDesconto ? `<span class="promo">💠 ${C.pixDesconto}% OFF no Pix: R$ ${brl(num(preco) * (1 - C.pixDesconto / 100))}</span>` : "";
   const pa = document.getElementById("preco-avancado");
-  pa.innerHTML = C.lancamento
-    ? `<div class="de">De R$ ${C.precoAvancadoCheio}</div><div class="por"><small>R$</small> ${C.precoAvancado}</div><div class="unico">pagamento único ou <b>em até 3x no cartão</b></div><span class="promo">🔥 ${C.textoLancamento}</span>`
-    : `<div class="por"><small>R$</small> ${C.precoAvancadoCheio}</div><div class="unico">pagamento único ou <b>em até 3x no cartão</b></div>`;
+  pa.innerHTML = (C.lancamento ? `<div class="de">De R$ ${C.precoAvancadoCheio}</div>` : "")
+    + `<div class="por"><small>R$</small> ${preco}</div><div class="unico">pagamento único ${parc(C.parcelasAvancado || 5)}</div>` + pix;
+  const ps = document.getElementById("preco-simples");
+  if (ps && C.pixDesconto) ps.insertAdjacentHTML("beforeend", `<span class="promo">💠 ${C.pixDesconto}% OFF no Pix: R$ ${brl(num(C.precoSimples) * (1 - C.pixDesconto / 100))}</span>`);
+  const tp = document.getElementById("topo-txt");
+  if (tp) tp.innerHTML = `<b>Pagamento único</b> · até ${C.parcelasAvancado || 5}x no cartão` + (C.pixDesconto ? ` · <b>${C.pixDesconto}% OFF no Pix</b>` : "");
   if (C.aulasLiberadasEm) document.getElementById("aulas-nota").textContent = "pronúncia e fala, com exercícios · liberadas a partir de " + C.aulasLiberadasEm;
 
   // preço por dia nos 21 dias do guia (conta real, muda sozinha com o preço)
@@ -73,7 +81,7 @@
 
   // barra fixa no celular
   document.getElementById("barra-nome").textContent = C.nomeAvancado || "";
-  document.getElementById("barra-preco").textContent = "R$ " + (C.lancamento ? C.precoAvancado : C.precoAvancadoCheio) + " ou até 3x";
+  document.getElementById("barra-preco").textContent = "R$ " + preco + " ou até " + (C.parcelasAvancado || 5) + "x";
   const barra = document.getElementById("barra"), planos = document.getElementById("planos");
   // botão flutuante desde o início (quem já quer comprar vai direto); some enquanto os planos estão na tela
   new IntersectionObserver(([e]) => barra.classList.toggle("on", !e.isIntersecting), { threshold: .15 }).observe(planos);
