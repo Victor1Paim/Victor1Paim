@@ -118,34 +118,28 @@ BORDA = contorno_buraco()
 
 
 def piso():
+    """Laje única (12 × 10 m, 25 cm) com o furo irregular: preenchimento com o contorno do buraco como vazio."""
     bm = bmesh.new()
-    q = 1.2   # quadrado em volta do buraco
-    bx, by = BURACO.x, BURACO.y
-    # laje em 4 retângulos ao redor do quadrado
-    caixa = C.caixa
-    caixa(bm, (-LX, -LY, -0.25), (LX, by - q, 0))
-    caixa(bm, (-LX, by + q, -0.25), (LX, LY, 0))
-    caixa(bm, (-LX, by - q, -0.25), (bx - q, by + q, 0))
-    caixa(bm, (bx + q, by - q, -0.25), (LX, by + q, 0))
-    # anel quadrado -> contorno irregular (topo e fundo), a parede do furo fica no objeto "buraco"
-    n = len(BORDA)
-    quad = []
-    for i in range(n):
-        a = 2 * math.pi * i / n
-        c, s = math.cos(a), math.sin(a)
-        k = q / max(abs(c), abs(s))
-        quad.append(Vector((bx + c * k, by + s * k, 0)))
-    tmp = bmesh.new()
-    top_q = [tmp.verts.new(p) for p in quad]
-    top_b = [tmp.verts.new(p) for p in BORDA]
-    bot_q = [tmp.verts.new(p - Vector((0, 0, 0.25))) for p in quad]
-    bot_b = [tmp.verts.new(p - Vector((0, 0, 0.25))) for p in BORDA]
-    for i in range(n):
-        j = (i + 1) % n
-        tmp.faces.new((top_q[i], top_q[j], top_b[j], top_b[i]))
-        tmp.faces.new((bot_q[j], bot_q[i], bot_b[i], bot_b[j]))
-    C._junta(bm, tmp)
-    bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-4)
+    cantos = [(-LX, -LY), (LX, -LY), (LX, LY), (-LX, LY)]
+    for z, inv in ((0.0, False), (-0.25, True)):
+        ext = [bm.verts.new((x, y, z)) for x, y in cantos]
+        inn = [bm.verts.new((p.x, p.y, z)) for p in BORDA]
+        arestas = [bm.edges.new((ext[i], ext[(i + 1) % 4])) for i in range(4)]
+        arestas += [bm.edges.new((inn[i], inn[(i + 1) % len(inn)])) for i in range(len(inn))]
+        r = bmesh.ops.triangle_fill(bm, use_beauty=True, use_dissolve=False, edges=arestas)
+        faces = [g for g in r["geom"] if isinstance(g, bmesh.types.BMFace)]
+        for f in faces:
+            f.normal_update()
+            if (f.normal.z < 0) != inv:
+                f.normal_flip()
+        if z == 0.0:
+            topo = ext
+        else:
+            fundo = ext
+    for i in range(4):
+        j = (i + 1) % 4
+        bm.faces.new((topo[j], topo[i], fundo[i], fundo[j]))
+    bm.normal_update()
     return C.objeto(cena, "piso", bm, M_CONCRETO, uv=0.5)
 
 
@@ -256,14 +250,13 @@ def dinheiro():
         for h in range(cam_ - 1):                                      # camadas inteiras (textura de maços)
             ins = 0.02 * rng.random()
             C.caixa(bm, (px - 0.56 + ins, py - 0.48 + ins, 0.135 + h * camada), (px + 0.56 - ins, py + 0.48 - ins, 0.135 + (h + 1) * camada - 0.002))
-        z = 0.135 + (cam_ - 1) * camada
-        for i in range(7):                                             # camada de cima: maços soltos
-            for j in range(12):
-                if rng.random() < 0.18:
-                    continue
-                x0 = px - 0.56 + i * 0.16 + rng.uniform(-0.006, 0.006)
-                y0 = py - 0.48 + j * 0.08
-                C.caixa(bm, (x0 + 0.003, y0 + 0.003, z), (x0 + 0.157, y0 + 0.077, z + camada - 0.004), 0.004)
+        h = cam_ - 1
+        C.caixa(bm, (px - 0.56, py - 0.48, 0.135 + h * camada), (px + 0.56 - 0.16 * rng.choice((0, 1)), py + 0.48, 0.135 + (h + 1) * camada - 0.002))
+        z = 0.135 + (h + 1) * camada
+        for _ in range(rng.choice((3, 4, 5))):                         # alguns maços soltos por cima
+            i, j = rng.randrange(6), rng.randrange(11)
+            x0, y0 = px - 0.5 + i * 0.16, py - 0.44 + j * 0.08
+            C.caixa(bm, (x0, y0, z), (x0 + 0.16, y0 + 0.08, z + camada - 0.004))
     # alinha a textura: 1 tile = 0,64 m -> escala 1/0,64; maço = 0,16 × 0,08
     uv = bm.loops.layers.uv.verify()
     bm.normal_update()
@@ -373,6 +366,6 @@ if not C.SEM_RENDER:
         if o.name in ("laje", "luminarias", "lampadas"):
             o.hide_render = True   # sem a laje, para a luz entrar de cima na conferência
     C.conferencia(cena, PNG, cam_loc=(3.2, -7.8, 2.6), cam_alvo=(-0.6, 1.5, 0.9), lente=17,
-                  luzes=[((0, -2, 3.8), 900, "#fff3dc", "AREA"), ((-3, 2, 3.8), 600, "#fff3dc", "AREA"),
-                         ((3, 2, 3.8), 600, "#fff3dc", "AREA")],
-                  sol=((math.radians(35), math.radians(10), math.radians(25)), 2.0), forca_fundo=0.5)
+                  luzes=[((0, -2, 3.8), 260, "#fff3dc", "AREA"), ((-3, 2, 3.8), 160, "#fff3dc", "AREA"),
+                         ((3, 2, 3.8), 160, "#fff3dc", "AREA")],
+                  sol=((math.radians(35), math.radians(10), math.radians(25)), 1.0), forca_fundo=0.25)
