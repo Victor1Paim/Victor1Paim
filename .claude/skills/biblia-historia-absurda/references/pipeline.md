@@ -77,3 +77,12 @@ Numa máquina com GPU nada disso é necessário.
 ## Um vídeo por vez (decisão do dono, 04/12/2026)
 - Nunca produzir dois vídeos ao mesmo tempo: enquanto um renderiza, não gerar quadros de teste nem render de outro
   (disputam o processador e atrasam os dois). Pode-se escrever roteiro, pesquisar e gerar voz/sons em paralelo.
+
+## Blender híbrido (aprovado pelo dono em 05/12/2026)
+- Peças e cenários "herói" (túnel, cofre, veículos, navios, aviões) são modelados por script no Blender do computador
+  do dono (sessão local do Claude Code, `blender --background --python ...`) e exportados em glTF para
+  `video/public/modelos/`; o render final continua no pipeline (nuvem), com sombreamento de dois tons e InkPass.
+- Roteiros de modelagem em `engenharia-absurda/blender/` (padrão: `TESTE-BLENDER.md`, `MODELAR-BC.md`, script
+  `tunel.py`). Importação: carregar o glTF ANTES de montar a cena (delayRender fora do ThreeCanvas) e converter os
+  materiais para `twoTone(MeshLambertMaterial)` — ver `World.usarTunelGlb` (série BC).
+- Teste do túnel: ganho visual claro, tempo de render igual.
