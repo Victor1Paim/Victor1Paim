@@ -9,7 +9,7 @@ from pathlib import Path
 
 R = Path(__file__).resolve().parents[1]
 MOD = R / "posts/2026-11-29_verbo-aula10-think"
-NUM = {11: "onze", 12: "doze", 13: "treze", 14: "quatorze", 15: "quinze", 16: "dezesseis"}
+NUM = {11: "onze", 12: "doze", 13: "treze", 14: "quatorze", 15: "quinze", 16: "dezesseis", 17: "dezessete", 18: "dezoito", 19: "dezenove", 20: "vinte"}
 LEG = {  # linha do Primeira Classe por variante (CLAUDE.md)
     "pc_mae": "👩‍👦 Inglês de verdade pro seu filho, sem mensalidade cara: conheça o Eagle Primeira Classe, link na bio!",
     "pc_nao_so_prova": "📘 Inglês pra usar na vida, não só pra prova: conheça o Eagle Primeira Classe, link na bio!",
@@ -43,6 +43,10 @@ AULAS = {
              e1=("Look at this!", "lúk ét dhís!", "Olha isso!"), e2=("You look tired.", "iú lúk táierd", "Você parece cansado."),
              ep=("I looked everywhere.", "ái lúkt évriuér", "Procurei em todo lugar."), pt10="procurei em todo lugar",
              prox="Aula 17, o verbo NEED 🙏", dica="\"I need help\" é \"Preciso de ajuda\".", com="I looked everywhere"),
+    17: dict(data="2026-12-06", v="NEED", sig="precisar", SIG="PRECISAR", pv="níd", p="NEEDED", pp="nídid", cta="pc_ja_tentou", fundo=43,
+             e1=("I need help.", "ái níd rélp", "Eu preciso de ajuda."), e2=("Do you need anything?", "du iú níd énithing?", "Precisa de alguma coisa?"),
+             ep=("I needed a break.", "ái nídid a brêik", "Eu precisava de uma pausa."), pt10="eu precisava de uma pausa",
+             prox="Aula 18, o verbo FIND 🔎", dica="\"No need!\" é o jeito curto de dizer \"Não precisa!\".", com="I needed a break"),
 }
 
 
@@ -92,13 +96,14 @@ def ponto_meio(post, modelo):
 def legenda(post, n, d):
     from cta_comentario import escolher   # 03/12: pedido de comentário varia (APRENDER, QUERO, TESTE…)
     prox = d["prox"]
-    (post / "legenda.md").write_text(f"""# "1 verbo por dia · 100 dias" — AULA {n}: {d['v']} · {d['data']} (12h) · CTA: {d['cta']}
+    hora = "09h" if int(d["data"][-2:]) % 2 else "19h"   # teste 04/12: dia ímpar 9h, par 19h
+    (post / "legenda.md").write_text(f"""# "1 verbo por dia · 100 dias" — AULA {n}: {d['v']} · {d['data']} ({hora}) · CTA: {d['cta']}
 
 ## Legenda
 ```
 Aula {n} de 100: o verbo {d['v']} 🇺🇸
 
-{escolher(d['data'], '12h')[0]}
+{escolher(d['data'], hora)[0]}
 Segue pra não perder a próxima aula 👇
 
 {LEG[d['cta']]}
