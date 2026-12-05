@@ -56,3 +56,16 @@ sem prometer fluência. Conferir cada versículo palavra por palavra com a fonte
 - Kit Viagem, Eagle Fé (upsell) e Essencial: nunca divulgar link, só dentro do funil.
 - Páginas de upsell/downsell (4) a montar no Vercel; parcelamento máx. 3x (Primeira Classe e Fé direto).
 - **05/12:** preços trocados a pedido do usuário: Kit Viagem R$ 9,90 → R$ 14,90; Bagagem de Mão R$ 14,90 → R$ 19,90 (à vista, sem 3x).
+
+## ÁREAS DE MEMBROS (05/12/2026, via API, aprovado pelo usuário)
+Entrega "Cakto Members V3" ativada pelo usuário nos 6 produtos. Áreas criadas (publicadas, vazias); seções/módulos/aulas em RASCUNHO.
+Arquivos (PDF, ZIP, vídeo) o usuário anexa pelo painel (API não faz upload).
+
+| Produto | Área | Conteúdo criado |
+|---|---|---|
+| Primeira Classe | 52a1433e-4910-481e-a4db-8d1aa3e51dfd | curso: 1. Comece aqui (Boas-vindas, Guia 21 Dias) · 2. Aulas (01–10) · 3. Materiais (6) |
+| Kit Viagem | 64c88252-dfe8-4875-9f46-a9b1cc6a5fe1 | e-books "Materiais de viagem" · curso "Áudios das frases" → 6 pacotes ZIP |
+| Bagagem de Mão | 145523bb-99b0-4c68-b396-8860dcaa5765 | e-books "Eagle Bagagem de Mão" |
+| Eagle Fé (upsell) | 57a54b30-93c4-4dd4-9829-59438bc0105c | e-books "Materiais do Eagle Fé" · curso "Áudios" (vazio até ficarem prontos) |
+| Eagle Fé Essencial | 7879fac1-3637-4cce-92a3-22deb5a00480 | e-books "Eagle Fé Essencial" |
+| Eagle Fé (direto) | c6f06b38-e489-4e27-95b5-439265963b81 | igual ao upsell |
