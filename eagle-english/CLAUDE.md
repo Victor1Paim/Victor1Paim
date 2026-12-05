@@ -481,3 +481,11 @@ ao usuário (SendUserFile), que sobe ele mesmo. Nada de arquivo de produto no re
   ("ái rév", "áim târti íers ôuld"); VIAGEM no direct entrega as 9 frases dos vídeos de 09 e 11/12 + quiz.
 - Montagem do formato "1 ideia": montar_verbo.py ganhou "selo" e "capa" (Dia 1 = posts/2026-12-06_erro-comum-1-idade).
 - Julgar após 12/12 contra a linha de base de 24/11–05/12 (n = 23 Reels: views 1.898, tempo médio 14 s, skip 52%, follows 7).
+
+## 05/12 (noite) — Campanhas no Meta (só IMAGEM; vídeos fora, pedido do usuário)
+Conta act_1176198348135834, ambas PAUSADAS, Vendas, evento InitiateCheckout (pixel 2778028599303901), BR 25+ Advantage+:
+- "Eagle | Primeira Classe | Imagens" camp 120254150217750216 · conjunto 120254150217900216 · R$15/dia · 6 imagens (pc_mapas/zoom/kit → /oferta; notas/lousa/quadro → quiz).
+- "Eagle | Fé Palavra Viva | Imagens" camp 120254150219690216 · conjunto 120254150219770216 · R$10/dia · 6 imagens (fe_paginas/zoom/kit → /fe; versículo/pai nosso/teste → /fe-teste).
+12 imagens já na biblioteca da conta. Os ANÚNCIOS não saíram: a Meta recusa criativo de app em modo de desenvolvimento (app "Eagle Automação"
+2765025143967753). Quando o app estiver Ao vivo, rodar de novo `<scratchpad>/ads/criar.py` (idempotente, estado em ads/estado.json; textos
+em posts/anuncios-material-1 e anuncios-fe-1/ANUNCIOS.md). Ligar só com "aprovado" e depois do token da API de Conversões na Cakto.
