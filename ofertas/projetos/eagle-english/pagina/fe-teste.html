@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="only light">
 <meta name="theme-color" content="#0B1F4B">
-<title>Qual é o seu chamado no inglês? · Eagle Fé</title>
+<title>Teste da fé: como está a sua fé hoje? · Eagle Fé</title>
 <meta name="description" content="Teste de 1 minuto para cristãos: descubra o que te segura no inglês e o jeito mais simples de orar, louvar e ler a Palavra em inglês.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="favicon.png" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:title" content="Você já sentiu vontade de orar em inglês?"><meta property="og:description" content="Teste de 1 minuto para cristãos: descubra o seu caminho para orar, louvar e ler a Palavra em inglês.">
+<meta property="og:title" content="Como está a sua fé hoje? Faça o teste"><meta property="og:description" content="7 perguntas sobre a sua caminhada com Deus. No final, o versículo do seu momento.">
 <link rel="stylesheet" href="styles.css?v=17">
 <style>
 .quiz-body { --gold:#C9A227; }
@@ -47,52 +47,70 @@
    Regras: textos bíblicos só KJV (domínio público), tradução nossa; sem número/depoimento inventado; sem urgência falsa;
    nunca prometer bênção, cura ou prosperidade pela compra. */
 const PERGUNTAS = [
-  { k: "obj", t: "O que acende em você a vontade de aprender inglês?", o: [
-    ["orar", "🙏 Orar e ler a Bíblia em inglês"], ["louvor", "🎶 Cantar os louvores em inglês sabendo o que estou dizendo"],
-    ["missoes", "✈️ Missões, congresso ou viagem com irmãos de outros países"], ["testemunho", "💬 Falar de Jesus com quem não fala português"],
+  { k: "estado", t: "Como está a sua fé hoje?", o: [
+    ["firme", "🪨 Firme como rocha"], ["sedenta", "💧 Sedenta: quero mais de Deus"],
+    ["cansada", "😔 Cansada: preciso ser renovado(a)"], ["recomeco", "🌱 Recomeçando a caminhada"] ] },
+  { k: "biblia", t: "Com que frequência você abre a Bíblia?", o: [
+    ["dia", "Todos os dias"], ["semana", "Algumas vezes por semana"],
+    ["culto", "Só no culto"], ["pouco", "Confesso que quase não tenho aberto"] ] },
+  { k: "afasta", t: "O que mais tem roubado o seu tempo com a Palavra?", o: [
+    ["correria", "⏰ A correria do dia a dia"], ["distracao", "📱 O celular e as distrações"],
+    ["entender", "📖 Leio, mas nem sempre entendo"], ["constancia", "🔁 Começo com fé e paro no meio"] ] },
+  { k: "obj", t: "Você já sentiu vontade de viver a sua fé também em inglês?", o: [
+    ["louvor", "🎶 Sim! Cantar os louvores sabendo o que estou dizendo"], ["orar", "🙏 Orar e ler a Bíblia em inglês"],
+    ["missoes", "✈️ Missões, congresso ou irmãos de outros países"], ["testemunho", "💬 Falar de Jesus com quem não fala português"],
     ["filhos", "👨‍👩‍👧 Ensinar a Palavra em inglês pros meus filhos"] ] },
-  { k: "devo", t: "Como está o seu tempo com Deus hoje?", o: [
-    ["firme", "Tenho meu devocional quase todo dia"], ["voltar", "Quero voltar a ter constância"],
-    ["corrido", "A rotina anda corrida e o tempo com Ele fica pra depois"], ["comeco", "Estou começando a caminhar na fé"] ] },
   { k: "nivel", t: "E o seu inglês, como está?", o: [
     ["zero", "Quase nada"], ["palavras", "Entendo algumas palavras dos louvores"],
-    ["le", "Leio um pouco, mas travo pra falar"], ["vira", "Me viro, mas quero ganhar segurança"] ] },
-  { k: "trava", t: "O que mais te segura até hoje?", o: [
-    ["vergonha", "Vergonha de pronunciar errado, até no louvor"], ["comeco", "Não sei por onde começar"],
-    ["tempo", "Falta de tempo e de constância"], ["dificil", "Acho que inglês é difícil demais pra mim"] ] },
-  { k: "tempo", t: "Quantos minutos por dia você separaria para a Palavra em inglês?", o: [
+    ["le", "Leio um pouco, mas tenho vergonha de falar"], ["vira", "Me viro, mas quero ganhar segurança"] ] },
+  { k: "tempo", t: "Quantos minutos por dia você separaria pra Palavra?", o: [
     ["5", "5 minutos, no começo do dia"], ["10", "10 minutos"], ["15", "15 minutos ou mais"] ] },
   { k: "sonho", t: "Qual destes momentos tocaria mais o seu coração?", o: [
     ["painosso", "🙏 Orar o Pai Nosso inteiro em inglês, sem travar"], ["hino", "🎶 Cantar Amazing Grace entendendo cada palavra"],
     ["estrangeiro", "🌍 Orar junto com um irmão de outro país"], ["filho", "🥹 Ouvir meu filho dizer um versículo em inglês"] ] },
 ];
 const EMPATIA = {
-  devo: { firme: "Que bênção. Levar esse tempo com Deus pro inglês deixa o estudo cheio de sentido.",
-          voltar: "Isso acontece com muita gente. Um versículo por dia, poucos minutos, ajuda a reacender esse hábito.",
-          corrido: "A rotina aperta mesmo. Por isso aqui é pouco por dia: um versículo, uma frase, e pronto.",
-          comeco: "Que alegria. Você vai aprender inglês com os textos mais conhecidos da fé, desde o começo." },
-  trava: { vergonha: "Vergonha some quando você sabe exatamente como cada palavra sai. Aqui tudo vem com a pronúncia escrita do jeito que se lê.",
-           comeco: "Começar é a parte mais difícil. O devocional de 21 dias te diz o que fazer em cada dia.",
-           tempo: "Constância nasce de pouco por dia. Ninguém precisa de horas pra começar.",
-           dificil: "Não é. Quando a frase vem com a pronúncia escrita, a tradução e o áudio, ela sai." },
+  estado: { firme: "Que bênção. Uma fé firme tem raiz: e raiz forte dá fruto além do lugar onde foi plantada.",
+            sedenta: "Essa sede não é à toa. Quem tem sede de Deus está pronto pra um tempo novo com a Palavra.",
+            cansada: "Obrigado pela sinceridade. Fé cansada não é fé perdida: a Palavra renova as forças, um dia de cada vez.",
+            recomeco: "Todo recomeço com Deus é bonito. Cada manhã é uma chance nova de voltar pra Palavra." },
+  biblia: { dia: "Que lindo. Agora imagina esse tempo diário ganhando uma língua nova.",
+            semana: "Já é um bom ritmo. Um versículo por dia, poucos minutos, ajuda a transformar isso em hábito.",
+            culto: "Muita gente vive assim. Uma Palavra pequena por dia, em casa, muda o ritmo da semana.",
+            pouco: "Sem culpa. Ninguém volta pra Palavra de uma vez: volta com um versículo por dia." },
+  afasta: { correria: "A rotina aperta mesmo. Por isso o caminho aqui é pouco por dia: um versículo, uma frase, e pronto.",
+            distracao: "O celular rouba minutos de todo mundo. Dá pra usar ele a favor da Palavra.",
+            entender: "Entender o que se lê muda tudo. Ver o texto em outra língua, palavra por palavra, ajuda nisso.",
+            constancia: "Constância nasce de pouco por dia. Ninguém precisa de horas pra começar." },
+  obj: { louvor: "Quantos louvores a gente canta sem saber o que está dizendo, não é?",
+         orar: "Orar em outra língua faz a gente prestar atenção em cada palavra de novo.",
+         missoes: "As frases certas abrem portas: saudar, orar junto, contar o que Deus fez.",
+         testemunho: "O seu testemunho não precisa de discurso: precisa de frases simples e verdadeiras.",
+         filhos: "Aprender junto com os filhos é semear em casa." },
+};
+// o estado da fé define o versículo do momento (só KJV; tradução nossa)
+const ESTADO = {
+  firme:    ["FIRME NA ROCHA", "Sua fé está firme. É hora de levar a Palavra além: pra outra língua e pra outras pessoas.",
+             ["I can do all things through Christ which strengtheneth me.", "ái kén du ól thíngs thru kráist uítch stréngthenet mí", "Tudo posso em Cristo, que me fortalece.", "Philippians 4:13 · KJV"]],
+  sedenta:  ["SEDENTA DE MAIS DE DEUS", "Você quer mais. Essa sede é o começo de um tempo novo e profundo com a Palavra.",
+             ["As the hart panteth after the water brooks, so panteth my soul after thee, O God.", "éz dâ rárt péntet áfter dâ uóter brúks, sôu péntet mái sôul áfter dí, ôu gód", "Como a corça anseia pelas águas, assim a minha alma anseia por ti, ó Deus.", "Psalm 42:1 · KJV"]],
+  cansada:  ["PRECISANDO DE DESCANSO", "Sua fé está cansada, e tudo bem admitir. É na Palavra que as forças se renovam.",
+             ["Come unto me, all ye that labour and are heavy laden, and I will give you rest.", "kâm ântu mí, ól ií dét lêibor énd ár révi lêiden, énd ái uíl guív iú rést", "Venham a mim, todos os cansados e sobrecarregados, e eu darei descanso a vocês.", "Matthew 11:28 · KJV"]],
+  recomeco: ["EM RECOMEÇO", "Você está voltando. E cada manhã é uma chance nova de recomeçar com a Palavra.",
+             ["They are new every morning: great is thy faithfulness.", "dêi ár niú évri mórning: grêit iz dái fêithfulnes", "Elas se renovam a cada manhã: grande é a tua fidelidade.", "Lamentations 3:23 · KJV"]],
 };
 const PERFIS = {
-  orar:       { nome: "Coração de oração", tit: "Você pode orar e ler a Palavra em inglês.", txt: "Não precisa ser fluente. Comece pelos versículos e orações que você já conhece em português: em inglês, com a pronúncia escrita do jeito que se lê e o áudio pra repetir.",
-                v: ["Thy word is a lamp unto my feet, and a light unto my path.", "dái uârd iz a lémp ântu mái fít, énd a láit ântu mái péth", "A tua palavra é lâmpada para os meus pés e luz para o meu caminho.", "Psalm 119:105 · KJV"] },
-  louvor:     { nome: "Adorador", tit: "Louvar sabendo o que cada palavra diz.", txt: "Quantas vezes você cantou um louvor em inglês sem saber o que estava dizendo? Com a letra, a pronúncia e a tradução lado a lado, o louvor ganha outro peso.",
-                v: ["O sing unto the LORD a new song.", "ôu sing ântu dâ lórd a niú sóng", "Cantai ao Senhor um cântico novo.", "Psalm 96:1 · KJV"] },
-  missoes:    { nome: "Enviado", tit: "Dá pra servir e se comunicar com irmãos de outros países.", txt: "No culto, no congresso ou na viagem missionária, as frases certas fazem toda a diferença: saudar, orar junto, contar o que Deus fez.",
-                v: ["Go ye into all the world, and preach the gospel to every creature.", "gôu ií íntu ól dâ uârld, énd prítch dâ góspel tu évri krítcher", "Ide por todo o mundo e pregai o evangelho a toda criatura.", "Mark 16:15 · KJV"] },
-  testemunho: { nome: "Luz para os outros", tit: "Sua história com Deus também pode ser contada em inglês.", txt: "Você não precisa de um discurso. Precisa de frases simples e verdadeiras, treinadas em voz alta, pra contar o seu testemunho sem travar.",
-                v: ["Let your light so shine before men.", "lét iór láit sôu cháin bifór mén", "Assim brilhe a vossa luz diante dos homens.", "Matthew 5:16 · KJV"] },
-  filhos:     { nome: "Semeador em casa", tit: "Você pode ensinar a Palavra em inglês aos seus filhos.", txt: "Um versículo por dia, falado junto, em poucos minutos. Seu filho aprende inglês com algo que tem valor pra família, e você aprende junto.",
-                v: ["Train up a child in the way he should go.", "trêin âp a tcháild in dâ uêi rí chud gôu", "Ensina a criança no caminho em que deve andar.", "Proverbs 22:6 · KJV"] },
+  orar:       { nome: "Coração de oração", tit: "Você pode orar e ler a Palavra em inglês.", txt: "Não precisa ser fluente. Comece pelos versículos e orações que você já conhece em português: em inglês, com a pronúncia escrita do jeito que se lê e o áudio pra repetir." },
+  louvor:     { nome: "Adorador", tit: "Louvar sabendo o que cada palavra diz.", txt: "Com a letra, a pronúncia e a tradução lado a lado, o louvor em inglês ganha outro peso: você canta e entende." },
+  missoes:    { nome: "Enviado", tit: "Dá pra servir e se comunicar com irmãos de outros países.", txt: "No culto, no congresso ou na viagem missionária, as frases certas fazem toda a diferença: saudar, orar junto, contar o que Deus fez." },
+  testemunho: { nome: "Luz para os outros", tit: "Sua história com Deus também pode ser contada em inglês.", txt: "Você não precisa de um discurso. Precisa de frases simples e verdadeiras, treinadas em voz alta, pra contar o seu testemunho sem travar." },
+  filhos:     { nome: "Semeador em casa", tit: "Você pode ensinar a Palavra em inglês aos seus filhos.", txt: "Um versículo por dia, falado junto, em poucos minutos. Seu filho aprende inglês com algo que tem valor pra família, e você aprende junto." },
 };
 const TRAVA = {
-  vergonha: ["A VERGONHA", "O medo de errar o som te faz ficar em silêncio, até no louvor.", "Pronúncia escrita do jeito que se lê em português em todos os versículos, orações e hinos, com áudio pra ouvir e repetir."],
-  comeco:   ["O PRIMEIRO PASSO", "A vontade existe, mas falta saber por onde começar.", "Devocional de 21 dias: um versículo e uma frase por dia. Você só abre e segue."],
-  tempo:    ["A CONSTÂNCIA", "Você começa com fé e para quando a rotina aperta.", "Poucos minutos por dia, junto com o seu devocional. Dá pra encaixar antes do trabalho ou antes de dormir."],
-  dificil:  ["A DÚVIDA", "Você acha que inglês não é pra você.", "Textos que você já conhece de cor em português, agora em inglês, com tradução, pronúncia escrita e áudio. Do zero."],
+  correria:   ["A CORRERIA", "O dia passa e o tempo com Deus fica pra depois.", "Devocional de 21 dias: um versículo e uma frase por dia, em poucos minutos. Cabe antes do trabalho ou antes de dormir."],
+  distracao:  ["AS DISTRAÇÕES", "O celular rouba os minutos que seriam da Palavra.", "Use o celular a favor: abra o dia do devocional, ouça o áudio e repita em voz alta. Poucos minutos, sem rolar a tela."],
+  entender:   ["ENTENDER O QUE LÊ", "Você lê, mas nem sempre o texto fica.", "Versículos conhecidos com a tradução ao lado e a pronúncia escrita: você olha cada palavra com atenção, em duas línguas."],
+  constancia: ["A CONSTÂNCIA", "Você começa com fé e para quando a rotina aperta.", "Devocional de 21 dias: você só abre e segue o dia. Sem pensar no que estudar."],
 };
 const IMAGINA = {
   painosso: "Imagina fechar os olhos e orar \"Our Father, which art in heaven…\" do começo ao fim, sem travar.",
@@ -115,10 +133,11 @@ if (C.pixelMeta) {
 
 function perfil() { return PERFIS[r.obj] ? r.obj : "orar"; }
 function abertura() {
-  card.innerHTML = `<span class="selo">Teste rápido · 1 minuto · para cristãos</span>
-    <h1 class="disp" style="margin-top:14px">Você já cantou um louvor em inglês <em>sem saber o que estava dizendo</em>? 🙏</h1>
-    <p>Responda 6 perguntas e descubra <b>o que te segura</b> e o caminho mais simples pra <b>orar, louvar e ler a Palavra em inglês</b>, mesmo começando do zero.</p>
-    <button class="btn btn-green btn-block" id="go">Descobrir o meu caminho</button>
+  card.innerHTML = `<span class="selo">Teste da fé · 1 minuto</span>
+    <h1 class="disp" style="margin-top:14px">Como está a sua <em>fé</em> hoje? 🙏</h1>
+    <p>Responda <b>7 perguntas rápidas</b> sobre a sua caminhada com Deus. No final, você recebe <b>o versículo do seu momento</b> e um jeito simples de viver a Palavra todos os dias, até em inglês.</p>
+    <button class="btn btn-green btn-block" id="go">Fazer o teste da fé</button>
+    <p class="mini">Sem cadastro. O resultado aparece na hora.</p>
     <p class="mini"><a href="fe${location.search}">Prefiro ver o Palavra Viva direto →</a></p>`;
   document.getElementById("go").onclick = () => { i = 0; pergunta(); };
 }
@@ -139,27 +158,29 @@ function pergunta() {
   card.querySelector(".op").focus({ preventScroll: true });
 }
 function analise() {
-  const passos = ["Lendo suas respostas…", "Encontrando o que te segura…", "Separando o versículo do seu caminho…"];
+  const passos = ["Lendo a sua caminhada…", "Buscando o versículo do seu momento…", "Montando o seu plano com a Palavra…"];
   card.innerHTML = `<div class="prog"><i style="width:100%"></i></div><div class="analise">${passos.map(p => `<p>⏳ ${p}</p>`).join("")}</div>`;
   const ps = card.querySelectorAll(".analise p");
   ps.forEach((p, k) => setTimeout(() => { p.classList.add("ok"); p.textContent = "✅ " + passos[k].replace("…", ""); }, 600 * (k + 1)));
   setTimeout(resultado, 600 * passos.length + 400);
 }
 function resultado() {
-  const p = PERFIS[perfil()], t = TRAVA[r.trava] || TRAVA.comeco;
+  const p = PERFIS[perfil()], t = TRAVA[r.afasta] || TRAVA.correria, e = ESTADO[r.estado] || ESTADO.sedenta;
   const min = r.tempo === "5" ? "5 minutos" : r.tempo === "15" ? "15 minutos" : "10 minutos";
   const pix = C.pixDesconto ? `💠 ${C.pixDesconto}% OFF no Pix: R$ ${brl(num(C.precoFe) * (1 - C.pixDesconto / 100))}` : "";
   const ck = comUtm(C.checkoutFe), ckS = comUtm(C.checkoutFeDownsell);
   card.innerHTML = `<div class="prog"><i style="width:100%"></i></div>
-    <span class="res-perfil">Seu caminho: ${esc(p.nome)}</span>
-    <div class="trava-box"><small>O que te segura</small><b>${t[0]}</b><p>${esc(t[1])}</p></div>
+    <span class="res-perfil">Seu chamado: ${esc(p.nome)}</span>
+    <div class="trava-box"><small>Sua fé hoje</small><b>${e[0]}</b><p>${esc(e[1])}</p></div>
+    <p style="font-size:14px;margin:0 0 4px"><b>O versículo do seu momento:</b></p>
+    <div class="verso-q"><div class="en">"${esc(e[2][0])}"</div><div class="pr">${esc(e[2][1])}</div><div class="pt">${esc(e[2][2])}</div><div class="ref">${esc(e[2][3])}</div></div>
+    <p style="font-size:14px">É assim em todo o Palavra Viva: o texto em inglês, como se fala e o que significa.</p>
+    <div class="trava-box" style="background:#3a2a10"><small>O que tem roubado o seu tempo com a Palavra</small><b>${t[0]}</b><p>${esc(t[1])}</p></div>
     <h2 class="disp">${esc(p.tit)}</h2>
     <p>${esc(p.txt)}</p>
-    <div class="verso-q"><div class="en">"${esc(p.v[0])}"</div><div class="pr">${esc(p.v[1])}</div><div class="pt">${esc(p.v[2])}</div><div class="ref">${esc(p.v[3])}</div></div>
-    <p style="font-size:14px">É assim em todo o material: o texto em inglês, como se fala e o que significa.</p>
     <div class="imagine">${esc(IMAGINA[r.sonho] || IMAGINA.painosso)}</div>
     <ul class="res-lista">
-      <li><b>O que te ajuda a vencer isso:</b> ${esc(t[2])}</li>
+      <li><b>Pra vencer ${esc(t[0].toLowerCase())}:</b> ${esc(t[2])}</li>
       <li>Separe <b>${min} por dia</b> e leia em voz alta.</li>
     </ul>
     <div class="oferta-res">
@@ -174,7 +195,7 @@ function resultado() {
     <a class="btn btn-ghost btn-block" style="margin-top:12px" href="fe${location.search}">Ver tudo que vem no Palavra Viva</a>
     <button class="voltar" id="refazer">Refazer o teste</button>`;
   document.getElementById("refazer").onclick = () => { for (const k in r) delete r[k]; i = 0; pergunta(); };
-  if (window.fbq) fbq("track", "Lead", { content_name: "quiz_fe", content_category: perfil() });
+  if (window.fbq) fbq("track", "Lead", { content_name: "quiz_fe", content_category: (r.estado || "") + "/" + perfil() });
   try { localStorage.setItem("eagle_quiz_fe", JSON.stringify({ ...r, perfil: perfil() })); } catch (e) {}
 }
 abertura();
