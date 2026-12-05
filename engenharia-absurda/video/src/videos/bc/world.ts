@@ -443,14 +443,14 @@ export class World {
       if (parte === 2 && (id === "4" || id === "11")) for (let i = 0; i < 4; i++) p(120 + i, BANCARIO[i % 2], `banc${i % 2}`, RUA[0] + BC_X - 6 + i * 3.6, 0.15, -21, "neutral");
     }
     if (s.lugar === "quarto") {
-      if (parte === 1) p(130, CAVADOR[0], "cav0", QUARTO[0] + 0.9, 0, -1.0, t > W1.pa - lead ? "stern" : "suspicious", { look: 1 });
+      if (parte === 1) p(130, CAVADOR[0], "cav0", QUARTO[0] - 0.2, 0, -1.2, t > W1.pa - lead ? "stern" : "suspicious", { look: 1 });
       else if (id === "3") { p(131, CAVADOR[1], "cav1", QUARTO[0] - 0.7, 0, 1.6, "grin"); p(132, CAVADOR[2], "cav2", QUARTO[0] + 0.5, 0, 1.75, "laugh"); }
     }
     if (s.lugar === "tunel") {
       const ox = TUNEL[0];
       if (parte === 1 && id === "7") for (let i = 0; i < 3; i++) p(140 + i, CAVADOR[i % 3], `cav${i}`, ox + 30 + i * 6, 0, (i % 2 ? 0.35 : -0.35), "stern", { look: i % 2 ? -1 : 1 }, 0.92);
       if (parte === 1 && id === "12") for (let i = 0; i < 3; i++) p(143 + i, CAVADOR[i % 3], `cav${i}`, ox + 1.6 + i * 1.1, 0, (i - 1) * 0.4, t > W1.semana - lead ? "smug" : "suspicious", { look: 0 }, 0.92);
-      if (parte === 2 && id === "1") p(146, CAVADOR[2], "cav2", ox + 0.6, 0, 0.3, "stern", {}, 0.92);
+      if (parte === 2 && id === "1") p(146, CAVADOR[2], "cav2", ox + 0.15, 0, 0.3, "stern", {}, 0.92);
       if (parte === 2 && id === "2") for (let i = 0; i < 6; i++) p(150 + i, CAVADOR[i % 3], `cav${i % 3}`, ox + 14 + i * 4.5, 0, (i % 2 ? 0.3 : -0.3), i % 3 ? "grin" : "stern", { look: -1, wave: 0.4 + 0.3 * Math.sin(t * 6 + i) }, 0.92);
       if (parte === 2 && id === "6") for (let i = 0; i < 2; i++) p(160 + i, PF, "pf", ox + 6 - i * 1.6 + (t - 18.2) * 2.38, 0, (i ? 0.3 : 0.36), "suspicious", { look: -1 }, 0.92);
     }
