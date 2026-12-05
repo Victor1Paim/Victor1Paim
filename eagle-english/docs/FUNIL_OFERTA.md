@@ -34,10 +34,10 @@ sem prometer fluência. Conferir cada versículo palavra por palavra com a fonte
 | Papel | Produto | Preço | short_id | Oferta | Checkout |
 |---|---|---|---|---|---|
 | Central | Eagle Primeira Classe | R$ 29,90 | TUd9VhT | kaye7ja | pay.cakto.com.br/kaye7ja |
-| Order bump | Kit Viagem Eagle | R$ 9,90 | ATayLhu | 32cdxtt | pay.cakto.com.br/32cdxtt |
+| Order bump | Kit Viagem Eagle | R$ 14,90 | ATayLhu | 32cdxtt | pay.cakto.com.br/32cdxtt |
 | Upsell | Eagle Fé (upsell) — renomeado 04/12; oferta continua "Eagle Fé: Inglês para Cristãos" | R$ 27,90 | 4ib2si5 | io4msai | pay.cakto.com.br/io4msai |
 | Downsell | Eagle Fé Essencial | R$ 12,90 | 4yaB3FY | 3c4yx5t | pay.cakto.com.br/3c4yx5t |
-| Entrada | Eagle Bagagem de Mão | R$ 14,90 | AGofJjm | sopjrwp | pay.cakto.com.br/sopjrwp |
+| Entrada | Eagle Bagagem de Mão | R$ 19,90 | AGofJjm | sopjrwp | pay.cakto.com.br/sopjrwp |
 | Tráfego pago direto | Eagle Fé: Inglês para Cristãos (direto) | R$ 37,00 | AR3223w | kmeuw43 | pay.cakto.com.br/kmeuw43 |
 
 - Order bump ligado: Kit Viagem no checkout da Primeira Classe (bump 6on6UXc, "Sim, quero o Kit Viagem").
@@ -52,6 +52,7 @@ sem prometer fluência. Conferir cada versículo palavra por palavra com a fonte
 ## MAPA DO FUNIL (04/12, aprovado)
 - Primeira Classe (R$ 29,90): bump Kit Viagem ✅ · upsell Eagle Fé (upsell) R$ 27,90 · downsell Eagle Fé Essencial R$ 12,90.
 - Eagle Fé direto (R$ 37, anúncio): bump Kit Viagem ✅ · upsell Primeira Classe · downsell Bagagem de Mão.
-- Bagagem de Mão (R$ 14,90, à vista): bump Kit Viagem ✅ (953XmGT) · sem upsell (repetiria material).
+- Bagagem de Mão (R$ 19,90, à vista): bump Kit Viagem ✅ (953XmGT) · sem upsell (repetiria material).
 - Kit Viagem, Eagle Fé (upsell) e Essencial: nunca divulgar link, só dentro do funil.
 - Páginas de upsell/downsell (4) a montar no Vercel; parcelamento máx. 3x (Primeira Classe e Fé direto).
+- **05/12:** preços trocados a pedido do usuário: Kit Viagem R$ 9,90 → R$ 14,90; Bagagem de Mão R$ 14,90 → R$ 19,90 (à vista, sem 3x).
