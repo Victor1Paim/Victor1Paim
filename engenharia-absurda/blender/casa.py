@@ -115,7 +115,7 @@ def tex_taco(n=512):
 
 def tex_sacos(n=256):
     rng = np.random.default_rng(37)
-    img = C.manchado(n, ("#e9e4d6", "#e2dccb", "#efeadd"), rng, fino=0.05)
+    img = C.manchado(n, ("#cfc3a0", "#c6b994", "#d6cba9"), rng, fino=0.05)
     yy, xx = np.mgrid[0:n, 0:n]
     img[(xx % 6) < 1] *= 0.9
     img[(yy % 6) < 1] *= 0.9
@@ -452,7 +452,7 @@ def sacos():
     for nivel, qtd in ((0, 5), (1, 4), (2, 2)):
         for i in range(qtd):
             c = (1.5 + i * 0.68 + nivel * 0.34 + rng.uniform(-0.05, 0.05), 1.1 + rng.uniform(-0.1, 0.1) - nivel * 0.05, 0.26 + nivel * 0.42)
-            C.esfera(bm, c, 0.4, escala=(0.85, 0.62, 0.62), sub=2, jitter=0.06, rng=rng)
+            C.esfera(bm, c, 0.4, escala=(0.95, 0.55, 0.5), sub=2, jitter=0.06, rng=rng)
             k += 1
     for i in range(3):   # alguns soltos na frente, perto do poço
         C.esfera(bm, (1.3 + i * 0.7, 0.2 - i * 0.2, 0.25), 0.4, escala=(0.6, 0.85, 0.6), sub=2, jitter=0.06, rng=rng)
