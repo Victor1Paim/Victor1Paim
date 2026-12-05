@@ -72,3 +72,4 @@ Arquivos (PDF, ZIP, vídeo) o usuário anexa pelo painel (API não faz upload).
 
 Regra (05/12, pedido do usuário): aula na Cakto = só vídeo. PDF vai em seção de e-book; ZIP de áudio vai como arquivo de UMA aula "Baixe os áudios".
 Nomes (05/12, aprovado): áreas renomeadas para o nome do produto, com texto de apresentação; seções de e-book do Bagagem, Fé (upsell e direto) e Essencial = "Materiais"; seções de áudio do Fé = "Áudios". E-book só se cria no painel (capa 400x600 + PDF obrigatórios; a API não cria nem renomeia e-book).
+Publicado (05/12, ~01h, aprovado): PC (7 e-books + 10 aulas com vídeo), Kit (3 e-books + aula com 6 ZIPs), Bagagem (2), Essencial (2), seção de e-books do Fé upsell e direto (5 cada, ordem 30 Versículos → Orações → Devocional → Mapas → Hinos). Pendente: seção "Áudios" do Fé (upsell e direto) em rascunho até os ZIPs ficarem prontos. Capas dos e-books: uma por e-book (gemini-2.5-flash-image, US$ 0,58).
