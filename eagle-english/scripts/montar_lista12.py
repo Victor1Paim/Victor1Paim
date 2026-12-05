@@ -15,7 +15,10 @@ posts/<post>/lista.json:
   "cta": "cta",
   "repetir": 2,          # (04/12) resposta em inglês falada N vezes, para fixar
   "traducao": true,      # (04/12) tradução ("pt" do item) ao lado da resposta na lista
-  "personagem": true }   # (04/12, pedido do usuário) personagem próprio (jeans) no canto narrando: boca pelo volume da voz
+  "personagem": true,    # (04/12, pedido do usuário) personagem próprio (jeans) no canto narrando: boca pelo volume da voz
+  "decrescente": false,  # (05/12) TOP 5: numera 5) 4) 3)… (contagem regressiva)
+  "max_dur": 80 }        # (05/12) limite da auditoria (Aula 55, Lista 80, VIAGEM 60, TOP 5 55): avisa se passar
+Cada item pode ter "pron" (pronúncia escrita simples) → aparece embaixo da linha (05/12: nosso diferencial no nicho).
 """
 import json, math, os, re, subprocess, sys
 from pathlib import Path
@@ -152,6 +155,9 @@ def main(pasta):
         t0 = t; t += falar(cfg["cta"], t) + 0.6; trechos.append((t0, t))
     total = t
     print(f"  duração: {total:.1f} s")
+    lim = cfg.get("max_dur", 80)
+    if total > lim:
+        print(f"  AVISO: {total:.1f} s passa do limite de {lim} s (skill, seção 3A). Encurte falas, contagem ou itens.")
 
     # ESTADOS (o que está na tela em cada instante): palavra da vez, itens revelados, cronômetro
     falas_t.sort()
@@ -175,6 +181,10 @@ def main(pasta):
              "itens": [itens[k]["en"] if k < nrev else "" for k in range(n)], "novo": novo, "timer": tim}
         if cfg.get("traducao", True):
             e["trad"] = [it.get("pt", "") for it in itens]
+        if any(it.get("pron") for it in itens):
+            e["pron"] = [it.get("pron", "") for it in itens]
+        if cfg.get("decrescente"):
+            e["decrescente"] = True
         return e
     passo = 1 / 15
     segs = []
@@ -209,6 +219,8 @@ def main(pasta):
               "itens": [""] * n, "novo": -1, "timer": None, "fundo": cap.as_uri(), "sub": cfg.get("capa_sub", "")}
         if cfg.get("traducao", True):
             dc["trad"] = [""] * n
+        if cfg.get("decrescente"):
+            dc["decrescente"] = True
         pg2 = nav.new_page(viewport={"width": 1080, "height": 1920})
         pg2.add_init_script(f"window.DADOS = {json.dumps(dc, ensure_ascii=False)};")
         pg2.goto((PROJ / "templates" / "lista12.html").as_uri()); pg2.wait_for_selector("body[data-pronto='1']")

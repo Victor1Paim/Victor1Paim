@@ -34,6 +34,9 @@
   body.trad li.novo .pt { color:#FFFFFF; }
   body.trad .timer { left:110px; top:532px; width:820px; height:34px; border-width:5px; }
   body.trad .timer i { top:0; bottom:0; right:auto; height:auto !important; border-radius:14px; }
+  /* (05/12) pronúncia escrita embaixo de cada item (formatos VIAGEM / TOP 5, até 6 itens) */
+  body.pron li { height:112px; }
+  body.pron li .pr { display:block; color:#FFFFFF; font-size:40px; line-height:46px; font-weight:700; -webkit-text-stroke:8px #000; }
 </style></head>
 <body>
 <div id="c"></div>
@@ -41,14 +44,17 @@
 const d = window.DADOS || {selo:"@eagle.english.br", palavra:"DIZ", itens:["Sit down","Stand up","","","","","","","","","",""], novo:1, timer:0.6};
 const esc = s => String(s ?? "").replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
 if (d.trad) document.body.classList.add("trad");
+if (d.pron) document.body.classList.add("pron");
 if (d.fundo) { document.body.classList.add("opaco"); document.body.style.backgroundImage = `url('${d.fundo}')`; }
 let h = d.fundo ? `<div id="veu"></div>` : "";
 h += `<div class="selo">${esc(d.selo)}</div>`;
 if (d.titulo) h += `<div class="tit">${esc(d.titulo).replace(/\n/g, "<br>")}</div>`;
 else if (d.palavra) h += `<div class="pal" id="pal">${esc(d.palavra)}</div>`;
 if (d.sub) h += `<div class="sub">${esc(d.sub)}</div>`;
-h += "<ol>" + d.itens.map((x, i) => `<li class="${i === d.novo ? "novo" : ""}">${i + 1}) ${esc(x)}` +
-  (d.trad && x && d.trad[i] ? ` <span class="pt">= ${esc(d.trad[i])}</span>` : "") + `</li>`).join("") + "</ol>";
+const num = i => d.decrescente ? d.itens.length - i : i + 1;   // (05/12) TOP 5: 5) 4) 3)…
+h += "<ol>" + d.itens.map((x, i) => `<li class="${i === d.novo ? "novo" : ""}">${num(i)}) ${esc(x)}` +
+  (d.trad && x && d.trad[i] ? ` <span class="pt">= ${esc(d.trad[i])}</span>` : "") +
+  (d.pron && x && d.pron[i] ? `<span class="pr">(${esc(d.pron[i])})</span>` : "") + `</li>`).join("") + "</ol>";
 if (d.timer != null) {
   const f = Math.max(0, Math.min(1, d.timer));           // 0 = vazio, 1 = cheio (tempo esgotado)
   const cor = f < 0.66 ? "#FDDF33" : "#E8174F";

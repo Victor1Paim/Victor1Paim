@@ -15,6 +15,14 @@ Rodar tudo em fila num script bash em segundo plano (`nohup bash fila.sh > fila.
 3. `python3 scripts/lote_verbos.py N` → vozes, vídeo (`montar_verbo.py`), CTA final, `legenda.md`.
 4. Conferir Whisper do `video/final.mp4`, `video/capa.png`, `video/contato.jpg`.
 
+## VIAGEM e TOP 5 (testes de 05/12) — mesmo `montar_lista12.py`
+- VIAGEM: 6 itens; `q` = fala do agente/recepção em inglês (ex.: "What's the purpose of your visit?"), `r` = resposta curta A1;
+  cada item com `"pron"` (pronúncia escrita, aparece embaixo da linha) e `"pt"`; `"max_dur": 60`; capa "Você sabe responder
+  o agente da imigração? 🛂"; CTA "Quantas você acertou? Comenta o número!". Reganchos só depois do item 3.
+- TOP 5: 5 itens, `"decrescente": true` (numera 5→1), `"pron"` em cada item, `"max_dur": 55`, capa com o número
+  ("5 frases pra usar na ceia de Natal 🎄"). Reganchos só depois do item 2 (seguir).
+- Conferir no fim do script se não saiu o AVISO de duração.
+
 ## Lista 12 (19h seg/sex) — modelo `posts/2026-12-04_lista12-emocoes`
 1. `lista.json`: 12 itens `{en, pt, q, r}`, tema único, `contagem` 2.0, `respiro` 0.4, `reganchos` 3/6/11, `cta`, `fundo_inicio`.
    **Formato novo (04/12, aprovado):** `"personagem": true` (personagem jeans no canto inferior direito narrando),
