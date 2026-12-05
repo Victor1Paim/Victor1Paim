@@ -79,9 +79,17 @@ Numa máquina com GPU nada disso é necessário.
   (disputam o processador e atrasam os dois). Pode-se escrever roteiro, pesquisar e gerar voz/sons em paralelo.
 
 ## Blender híbrido (aprovado pelo dono em 05/12/2026)
-- Peças e cenários "herói" (túnel, cofre, veículos, navios, aviões) são modelados por script no Blender do computador
-  do dono (sessão local do Claude Code, `blender --background --python ...`) e exportados em glTF para
-  `video/public/modelos/`; o render final continua no pipeline (nuvem), com sombreamento de dois tons e InkPass.
+- Peças e cenários "herói" (túnel, cofre, veículos, navios, aviões) são modelados por script Python no Blender e
+  exportados em glTF para `video/public/modelos/`; o render final continua no pipeline, com sombreamento de dois tons
+  e InkPass.
+- **O Blender roda na própria nuvem** (desde 05/12/2026, sem o PC do dono): `pip install bpy==5.3.0` num venv e
+  `venv/bin/python engenharia-absurda/blender/rodar.py <script>.py [--sem-render]` (equivale a `blender --background
+  --python`). Sem GPU, o Eevee fecha o processo: a imagem de conferência sai no Cycles (CPU, ~30–60 s). Utilidades
+  comuns em `blender/comum.py` (texturas pintadas em numpy, caixa/cilindro chanfrados, checagem de malha, exportação).
+- Peças prontas da série BC: `tunel.glb`, `cofre.glb` (objetos `dinheiro`, `buraco`, `tampa_buraco`, `teto`),
+  `casa.glb` (nós `casa` e `quarto`; `placa_face` recebe o texto; `quarto_teto`, `sacos`), `cegonha.glb`
+  (`carro_solto` > `fundo_falso`). Importação: `World.usarModelos` (BC). Placa com texto: a UV do glTF vem com V
+  invertido e a face vista de −Z, então a textura de canvas vai com `flipY = false` e `repeat.x = −1`.
 - Roteiros de modelagem em `engenharia-absurda/blender/` (padrão: `TESTE-BLENDER.md`, `MODELAR-BC.md`, script
   `tunel.py`). Importação: carregar o glTF ANTES de montar a cena (delayRender fora do ThreeCanvas) e converter os
   materiais para `twoTone(MeshLambertMaterial)` — ver `World.usarTunelGlb` (série BC).
