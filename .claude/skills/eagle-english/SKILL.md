@@ -86,6 +86,21 @@ Idioma com o usuário: português do Brasil, direto e curto. Trabalhar dentro de
   (quarta é o maior, sexta o menor). O teste de alternância segue até ~18/12.
 - Nicho: só Reels no top; duração mediana 49 s; CTA de palavra-chave é o que puxa comentário.
 
+### 3B. Testes de formato (pesquisa de tendências do nicho, 05/12; avaliar em 19/12)
+- **VIAGEM** (situação real, 1 situação por Reel): gancho-pergunta "Você sabe responder o agente da imigração?";
+  6 falas do agente/recepção em inglês + resposta curta A1, pronúncia escrita na tela desde o 1º segundo, autoteste
+  no fim. ≤ 60 s. Base técnica: `montar_lista12.py` com 6 itens (pergunta do agente → resposta). No nicho é o formato
+  com mais curtidas e comentários; viagem/imigração é o tema que mais sobe.
+- **TOP 5** (contagem 5→1): "5 frases que…", número na capa e na 1ª fala, revela 5→1, termina com autoteste e
+  palavra-chave do robô. ≤ 55 s. Nunca ranking de apps/marcas (regra de não citar concorrente).
+- **Sazonal** (Natal, Ano Novo, metas 2027, dias 27–31/12): frase de USO por situação + teste. Lista solta de palavras
+  de Natal não performa no nicho.
+- Nosso diferencial confirmado: quase ninguém no topo põe pronúncia escrita na tela. Ela aparece sempre, no 1º segundo.
+- Áudio: voz própria (Achird) continua; música em alta não aparece no topo do nicho. Não usar música licenciada.
+- Não adotado: rosto/pessoa (não temos), treino de listening com áudio de terceiros (direito autoral), post de oferta
+  no feed (0 comentários no nicho).
+- Medir em 19/12: views, watch time em % do vídeo e Follows de VIAGEM e TOP 5 contra a Lista 12 de 24/11–05/12.
+
 ### CTA nos vídeos (até 05/12; ver 3A)
 - Fim do vídeo: **CTA de engajamento** (segue + comenta) e depois o **CTA do produto** (clipe `pc_*`).
 - **SEM chamada no meio** (derrubou views). `montar_cta_produto.py anexar posts/<post> <variante>` já faz só o final.
