@@ -50,7 +50,7 @@ const k = (f: number, dur: number, c: NomeCurva, pos: V3, look: V3, fov: number)
 // ângulos reutilizados
 const FACHADA = (a: number, b: number): Key[] => [k(a, 1, "linear", P(RUA, BC_X + 26, 1.8, 26), P(RUA, BC_X, 10, -30), 50), k(a + 1, b - a, "pico_suave", P(RUA, BC_X + 20, 1.6, 22), P(RUA, BC_X, 11, -30), 48)];
 const CORTE = (a: number, b: number, x0: number, x1: number): Key[] => [k(a, 1, "linear", P(CORTE_O, x0, -2.4, 15), P(CORTE_O, x0, -3.2, 0), 42), k(a + 1, b - a, "pico_suave", P(CORTE_O, x1, -2.6, 14), P(CORTE_O, x1, -3.4, 0), 42)];
-const TUN = (a: number, b: number, x0: number, x1: number): Key[] => [k(a, 1, "linear", P(TUNEL, x0, 1.2, 0), P(TUNEL, x0 - 10, 1.0, 0), 56), k(a + 1, b - a, "linear", P(TUNEL, x1, 1.15, 0), P(TUNEL, x1 - 10, 0.95, 0), 56)];
+const TUN = (a: number, b: number, x0: number, x1: number): Key[] => [k(a, 1, "linear", P(TUNEL, x0, 1.12, 0.25), P(TUNEL, x0 - 10, 1.0, 0.25), 56), k(a + 1, b - a, "linear", P(TUNEL, x1, 1.08, 0.25), P(TUNEL, x1 - 10, 0.95, 0.25), 56)];
 
 export const SHOTS1: Shot[] = [
   { id: "1a", a: 0, b: F(5.8), lugar: "rua", luz: "day", cam: FACHADA(0, F(5.8)) },
@@ -76,9 +76,9 @@ export const SHOTS2: Shot[] = [
   { id: "3", a: F(8.4), b: F(11.9), lugar: "quarto", luz: "day", cam: [k(F(8.4), 1, "linear", P(QUARTO, -3, 2.4, 3.6), P(QUARTO, 1, 0.5, -1), 46), k(F(8.4) + 1, 100, "pico_suave", P(QUARTO, -2.4, 2.0, 3.0), P(QUARTO, 1, 0.5, -1), 42)] },
   { id: "4", a: F(11.9), b: F(14.4), lugar: "rua", luz: "day", cam: FACHADA(F(11.9), F(14.4)) },
   { id: "5", a: F(14.4), b: F(18.2), lugar: "cofre", luz: "day", cam: [k(F(14.4), 1, "linear", P(COFRE, -4, 1.7, 6), P(COFRE, 0, 0.6, 1.2), 44), k(F(W2.buraco) - 6, 20, "pico", P(COFRE, -1.8, 2.7, 4.1), P(COFRE, 0, 0, 1.5), 40)] },
-  { id: "6", a: F(18.2), b: F(22.4), lugar: "tunel", luz: "day", cam: TUN(F(18.2), F(22.4), 8, 30) },
+  { id: "6", a: F(18.2), b: F(22.4), lugar: "tunel", luz: "day", cam: TUN(F(18.2), F(22.4), 10, 20) },
   { id: "7", a: F(22.4), b: F(25.0), lugar: "rua", luz: "day", cam: [k(F(22.4), 1, "linear", P(RUA, CASA_X - 10, 2, 8), P(RUA, CASA_X, 2.5, 26), 46), k(F(22.4) + 1, 75, "pico_suave", P(RUA, CASA_X - 7, 2, 11), P(RUA, CASA_X, 2.5, 26), 42)] },
-  { id: "8", a: F(25.0), b: F(35.5), lugar: "rua", luz: "day", cam: [k(F(25.0), 1, "linear", P(RUA, CASA_X + 4, 1.7, 17), P(RUA, CASA_X, 1.6, 24), 42), k(F(25.0) + 1, 300, "pico_suave", P(RUA, CASA_X + 3, 1.7, 17.6), P(RUA, CASA_X, 1.6, 24), 40)] },
+  { id: "8", a: F(25.0), b: F(35.5), lugar: "rua", luz: "day", cam: [k(F(25.0), 1, "linear", P(RUA, CASA_X + 2.2, 1.7, 17.0), P(RUA, CASA_X - 1.7, 1.6, 24), 42), k(F(25.0) + 1, 300, "pico_suave", P(RUA, CASA_X + 1.5, 1.7, 17.6), P(RUA, CASA_X - 1.7, 1.6, 24), 40)] },
   { id: "9", a: F(35.5), b: F(40.1), lugar: "quarto", luz: "day", cam: [k(F(35.5), 1, "linear", P(QUARTO, 0.5, 1.5, 1.2), P(QUARTO, 1.8, 1.4, -1.9), 44), k(F(35.5) + 1, 130, "pico", P(QUARTO, 1.2, 1.45, -0.6), P(QUARTO, 1.8, 1.4, -1.9), 36)] },
   { id: "10", a: F(40.1), b: F(50.1), lugar: "estrada", luz: "day", cam: [k(F(40.1), 1, "linear", P(ESTRADA, -30, 3, 18), P(ESTRADA, 0, 2, 0), 44), k(F(40.1) + 1, 130, "pico_suave", P(ESTRADA, -16, 2.2, 12), P(ESTRADA, 2, 2, 0), 42), k(F(W2.tres) - 10, 40, "pico", P(ESTRADA, 7.9, 2.6, 5.0), P(ESTRADA, 5.6, 0.55, 3.2), 38)] },
   { id: "11", a: F(50.1), b: F(53.4), lugar: "rua", luz: "day", cam: FACHADA(F(50.1), F(53.4)) },
