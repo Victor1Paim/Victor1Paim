@@ -4,9 +4,8 @@
 ```
 Ele falou TUDO isso em 3 segundos 😵🇺🇸 E você, entendeu alguma coisa?
 
-Comenta "QUERO" e eu te mando no direct onde você trava no inglês 📩
+👉 Faz o teste rápido no link da bio e descobre o jeito mais fácil pra você.
 
-💡 Já fez cursinho e não aprendeu? Conheça o Eagle Primeira Classe, o jeito fácil. Link na bio!
 
 🎥 Créditos: cena de série (autor original).
 

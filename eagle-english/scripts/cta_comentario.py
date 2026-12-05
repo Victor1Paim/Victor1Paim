@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Variações do pedido de comentário nas legendas (03/12). Cada palavra pedida bate com uma palavra-chave do robô
+"""CTA da legenda (05/12: curto e sempre pro link da bio = quiz; antes: pedido de comentário com palavra-chave). Cada palavra pedida bate com uma palavra-chave do robô
 (scripts/respostas_instagram.json), que responde no direct. Sem público específico (mãe, viagem…) por enquanto: pedido do usuário.
 Uso: python3 scripts/cta_comentario.py AAAA-MM-DD <09h|12h|19h>   → imprime a linha da legenda e a palavra pedida.
 No código: from cta_comentario import escolher; linha, palavra = escolher("2026-12-04", "12h")
@@ -7,13 +7,10 @@ No código: from cta_comentario import escolher; linha, palavra = escolher("2026
 import sys
 from datetime import date
 
-VARIACOES = [
-    ("APRENDER", "Comenta \"APRENDER\" que eu te mando no direct o teste de 1 minuto pra destravar seu inglês 📩"),
-    ("QUERO", "Comenta \"QUERO\" e eu te mando no direct onde você trava no inglês 📩"),
-    ("TESTE", "Comenta \"TESTE\" pra receber no direct o teste rápido de 1 minuto 📩"),
-    ("LINK", "Quer o link do teste? Comenta \"LINK\" que eu te mando no direct 📩"),
-    ("EU QUERO", "Comenta \"EU QUERO\" que eu te envio no direct o caminho pra destravar seu inglês 📩"),
-    ("CURSO", "Curtiu o jeito de aprender? Comenta \"CURSO\" que eu te explico no direct como funciona 📩"),
+VARIACOES = [   # 05/12 (pedido do usuário): CTA CURTO, sempre pro LINK DA BIO (quiz). Sem "comenta X que te mando no direct".
+    ("BIO", "🎯 Descubra onde você trava no inglês: teste de 1 minuto no link da bio!"),
+    ("BIO", "👉 Faz o teste rápido no link da bio e descobre o jeito mais fácil pra você."),
+    ("BIO", "📲 Teste de 1 minuto pra destravar seu inglês: link na bio!"),
 ]
 SLOTS = {"09h": 0, "12h": 2, "19h": 4}   # deslocamentos diferentes: os 3 posts do dia nunca pedem a mesma palavra
 

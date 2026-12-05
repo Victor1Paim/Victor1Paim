@@ -4,9 +4,8 @@
 ```
 Ele NÃO desiste de ajudar 😂🎈 E de quebra ensina a oferecer ajuda em inglês!
 
-Quer o link do teste? Comenta "LINK" que eu te mando no direct 📩
+🎯 Descubra onde você trava no inglês: teste de 1 minuto no link da bio!
 
-📘 Inglês pra usar na vida, não só pra prova: conheça o Eagle Primeira Classe, link na bio!
 
 🎥 Créditos: cena de Up: Altas Aventuras (Disney/Pixar).
 

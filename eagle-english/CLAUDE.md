@@ -489,3 +489,8 @@ Conta act_1176198348135834, ambas PAUSADAS, Vendas, evento InitiateCheckout (pix
 12 imagens já na biblioteca da conta. Os ANÚNCIOS não saíram: a Meta recusa criativo de app em modo de desenvolvimento (app "Eagle Automação"
 2765025143967753). Quando o app estiver Ao vivo, rodar de novo `<scratchpad>/ads/criar.py` (idempotente, estado em ads/estado.json; textos
 em posts/anuncios-material-1 e anuncios-fe-1/ANUNCIOS.md). Ligar só com "aprovado" e depois do token da API de Conversões na Cakto.
+
+## CTA NOVO (05/12/2026, pedido do usuário — manda sobre todas as regras antigas de CTA)
+CTA sempre curto e sempre para o LINK DA BIO (quiz). Sem "comenta X que te mando no direct" e sem as linhas pc_* por público.
+Detalhes e frases na skill (seção "Legenda (todo post) — CTA NOVO"). `scripts/cta_comentario.py` agora devolve só as 3 frases curtas.
+Bio: link 1 = quiz, link 2 = teste da fé (com utm_medium=bio). Stories: adesivo sempre pro quiz. Legendas de 06/12 em diante trocadas.

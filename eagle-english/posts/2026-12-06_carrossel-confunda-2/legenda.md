@@ -4,9 +4,8 @@
 ```
 5 palavras que parecem português, mas enganam 😅🇺🇸
 
-Salva pra não errar mais 📌 Comenta "TESTE" pra receber no direct o teste rápido de 1 minuto 📩
+👉 Faz o teste rápido no link da bio e descobre o jeito mais fácil pra você.
 
-📘 Inglês pra usar na vida, não só pra prova: conheça o Eagle Primeira Classe, link na bio!
 
 #inglesparabrasileiros #falsoscognatos #inglesfacil #aprenderingles #dicasdeingles
 ```

@@ -4,10 +4,9 @@
 ```
 Aula 17 de 100: o verbo NEED 🇺🇸
 
-Comenta "EU QUERO" que eu te envio no direct o caminho pra destravar seu inglês 📩
+👉 Faz o teste rápido no link da bio e descobre o jeito mais fácil pra você.
 Segue pra não perder a próxima aula 👇
 
-💡 Já fez cursinho e não aprendeu? Conheça o Eagle Primeira Classe, o jeito fácil. Link na bio!
 
 #inglesparabrasileiros #inglesdodiaadia #verbosemingles #aprenderingles #inglesfacil
 ```

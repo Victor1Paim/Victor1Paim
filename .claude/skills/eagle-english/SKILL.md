@@ -118,17 +118,21 @@ Idioma com o usuário: português do Brasil, direto e curto. Trabalhar dentro de
 - Variantes: `pc_mae`, `pc_ja_tentou`, `pc_viagem`, `pc_nao_so_prova` — **diferentes nos 2 vídeos do dia**.
 - Meme já tem a faixa do produto (não anexar CTA). Cena que ensina já termina na imagem cheia do produto (não anexar CTA).
 
-### Legenda (todo post)
-1 linha do tema · 1 pedido de comentário/seguir · 1 linha do Primeira Classe do público · 5 hashtags.
-- pc_mae: "👩‍👦 Inglês de verdade pro seu filho, sem mensalidade cara: conheça o Eagle Primeira Classe, link na bio!"
-- pc_nao_so_prova: "📘 Inglês pra usar na vida, não só pra prova: conheça o Eagle Primeira Classe, link na bio!"
-- pc_ja_tentou: "💡 Já fez cursinho e não aprendeu? Conheça o Eagle Primeira Classe, o jeito fácil. Link na bio!"
-- pc_viagem: "✈️ Vai viajar? Eagle Primeira Classe: 10 aulas + 2.100 frases com pronúncia. Link na bio!"
-- Comentário fixado: dica curta + pergunta ("Comenta X se você já sabia 👇").
-- **Pedido de comentário VARIA (03/12)**: `python3 scripts/cta_comentario.py <data> <09h|12h|19h>` dá a linha da legenda
-  (APRENDER, QUERO, TESTE, LINK, EU QUERO, CURSO — os 3 posts do dia nunca repetem a palavra). Todas batem com o robô
-  (seção 7). A Aula já usa sozinha (`lote_verbos.py`). **Nada de CTA por público (mãe, viagem…) por enquanto**: o usuário
-  deixou para depois — não pedir "comenta FILHO/VIAGEM" nos posts.
+### Legenda (todo post) — CTA NOVO (05/12/2026, pedido do usuário; manda sobre as regras antigas de CTA)
+**CTA sempre CURTO e sempre pro LINK DA BIO, que leva ao QUIZ.** Nada de "comenta X que te mando no direct" e nada das
+linhas longas pc_* por público. Estrutura: 1 linha do tema · 1 pedido de engajamento DO CONTEÚDO (autoteste, "comenta sua
+idade em inglês", "segue pra parte 2") · 1 linha de CTA curto · 5 hashtags.
+- CTA curto (rodízio por `python3 scripts/cta_comentario.py <data> <slot>`):
+  "🎯 Descubra onde você trava no inglês: teste de 1 minuto no link da bio!" ·
+  "👉 Faz o teste rápido no link da bio e descobre o jeito mais fácil pra você." ·
+  "📲 Teste de 1 minuto pra destravar seu inglês: link na bio!"
+- Comentário fixado: dica curta + pergunta do conteúdo; pode fechar com "Teste de 1 minuto no link da bio 👆".
+- Fim do vídeo: CTA de engajamento curto; se couber, 2ª linha na tela "🎯 Teste no link da bio". Sem clipe de produto.
+- Stories: adesivo de link SEMPRE pro quiz (não mais para a oferta).
+- Bio do Instagram (o usuário atualiza): link 1 = quiz `https://eagle-viagem.vercel.app/?utm_source=instagram&utm_medium=bio&utm_campaign=bio`
+  · link 2 = teste da fé `https://eagle-viagem.vercel.app/fe-teste?utm_source=instagram&utm_medium=bio&utm_campaign=bio`.
+- O robô de palavras-chave (seção 7) continua respondendo quem comentar, mas os posts não pedem mais palavra-chave.
+- Legendas de 06/12 em diante já trocadas (05/12). Posts antigos ficam como foram postados.
 
 ---
 

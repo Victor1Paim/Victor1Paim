@@ -4,9 +4,8 @@
 ```
 "Excuse me, can you tell me where…?" 🚂🇺🇸 A frase que salva qualquer viagem!
 
-Comenta "TESTE" pra receber no direct o teste rápido de 1 minuto 📩
+📲 Teste de 1 minuto pra destravar seu inglês: link na bio!
 
-✈️ Vai viajar? Eagle Primeira Classe: 10 aulas + 2.100 frases com pronúncia. Link na bio!
 
 🎥 Créditos: cena de Harry Potter e a Pedra Filosofal (Warner Bros.).
 

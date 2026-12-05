@@ -4,10 +4,9 @@
 ```
 14 frases em inglês pra usar dentro de casa 🏠🇺🇸 Repete comigo!
 
-Comenta "APRENDER" que eu te mando no direct o teste de 1 minuto pra destravar seu inglês 📩
+👉 Faz o teste rápido no link da bio e descobre o jeito mais fácil pra você.
 Salva pra treinar depois 📌
 
-👩‍👦 Inglês de verdade pro seu filho, sem mensalidade cara: conheça o Eagle Primeira Classe, link na bio!
 
 #inglesparabrasileiros #inglesdodiaadia #frasesemingles #aprenderingles #inglesfacil
 ```

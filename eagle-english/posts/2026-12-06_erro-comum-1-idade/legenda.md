@@ -7,7 +7,7 @@
 Comenta a sua idade em inglês: "I'm ___ years old" 👇
 Segue pra ver o erro 2/3.
 
-💡 Já fez cursinho e não aprendeu? Conheça o Eagle Primeira Classe, o jeito fácil. Link na bio!
+👉 Faz o teste rápido no link da bio e descobre o jeito mais fácil pra você.
 
 #inglesparabrasileiros #inglesdodiaadia #errosdeingles #aprenderingles #inglesfacil
 ```

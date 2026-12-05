@@ -1,5 +1,6 @@
 # Rotina de stories · Eagle English (24/11/2026)
 
+> **05/12: o adesivo de link vai SEMPRE pro QUIZ (pedido do usuário: CTA curto, sempre quiz).**
 > **01/12: SUBSTITUÍDA.** Agora são 2 a 3 stories por dia, todos para o infoproduto (dor + enquete → solução → link), postados juntos às 12h.
 > Ver a seção "STORIES: 2 A 3 POR DIA" do CLAUDE.md. O resto deste arquivo vale só para os links com UTM e as regras de texto.
 
