@@ -79,3 +79,10 @@ Publicado (05/12, ~01h, aprovado): PC (7 e-books + 10 aulas com vídeo), Kit (3 
 - **05/12 — Parcelamento:** Parcelamento Inteligente DESLIGADO (checkout e Recuperação) no PC e no Palavra Viva, porque a taxa 4,99% + R$2,49 cai em cada parcela e quem paga é o vendedor. Vale o parcelamento comum do cartão (até 5x no PC, até 6x no Palavra Viva), com **juros pagos pelo cliente**. Nunca escrever "sem juros" em CTA, criativo ou página. Texto: "parcela em até 5x no cartão" / "10% OFF no Pix".
 - **05/12 — Painel (Chrome, conferido):** Pix 10% em PC (R$ 26,91), Palavra Viva (R$ 33,30) e Bagagem (R$ 17,91). Cartão (juros do cliente): PC até 5x de R$ 6,88 (R$ 34,40), Palavra Viva até 6x de R$ 7,16 (R$ 42,96), Bagagem 1x. Kit Viagem em Idiomas; checkout pay.cakto.com.br/32cdxtt_1413926. Pós-compra: PC → /up-luz, Palavra Viva → /up-pc, Bagagem → /obrigado. Links de página de vendas cadastrados (Ver Links). Upsell no cartão 1x. Pendente: colar os 4 códigos do Gerador de Upsell nas páginas e o pixel 2778028599303901 + token CAPI nos 6 produtos.
 - **Texto de anúncio com preço:** "R$ 29,90 ou até 5x de R$ 6,88 no cartão · 10% OFF no Pix (R$ 26,91)"; nunca "sem juros".
+
+## 05/12 — Quiz do Eagle Fé (`/fe-teste`)
+- https://eagle-viagem.vercel.app/fe-teste — 6 perguntas (o que move · devocional · nível · o que segura · minutos · momento sonhado),
+  resultado com perfil + versículo KJV do perfil (pronúncia + tradução nossa) + "imagina" → Palavra Viva (R$ 37, até 6x, 10% OFF Pix)
+  e, como opção menor, Semente de Mostarda (R$ 12,90, checkout do downsell). Pixel: Lead `quiz_fe`. Link também no topo de /fe.
+- Copy quente pela fé, mas sem prometer bênção/cura/prosperidade pela compra, sem número/depoimento inventado e sem urgência falsa.
+- Uso: anúncio de público cristão e link de stories/direct com UTM (`?utm_source=instagram&utm_medium=stories&utm_campaign=quiz_fe`).
