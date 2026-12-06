@@ -508,3 +508,6 @@ Não mexer em orçamento/criativo antes de ~3 dias de dados (fase de aprendizado
 `assets/cta_produto/cta_story_parcela.mp4` (24 s, variante story_parcela): gancho "sem mensalidade?" → corpo (pagamento único, até 5x de R$ 6,88
 no cartão ou 10% off no Pix = R$ 26,91, 10 aulas + mapas mentais) → "Toca no link aqui do story". Lição da ref. (gancho/corpo/CTA; não parecer
 anúncio). Usar com adesivo LINK pra /oferta (utm_campaign=story_parcela). Nunca "sem juros".
+- **06/12 (~10h30, "aprovado anúncios"):** Audience Network removida dos 2 conjuntos (publisher_platforms = facebook, instagram, messenger;
+  todas as posições dessas plataformas). Motivo: nas 1ªs ~10 h, 93% do gasto (R$ 24 de R$ 26) foi pra AN com CTR 25–50% (clique acidental),
+  1 InitiateCheckout em 73 cliques. API: limite de 1 alteração a cada 30 s; posições "video_feeds" e "explore" do IG estão obsoletas na v21.
