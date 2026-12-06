@@ -99,3 +99,9 @@ export const Barras: React.FC<{ f: number; em: number; itens: { rot: string; val
     </div>
   );
 };
+
+/** selo fixo no canto durante o vídeo todo (referência 6): série/parte ou formato */
+export const Selo: React.FC<{ texto: string; cor?: string }> = ({ texto, cor = C.capacete }) => (
+  <div style={{ position: "absolute", right: 34, top: 120, fontFamily: MONT, fontWeight: 800, fontSize: 34, color: C.tinta,
+    background: cor, border: `5px solid ${C.tinta}`, borderRadius: 16, padding: "4px 16px", boxShadow: `0 5px 0 ${C.tinta}`, letterSpacing: 0.5 }}>{texto}</div>
+);

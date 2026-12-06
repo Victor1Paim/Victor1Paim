@@ -369,3 +369,58 @@ def conferencia(cena, png, cam_loc, cam_alvo, lente=24, luzes=(), sol=None, fund
     t0 = time.time()
     bpy.ops.render.render(write_still=True)
     print(f"render: {png}  ({time.time() - t0:.1f} s, motor {cena.render.engine})")
+
+
+# ---------------------------------------------------------------- oclusão assada (AO) → glTF occlusionTexture
+def _saida_gltf():
+    """Grupo de nós "glTF Material Output" (o exportador lê a entrada Occlusion dele)."""
+    g = bpy.data.node_groups.get("glTF Material Output")
+    if g is None:
+        g = bpy.data.node_groups.new("glTF Material Output", "ShaderNodeTree")
+        g.interface.new_socket("Occlusion", in_out="INPUT", socket_type="NodeSocketFloat")
+    return g
+
+
+def assar_ao(objs, res=2048, amostras=48, distancia=3.0):
+    """Assa a oclusão de cada objeto (vendo a cena inteira) num 2º mapa UV "ao" e liga como occlusionTexture.
+    No pipeline, shade.ts multiplica essa oclusão na luz direta (sombra de contato pintada, sem custo de render)."""
+    cena = bpy.context.scene
+    cena.render.engine = "CYCLES"
+    cena.cycles.device = "CPU"
+    cena.cycles.samples = amostras
+    if cena.world is None:
+        cena.world = bpy.data.worlds.new("ao")
+    cena.world.light_settings.distance = distancia
+    grupo = _saida_gltf()
+    for ob in objs:
+        me = ob.data
+        uv0 = me.uv_layers[0].name if len(me.uv_layers) else None
+        uv = me.uv_layers.get("ao") or me.uv_layers.new(name="ao")
+        me.uv_layers.active = uv
+        bpy.ops.object.select_all(action="DESELECT")
+        ob.select_set(True)
+        bpy.context.view_layer.objects.active = ob
+        bpy.ops.object.mode_set(mode="EDIT")
+        bpy.ops.mesh.select_all(action="SELECT")
+        bpy.ops.uv.smart_project(island_margin=0.004)
+        bpy.ops.object.mode_set(mode="OBJECT")
+        img = bpy.data.images.new(ob.name + "_ao", res, res, alpha=False)
+        nos_img = []
+        for mat in me.materials:
+            nt = mat.node_tree
+            ni = nt.nodes.new("ShaderNodeTexImage"); ni.image = img
+            nu = nt.nodes.new("ShaderNodeUVMap"); nu.uv_map = "ao"
+            nt.links.new(nu.outputs["UV"], ni.inputs["Vector"])
+            nt.nodes.active = ni
+            nos_img.append((nt, ni))
+        bpy.ops.object.bake(type="AO", margin=4)
+        img.pack()
+        for nt, ni in nos_img:                                        # liga a oclusão à saída glTF
+            sep = nt.nodes.new("ShaderNodeSeparateColor")
+            nt.links.new(ni.outputs["Color"], sep.inputs["Color"])
+            gn = nt.nodes.new("ShaderNodeGroup"); gn.node_tree = grupo
+            nt.links.new(sep.outputs["Red"], gn.inputs["Occlusion"])
+        if uv0:
+            me.uv_layers[uv0].active = True
+            me.uv_layers[uv0].active_render = True
+        print(f"AO assado: {ob.name} ({res}px)")
