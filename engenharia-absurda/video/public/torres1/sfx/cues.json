@@ -1,0 +1,230 @@
+{
+ "dir": "public",
+ "cues": [
+  {
+   "s": "torres/sfx/trilha-seria",
+   "t": 0.0,
+   "alvo": -29,
+   "fi": 1.2,
+   "fo": 2.5,
+   "fim": 65.0,
+   "_": "trilha séria contínua"
+  },
+  {
+   "s": "torres/sfx/cidade-manha-rio",
+   "t": 0.0,
+   "alvo": -33,
+   "fi": 0.4,
+   "fo": 0.5,
+   "fim": 5.9,
+   "_": "o Hudson ao amanhecer"
+  },
+  {
+   "s": "torres/sfx/obra-anos60",
+   "t": 5.9,
+   "alvo": -32,
+   "fi": 0.4,
+   "fo": 0.5,
+   "fim": 13.1,
+   "_": "a obra"
+  },
+  {
+   "s": "sfx/graficos-ui/pagina-papel",
+   "t": 6.3,
+   "alvo": -28,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "ANOS 60"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 10.6,
+   "alvo": -29,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "110 ANDARES"
+  },
+  {
+   "s": "sfx/agua-vento-fogo/vento-forte",
+   "t": 13.1,
+   "alvo": -37,
+   "fi": 0.4,
+   "fo": 0.5,
+   "fim": 20.3,
+   "_": "o diagrama no alto"
+  },
+  {
+   "s": "sfx/transicoes/whoosh-sobe",
+   "t": 19.3,
+   "alvo": -28,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "UM TUBO"
+  },
+  {
+   "s": "torres/sfx/escritorio-anos60",
+   "t": 20.3,
+   "alvo": -32,
+   "fi": 0.4,
+   "fo": 0.5,
+   "fim": 26.4,
+   "_": "o escritório"
+  },
+  {
+   "s": "sfx/graficos-ui/suspense",
+   "t": 23.85,
+   "alvo": -26,
+   "fi": 0.02,
+   "fo": 0.6,
+   "_": "E SE UM AVIÃO BATER?"
+  },
+  {
+   "s": "torres/sfx/neblina-vento",
+   "t": 26.4,
+   "alvo": -32,
+   "fi": 0.4,
+   "fo": 0.5,
+   "fim": 36.8,
+   "_": "neblina"
+  },
+  {
+   "s": "torres/sfx/jato-longe",
+   "t": 27.0,
+   "alvo": -30,
+   "fi": 0.02,
+   "fo": 1.0,
+   "_": "o 707 passa devagar"
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 33.65,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "APROVADO"
+  },
+  {
+   "s": "torres/sfx/cidade-manha-rio",
+   "t": 36.8,
+   "alvo": -35,
+   "fi": 0.4,
+   "fo": 0.5,
+   "fim": 46.4,
+   "_": "2001"
+  },
+  {
+   "s": "sfx/graficos-ui/pagina-papel",
+   "t": 38.35,
+   "alvo": -28,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "11 de setembro"
+  },
+  {
+   "s": "torres/sfx/jato-longe",
+   "t": 39.6,
+   "alvo": -29,
+   "fi": 0.02,
+   "fo": 1.0,
+   "_": "os 767 cruzam alto"
+  },
+  {
+   "s": "sfx/transicoes/reverse-whoosh",
+   "t": 46.2,
+   "alvo": -29,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "volta ao diagrama"
+  },
+  {
+   "s": "sfx/materiais/metal-dilata",
+   "t": 47.5,
+   "alvo": -28,
+   "fi": 0.02,
+   "fo": 0.6,
+   "_": "o peso passa pras vizinhas"
+  },
+  {
+   "s": "sfx/agua-vento-fogo/vento-forte",
+   "t": 51.7,
+   "alvo": -36,
+   "fi": 0.4,
+   "fo": 0.5,
+   "fim": 56.4,
+   "_": "a pergunta"
+  },
+  {
+   "s": "sfx/graficos-ui/suspense",
+   "t": 55.0,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.8,
+   "_": "POR QUE CAÍRAM?"
+  },
+  {
+   "s": "torres/sfx/cidade-manha-rio",
+   "t": 56.4,
+   "alvo": -34,
+   "fi": 0.4,
+   "fo": 0.5,
+   "fim": 65.0,
+   "_": "fecho ao amanhecer"
+  },
+  {
+   "s": "sfx/transicoes/whoosh-sobe",
+   "t": 56.55,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "PARTE 2 AMANHÃ"
+  },
+  {
+   "s": "sfx/transicoes/whoosh-sobe",
+   "t": 60.27,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.2,
+   "_": "Engenheiro entra"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 60.61,
+   "alvo": -28,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "pergunta"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-curte",
+   "t": 61.95,
+   "alvo": -26,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "chip IMPACTO"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-curte",
+   "t": 62.7,
+   "alvo": -26,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "chip OUTRA COISA"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 63.33,
+   "alvo": -29,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "comenta"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-segue",
+   "t": 63.6,
+   "alvo": -27,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "ícone segue"
+  }
+ ]
+}

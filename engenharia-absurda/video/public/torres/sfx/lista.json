@@ -1,0 +1,7 @@
+[
+ {"nome":"cidade-manha-rio","texto":"Early morning across a wide river from a big city: calm water lapping, distant city hum, a few seagulls, light wind, no voices, no music.","dur":12,"loop":true,"cat":"ambiente"},
+ {"nome":"obra-anos60","texto":"1960s skyscraper construction site: steel beams clanging, distant riveting guns, tower crane motor, wind at height, no voices, no music.","dur":10,"loop":true,"cat":"obras"},
+ {"nome":"escritorio-anos60","texto":"1960s engineering office: typewriter clacking in the background, pencil scratching on paper, slide rule clicks, quiet room tone, no voices.","dur":8,"loop":true,"cat":"ambiente"},
+ {"nome":"jato-longe","texto":"Large passenger jet airliner passing high overhead in the distance, muffled engine rumble rising and fading, no voices.","dur":6,"cat":"aviacao"},
+ {"nome":"neblina-vento","texto":"Thick fog over a city river: soft eerie wind, muffled distant foghorn once, quiet, no voices, no music.","dur":10,"loop":true,"cat":"agua-vento-fogo"}
+]
