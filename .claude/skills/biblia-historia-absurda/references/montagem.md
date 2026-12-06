@@ -29,6 +29,19 @@ benchmarks comprovados. A 30 fps, 1 q = 33 ms. Implementação: `video/src/lib/m
 10. **Determinismo:** todo estado deriva do quadro (nada de relógio ou deltas acumulados); mudar FOV →
     `updateProjectionMatrix()`.
 
+## Energia de quadro (referência 6, 06/12/2026) — obrigatório a partir do vídeo 009
+Medição: `python3 scripts/medir-ritmo.py <video>` (detalhes em `notas/referencia-6-studio.md`).
+- **Metas:** quadros quase parados ≤ 40 % (hoje ~90 %); ≥ 5 eventos de movimento forte por 10 s (hoje ~1,5).
+  Conferir num corte de baixa resolução antes do render final; abaixo da meta, voltar à decupagem.
+- **Um golpe por segundo:** punch-in de 4–8 quadros, whip com desfoque, micro-tremor de câmera de mão, troca de
+  plano a cada 2–3 s (nunca um plano parado por mais de ~3 s sem algo novo entrar).
+- **Cortes de 1–2 quadros na palavra-chave:** corte seco para o detalhe e volta ao plano.
+- **Texto no mundo:** números e nomes também em placas 3D que caem com quique e saem voando.
+- **Revelação maquete → cor** (Como Funciona): o objeto aparece cinza e ganha cor quando a explicação chega.
+- **Fim em loop:** o último plano volta à composição do primeiro quadro, com whoosh de "rebobinar".
+- **Selo fixo** no canto durante o vídeo todo ("PARTE 1/2", "E SE?", "COMO FUNCIONA").
+- **Som:** um whoosh/brilho curto em cada golpe de câmera; trilha contínua (LRA ~2 LU), sem silêncio.
+
 ## Catálogo de transições (30 fps)
 | Técnica | Quando | Duração / curva | Risco |
 |---|---|---|---|

@@ -27,6 +27,14 @@
 9. **Nunca** copiar: cartão "COMMENT …" (o nosso CTA é outro), marca d'água da referência, histórias ou enquadramentos dela.
    Nossa marca: discreta e fixa (a definir).
 
+## Personagens vivos e apresentador (referência 6, 06/12/2026)
+- Quem fala ou reage troca **expressão e gesto a cada 0,6–1 s** (não só na palavra-chave): mão no queixo, braço
+  aberto, apontar, olhar para a câmera, piscar. Nunca um personagem parado por mais de ~1,5 s em primeiro plano.
+- **Troca no lugar com puf** (um personagem vira outro com fumacinha) para "novo X" / "outra opção".
+- **O Engenheiro como apresentador** (teste): aparece falando com a câmera no gancho e nas viradas, boca animada
+  pela amplitude da voz; depois volta só para o CTA.
+- **Mostrar o CTA, não só dizer:** caixa de comentário com a palavra sendo digitada; o personagem aponta para ela.
+
 ## Observações da referência
 
 > Síntese da análise visual a 2 quadros/s dos 3 reels (V1 ouriço, V2 cavalo, V3 cruzamento). É descrição, não regra:

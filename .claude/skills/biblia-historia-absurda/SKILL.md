@@ -22,7 +22,9 @@ Leia esta página inteira antes de produzir; abra a referência do tema que vai 
 6. **A câmera nunca para; corte seco é o padrão:** deslizes com a curva `pico` da casa, push-in nas pausas, corte
    na pausa ou no pico do gesto. Por vídeo: 2–4 transições estilizadas, 1–3 impactos, no máximo 1 flash; planos de
    0,5–1,5 s (rápido) a 1,5–3 s (leitura); mudança de linguagem visual a cada 3–6 s; escala antes do movimento.
-   → `references/montagem.md` + `references/movimento.md` + `references/curvas.md`
+   **Meta medida (referência 6, 06/12/2026): um golpe visual a cada ~1 s — quadros parados ≤ 40 % e ≥ 5 eventos
+   fortes por 10 s em `scripts/medir-ritmo.py` antes do render final** (os vídeos 004–008 mediram ~90 % parados).
+   → `references/montagem.md` + `references/movimento.md` + `references/curvas.md` + `references/notas/referencia-6-studio.md`
 7. **Personagens se movem com peso:** caminhada de 2 passos/s com pé plantado, balanço 3–7 %, inclinação 1–7°,
    impacto com tremor que troca de sinal a cada quadro e some em 7 q. → `references/movimento.md`
 8. **A imagem nunca narra o que a voz já diz:** ela mostra o detalhe, a reação ou a consequência.
