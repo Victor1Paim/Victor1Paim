@@ -115,7 +115,7 @@ export const CapaYouTube: React.FC<{ guia?: boolean }> = ({ guia = false }) => (
 );
 
 // ---------- capa com cenário: quadro do próprio vídeo + título + Engenheiro espiando ----------
-export const CapaCena: React.FC<{ fundo?: string; titulo?: string; destaque?: string; expr?: Expr }> = ({ fundo = "capas/vasa-880.png", titulo = "O NAVIO QUE AFUNDOU", destaque = "NA ESTREIA", expr = "shock" }) => (
+export const CapaCena: React.FC<{ fundo?: string; titulo?: string; destaque?: string; expr?: Expr; semMascote?: boolean }> = ({ fundo = "capas/vasa-880.png", titulo = "O NAVIO QUE AFUNDOU", destaque = "NA ESTREIA", expr = "shock", semMascote = false }) => (
   <AbsoluteFill style={{ background: "#1d4f91" }}>
     <Img src={staticFile(fundo)} style={{ position: "absolute", inset: 0, width: 1080, height: 1920, objectFit: "cover" }} />
     {/* faixa de contraste em cima (o título fica entre y 280 e 760: visível no corte 3:4 do Instagram) */}
@@ -125,7 +125,7 @@ export const CapaCena: React.FC<{ fundo?: string; titulo?: string; destaque?: st
       <div style={{ display: "inline-block", fontSize: 136, color: C.tinta, background: C.capacete, padding: "4px 28px 10px", marginTop: 24, transform: "rotate(-3deg)", boxShadow: `0 10px 0 ${C.tinta}`, border: `6px solid ${C.tinta}` }}>{destaque}</div>
     </div>
     {/* Engenheiro espiando no canto de baixo */}
-    <div style={{ position: "absolute", left: -40, top: 1180, width: 560, height: 560 }}><Mascote w={560} h={560} expr={expr} janela={[60, 110, 480]} /></div>
+    {semMascote ? null : <div style={{ position: "absolute", left: -40, top: 1180, width: 560, height: 560 }}><Mascote w={560} h={560} expr={expr} janela={[60, 110, 480]} /></div>}  {/* temas com mortes: sem mascote */}
     <div style={{ position: "absolute", right: 40, top: 1540, display: "flex" }}><div style={{ position: "relative" }}><Logo escala={0.4} /></div></div>
   </AbsoluteFill>
 );

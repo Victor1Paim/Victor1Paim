@@ -42,9 +42,9 @@ export const jatoPista = (t: number) => {
 export const SHOTS: Shot[] = [
   { id: "1", a: 0, b: F(5.2), lugar: "pista", luz: "day", cam: [k(0, 1, "linear", P(PISTA, 120, 2.2, 60), P(PISTA, 0, 9, 0), 40), k(1, F(5.2), "pico_suave", P(PISTA, 95, 2.4, 48), P(PISTA, 0, 10, 0), 40)] },
   { id: "2", a: F(5.2), b: F(10.4), lugar: "pista", luz: "day", cam: [k(F(5.2), 1, "linear", P(PISTA, -10, 3, 70), P(PISTA, 30, 6, 0), 44)] },
-  { id: "3", a: F(10.4), b: F(20.3), lugar: "asa", luz: "day", cam: [k(F(10.4), 1, "linear", P(ASA, -4, 1.5, 16), P(ASA, -3.5, 0.2, 0), 40), k(F(10.4) + 1, F(9.9), "linear", P(ASA, -3, 1.2, 14), P(ASA, -3.8, 0, 0), 40)] },
-  { id: "4", a: F(20.3), b: F(27.0), lugar: "asa", luz: "day", cam: [k(F(20.3), 1, "linear", P(ASA, -3.2, 1.0, 13), P(ASA, -3.5, 0.3, 0), 40), k(F(20.3) + 1, F(6.7), "pico_suave", P(ASA, -3.6, 0.8, 11.5), P(ASA, -3.8, 0.3, 0), 40)] },
-  { id: "5", a: F(27.0), b: F(33.9), lugar: "carro", luz: "day", cam: [k(F(27.0), 1, "linear", P(CARRO, -2.2, 1.6, 2.6), P(CARRO, 0.2, 1.5, 0.9), 44), k(F(27.0) + 1, F(6.9), "pico_suave", P(CARRO, -2.0, 1.6, 2.4), P(CARRO, 0.2, 1.6, 0.9), 42)] },
+  { id: "3", a: F(10.4), b: F(20.3), lugar: "asa", luz: "day", cam: [k(F(10.4), 1, "linear", P(ASA, -3.2, 0.6, 15), P(ASA, -3.2, 0.1, 0), 42), k(F(10.4) + 1, F(9.9), "linear", P(ASA, -2.8, 0.5, 14), P(ASA, -3.4, 0.0, 0), 42)] },
+  { id: "4", a: F(20.3), b: F(27.0), lugar: "asa", luz: "day", cam: [k(F(20.3), 1, "linear", P(ASA, -3.0, 0.6, 13), P(ASA, -3.0, 0.2, 0), 42), k(F(20.3) + 1, F(6.7), "pico_suave", P(ASA, -3.2, 0.5, 12), P(ASA, -3.2, 0.2, 0), 42)] },
+  { id: "5", a: F(27.0), b: F(33.9), lugar: "carro", luz: "day", cam: [k(F(27.0), 1, "linear", P(CARRO, 1.6, 1.75, 2.4), P(CARRO, -0.2, 1.5, 0.8), 40), k(F(27.0) + 1, F(6.9), "pico_suave", P(CARRO, 1.3, 1.75, 2.1), P(CARRO, -0.2, 1.6, 0.8), 38)] },
   { id: "6", a: F(33.9), b: F(41.8), lugar: "ceu", luz: "day", cam: [k(F(33.9), 1, "linear", P(CEU, -48, 8, 30), P(CEU, -8, 3, 14), 42), k(F(33.9) + 1, F(7.9), "pico_suave", P(CEU, -42, 6, 26), P(CEU, -8, 3, 14), 42)] },
   { id: "7", a: F(41.8), b: F(50.5), lugar: "ceu", luz: "day", cam: [k(F(41.8), 1, "linear", P(CEU, 60, 20, 120), P(CEU, 0, 4, 0), 36), k(F(41.8) + 1, F(8.7), "pico_suave", P(CEU, 40, 14, 105), P(CEU, 0, 2, 0), 36)] },
   { id: "8", a: F(50.5), b: TOTAL, lugar: "ceu", luz: "day", cam: [k(F(50.5), 1, "linear", P(CEU, -40, -12, 95), P(CEU, 0, -6, 0), 40), k(F(50.5) + 1, F(9.9), "pico_suave", P(CEU, -60, -18, 110), P(CEU, 0, -8, 0), 40)] },

@@ -74,9 +74,9 @@ export class World {
     // ---- ASA (o perfil entra em usarModelos) com as partículas de ar ----
     { const g = new THREE.Group();
       const branco = new THREE.MeshBasicMaterial({ color: "#ffffff" });
-      for (let li = 0; li < 10; li++) for (let p = 0; p < 9; p++) {
-        const m = new THREE.Mesh(new THREE.SphereGeometry(0.07, 8, 6), branco); m.layers.set(NOINK);
-        m.userData = { y0: [-2.2, -1.5, -0.9, -0.45, 0.45, 0.9, 1.4, 1.9, 2.5, 3.1][li], fase: p / 9 };
+      for (let li = 0; li < 10; li++) for (let p = 0; p < 40; p++) {
+        const m = new THREE.Mesh(new THREE.SphereGeometry(0.055, 8, 6), branco); m.layers.set(NOINK);
+        m.userData = { y0: [-2.2, -1.5, -0.9, -0.45, 0.45, 0.9, 1.4, 1.9, 2.5, 3.1][li], fase: p / 40 };
         this.particulas.push(m); g.add(m);
       }
       for (const cor of ["#ffc21a", "#5bc0de"]) { const m = new THREE.Mesh(new THREE.SphereGeometry(0.16, 12, 8), new THREE.MeshBasicMaterial({ color: cor })); m.layers.set(NOINK); this.marcadas.push(m); g.add(m); }
@@ -97,7 +97,7 @@ export class World {
       const braco = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.07, 0.55, 10), manga); braco.rotation.x = Math.PI / 2; braco.position.set(0, 0, -0.2);
       const palma = new THREE.Mesh(new THREE.BoxGeometry(0.2, 0.035, 0.12), pele); palma.position.set(0, 0, 0.14);
       const dedos = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.03, 0.1), pele); dedos.position.set(0.15, 0, 0.14);
-      this.mao.add(braco, palma, dedos); this.mao.position.set(ox - 0.2, 1.45, oz + 0.75); g.add(this.mao);
+      this.mao.add(braco, palma, dedos); this.mao.scale.setScalar(1.4); this.mao.position.set(ox - 0.2, 1.45, oz + 0.75); g.add(this.mao);
       const tinta = new THREE.MeshBasicMaterial({ color: "#f2efe6" });
       for (let i = 0; i < 30; i++) { const f = new THREE.Mesh(new THREE.BoxGeometry(3, 0.02, 0.15), tinta); f.position.set(ox - 60 + i * 8, 0.01, oz + 1.8); this.faixas.push(f); g.add(f); }
       for (let i = 0; i < 18; i++) { const poste = new THREE.Mesh(new THREE.BoxGeometry(0.15, 1.2, 0.15), twoTone(new THREE.MeshLambertMaterial({ color: "#d9dde2" }))); poste.position.set(ox - 60 + i * 14, 0.6, oz + 6); this.faixas.push(poste); g.add(poste); }
@@ -158,7 +158,7 @@ export class World {
     const corrida = s.id === "4" ? clamp01((t - 21.6) / 4.2) : 0;
     this.marcadas.forEach((m, i) => {
       m.visible = s.id === "4";
-      const xx = 7 - 15 * clamp01(corrida * (i === 0 ? 1.0 : 0.74));   // a de cima (amarela) chega antes
+      const xx = 3.2 - 12 * clamp01(corrida * (i === 0 ? 1.0 : 0.74));   // a de cima (amarela) chega antes
       m.position.set(ax + xx, ay + linha(i === 0 ? 0.45 : -0.45, xx), az + 1.75);
     });
     // CARRO: a estrada corre; a mão inclina e sobe
