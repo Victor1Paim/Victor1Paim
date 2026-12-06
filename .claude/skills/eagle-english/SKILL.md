@@ -222,3 +222,8 @@ Stories com adesivo são postados à mão pelo usuário.
 1. Registrar a regra nova no `eagle-english/CLAUDE.md` (seção com data) **e nesta skill**.
 2. Se a regra muda um formato, atualizar `references/formatos.md`.
 3. Commit + push nas duas branches.
+
+## Checagem de estalo "tic" (06/12, obrigatória antes de entregar)
+`python3 scripts/checar_estalos.py posts/<post>/video/final.mp4` → tem que dar OK. Toda fala nova já passa por `limpar_pops` (vozes.py) e o
+`montar_cta_produto.py` confere o vídeo pronto sozinho. Se der "!! ESTALO": achar a fala com o Whisper (tempo da palavra), limpar com
+`python3 scripts/checar_estalos.py --limpar <fala.wav>`, remontar e conferir de novo. Tique/ding de contagem podem aparecer: ouvir e ignorar só esses.

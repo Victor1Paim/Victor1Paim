@@ -106,6 +106,12 @@ def montar(nome):
     sh("-i", str(saida), "-vf", f"fps=1/{total / 8:.3f},scale=270:480,tile=4x2", "-frames:v", "1", str(BASE / f"contato_{nome}.jpg"))
     shutil.rmtree(tmp)
     print(f"ok -> {saida.relative_to(PROJ)} ({total:.1f} s, {lufs(saida):.1f} LUFS)")
+    try:   # 06/12: confere estalo/"tic" e corte seco no arquivo pronto
+        from checar_estalos import checar
+        _r = checar(saida)
+        print("  áudio: sem estalos" if not _r else "  !! ESTALO NO ÁUDIO: " + "; ".join(_r))
+    except Exception as e:
+        print("  aviso: checar_estalos falhou:", e)
 
 
 def ponto_meio(arq, ini=0.60, fim=0.70):
@@ -149,6 +155,12 @@ def anexar(post, nome=None, meio="pc_meio", meio_em=None):
        "-movflags", "+faststart", str(final))
     d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(final)], capture_output=True, text=True).stdout)
     print(f"ok -> {final.relative_to(PROJ)} com chamada do meio{f' em {t:.1f} s' if meio else ' (sem)'} + CTA '{nome}' ({d:.1f} s)")
+    try:   # 06/12: confere estalo/"tic" e corte seco no arquivo pronto
+        from checar_estalos import checar
+        _r = checar(final)
+        print("  áudio: sem estalos" if not _r else "  !! ESTALO NO ÁUDIO: " + "; ".join(_r))
+    except Exception as e:
+        print("  aviso: checar_estalos falhou:", e)
 
 
 if __name__ == "__main__":

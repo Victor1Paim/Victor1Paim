@@ -298,6 +298,12 @@ def conferir(saida, texto, lingua):
         limpar_arquivos([str(saida)])
     except Exception as e:
         print("  aviso: limpeza de blips falhou:", e)
+    try:   # rede extra (06/12): estouro isolado depois da última palavra que o aparar/remover_blips deixaram passar
+        from checar_estalos import limpar_pops
+        if limpar_pops(saida):
+            print("  estouro isolado removido (checar_estalos)")
+    except Exception as e:
+        print("  aviso: checar_estalos falhou:", e)
     # o TTS às vezes "escorrega" de idioma em fala curta (ex.: "Un sino" em espanhol): detecta a língua e reprova
     audio = whisper.pad_or_trim(whisper.load_audio(str(saida)))
     mel = whisper.log_mel_spectrogram(audio, n_mels=_WHISPER.dims.n_mels).to(_WHISPER.device)

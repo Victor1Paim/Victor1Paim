@@ -515,3 +515,10 @@ anúncio). Usar com adesivo LINK pra /oferta (utm_campaign=story_parcela). Nunca
 
 ## 2 REELS POR DIA (06/12)
 Pedido do usuário: "eu não quero apenas um Reels por dia… pelo menos 2… adianta os dias". Grade: 9h Reel de aula/estoque (Aula do verbo continua: 18 FIND 07/12, 19 LEAVE 08/12, depois PUT, BUY, EAT…) + 18h30 Reel do formato de teste. Sempre manter ≥ 2 dias produzidos à frente. **Só 1 Aula do verbo por dia** — o outro Reel é de outro formato. Aula nova: copiar modelo da Aula 17 (falas/verbo.json) e anexar `comenta_aprender`.
+
+## ESTALO "TIC" NO ÁUDIO (06/12/2026, pedido do usuário — regra fixa para TODA produção)
+Achado: o clipe comenta_aprender (fala c2) tinha um estouro de ~60 ms logo depois de "aqui embaixo" (5,4 s), que passou pelo aparar/remover_blips
+e foi ao ar na Aula 17. Corrigido no clipe (Aulas 18+ limpas). Correção salva: `scripts/checar_estalos.py` — `limpar_pops` roda sozinho em toda fala
+do `vozes.py`, e `checar` roda sozinho no fim do `montar_cta_produto.py` (clipe e anexar) e imprime "áudio: sem estalos" ou "!! ESTALO".
+**Antes de entregar qualquer vídeo:** `python3 scripts/checar_estalos.py posts/<post>/video/final.mp4` tem que dar OK (efeitos de tique/ding de
+contagem podem aparecer como "estouro": ouvir e ignorar só esses). Publicado não se corrige (usuário: "não precisa corrigir").
