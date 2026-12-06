@@ -1,6 +1,9 @@
+"""Voz Gemini TTS (gemini-2.5-pro-preview-tts, voz Puck) com conferência pelo faster-whisper.
+Uso: python3 gerar-serio.py <arquivo-da-chave | - (usa GEMINI_API_KEY)> <pasta> <1ª palavra> <última palavra> <texto.txt>
+Gera take_0..2.wav e marca OK quando a transcrição bate com o começo e o fim do texto. Depois: preparar-voz.py."""
 import sys,json,base64,urllib.request,subprocess,numpy as np,time
 from faster_whisper import WhisperModel
-k=open(sys.argv[1]).read().strip(); pasta=sys.argv[2]; primeira=sys.argv[3]; ultima=sys.argv[4]; txt=open(sys.argv[5]).read().strip()
+k=(open(sys.argv[1]).read().strip() if sys.argv[1] != "-" else __import__('os').environ["GEMINI_API_KEY"]); pasta=sys.argv[2]; primeira=sys.argv[3]; ultima=sys.argv[4]; txt=open(sys.argv[5]).read().strip()
 W=WhisperModel("small",device="cpu",compute_type="int8")
 d="Narrate in Brazilian Portuguese as a serious documentary narrator, calm and respectful, measured pace, clear pauses between sentences, a grave tone without irony or jokes, and a sober friendly tone on the final call to action:"
 for tent in range(3):

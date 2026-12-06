@@ -17,4 +17,13 @@ fi
 if ! command -v yt-dlp >/dev/null 2>&1; then
   pip install -q -U yt-dlp >/dev/null 2>&1 || echo "aviso: pip install do yt-dlp falhou"
 fi
+# Engenharia Absurda: Remotion + three.js, voz (faster-whisper), análise; Blender (bpy) só quando for modelar
+if [ -f engenharia-absurda/video/package.json ] && [ ! -d engenharia-absurda/video/node_modules ]; then
+  (cd engenharia-absurda/video && npm ci --no-audit --no-fund >/dev/null 2>&1) || echo "aviso: npm ci falhou em engenharia-absurda/video/"
+fi
+if ! python3 -c "import faster_whisper, numpy" >/dev/null 2>&1; then
+  pip install -q faster-whisper numpy scikit-learn >/dev/null 2>&1 || echo "aviso: pip install faster-whisper falhou"
+fi
+command -v ffmpeg >/dev/null 2>&1 || echo "aviso: falta ffmpeg (apt-get install -y ffmpeg)"
+# Blender headless (opcional, ~400 MB): python3 -m venv .blender-venv && .blender-venv/bin/pip install bpy==5.3.0
 exit 0

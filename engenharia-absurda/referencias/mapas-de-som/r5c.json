@@ -1,0 +1,607 @@
+{
+"duracao": 73.5,
+"eventos": [
+{
+"t": 0.07,
+"forca": 68.6,
+"centroide": 1309,
+"graves": 0.25,
+"agudos": 0.07,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 2.77,
+"forca": 171.9,
+"centroide": 1456,
+"graves": 0.17,
+"agudos": 0.08,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 3.69,
+"forca": 21.7,
+"centroide": 1768,
+"graves": 0.13,
+"agudos": 0.12,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 4.57,
+"forca": 227.6,
+"centroide": 2615,
+"graves": 0.1,
+"agudos": 0.24,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "brilho/chime"
+},
+{
+"t": 5.06,
+"forca": 16.1,
+"centroide": 1486,
+"graves": 0.11,
+"agudos": 0.06,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 5.56,
+"forca": 17.5,
+"centroide": 1459,
+"graves": 0.12,
+"agudos": 0.06,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 6.06,
+"forca": 37.3,
+"centroide": 1410,
+"graves": 0.14,
+"agudos": 0.06,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 6.56,
+"forca": 10.0,
+"centroide": 1436,
+"graves": 0.13,
+"agudos": 0.06,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 7.06,
+"forca": 49.1,
+"centroide": 1387,
+"graves": 0.13,
+"agudos": 0.05,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 7.57,
+"forca": 29.5,
+"centroide": 1476,
+"graves": 0.12,
+"agudos": 0.06,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 8.06,
+"forca": 36.4,
+"centroide": 1642,
+"graves": 0.14,
+"agudos": 0.09,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 8.99,
+"forca": 131.6,
+"centroide": 1724,
+"graves": 0.27,
+"agudos": 0.14,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 9.57,
+"forca": 28.1,
+"centroide": 1374,
+"graves": 0.31,
+"agudos": 0.13,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 10.05,
+"forca": 25.9,
+"centroide": 1218,
+"graves": 0.37,
+"agudos": 0.11,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 10.37,
+"forca": 8.1,
+"centroide": 1186,
+"graves": 0.43,
+"agudos": 0.14,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 11.05,
+"forca": 137.2,
+"centroide": 1221,
+"graves": 0.49,
+"agudos": 0.14,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 11.64,
+"forca": 71.2,
+"centroide": 1236,
+"graves": 0.52,
+"agudos": 0.14,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 11.97,
+"forca": 51.0,
+"centroide": 1233,
+"graves": 0.49,
+"agudos": 0.15,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 12.25,
+"forca": 30.7,
+"centroide": 1130,
+"graves": 0.46,
+"agudos": 0.13,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 12.84,
+"forca": 33.1,
+"centroide": 1431,
+"graves": 0.46,
+"agudos": 0.18,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 20.06,
+"forca": 19.0,
+"centroide": 978,
+"graves": 0.2,
+"agudos": 0.05,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 20.42,
+"forca": 13.3,
+"centroide": 648,
+"graves": 0.25,
+"agudos": 0.01,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 21.06,
+"forca": 49.4,
+"centroide": 569,
+"graves": 0.28,
+"agudos": 0.01,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 25.99,
+"forca": 33.6,
+"centroide": 1650,
+"graves": 0.17,
+"agudos": 0.12,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 28.05,
+"forca": 84.6,
+"centroide": 1889,
+"graves": 0.14,
+"agudos": 0.13,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 29.51,
+"forca": 152.2,
+"centroide": 1853,
+"graves": 0.13,
+"agudos": 0.11,
+"dur": 0.57,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 30.43,
+"forca": 114.3,
+"centroide": 2575,
+"graves": 0.07,
+"agudos": 0.22,
+"dur": 0.58,
+"sob_voz": true,
+"tipo": "brilho/chime"
+},
+{
+"t": 32.44,
+"forca": 50.2,
+"centroide": 2569,
+"graves": 0.09,
+"agudos": 0.21,
+"dur": 0.52,
+"sob_voz": true,
+"tipo": "brilho/chime"
+},
+{
+"t": 33.67,
+"forca": 17.6,
+"centroide": 2643,
+"graves": 0.09,
+"agudos": 0.21,
+"dur": 0.38,
+"sob_voz": true,
+"tipo": "brilho/chime"
+},
+{
+"t": 36.66,
+"forca": 289.3,
+"centroide": 3867,
+"graves": 0.05,
+"agudos": 0.43,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 36.99,
+"forca": 8.5,
+"centroide": 3823,
+"graves": 0.06,
+"agudos": 0.42,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 37.45,
+"forca": 256.0,
+"centroide": 2813,
+"graves": 0.18,
+"agudos": 0.3,
+"dur": 0.35,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 38.0,
+"forca": 9.3,
+"centroide": 1811,
+"graves": 0.27,
+"agudos": 0.17,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 38.41,
+"forca": 179.4,
+"centroide": 2659,
+"graves": 0.13,
+"agudos": 0.26,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 39.09,
+"forca": 4.3,
+"centroide": 3126,
+"graves": 0.1,
+"agudos": 0.33,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 39.68,
+"forca": 7.8,
+"centroide": 3303,
+"graves": 0.11,
+"agudos": 0.35,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 45.55,
+"forca": 16.8,
+"centroide": 2260,
+"graves": 0.06,
+"agudos": 0.21,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 46.37,
+"forca": 48.2,
+"centroide": 2328,
+"graves": 0.06,
+"agudos": 0.22,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 51.7,
+"forca": 19.0,
+"centroide": 1866,
+"graves": 0.24,
+"agudos": 0.18,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 53.45,
+"forca": 30.8,
+"centroide": 1966,
+"graves": 0.15,
+"agudos": 0.18,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 55.75,
+"forca": 689.6,
+"centroide": 2908,
+"graves": 0.13,
+"agudos": 0.3,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 56.2,
+"forca": 928.5,
+"centroide": 3085,
+"graves": 0.13,
+"agudos": 0.33,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 56.51,
+"forca": 790.5,
+"centroide": 3058,
+"graves": 0.13,
+"agudos": 0.32,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 57.12,
+"forca": 398.1,
+"centroide": 2866,
+"graves": 0.16,
+"agudos": 0.31,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 57.69,
+"forca": 567.1,
+"centroide": 3266,
+"graves": 0.15,
+"agudos": 0.36,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 57.95,
+"forca": 575.1,
+"centroide": 2438,
+"graves": 0.19,
+"agudos": 0.25,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 58.39,
+"forca": 177.8,
+"centroide": 2562,
+"graves": 0.1,
+"agudos": 0.22,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "brilho/chime"
+},
+{
+"t": 58.7,
+"forca": 31.8,
+"centroide": 3229,
+"graves": 0.06,
+"agudos": 0.3,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 59.28,
+"forca": 151.4,
+"centroide": 1660,
+"graves": 0.41,
+"agudos": 0.16,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 59.78,
+"forca": 63.5,
+"centroide": 354,
+"graves": 0.72,
+"agudos": 0.02,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 60.04,
+"forca": 14.9,
+"centroide": 394,
+"graves": 0.72,
+"agudos": 0.02,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 60.51,
+"forca": 21.2,
+"centroide": 1323,
+"graves": 0.46,
+"agudos": 0.11,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 60.84,
+"forca": 77.0,
+"centroide": 2506,
+"graves": 0.3,
+"agudos": 0.26,
+"dur": 0.45,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 61.17,
+"forca": 157.9,
+"centroide": 2530,
+"graves": 0.28,
+"agudos": 0.26,
+"dur": 0.57,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 61.81,
+"forca": 132.3,
+"centroide": 2600,
+"graves": 0.16,
+"agudos": 0.24,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "brilho/chime"
+},
+{
+"t": 65.71,
+"forca": 8.2,
+"centroide": 3156,
+"graves": 0.07,
+"agudos": 0.31,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+}
+],
+"palavras": [
+[
+30.0,
+30.46,
+" Não!"
+],
+[
+30.46,
+31.2,
+" Não!"
+],
+[
+31.98,
+32.9,
+" Não!"
+],
+[
+32.9,
+33.32,
+" Não!"
+],
+[
+33.32,
+33.32,
+" Ah!"
+],
+[
+33.48,
+34.02,
+" Ah!"
+],
+[
+34.26,
+34.68,
+" Ah!"
+],
+[
+48.18,
+49.02,
+" Polina!"
+]
+]
+}

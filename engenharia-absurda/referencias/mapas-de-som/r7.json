@@ -1,0 +1,292 @@
+{
+"duracao": 25.4,
+"eventos": [
+{
+"t": 3.12,
+"forca": 149.6,
+"centroide": 2541,
+"graves": 0.18,
+"agudos": 0.25,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 3.39,
+"forca": 299.7,
+"centroide": 2525,
+"graves": 0.13,
+"agudos": 0.22,
+"dur": 0.37,
+"sob_voz": false,
+"tipo": "brilho/chime"
+},
+{
+"t": 3.65,
+"forca": 275.0,
+"centroide": 2312,
+"graves": 0.18,
+"agudos": 0.2,
+"dur": 0.5,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 4.66,
+"forca": 338.2,
+"centroide": 825,
+"graves": 0.53,
+"agudos": 0.09,
+"dur": 0.37,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 5.14,
+"forca": 272.2,
+"centroide": 814,
+"graves": 0.42,
+"agudos": 0.06,
+"dur": 0.57,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 5.62,
+"forca": 306.5,
+"centroide": 1148,
+"graves": 0.24,
+"agudos": 0.05,
+"dur": 0.57,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 6.29,
+"forca": 189.0,
+"centroide": 717,
+"graves": 0.54,
+"agudos": 0.05,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 6.57,
+"forca": 375.7,
+"centroide": 835,
+"graves": 0.56,
+"agudos": 0.09,
+"dur": 0.49,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 7.06,
+"forca": 307.6,
+"centroide": 1426,
+"graves": 0.43,
+"agudos": 0.15,
+"dur": 0.23,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 7.53,
+"forca": 174.4,
+"centroide": 3037,
+"graves": 0.2,
+"agudos": 0.34,
+"dur": 0.36,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 8.37,
+"forca": 391.0,
+"centroide": 2222,
+"graves": 0.31,
+"agudos": 0.26,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 8.97,
+"forca": 319.4,
+"centroide": 1480,
+"graves": 0.35,
+"agudos": 0.16,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 9.45,
+"forca": 130.6,
+"centroide": 2919,
+"graves": 0.18,
+"agudos": 0.32,
+"dur": 0.42,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 10.41,
+"forca": 281.6,
+"centroide": 810,
+"graves": 0.5,
+"agudos": 0.08,
+"dur": 0.56,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 10.89,
+"forca": 313.9,
+"centroide": 2374,
+"graves": 0.33,
+"agudos": 0.28,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 11.44,
+"forca": 964.4,
+"centroide": 2378,
+"graves": 0.25,
+"agudos": 0.26,
+"dur": 0.48,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 11.83,
+"forca": 320.0,
+"centroide": 783,
+"graves": 0.52,
+"agudos": 0.07,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 12.33,
+"forca": 315.4,
+"centroide": 694,
+"graves": 0.55,
+"agudos": 0.07,
+"dur": 0.56,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 12.81,
+"forca": 330.4,
+"centroide": 776,
+"graves": 0.51,
+"agudos": 0.08,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 13.28,
+"forca": 320.2,
+"centroide": 882,
+"graves": 0.25,
+"agudos": 0.04,
+"dur": 0.48,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 13.61,
+"forca": 220.7,
+"centroide": 736,
+"graves": 0.33,
+"agudos": 0.03,
+"dur": 0.57,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 14.25,
+"forca": 325.9,
+"centroide": 730,
+"graves": 0.49,
+"agudos": 0.07,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 14.72,
+"forca": 303.6,
+"centroide": 822,
+"graves": 0.46,
+"agudos": 0.08,
+"dur": 0.59,
+"sob_voz": false,
+"tipo": "impacto/boom"
+},
+{
+"t": 15.2,
+"forca": 219.8,
+"centroide": 2547,
+"graves": 0.18,
+"agudos": 0.26,
+"dur": 0.38,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+}
+],
+"palavras": [
+[
+23.94,
+25.34,
+" Se"
+],
+[
+25.34,
+25.34,
+" inscreva"
+],
+[
+25.34,
+25.34,
+" no"
+],
+[
+25.34,
+25.34,
+" canal"
+],
+[
+25.34,
+25.34,
+" e"
+],
+[
+25.34,
+25.34,
+" se"
+],
+[
+25.34,
+25.34,
+" inscreva"
+],
+[
+25.34,
+25.34,
+" no"
+],
+[
+25.34,
+25.34,
+" canal!"
+]
+]
+}

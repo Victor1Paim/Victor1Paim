@@ -8,7 +8,7 @@ for b in $BLOCOS; do
   P=$O/partes/$b.mp4
   [ -s $P ] && { echo "pula $b" >> $LOG; continue; }
   echo "bloco $b início $(date -u +%H:%M)" >> $LOG
-  npx remotion render src/index.ts $COMP $P.tmp.mp4 --frames=$b --concurrency=1 --scale=$ESCALA --muted --gl=angle --browser-executable=/opt/pw-browsers/chromium --timeout=600000 --log=error >> $LOG 2>&1 && mv $P.tmp.mp4 $P
+  npx remotion render src/index.ts $COMP $P.tmp.mp4 --frames=$b --concurrency=1 --scale=$ESCALA --muted --gl=angle --browser-executable=${CHROMIUM:-/opt/pw-browsers/chromium} --timeout=600000 --log=error >> $LOG 2>&1 && mv $P.tmp.mp4 $P
   echo "bloco $b fim $(date -u +%H:%M) $( [ -s $P ] && echo ok || echo FALHOU )" >> $LOG
 done
 echo "fim $(date -u)" >> $LOG

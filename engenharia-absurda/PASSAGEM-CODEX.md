@@ -1,7 +1,7 @@
 # Passagem de bastão: Engenharia Absurda (pausado em 06/12/2026 para seguir no Codex)
 
 Branch: `claude/friendly-faraday-axanna` (repo Victor1Paim/Victor1Paim). Idioma com o dono: português do Brasil.
-Comece por `engenharia-absurda/README.md` e pela bíblia `.claude/skills/biblia-historia-absurda/` (SKILL.md e notas).
+**APIs, chaves e ambiente: `engenharia-absurda/APIS-E-AMBIENTE.md`.** Comece por `engenharia-absurda/README.md` e pela bíblia `.claude/skills/biblia-historia-absurda/` (SKILL.md e notas).
 
 ## Regras do dono (valem sempre)
 - Qualidade acima de tempo. Render final 1440×2560: `scale 1.3333333333333333` (16 casas; 1.3333 dá erro de altura).
@@ -23,9 +23,10 @@ Comece por `engenharia-absurda/README.md` e pela bíblia `.claude/skills/biblia-
   (gerado por `public/torres2/sfx/gerar-cues.py`, que também escreve `public/torres2/golpes.json`).
 - Stills conferidos em todas as cenas (fumaça, coluna com placas caindo, 600 °C, andares acendendo, pisos cedendo com
   exagero ×2,5 de diagrama, memorial de luz à noite, prédio de hoje com placas 3D, CTA).
-- O render foi interrompido no 1º bloco. Para retomar:
+- O render foi interrompido no 1º bloco. Para fazer do zero:
   ```bash
-  cd engenharia-absurda/video && setsid nohup out/v007b/fila.sh > out/v007b/fila.log 2>&1 < /dev/null &
+  cd engenharia-absurda/video && mkdir -p out/v007b && setsid nohup scripts/fila-video.sh Torres007b out/v007b public/torres2 out/v007b/torres-007-parte2-final.mp4 2070 > out/v007b/fila.log 2>&1 < /dev/null &
+  scripts/vigia.sh out/v007b
   ```
   (`out/` não vai para o git; recrie `out/v007b/fila.sh` copiando o de outro vídeo: blocos de 150 quadros 0-149 … 1950-2069,
   depois `scripts/montar-blocos.sh out/v007b public/torres2/voz.wav public/torres2/sfx/cues.json out/v007b/torres-007-parte2-final.mp4 "<blocos>"`.)
