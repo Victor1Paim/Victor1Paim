@@ -514,4 +514,4 @@ anúncio). Usar com adesivo LINK pra /oferta (utm_campaign=story_parcela). Nunca
 
 
 ## 2 REELS POR DIA (06/12)
-Pedido do usuário: "eu não quero apenas um Reels por dia… pelo menos 2… adianta os dias". Grade: 9h Reel de aula/estoque (Aula do verbo continua: 18 FIND 07/12, 19 LEAVE 08/12, depois PUT, BUY, EAT…) + 18h30 Reel do formato de teste. Sempre manter ≥ 2 dias produzidos à frente. Aula nova: copiar modelo da Aula 17 (falas/verbo.json) e anexar `comenta_aprender`.
+Pedido do usuário: "eu não quero apenas um Reels por dia… pelo menos 2… adianta os dias". Grade: 9h Reel de aula/estoque (Aula do verbo continua: 18 FIND 07/12, 19 LEAVE 08/12, depois PUT, BUY, EAT…) + 18h30 Reel do formato de teste. Sempre manter ≥ 2 dias produzidos à frente. **Só 1 Aula do verbo por dia** — o outro Reel é de outro formato. Aula nova: copiar modelo da Aula 17 (falas/verbo.json) e anexar `comenta_aprender`.
