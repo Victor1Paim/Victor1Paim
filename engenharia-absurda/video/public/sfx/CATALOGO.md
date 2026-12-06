@@ -41,21 +41,24 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `ponte-pessoas` | 8.0 s | 1.88 s | sim | biblioteca (lista de desejos) | Large crowd walking in step across a footbridge, many footsteps, bridge rumbling. No voices. |
 | `sino-igreja` | 5.0 s | 0.02 s |  | biblioteca (lista de desejos) | Old church bell tower ringing, Italian town. |
 
-## agua-vento-fogo (22)
+## agua-vento-fogo (25)
 
 | nome | dur | pico | loop | origem | descrição |
 |---|---|---|---|---|---|
 | `afunda` | 5.0 s | 0.8 s |  | vasa | Wooden ship sinking: deep water gurgling, large air bubbles rising, muffled creaks, the sea closing over. |
 | `agua-entra` | 4.0 s | 0.45 s |  | vasa | Sea water rushing and gushing into open gunports of a wooden ship, heavy splashing torrent. |
+| `agua-escorre-cano` | 3.0 s | 0.1 s |  | biblioteca (lista de desejos) | water gushing from drain pipes onto concrete (ref. 8) |
 | `agua-loop` | 6.0 s | 4.13 s | sim | vasa | Continuous heavy sea water gushing and pouring into a wooden ship through open holes, churning splashes. |
 | `atrito` | 7.0 s | 2.46 s |  | sonda | Spacecraft starting to skim a planet atmosphere: rising airy roar with crackling heat and rattling metal, buil |
 | `canal-veneza` | 10.0 s | 1.61 s | sim | biblioteca (lista de desejos) | Calm canal water lapping against stone walls, gondola oar dipping. |
 | `canoa` | 3.0 s | 0.05 s |  | vasa | Small wooden canoe wobbling on calm water, gentle sloshing and creaky wood, cartoon. |
+| `chuva-forte` | 10.0 s | 0.31 s | sim | biblioteca (lista de desejos) | heavy rain on street and roofs, loop (ref. 8) |
 | `chuva-pedacos` | 4.0 s | 0.66 s |  | biblioteca (lista de desejos) | Wet heavy chunks raining down onto sand and cars, splats and thuds, comedic. |
 | `copo` | 1.2 s | 0.37 s |  | indiana | Water sloshing gently in a glass, tiny wobble, no spill. |
 | `entrada` | 3.0 s | 0.58 s |  | sonda | Violent atmospheric entry: roaring fiery wind, deep rumble and metal shaking, intense. |
 | `escorre` | 3.48 s | 0.25 s |  | vasa | Water pouring and streaming off a large wreck being lifted from the sea, dripping cascades. |
 | `forja` | 8.0 s | 0.47 s | sim | eiffel | Old blacksmith forge: coal fire roaring, bellows pumping air, crackling embers, no voices. |
+| `incendio-andar` | 12.0 s | 0.5 s | sim | biblioteca (lista de desejos) | roaring fire inside an office building floor, deep crackling flames, loop (007b) |
 | `janela-carro-vento` | 8.0 s | 4.04 s | sim | aviao | Wind rushing past an open car window at highway speed, steady whoosh with road hum, no music, no voices. |
 | `lancamento` | 3.0 s | 0.76 s |  | vasa | Big wooden ship launched: heavy hull sliding off wooden rails with a deep rumble into the water, large splash  |
 | `mar-agitado` | 12.0 s | 11.43 s | sim | biblioteca (lista de desejos) | Rough sea with big waves crashing and strong wind. No music. |
@@ -88,15 +91,17 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `sino` | 3.0 s | 0.0 s |  | vasa | Old ship bell rung three times on deck, outdoors near the sea. |
 | `telefone-toca` | 2.48 s | 0.35 s |  | indiana | Vintage 1930s desk telephone bell ringing twice, then the receiver picked up with a click. |
 
-## transicoes (16)
+## transicoes (18)
 
 | nome | dur | pico | loop | origem | descrição |
 |---|---|---|---|---|---|
+| `avancar-rapido` | 1.2 s | 0.18 s |  | biblioteca (lista de desejos) | fast forward tape whir, time-lapse (▶▶; ref. 8) |
 | `boom-cinematico` | 2.0 s | 0.92 s |  | biblioteca (lista de desejos) | Deep cinematic boom hit with sub bass, trailer style, short. |
 | `fantasma` | 1.48 s | 0.51 s |  | indiana | Soft magical shimmer swell, a transparent shape materializing, airy whoosh, short. |
 | `giro-rapido` | 2.48 s | 0.4 s |  | indiana | Fast cinematic whoosh with a deep rumble swelling and settling, a huge object spinning around quickly. |
 | `impacto` | 1.48 s | 0.76 s |  | vasa | Cinematic transition: reverse whoosh into a deep boom hit, short. |
 | `neve-cai` | 2.0 s | 0.05 s |  | eiffel | Soft whoosh of a sudden snowfall beginning, gentle airy shimmer, quiet and cold. |
+| `rebobinar-vhs` | 1.36 s | 0.5 s |  | biblioteca (lista de desejos) | VHS tape rewinding, fast whirring rising pitch (◀◀ voltar no tempo; ref. 8) |
 | `reverse-whoosh` | 1.0 s | 0.34 s |  | biblioteca (lista de desejos) | Reverse whoosh sucking in, short, clean. |
 | `riser` | 2.0 s | 1.11 s |  | biblioteca (lista de desejos) | Rising tension riser whoosh building up for two seconds, ends abruptly. |
 | `time-lapse` | 3.0 s | 0.62 s |  | eiffel | Fast time-lapse whoosh: a rising airy sweep with soft ticking, like a day passing in seconds, smooth, no music |
@@ -109,23 +114,27 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `whoosh-digital` | 1.0 s | 0.26 s |  | sonda | Fast digital whoosh diving into a computer screen, short glitchy swoosh. |
 | `whoosh-sobe` | 0.8 s | 0.37 s |  | vasa | Quick cartoon whoosh swipe, a card sliding up fast, clean, no music. |
 
-## graficos-ui (16)
+## graficos-ui (20)
 
 | nome | dur | pico | loop | origem | descrição |
 |---|---|---|---|---|---|
 | `acerto` | 1.0 s | 0.03 s |  | indiana | Cheerful success chime, short positive ding-ding, cartoon UI. |
 | `carimbo` | 0.8 s | 0.0 s |  | vasa | Heavy cartoon stamp thud impact, punchy and short. |
 | `click-foco` | 1.0 s | 0.53 s |  | biblioteca (lista de desejos) | Camera lens focusing click and a soft focus whirr. |
+| `confete-parabens` | 1.48 s | 0.0 s |  | biblioteca (lista de desejos) | party popper + confetti sparkle (final/parabéns; ref. 8) |
 | `cta-curte` | 0.68 s | 0.0 s |  | vasa | Cute short UI pop with a soft ding, like button, cheerful. |
 | `cta-manda` | 0.8 s | 0.08 s |  | vasa | Quick paper airplane swoosh send sound, short UI. |
 | `cta-segue` | 0.8 s | 0.0 s |  | vasa | Bright short UI chime confirmation, two notes rising, cheerful. |
+| `destaque-brilho` | 1.0 s | 0.0 s |  | biblioteca (lista de desejos) | bright shimmer sparkle: destaque raio-x/peça amarela (ref. 8) |
 | `errado` | 1.0 s | 0.62 s |  | sonda | Short cartoon wrong-answer buzzer, comedic, two quick tones down. |
+| `etiqueta-pop` | 0.48 s | 0.06 s |  | biblioteca (lista de desejos) | tiny soft bubble pop: etiqueta/pílula aparece num objeto (ref. 8) |
 | `ideia` | 0.8 s | 0.0 s |  | indiana | Bright cartoon idea ding, light bulb moment, short. |
 | `linha` | 3.0 s | 2.34 s |  | sonda | Soft electronic drawing sound, a line being traced on a radar screen, gentle rising synth tone. |
 | `linha-cai` | 1.0 s | 0.0 s |  | indiana | Old telephone line going dead: a short click followed by a flat disconnected tone, short. |
 | `ouro` | 1.48 s | 0.19 s |  | vasa | Bright golden shimmer sparkle, magical twinkling chime swell, short, cartoon. |
 | `pagina-papel` | 1.0 s | 0.17 s |  | gimli | Paper note being snapped and shown, quick paper rustle, short. |
 | `pop` | 0.48 s | 0.03 s |  | vasa | Single clean cartoon pop, bubbly, short. |
+| `seta-surge` | 0.6 s | 0.06 s |  | biblioteca (lista de desejos) | short swoosh ending in soft pop: arrow/força aparece (ref. 8) |
 | `suspense` | 2.0 s | 0.02 s |  | sonda | Short low ominous suspense sting, a single deep note with tension, cinematic, no music melody. |
 | `tick-tock` | 3.0 s | 2.6 s |  | biblioteca (lista de desejos) | Clock ticking fast, tense countdown. |
 | `traco` | 1.2 s | 0.86 s |  | vasa | Quick marker drawing a dashed line on paper, short swooshy scribble. |
@@ -208,19 +217,24 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `lancamento-foguete` | 8.0 s | 1.82 s |  | biblioteca (lista de desejos) | Rocket launch: ignition roar, massive rumbling thrust, crackling exhaust rising. |
 | `respiracao-capacete` | 6.0 s | 4.62 s | sim | biblioteca (lista de desejos) | Astronaut breathing inside a helmet, slow and steady, muffled. |
 
-## materiais (7)
+## materiais (12)
 
 | nome | dur | pico | loop | origem | descrição |
 |---|---|---|---|---|---|
+| `aco-cede` | 5.0 s | 1.12 s |  | biblioteca (lista de desejos) | deep slow groan of huge steel structure bending under heat (007b) |
 | `ferro-esquenta` | 4.0 s | 0.46 s |  | eiffel | Iron beam heating up in the sun: faint ticking, pinging and creaking of expanding metal, close and quiet. |
 | `gelo-racha` | 4.0 s | 1.54 s |  | biblioteca (lista de desejos) | Thick ice cracking and creaking loudly, deep groans and sharp cracks. |
 | `gotejar` | 5.0 s | 4.68 s | sim | biblioteca (lista de desejos) | Fuel dripping steadily onto a concrete floor in a hangar, echoing drips. |
 | `machado-gelo` | 3.0 s | 0.03 s |  | biblioteca (lista de desejos) | Axe striking a solid block of ice repeatedly, dull thuds, ice not breaking. |
 | `metal-dilata` | 4.0 s | 1.33 s |  | biblioteca (lista de desejos) | Large steel structure creaking and pinging as it expands in the heat. |
+| `muro-desaba-carro` | 2.48 s | 0.01 s |  | biblioteca (lista de desejos) | brick wall + dirt collapsing onto a car, crunching metal, glass (ref. 8) |
 | `pedra-range` | 4.0 s | 0.94 s |  | biblioteca (lista de desejos) | Heavy stone tower grinding and creaking slowly, settling sound. |
+| `placas-soltam` | 3.0 s | 0.33 s |  | biblioteca (lista de desejos) | brittle spray-on insulation breaking off steel and falling on concrete (007b) |
 | `plastico-derrete` | 4.0 s | 0.85 s |  | biblioteca (lista de desejos) | Plastic melting and sizzling under intense heat, crackling and bubbling. |
+| `tijolo-racha` | 1.48 s | 0.13 s |  | biblioteca (lista de desejos) | brick wall cracking (ref. 8) |
+| `tremor-terra` | 2.0 s | 0.29 s |  | biblioteca (lista de desejos) | low rumble of soil pressure shifting (ref. 8) |
 
-## obras (8)
+## obras (9)
 
 | nome | dur | pico | loop | origem | descrição |
 |---|---|---|---|---|---|
@@ -229,6 +243,7 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `guindaste-obra` | 8.0 s | 3.93 s | sim | biblioteca (lista de desejos) | Construction site: tower crane motor whirring, cables, distant hammering. No voices. |
 | `hidraulico` | 4.0 s | 0.02 s |  | biblioteca (lista de desejos) | Hydraulic pistons extending and retracting, pressurized hiss and mechanical clunks. |
 | `macacos-rosca` | 5.0 s | 3.53 s |  | biblioteca (lista de desejos) | Many screw jacks being turned together, ratcheting metal clicks in unison, wooden beams creaking. |
+| `obra-acelerada` | 3.0 s | 1.99 s |  | biblioteca (lista de desejos) | time-lapse construction: bricks, trowel, sped up (ref. 8) |
 | `obra-anos60` | 10.0 s | 8.86 s | sim | torres | 1960s skyscraper construction site: steel beams clanging, distant riveting guns, tower crane motor, wind at he |
 | `rebite-martelo` | 2.48 s | 1.5 s |  | eiffel | Blacksmith riveting: heavy hammer striking a hot iron rivet on a steel beam, three rhythmic metallic blows wit |
 | `solda-noite` | 5.0 s | 2.05 s |  | biblioteca (lista de desejos) | Welding at night: electric arc buzzing and crackling, sparks, quiet city behind. |

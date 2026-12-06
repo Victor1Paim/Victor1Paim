@@ -67,5 +67,11 @@ Comece por `engenharia-absurda/README.md` e pela bíblia `.claude/skills/biblia-
   depois silenceremove + loudnorm −14,3 + 0,9 s de folga e alinhamento com faster-whisper (`palavras.json`).
 - SFX: `scripts/sfx.py public/<v>/sfx < lista.json` (biblioteca primeiro; 186+ sons em `public/sfx`).
 
+## Referência 8 (muro de arrimo) — analisada em 06/12, aguardando o dono aprovar as propostas
+- Nota: `.claude/skills/biblia-historia-absurda/references/notas/referencia-8-muro-arrimo.md` (estrutura erro → falha
+  → ◀◀ → conserto, ▶▶/◀◀ na tela, etiquetas-pílula, raio-x amarelo, setas por cor, CTA de palavra-chave).
+- Som de todas as referências medido (`video/scripts/mapear-sons.py`): meta nova ≥ 6 efeitos pontuais/10 s.
+- 15 sons novos na biblioteca (`public/sfx/CATALOGO.md`, 201 no total), recriados na ElevenLabs.
+
 ## Em aberto com o dono
 - Anúncios Meta: perguntado se eram para a Eagle English ou para o canal (sem resposta).

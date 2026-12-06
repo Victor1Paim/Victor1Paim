@@ -11,6 +11,18 @@
   "pico": 0.03,
   "lufs": -17.9
  },
+ "aco-cede": {
+  "arquivo": "sfx/materiais/aco-cede.mp3",
+  "categoria": "materiais",
+  "descricao": "deep slow groan of huge steel structure bending under heat (007b)",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "2fbda22c688e7bd602b0fe43b36fe491",
+  "dur": 5.0,
+  "onset": 0.06,
+  "pico": 1.12,
+  "lufs": -9.3
+ },
  "afunda": {
   "arquivo": "sfx/agua-vento-fogo/afunda.mp3",
   "categoria": "agua-vento-fogo",
@@ -33,6 +45,18 @@
   "dur": 4.0,
   "onset": 0.0,
   "pico": 0.45,
+  "lufs": -9.9
+ },
+ "agua-escorre-cano": {
+  "arquivo": "sfx/agua-vento-fogo/agua-escorre-cano.mp3",
+  "categoria": "agua-vento-fogo",
+  "descricao": "water gushing from drain pipes onto concrete (ref. 8)",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "aaaaadd3dd4849b89c838cf12e67df94",
+  "dur": 3.0,
+  "onset": 0.0,
+  "pico": 0.1,
   "lufs": -9.9
  },
  "agua-loop": {
@@ -166,6 +190,18 @@
   "onset": 0.0,
   "pico": 10.09,
   "lufs": -14.7
+ },
+ "avancar-rapido": {
+  "arquivo": "sfx/transicoes/avancar-rapido.mp3",
+  "categoria": "transicoes",
+  "descricao": "fast forward tape whir, time-lapse (▶▶; ref. 8)",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "37a66c8aad6bf170e03a861aa90378c0",
+  "dur": 1.2,
+  "onset": 0.0,
+  "pico": 0.18,
+  "lufs": -8.3
  },
  "avenida-tropical": {
   "arquivo": "sfx/outros/avenida-tropical.mp3",
@@ -383,6 +419,18 @@
   "pico": 0.0,
   "lufs": -8.7
  },
+ "chuva-forte": {
+  "arquivo": "sfx/agua-vento-fogo/chuva-forte.mp3",
+  "categoria": "agua-vento-fogo",
+  "descricao": "heavy rain on street and roofs, loop (ref. 8)",
+  "loop": true,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "2c2bf5f4097eb9629f7c3c4ca37303ee",
+  "dur": 10.0,
+  "onset": 0.0,
+  "pico": 0.31,
+  "lufs": -10.0
+ },
  "chuva-pedacos": {
   "arquivo": "sfx/agua-vento-fogo/chuva-pedacos.mp3",
   "categoria": "agua-vento-fogo",
@@ -466,6 +514,18 @@
   "onset": 1.24,
   "pico": 1.54,
   "lufs": -18.3
+ },
+ "confete-parabens": {
+  "arquivo": "sfx/graficos-ui/confete-parabens.mp3",
+  "categoria": "graficos-ui",
+  "descricao": "party popper + confetti sparkle (final/parabéns; ref. 8)",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "654fe1cd9d949d48730fa710d7e40026",
+  "dur": 1.48,
+  "onset": 0.0,
+  "pico": 0.0,
+  "lufs": -16.3
  },
  "contadora-notas": {
   "arquivo": "sfx/outros/contadora-notas.mp3",
@@ -562,6 +622,18 @@
   "onset": 0.27,
   "pico": 3.47,
   "lufs": -8.6
+ },
+ "destaque-brilho": {
+  "arquivo": "sfx/graficos-ui/destaque-brilho.mp3",
+  "categoria": "graficos-ui",
+  "descricao": "bright shimmer sparkle: destaque raio-x/peça amarela (ref. 8)",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "05eaca6532f4a80ba3d5d224b1c0566a",
+  "dur": 1.0,
+  "onset": 0.0,
+  "pico": 0.0,
+  "lufs": -21.2
  },
  "digital-scan": {
   "arquivo": "sfx/outros/digital-scan.mp3",
@@ -670,6 +742,18 @@
   "onset": 0.0,
   "pico": 0.23,
   "lufs": -12.6
+ },
+ "etiqueta-pop": {
+  "arquivo": "sfx/graficos-ui/etiqueta-pop.mp3",
+  "categoria": "graficos-ui",
+  "descricao": "tiny soft bubble pop: etiqueta/pílula aparece num objeto (ref. 8)",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "d1ec7bd092153f34c16aca4af7a13c15",
+  "dur": 0.48,
+  "onset": 0.05,
+  "pico": 0.06,
+  "lufs": -27.1
  },
  "explosao-agua": {
   "arquivo": "sfx/guerra/explosao-agua.mp3",
@@ -922,6 +1006,18 @@
   "onset": 0.27,
   "pico": 0.76,
   "lufs": -9.9
+ },
+ "incendio-andar": {
+  "arquivo": "sfx/agua-vento-fogo/incendio-andar.mp3",
+  "categoria": "agua-vento-fogo",
+  "descricao": "roaring fire inside an office building floor, deep crackling flames, loop (007b)",
+  "loop": true,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "d79e1e958abbaafecf270c1ecaab4f22",
+  "dur": 12.0,
+  "onset": 0.0,
+  "pico": 0.5,
+  "lufs": -13.6
  },
  "inflando": {
   "arquivo": "sfx/guerra/inflando.mp3",
@@ -1223,6 +1319,18 @@
   "pico": 1.52,
   "lufs": -7.2
  },
+ "muro-desaba-carro": {
+  "arquivo": "sfx/materiais/muro-desaba-carro.mp3",
+  "categoria": "materiais",
+  "descricao": "brick wall + dirt collapsing onto a car, crunching metal, glass (ref. 8)",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "93d9d5d7942a82a30f0a1a03e798b2d4",
+  "dur": 2.48,
+  "onset": 0.0,
+  "pico": 0.01,
+  "lufs": -11.6
+ },
  "museu": {
   "arquivo": "sfx/ambiente/museu.mp3",
   "categoria": "ambiente",
@@ -1258,6 +1366,18 @@
   "onset": 0.0,
   "pico": 0.05,
   "lufs": -12.6
+ },
+ "obra-acelerada": {
+  "arquivo": "sfx/obras/obra-acelerada.mp3",
+  "categoria": "obras",
+  "descricao": "time-lapse construction: bricks, trowel, sped up (ref. 8)",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "8259683d23bb55b681690d35fb456c74",
+  "dur": 3.0,
+  "onset": 0.66,
+  "pico": 1.99,
+  "lufs": -32.4
  },
  "obra-anos60": {
   "arquivo": "sfx/obras/obra-anos60.mp3",
@@ -1402,6 +1522,18 @@
   "onset": 0.52,
   "pico": 0.53,
   "lufs": -17.5
+ },
+ "placas-soltam": {
+  "arquivo": "sfx/materiais/placas-soltam.mp3",
+  "categoria": "materiais",
+  "descricao": "brittle spray-on insulation breaking off steel and falling on concrete (007b)",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "2c6b59d6911b08147177f6053095ad92",
+  "dur": 3.0,
+  "onset": 0.09,
+  "pico": 0.33,
+  "lufs": -21.1
  },
  "planeio-vento": {
   "arquivo": "sfx/aviacao/planeio-vento.mp3",
@@ -1703,6 +1835,18 @@
   "pico": 1.5,
   "lufs": -10.1
  },
+ "rebobinar-vhs": {
+  "arquivo": "sfx/transicoes/rebobinar-vhs.mp3",
+  "categoria": "transicoes",
+  "descricao": "VHS tape rewinding, fast whirring rising pitch (◀◀ voltar no tempo; ref. 8)",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "f532784fecd2eab0c9f9e1cd2078e93b",
+  "dur": 1.36,
+  "onset": 0.0,
+  "pico": 0.5,
+  "lufs": -9.9
+ },
  "rebocador": {
   "arquivo": "sfx/agua-vento-fogo/rebocador.mp3",
   "categoria": "agua-vento-fogo",
@@ -1822,6 +1966,18 @@
   "onset": 0.0,
   "pico": 0.09,
   "lufs": -18.9
+ },
+ "seta-surge": {
+  "arquivo": "sfx/graficos-ui/seta-surge.mp3",
+  "categoria": "graficos-ui",
+  "descricao": "short swoosh ending in soft pop: arrow/força aparece (ref. 8)",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "e382f3bf8b3758d956749fe025f0333e",
+  "dur": 0.6,
+  "onset": 0.0,
+  "pico": 0.06,
+  "lufs": -16.7
  },
  "sinal": {
   "arquivo": "sfx/maquinas-estruturas/sinal.mp3",
@@ -2003,6 +2159,18 @@
   "pico": 2.6,
   "lufs": -19.9
  },
+ "tijolo-racha": {
+  "arquivo": "sfx/materiais/tijolo-racha.mp3",
+  "categoria": "materiais",
+  "descricao": "brick wall cracking (ref. 8)",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "483a084c73c9e3be870abb3566872d7d",
+  "dur": 1.48,
+  "onset": 0.0,
+  "pico": 0.13,
+  "lufs": -31.7
+ },
  "time-lapse": {
   "arquivo": "sfx/transicoes/time-lapse.mp3",
   "categoria": "transicoes",
@@ -2098,6 +2266,18 @@
   "onset": 0.0,
   "pico": 0.0,
   "lufs": -20.3
+ },
+ "tremor-terra": {
+  "arquivo": "sfx/materiais/tremor-terra.mp3",
+  "categoria": "materiais",
+  "descricao": "low rumble of soil pressure shifting (ref. 8)",
+  "loop": false,
+  "origem": "biblioteca (lista de desejos)",
+  "md5": "c1a40553d330287bc0a0e04d9440e166",
+  "dur": 2.0,
+  "onset": 0.0,
+  "pico": 0.29,
+  "lufs": -16.8
  },
  "trilha-curiosidade": {
   "arquivo": "sfx/outros/trilha-curiosidade.mp3",

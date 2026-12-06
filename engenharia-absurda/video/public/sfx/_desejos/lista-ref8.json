@@ -1,0 +1,92 @@
+[
+ {
+  "nome": "rebobinar-vhs",
+  "cat": "transicoes",
+  "texto": "VHS tape rewinding, fast whirring rising pitch (◀◀ voltar no tempo; ref. 8)",
+  "loop": false
+ },
+ {
+  "nome": "avancar-rapido",
+  "cat": "transicoes",
+  "texto": "fast forward tape whir, time-lapse (▶▶; ref. 8)",
+  "loop": false
+ },
+ {
+  "nome": "seta-surge",
+  "cat": "graficos-ui",
+  "texto": "short swoosh ending in soft pop: arrow/força aparece (ref. 8)",
+  "loop": false
+ },
+ {
+  "nome": "etiqueta-pop",
+  "cat": "graficos-ui",
+  "texto": "tiny soft bubble pop: etiqueta/pílula aparece num objeto (ref. 8)",
+  "loop": false
+ },
+ {
+  "nome": "destaque-brilho",
+  "cat": "graficos-ui",
+  "texto": "bright shimmer sparkle: destaque raio-x/peça amarela (ref. 8)",
+  "loop": false
+ },
+ {
+  "nome": "tijolo-racha",
+  "cat": "materiais",
+  "texto": "brick wall cracking (ref. 8)",
+  "loop": false
+ },
+ {
+  "nome": "muro-desaba-carro",
+  "cat": "materiais",
+  "texto": "brick wall + dirt collapsing onto a car, crunching metal, glass (ref. 8)",
+  "loop": false
+ },
+ {
+  "nome": "chuva-forte",
+  "cat": "agua-vento-fogo",
+  "texto": "heavy rain on street and roofs, loop (ref. 8)",
+  "loop": true
+ },
+ {
+  "nome": "agua-escorre-cano",
+  "cat": "agua-vento-fogo",
+  "texto": "water gushing from drain pipes onto concrete (ref. 8)",
+  "loop": false
+ },
+ {
+  "nome": "confete-parabens",
+  "cat": "graficos-ui",
+  "texto": "party popper + confetti sparkle (final/parabéns; ref. 8)",
+  "loop": false
+ },
+ {
+  "nome": "obra-acelerada",
+  "cat": "obras",
+  "texto": "time-lapse construction: bricks, trowel, sped up (ref. 8)",
+  "loop": false
+ },
+ {
+  "nome": "tremor-terra",
+  "cat": "materiais",
+  "texto": "low rumble of soil pressure shifting (ref. 8)",
+  "loop": false
+ },
+ {
+  "nome": "incendio-andar",
+  "cat": "agua-vento-fogo",
+  "texto": "roaring fire inside an office building floor, deep crackling flames, loop (007b)",
+  "loop": true
+ },
+ {
+  "nome": "placas-soltam",
+  "cat": "materiais",
+  "texto": "brittle spray-on insulation breaking off steel and falling on concrete (007b)",
+  "loop": false
+ },
+ {
+  "nome": "aco-cede",
+  "cat": "materiais",
+  "texto": "deep slow groan of huge steel structure bending under heat (007b)",
+  "loop": false
+ }
+]

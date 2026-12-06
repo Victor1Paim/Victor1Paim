@@ -88,3 +88,9 @@ Regras do usuário (inegociáveis): **áudio limpo, sem sons desnecessários, se
 - 1–3 por vídeo: explosões, estrondo sônico, impacto da virada. De preferência numa pausa da fala; se a voz
   continua por cima, `"baixa": -6` para não perder a palavra.
 - Sons do mês já gerados: `video/public/sfx/LISTA-DESEJOS.md` (aviação, guerra, espaço, materiais, obras…).
+
+### Densidade de efeitos (referências 4–8), desde 06/12/2026
+Medido com `scripts/mapear-sons.py <wav> <saida.json>` (transientes × palavras do whisper). As referências têm 7–13
+eventos/10 s; nós tínhamos ~3/10 s. Meta: **≥ 6 efeitos pontuais a cada 10 s**, curtos e baixos (−30 a −33 LUFS) por
+baixo da voz: um por golpe de câmera, seta, etiqueta, placa ou número; os grandes continuam como "destaque".
+Detalhes e sons novos: `notas/referencia-8-muro-arrimo.md`.
