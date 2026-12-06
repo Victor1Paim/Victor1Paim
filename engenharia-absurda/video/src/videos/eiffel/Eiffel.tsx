@@ -128,7 +128,7 @@ const Camadas: React.FC<{ f: number }> = ({ f }) => {
         <div style={{ fontSize: 120, color: "#ffffff", textShadow: tinta(10), letterSpacing: -3 }}>NO VERÃO</div>
       </div> : null}
       {id === "2" ? <>
-        <Rot f={f} em={W.inverno - 0.1} ate={W.verao + 0.2} texto="INVERNO" cor="#9cc3ef" tam={110} />
+        <Rot f={f} em={W.inverno - 0.1} ate={W.verao - 0.1} texto="INVERNO" cor="#9cc3ef" tam={110} />
         <Rot f={f} em={W.verao} ate={10.6} texto="VERÃO" tam={110} />
         <Regua f={f} em={W.quinze} ate={10.6} sobe rotulo="+15 cm" />
       </> : null}

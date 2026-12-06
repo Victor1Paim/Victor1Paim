@@ -50,11 +50,11 @@ export const SHOTS: Shot[] = [
   // 7 · o topo visto de cima: a curva tracejada de ~15 cm
   { id: "7", a: F(34.0), b: F(39.2), lugar: "paris", luz: "day", cam: [k(F(34.0), 1, "linear", P(PARIS, 18, 360, 22), P(PARIS, 0, 300, 0), 46), k(F(34.0) + 1, F(5.2), "pico_suave", P(PARIS, 10, 345, 14), P(PARIS, 0, 300, 0), 44)] },
   // 8 · 1889: forja e rebitadores
-  { id: "8", a: F(39.2), b: F(46.2), lugar: "oficina", luz: "golden", cam: [k(F(39.2), 1, "linear", P(OFICINA, -5.5, 2.4, 7.5), P(OFICINA, 0, 1.2, 0), 42), k(F(39.2) + 1, F(7.0), "pico_suave", P(OFICINA, -3.2, 2.0, 5.6), P(OFICINA, 0.6, 1.1, 0), 40)] },
+  { id: "8", a: F(39.2), b: F(46.2), lugar: "oficina", luz: "golden", cam: [k(F(39.2), 1, "linear", P(OFICINA, -1.2, 2.8, 12.5), P(OFICINA, -0.4, 1.1, 0), 50), k(F(39.2) + 1, F(7.0), "pico_suave", P(OFICINA, -0.2, 2.5, 11.0), P(OFICINA, -0.2, 1.1, 0), 50)] },
   // 9 · dentro da torre, entre os pés, olhando para cima: a treliça inteira
   { id: "9", a: F(46.2), b: F(50.6), lugar: "paris", luz: "day", cam: [k(F(46.2), 1, "linear", P(PARIS, 8, 3, 30), P(PARIS, 0, 160, -6), 62), k(F(46.2) + 1, F(4.4), "linear", P(PARIS, -6, 3, 22), P(PARIS, 0, 170, 4), 60)] },
   // 10 · inverno de novo: neve, a torre encolhe
-  { id: "10", a: F(50.6), b: F(53.3), lugar: "paris", luz: "day", cam: [k(F(50.6), 1, "linear", P(PARIS, -200, 20, 520), P(PARIS, 0, 160, 0), 36), k(F(50.6) + 1, F(2.7), "pico_suave", P(PARIS, -180, 22, 480), P(PARIS, 0, 160, 0), 36)] },
+  { id: "10", a: F(50.6), b: F(53.3), lugar: "paris", luz: "day", cam: [k(F(50.6), 1, "linear", P(PARIS, -60, 16, 540), P(PARIS, 0, 160, 0), 36), k(F(50.6) + 1, F(2.7), "pico_suave", P(PARIS, -50, 18, 500), P(PARIS, 0, 160, 0), 36)] },
   // 11 · fecho: Paris inteira com a torre e o Sena (e o CTA por cima)
   { id: "11", a: F(53.3), b: TOTAL, lugar: "paris", luz: "day", cam: [k(F(53.3), 1, "linear", P(PARIS, 260, 90, 900), P(PARIS, 0, 150, 0), 34), k(F(53.3) + 1, F(9.3), "pico_suave", P(PARIS, 380, 140, 1150), P(PARIS, 0, 140, -60), 34)] },
 ];

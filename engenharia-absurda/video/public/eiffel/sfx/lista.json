@@ -1,0 +1,9 @@
+[
+ {"nome":"parque-paris","texto":"Large city park in summer: distant traffic, birds chirping, light breeze, faint far crowd murmur without words, no music, no voices.","dur":12,"loop":true,"cat":"ambiente"},
+ {"nome":"vento-inverno","texto":"Cold winter wind blowing across an open snowy square, soft howl, light snow hiss, no voices, no music.","dur":10,"loop":true,"cat":"agua-vento-fogo"},
+ {"nome":"rebite-martelo","texto":"Blacksmith riveting: heavy hammer striking a hot iron rivet on a steel beam, three rhythmic metallic blows with ring.","dur":2.5,"cat":"obras"},
+ {"nome":"forja","texto":"Old blacksmith forge: coal fire roaring, bellows pumping air, crackling embers, no voices.","dur":8,"loop":true,"cat":"agua-vento-fogo"},
+ {"nome":"ferro-esquenta","texto":"Iron beam heating up in the sun: faint ticking, pinging and creaking of expanding metal, close and quiet.","dur":4,"cat":"materiais"},
+ {"nome":"time-lapse","texto":"Fast time-lapse whoosh: a rising airy sweep with soft ticking, like a day passing in seconds, smooth, no music.","dur":3,"cat":"transicoes"},
+ {"nome":"neve-cai","texto":"Soft whoosh of a sudden snowfall beginning, gentle airy shimmer, quiet and cold.","dur":2,"cat":"transicoes"}
+]

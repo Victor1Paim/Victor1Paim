@@ -477,9 +477,9 @@ type Style = { wall: string; shutter: string; roof: string; timber?: boolean; br
 // round 3: saturation -35 % on every wall (neutral warm grey / beige; the salmon became a warm greige)
 // round 4: the pale greiges still read lavender-grey in shade -> a muted brick / cream / ochre / terracotta spread
 const STYLES: Style[] = [
-  { wall: "#ecdab2", shutter: "#3f6fb5", roof: "#d27a62" },              // cream
-  { wall: "#d8a95f", shutter: "#2f6a43", roof: "#b8644f" },              // ochre
-  { wall: "#c47a5c", shutter: "#2f5f6a", roof: "#8f97a8" },              // muted brick-red plaster
+  { wall: "#e8dcc4", shutter: "#3f5a7a", roof: "#8f97a8" },              // pedra de Paris, zinco
+  { wall: "#ddd0b6", shutter: "#5a6a7a", roof: "#8f97a8" },              // pedra clara, zinco
+  { wall: "#efe4cf", shutter: "#2f4f6a", roof: "#8f97a8" },              // creme, zinco
   { wall: "#efdcb8", shutter: "#2f5f6a", roof: "#c9775a", timber: true }, // cream timber frame
   { wall: "#ddbd78", shutter: "#5a3b2a", roof: "#d27a62" },              // straw ochre
   { wall: "#cc9a6c", shutter: "#3f6fb5", roof: "#8e7aa0" },              // terracotta sand

@@ -220,7 +220,7 @@ export class World {
     // sol do time-lapse
     this.sol.visible = s.id === "6";
     const angSol = Math.PI * (0.08 + 0.84 * dia);
-    if (this.sol.visible) { this.sol.position.set(Math.cos(angSol) * -1400, 160 + Math.sin(angSol) * 700, -1300); this.sol.lookAt(cam.position); }
+    if (this.sol.visible) { this.sol.position.set(Math.cos(angSol) * -380, 520 + Math.sin(angSol) * 260, -1500); this.sol.lookAt(cam.position); }   // dentro do quadro, por trás da torre
     // curva tracejada do topo (shot 7): exagerada (raio 7 m), desenhada ao longo da palavra "curva"
     const curvaK = s.id === "7" ? clamp01((t - (W.curva - 0.3)) / 2.2) : 0;
     this.curvaPts.forEach((d, i) => {
@@ -315,8 +315,8 @@ export class World {
       const rk = (i: number) => (est < 0.5 ? `inv${i % 2}` : `tur${i % TURISTA.length}`);
       // turistas no Champ de Mars, de frente para a torre (o gancho e as vistas de longe)
       if (id === "1" || id === "5" || id === "6" || id === "10" || id === "2") {
-        const zc = id === "1" ? 600 : id === "6" ? 740 : id === "10" ? 440 : id === "2" ? 380 : 300;
-        const xc = id === "5" ? 300 : id === "10" ? -175 : id === "2" ? -235 : id === "6" ? 0 : 40;
+        const zc = id === "1" ? 600 : id === "6" ? 740 : id === "10" ? 470 : id === "2" ? 380 : 300;
+        const xc = id === "5" ? 300 : id === "10" ? -48 : id === "2" ? -235 : id === "6" ? 0 : 40;
         for (let i = 0; i < 6; i++) {
           const x = xc + (i - 2.5) * 3.2 + (i % 2) * 0.8, z = zc - (i % 3) * 2.5;
           const olhar = id === "6" && t > W.inclina - 0.1 ? "shock" : id === "1" && t > W.sozinha - 0.1 ? "shock" : i % 2 ? "smile" : "neutral";
