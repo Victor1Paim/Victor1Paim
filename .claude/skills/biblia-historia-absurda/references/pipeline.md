@@ -94,3 +94,7 @@ Numa máquina com GPU nada disso é necessário.
   `tunel.py`). Importação: carregar o glTF ANTES de montar a cena (delayRender fora do ThreeCanvas) e converter os
   materiais para `twoTone(MeshLambertMaterial)` — ver `World.usarTunelGlb` (série BC).
 - Teste do túnel: ganho visual claro, tempo de render igual.
+- **Blender ao máximo** (referência 7, `notas/referencia-7-blender-8-etapas.md`): bake de oclusão (AO) nas texturas
+  (testado na nuvem: 2,7 s/objeto), sujeira/rachaduras/desgaste a partir do AO e da curvatura, kits de cena
+  reaproveitáveis por tema, luzes práticas emissivas, atmosfera (fachos, neblina em camadas), clima em partículas,
+  brilho especular em desenho para metal/molhado, granulação no pós. Render final no Blender só em planos-herói curtos.
