@@ -503,3 +503,8 @@ Bio: link 1 = quiz, link 2 = teste da fé (com utm_medium=bio). Stories: adesivo
 PC (R$15/dia, 6 anúncios ACTIVE) e Fé Palavra Viva (R$10/dia, 6 anúncios em processamento). CAPI: token nos 6 produtos da Cakto
 ("Token verificado"), Pix e Boleto contam só quando pagos. Até a ativação, o pixel só mostrava eventos BROWSER (conferir SERVER na 1ª venda).
 Não mexer em orçamento/criativo antes de ~3 dias de dados (fase de aprendizado).
+
+## STORY CTA "PARCELA + PIX" (06/12/2026, pedido do usuário — preço LIBERADO neste story)
+`assets/cta_produto/cta_story_parcela.mp4` (24 s, variante story_parcela): gancho "sem mensalidade?" → corpo (pagamento único, até 5x de R$ 6,88
+no cartão ou 10% off no Pix = R$ 26,91, 10 aulas + mapas mentais) → "Toca no link aqui do story". Lição da ref. (gancho/corpo/CTA; não parecer
+anúncio). Usar com adesivo LINK pra /oferta (utm_campaign=story_parcela). Nunca "sem juros".
