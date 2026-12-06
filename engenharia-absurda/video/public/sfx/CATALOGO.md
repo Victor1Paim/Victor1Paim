@@ -3,7 +3,7 @@
 Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json`, ponha `"dir": "public/sfx"` e
 `"s": "<categoria>/<nome>"` (ex.: `transicoes/whoosh-sobe`). Pico = onde o som bate mais forte (alinhe ao quadro do evento).
 
-## ambiente (13)
+## ambiente (14)
 
 | nome | dur | pico | loop | origem | descrição |
 |---|---|---|---|---|---|
@@ -16,6 +16,7 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `mar` | 22.0 s | 12.73 s | sim | vasa | Calm harbor ambience: gentle sea waves lapping against a wooden hull and stone quay, soft distant seagulls, li |
 | `multidao-murmurio` | 10.0 s | 3.21 s | sim | vasa | Large outdoor crowd murmuring excitedly at a harbor festival, 17th century, distant, no music. |
 | `museu` | 12.0 s | 7.09 s | sim | vasa | Large quiet museum hall room tone: soft distant footsteps echoing on a wooden floor, gentle air hum and spacio |
+| `parque-paris` | 12.0 s | 1.11 s | sim | eiffel | Large city park in summer: distant traffic, birds chirping, light breeze, faint far crowd murmur without words |
 | `praia` | 12.0 s | 10.59 s | sim | biblioteca (lista de desejos) | Beach ambience: waves on the shore, wind, distant seagulls. No voices. |
 | `relogio` | 4.0 s | 1.45 s | sim | indiana | Old wall clock ticking steadily in a quiet room. |
 | `rua1930` | 15.0 s | 0.53 s | sim | indiana | 1930s city street ambience: old cars passing slowly, distant vintage car horn, footsteps on sidewalk, light br |
@@ -38,7 +39,7 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `ponte-pessoas` | 8.0 s | 1.88 s | sim | biblioteca (lista de desejos) | Large crowd walking in step across a footbridge, many footsteps, bridge rumbling. No voices. |
 | `sino-igreja` | 5.0 s | 0.02 s |  | biblioteca (lista de desejos) | Old church bell tower ringing, Italian town. |
 
-## agua-vento-fogo (18)
+## agua-vento-fogo (20)
 
 | nome | dur | pico | loop | origem | descrição |
 |---|---|---|---|---|---|
@@ -52,12 +53,14 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `copo` | 1.2 s | 0.37 s |  | indiana | Water sloshing gently in a glass, tiny wobble, no spill. |
 | `entrada` | 3.0 s | 0.58 s |  | sonda | Violent atmospheric entry: roaring fiery wind, deep rumble and metal shaking, intense. |
 | `escorre` | 3.48 s | 0.25 s |  | vasa | Water pouring and streaming off a large wreck being lifted from the sea, dripping cascades. |
+| `forja` | 8.0 s | 0.47 s | sim | eiffel | Old blacksmith forge: coal fire roaring, bellows pumping air, crackling embers, no voices. |
 | `lancamento` | 3.0 s | 0.76 s |  | vasa | Big wooden ship launched: heavy hull sliding off wooden rails with a deep rumble into the water, large splash  |
 | `mar-agitado` | 12.0 s | 11.43 s | sim | biblioteca (lista de desejos) | Rough sea with big waves crashing and strong wind. No music. |
 | `rebocador` | 6.0 s | 0.58 s |  | biblioteca (lista de desejos) | Tugboat engine chugging and horn blowing, rough sea waves around. |
 | `tchibum` | 1.48 s | 0.08 s |  | vasa | Cartoon splash: a person and canoe tipping over and falling into water, big splash. |
 | `velas` | 4.0 s | 2.32 s |  | vasa | Large canvas sails flapping and snapping in strong wind, ropes creaking. |
 | `vento-forte` | 10.0 s | 9.49 s | sim | biblioteca (lista de desejos) | Strong gusting wind howling around a tall building and cables. |
+| `vento-inverno` | 10.0 s | 8.35 s | sim | eiffel | Cold winter wind blowing across an open snowy square, soft howl, light snow hiss, no voices, no music. |
 | `vento1` | 4.0 s | 1.5 s |  | vasa | Sudden strong gust of wind filling large canvas sails with a deep whoosh, wooden ship hull and masts creaking  |
 | `vento2` | 5.0 s | 3.17 s |  | vasa | Violent gust of wind slamming canvas sails, heavy wooden ship groaning and creaking loudly as it heels over, r |
 
@@ -81,7 +84,7 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `sino` | 3.0 s | 0.0 s |  | vasa | Old ship bell rung three times on deck, outdoors near the sea. |
 | `telefone-toca` | 2.48 s | 0.35 s |  | indiana | Vintage 1930s desk telephone bell ringing twice, then the receiver picked up with a click. |
 
-## transicoes (14)
+## transicoes (16)
 
 | nome | dur | pico | loop | origem | descrição |
 |---|---|---|---|---|---|
@@ -89,8 +92,10 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `fantasma` | 1.48 s | 0.51 s |  | indiana | Soft magical shimmer swell, a transparent shape materializing, airy whoosh, short. |
 | `giro-rapido` | 2.48 s | 0.4 s |  | indiana | Fast cinematic whoosh with a deep rumble swelling and settling, a huge object spinning around quickly. |
 | `impacto` | 1.48 s | 0.76 s |  | vasa | Cinematic transition: reverse whoosh into a deep boom hit, short. |
+| `neve-cai` | 2.0 s | 0.05 s |  | eiffel | Soft whoosh of a sudden snowfall beginning, gentle airy shimmer, quiet and cold. |
 | `reverse-whoosh` | 1.0 s | 0.34 s |  | biblioteca (lista de desejos) | Reverse whoosh sucking in, short, clean. |
 | `riser` | 2.0 s | 1.11 s |  | biblioteca (lista de desejos) | Rising tension riser whoosh building up for two seconds, ends abruptly. |
+| `time-lapse` | 3.0 s | 0.62 s |  | eiffel | Fast time-lapse whoosh: a rising airy sweep with soft ticking, like a day passing in seconds, smooth, no music |
 | `trans-agua` | 1.2 s | 0.22 s |  | biblioteca (lista de desejos) | Big wave splash washing across the screen, water whoosh, short. |
 | `trans-engrenagem` | 1.0 s | 0.12 s |  | biblioteca (lista de desejos) | Mechanical gears turning quickly and locking with a clunk, short. |
 | `trans-fumaca` | 1.2 s | 0.3 s |  | biblioteca (lista de desejos) | Thick smoke billowing past the camera with a muffled rumble whoosh, short. |
@@ -197,10 +202,11 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `lancamento-foguete` | 8.0 s | 1.82 s |  | biblioteca (lista de desejos) | Rocket launch: ignition roar, massive rumbling thrust, crackling exhaust rising. |
 | `respiracao-capacete` | 6.0 s | 4.62 s | sim | biblioteca (lista de desejos) | Astronaut breathing inside a helmet, slow and steady, muffled. |
 
-## materiais (6)
+## materiais (7)
 
 | nome | dur | pico | loop | origem | descrição |
 |---|---|---|---|---|---|
+| `ferro-esquenta` | 4.0 s | 0.46 s |  | eiffel | Iron beam heating up in the sun: faint ticking, pinging and creaking of expanding metal, close and quiet. |
 | `gelo-racha` | 4.0 s | 1.54 s |  | biblioteca (lista de desejos) | Thick ice cracking and creaking loudly, deep groans and sharp cracks. |
 | `gotejar` | 5.0 s | 4.68 s | sim | biblioteca (lista de desejos) | Fuel dripping steadily onto a concrete floor in a hangar, echoing drips. |
 | `machado-gelo` | 3.0 s | 0.03 s |  | biblioteca (lista de desejos) | Axe striking a solid block of ice repeatedly, dull thuds, ice not breaking. |
@@ -208,7 +214,7 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `pedra-range` | 4.0 s | 0.94 s |  | biblioteca (lista de desejos) | Heavy stone tower grinding and creaking slowly, settling sound. |
 | `plastico-derrete` | 4.0 s | 0.85 s |  | biblioteca (lista de desejos) | Plastic melting and sizzling under intense heat, crackling and bubbling. |
 
-## obras (6)
+## obras (7)
 
 | nome | dur | pico | loop | origem | descrição |
 |---|---|---|---|---|---|
@@ -217,9 +223,10 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `guindaste-obra` | 8.0 s | 3.93 s | sim | biblioteca (lista de desejos) | Construction site: tower crane motor whirring, cables, distant hammering. No voices. |
 | `hidraulico` | 4.0 s | 0.02 s |  | biblioteca (lista de desejos) | Hydraulic pistons extending and retracting, pressurized hiss and mechanical clunks. |
 | `macacos-rosca` | 5.0 s | 3.53 s |  | biblioteca (lista de desejos) | Many screw jacks being turned together, ratcheting metal clicks in unison, wooden beams creaking. |
+| `rebite-martelo` | 2.48 s | 1.5 s |  | eiffel | Blacksmith riveting: heavy hammer striking a hot iron rivet on a steel beam, three rhythmic metallic blows wit |
 | `solda-noite` | 5.0 s | 2.05 s |  | biblioteca (lista de desejos) | Welding at night: electric arc buzzing and crackling, sparks, quiet city behind. |
 
-## outros (19)
+## outros (20)
 
 | nome | dur | pico | loop | origem | descrição |
 |---|---|---|---|---|---|
@@ -241,4 +248,5 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `sacos-arrastam` | 3.0 s | 1.92 s |  | bc | Heavy raffia sacks being dragged across a wooden floor, scraping and rustling, no voices. |
 | `sirene-policia` | 4.0 s | 1.63 s |  | bc | Police car siren wailing and passing by on a city street, doppler, no voices. |
 | `terra-cai` | 2.0 s | 0.24 s |  | bc | Loose dirt and gravel pouring out of a bucket onto a pile on the floor, short, no voices. |
+| `trilha-curiosidade` | 75.0 s | 34.91 s |  | eiffel |  |
 | `tunel-ambiente` | 12.0 s | 7.7 s | sim | bc | Cramped underground tunnel room tone: humming old window air conditioner, faint electrical buzz, distant water |

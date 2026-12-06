@@ -707,6 +707,18 @@
   "pico": 0.51,
   "lufs": -10.1
  },
+ "ferro-esquenta": {
+  "arquivo": "sfx/materiais/ferro-esquenta.mp3",
+  "categoria": "materiais",
+  "descricao": "Iron beam heating up in the sun: faint ticking, pinging and creaking of expanding metal, close and quiet.",
+  "loop": false,
+  "origem": "eiffel",
+  "md5": "0061138c8e2a9a279133be51e2c466a6",
+  "dur": 4.0,
+  "onset": 0.0,
+  "pico": 0.46,
+  "lufs": -33.2
+ },
  "fita-adesiva": {
   "arquivo": "sfx/espaco/fita-adesiva.mp3",
   "categoria": "espaco",
@@ -730,6 +742,18 @@
   "onset": 0.95,
   "pico": 1.11,
   "lufs": -8.7
+ },
+ "forja": {
+  "arquivo": "sfx/agua-vento-fogo/forja.mp3",
+  "categoria": "agua-vento-fogo",
+  "descricao": "Old blacksmith forge: coal fire roaring, bellows pumping air, crackling embers, no voices.",
+  "loop": true,
+  "origem": "eiffel",
+  "md5": "459868e6bf147aa717ed4910bb403c91",
+  "dur": 8.0,
+  "onset": 0.07,
+  "pico": 0.47,
+  "lufs": -17.3
  },
  "gelo-racha": {
   "arquivo": "sfx/materiais/gelo-racha.mp3",
@@ -1151,6 +1175,18 @@
   "pico": 7.09,
   "lufs": -56.9
  },
+ "neve-cai": {
+  "arquivo": "sfx/transicoes/neve-cai.mp3",
+  "categoria": "transicoes",
+  "descricao": "Soft whoosh of a sudden snowfall beginning, gentle airy shimmer, quiet and cold.",
+  "loop": false,
+  "origem": "eiffel",
+  "md5": "821d97ef605a1c49a1ec171a200a832a",
+  "dur": 2.0,
+  "onset": 0.0,
+  "pico": 0.05,
+  "lufs": -12.6
+ },
  "ouro": {
   "arquivo": "sfx/graficos-ui/ouro.mp3",
   "categoria": "graficos-ui",
@@ -1234,6 +1270,18 @@
   "onset": 0.0,
   "pico": 0.4,
   "lufs": -9.2
+ },
+ "parque-paris": {
+  "arquivo": "sfx/ambiente/parque-paris.mp3",
+  "categoria": "ambiente",
+  "descricao": "Large city park in summer: distant traffic, birds chirping, light breeze, faint far crowd murmur without words, no music, no voices.",
+  "loop": true,
+  "origem": "eiffel",
+  "md5": "428a530cc60cf582c7c712638e49bbe6",
+  "dur": 12.0,
+  "onset": 0.0,
+  "pico": 1.11,
+  "lufs": -38.6
  },
  "passos-tabua": {
   "arquivo": "sfx/pessoas/passos-tabua.mp3",
@@ -1559,6 +1607,18 @@
   "pico": 5.38,
   "lufs": -16.7
  },
+ "rebite-martelo": {
+  "arquivo": "sfx/obras/rebite-martelo.mp3",
+  "categoria": "obras",
+  "descricao": "Blacksmith riveting: heavy hammer striking a hot iron rivet on a steel beam, three rhythmic metallic blows with ring.",
+  "loop": false,
+  "origem": "eiffel",
+  "md5": "c0447eb3129c5bda1398ebef9dacacd8",
+  "dur": 2.48,
+  "onset": 0.11,
+  "pico": 1.5,
+  "lufs": -10.1
+ },
  "rebocador": {
   "arquivo": "sfx/agua-vento-fogo/rebocador.mp3",
   "categoria": "agua-vento-fogo",
@@ -1859,6 +1919,18 @@
   "pico": 2.6,
   "lufs": -19.9
  },
+ "time-lapse": {
+  "arquivo": "sfx/transicoes/time-lapse.mp3",
+  "categoria": "transicoes",
+  "descricao": "Fast time-lapse whoosh: a rising airy sweep with soft ticking, like a day passing in seconds, smooth, no music.",
+  "loop": false,
+  "origem": "eiffel",
+  "md5": "e5288212b5d18e24c3669e19efeae3eb",
+  "dur": 3.0,
+  "onset": 0.24,
+  "pico": 0.62,
+  "lufs": -7.7
+ },
  "traco": {
   "arquivo": "sfx/graficos-ui/traco.mp3",
   "categoria": "graficos-ui",
@@ -1943,6 +2015,18 @@
   "pico": 0.0,
   "lufs": -20.3
  },
+ "trilha-curiosidade": {
+  "arquivo": "sfx/outros/trilha-curiosidade.mp3",
+  "categoria": "outros",
+  "descricao": "",
+  "loop": false,
+  "origem": "eiffel",
+  "md5": "85869d65e7bdd2501c8ffdbd5e0f99f1",
+  "dur": 75.0,
+  "onset": 0.03,
+  "pico": 34.91,
+  "lufs": -18.8
+ },
  "tunel-ambiente": {
   "arquivo": "sfx/outros/tunel-ambiente.mp3",
   "categoria": "outros",
@@ -1978,6 +2062,18 @@
   "onset": 0.0,
   "pico": 9.49,
   "lufs": -17.5
+ },
+ "vento-inverno": {
+  "arquivo": "sfx/agua-vento-fogo/vento-inverno.mp3",
+  "categoria": "agua-vento-fogo",
+  "descricao": "Cold winter wind blowing across an open snowy square, soft howl, light snow hiss, no voices, no music.",
+  "loop": true,
+  "origem": "eiffel",
+  "md5": "e3bc2e621eb45b1436ab6bbe475720b6",
+  "dur": 10.0,
+  "onset": 0.0,
+  "pico": 8.35,
+  "lufs": -14.7
  },
  "vento1": {
   "arquivo": "sfx/agua-vento-fogo/vento1.mp3",
