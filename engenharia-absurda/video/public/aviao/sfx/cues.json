@@ -1,0 +1,192 @@
+{
+ "dir": "public",
+ "cues": [
+  {
+   "s": "eiffel/sfx/trilha-curiosidade",
+   "t": 0.0,
+   "alvo": -31,
+   "fi": 0.8,
+   "fo": 2.5,
+   "fim": 60.3,
+   "_": "trilha leve de curiosidade (reuso do 006)"
+  },
+  {
+   "s": "sfx/transicoes/whoosh-sobe",
+   "t": 1.3,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "400 TONELADAS"
+  },
+  {
+   "s": "aviao/sfx/decolagem-jato",
+   "t": 3.6,
+   "alvo": -24,
+   "fi": 0.4,
+   "fo": 0.8,
+   "fim": 10.6,
+   "_": "a decolagem",
+   "destaque": true,
+   "baixa": -4
+  },
+  {
+   "s": "sfx/transicoes/reverse-whoosh",
+   "t": 10.2,
+   "alvo": -26,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "entra no perfil da asa"
+  },
+  {
+   "s": "sfx/agua-vento-fogo/vento-forte",
+   "t": 10.4,
+   "alvo": -34,
+   "fi": 0.3,
+   "fo": 0.4,
+   "fim": 27.0,
+   "_": "o ar passando na asa"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 17.3,
+   "alvo": -28,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "seta AR"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 19.5,
+   "alvo": -28,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "seta ASA"
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 24.95,
+   "alvo": -24,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "MITO"
+  },
+  {
+   "s": "aviao/sfx/janela-carro-vento",
+   "t": 27.0,
+   "alvo": -30,
+   "fi": 0.3,
+   "fo": 0.4,
+   "fim": 33.9,
+   "_": "a mão na janela"
+  },
+  {
+   "s": "sfx/transicoes/whoosh-sobe",
+   "t": 31.65,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "SOBE"
+  },
+  {
+   "s": "sfx/aviacao/cabine-aviao",
+   "t": 33.9,
+   "alvo": -34,
+   "fi": 0.3,
+   "fo": 0.4,
+   "fim": 41.8,
+   "_": "em voo"
+  },
+  {
+   "s": "sfx/obras/hidraulico",
+   "t": 36.6,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.5,
+   "_": "flaps"
+  },
+  {
+   "s": "sfx/aviacao/motor-apagando",
+   "t": 42.2,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.6,
+   "_": "se os motores apagarem",
+   "destaque": true,
+   "baixa": -4
+  },
+  {
+   "s": "sfx/aviacao/planeio-vento",
+   "t": 43.5,
+   "alvo": -29,
+   "fi": 0.3,
+   "fo": 0.4,
+   "fim": 50.5,
+   "_": "planando"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 47.15,
+   "alvo": -28,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "selo do Gimli"
+  },
+  {
+   "s": "sfx/agua-vento-fogo/vento-forte",
+   "t": 50.5,
+   "alvo": -33,
+   "fi": 0.3,
+   "fo": 0.4,
+   "fim": 60.3,
+   "_": "a esteira"
+  },
+  {
+   "s": "sfx/transicoes/whoosh-sobe",
+   "t": 55.37,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.2,
+   "_": "Engenheiro entra"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 55.59,
+   "alvo": -28,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "pergunta"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-curte",
+   "t": 56.89,
+   "alvo": -26,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "chip ASA"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-curte",
+   "t": 57.79,
+   "alvo": -26,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "chip MOTOR"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 58.77,
+   "alvo": -29,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "comenta"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-segue",
+   "t": 59.24,
+   "alvo": -27,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "ícone segue"
+  }
+ ]
+}
