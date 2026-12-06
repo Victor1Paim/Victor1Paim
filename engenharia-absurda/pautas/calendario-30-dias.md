@@ -1,49 +1,48 @@
-# Calendário: 30 dias, 1 vídeo por dia (v3, 04/12/2026: ordem embaralhada, temas e formatos misturados)
+# Calendário: 30 dias, 2 vídeos por dia (v4, 06/12/2026 — rascunho para aprovação do dono)
 
-Dois formatos em ordem aleatória (pedido do dono: mais variedade), sem repetir o tema no dia seguinte e sem 3 do mesmo formato seguidos: **HR** = História Real Absurda (`formato-base.md`),
-**CF** = Como Funciona (`formato-como-funciona.md`). Pautas: `pautas/engenharia-absurda.md` e
-`pautas/como-funciona.md`. Toda pauta passa por 2 fontes antes do roteiro; ⚠ = tem mortes (tom sério).
-Sons: `video/public/sfx/CATALOGO.md` e `LISTA-DESEJOS.md`. Prontos: 001 Vasa · 002 Indiana Bell;
-em render: 003 Mars Climate Orbiter; montado (aguardando render): 004 Planador de Gimli.
+Quatro formatos misturados, sem repetir tema no mesmo dia nem 3 do mesmo formato seguidos:
+**HR** História Real Absurda (`formato-base.md`) · **CF** Como Funciona (`formato-como-funciona.md`) ·
+**ES** E se? (`formato-e-se.md`) · **PA** Plano Absurdo em partes (`.claude/skills/biblia-historia-absurda/references/notas/referencia-4-tensao.md`).
+Horários: **A = 12h** e **B = 19h** (Brasília). Partes de série saem em dias seguidos, no mesmo horário.
+Toda pauta passa por 2 fontes antes do roteiro; ⚠ = tem mortes (tom sério). Versão anterior: `calendario-30-dias-v3.md`.
+Prontos: 004 Gimli · 005 BC partes 1 e 2. Em render: 006 Torre Eiffel. Próximo roteiro: 007 Torres Gêmeas.
 
-| Dia | Nº | Formato | Pauta | Gancho (0–3 s) |
-|---|---|---|---|---|
-| 1 | 004 | HR | **Planador de Gimli** (montado) | "Esse avião ficou sem combustível a 12 km de altura." |
-| 2 | 005 | HR | **Torre Eiffel cresce no verão** | "A Torre Eiffel muda de altura sozinha." |
-| 3 | 006 | CF | **Por que o avião não cai** | "Como um pedaço de metal faz 300 toneladas voarem?" |
-| 4 | 007 | CF | **Arranha-céu contra o vento** (pêndulo gigante) | "Tem uma bola de 600 toneladas balançando no topo desse prédio." |
-| 5 | 008 | HR | **Ariane 5** | "Esse foguete explodiu por causa de um número." |
-| 6 | 009 | CF | **Freio ABS** | "Seu carro bombeia o freio 15 vezes por segundo." |
-| 7 | 010 | HR | **Elevador Lacerda** (Salvador, 1873) | "Uma cidade com dois andares e um elevador no meio." |
-| 8 | 011 | HR | **Micro-ondas inventado por acidente** | "Um chocolate derretido no bolso inventou o micro-ondas." |
-| 9 | 012 | CF | **Elevador** (contrapeso) | "O elevador não levanta você: ele te equilibra." |
-| 10 | 013 | CF | **Reentrada** | "O escudo dessa nave derrete de propósito." |
-| 11 | 014 | HR | **Millennium Bridge** | "Essa ponte começou a dançar com as pessoas." |
-| 12 | 015 | HR | **Caproni Ca.60**, o avião de 9 asas | "Um avião com 9 asas voou… uma vez." |
-| 13 | 016 | CF | **Ponte pênsil** | "Essa ponte está pendurada em fios." |
-| 14 | 017 | HR | **SR-71**, o avião que vazava no chão | "Esse avião vazava combustível parado… de propósito." |
-| 15 | 018 | HR | **Projeto Pomba** (Skinner) | "Um míssil pilotado por pombos." |
-| 16 | 019 | CF | **Navio de aço flutua** | "Uma bola de aço afunda. Um navio de aço não." |
-| 17 | 020 | CF | **Radar** | "Como ver um avião no escuro… com um grito." |
-| 18 | 021 | teste | **"Isso é real?"**: Panjandrum, a roda-foguete | "Essa arma perseguia quem lançava ela." |
-| 19 | 022 | CF | **Helicóptero paira** | "Como ele fica parado no ar?" |
-| 20 | 023 | HR | **Exército Fantasma** (tanques infláveis) | "Esse tanque de guerra pesa 40 quilos." |
-| 21 | 024 | HR | **Baleia explodida** (Oregon, 1970) | "Tentaram sumir com uma baleia usando dinamite." |
-| 22 | 025 | CF | **Zíper** | "Duas fileiras de dentes que se trancam sozinhas." |
-| 23 | 026 | CF | **GPS** | "Seu celular sabe onde você está porque satélites gritam a hora." |
-| 24 | 027 | HR | **Chicago levantou a cidade** | "Ergueram um hotel inteiro com os hóspedes dentro." |
-| 25 | 028 | CF | **Geladeira** | "Sua geladeira não faz frio: ela tira o calor." |
-| 26 | 029 | HR | **Bell X-1**, a barreira do som | "Ele quebrou a barreira do som com as costelas quebradas." |
-| 27 | 030 | HR | **Walkie-Talkie**, o prédio-lupa | "Um prédio derreteu um carro." |
-| 28 | 031 | CF | **Paraquedas** | "Você cai a 200 km/h e um pano te salva." |
-| 29 | 032 | HR | **Apollo 13** e a fita adesiva | "Três astronautas foram salvos com fita adesiva." |
-| 30 | 033 | HR | **Citicorp Center** | "Esse prédio podia cair com um vento, e ninguém sabia." |
+| Dia | A · 12h | B · 19h |
+|---|---|---|
+| 1 | PA · **Banco Central** parte 1 (pronto) | HR · **Planador de Gimli** (pronto) |
+| 2 | PA · **Banco Central** parte 2 (pronto) | HR · **Torre Eiffel cresce no verão** (em render) |
+| 3 | PA · **Torres Gêmeas** parte 1: projetadas para aguentar um avião ⚠ | CF · **Por que o avião não cai** |
+| 4 | PA · **Torres Gêmeas** parte 2: por que caíram mesmo assim ⚠ | ES · **E se ninguém mais pintasse a Torre Eiffel?** |
+| 5 | HR · **Ariane 5**: o foguete que explodiu por um número | CF · **Freio ABS** |
+| 6 | ES · **E se a gravidade dobrasse por um dia?** | HR · **Elevador Lacerda** (Salvador, 1873) |
+| 7 | CF · **Arranha-céu contra o vento** (pêndulo gigante) | ES · **E se São Paulo ficasse 30 dias sem luz?** |
+| 8 | HR · **Micro-ondas inventado por acidente** | CF · **Navio de aço flutua** |
+| 9 | ES · **E se o Vasa tivesse 1 m a mais de largura?** | HR · **Millennium Bridge**, a ponte que dançou |
+| 10 | CF · **Paraquedas** | HR · **Projeto Pomba** (míssil guiado por pombos) |
+| 11 | PA · **Fuga de Alcatraz** parte 1: colheres, papel machê e um ventilador ⚠ | ES · **E se você abrisse a porta do avião a 10 km?** |
+| 12 | PA · **Fuga de Alcatraz** parte 2: a jangada de capas de chuva ⚠ | CF · **Radar** |
+| 13 | HR · **Caproni Ca.60**, o avião de 9 asas | ES · **E se a Terra parasse de girar?** |
+| 14 | CF · **Elevador** (contrapeso) | HR · **SR-71**, o avião que vazava no chão |
+| 15 | ES · **E se a Ponte Rio–Niterói ficasse sem manutenção?** | CF · **Reentrada** (o escudo que derrete) |
+| 16 | HR · **Exército Fantasma** (tanques infláveis) | CF · **Ponte pênsil** |
+| 17 | ES · **E se construíssemos um prédio de 10 km?** | HR · **Baleia explodida** (Oregon, 1970) |
+| 18 | CF · **Helicóptero paira** | ES · **E se o aço não dilatasse?** |
+| 19 | PA · **A Grande Fuga** parte 1: três túneis sob o campo ⚠ | CF · **GPS** |
+| 20 | PA · **A Grande Fuga** parte 2: 76 saíram pelo túnel "Harry" ⚠ | HR · **Tacoma Narrows**, a ponte que torceu |
+| 21 | ES · **E se o cabo do elevador arrebentasse?** | HR · **Chicago levantou a cidade** |
+| 22 | CF · **Zíper** | ES · **E se as bombas do metrô de SP desligassem?** |
+| 23 | HR · **"Isso é real?": Panjandrum**, a roda-foguete | CF · **Eclusa do Canal do Panamá** |
+| 24 | ES · **E se o Titanic tivesse batido de frente?** ⚠ | HR · **Bell X-1**, a barreira do som |
+| 25 | CF · **Geladeira** | ES · **E se cavássemos até o centro da Terra?** |
+| 26 | HR · **Como salvaram a Torre de Pisa** | CF · **Trem-bala que flutua** (maglev) |
+| 27 | ES · **E se o Gimli não tivesse a pista de corrida?** | HR · **Walkie-Talkie**, o prédio-lupa |
+| 28 | CF · **Para-raios** | ES · **E se a Torre de Pisa continuasse inclinando?** |
+| 29 | HR · **Apollo 13** e a fita adesiva | ES · **E se existisse um elevador até o espaço?** |
+| 30 | ES · **E se o Cristo Redentor fosse de ferro?** | HR · **Citicorp Center** |
 
-Ficam no banco para o mês seguinte: Hubble, Projeto Habakkuk, bomba saltitante ⚠, portos Mulberry, PLUTO, Spruce
-Goose, tanque Czar, Concorde, Wright, Pisa, Ópera de Sydney, Veneza, concreto romano, Rio–Niterói, prédio que anda
-na China, e os demais "Como Funciona" (`pautas/como-funciona.md`).
+Totais: 19 HR · 16 CF · 17 ES · 8 PA (4 séries de 2 partes) = 60 vídeos.
 
-Observações:
-- **Ritmo:** ~4–6 h de produção + ~2 h de render por vídeo; 1 por dia é possível em fila; publicar 3/semana no começo
-  e formar estoque. Com AWS, o render vira minutos.
-- **Montagem:** fluida, sem cartelas de transição (decisão do dono); trocas dentro do mundo 3D.
+## Ritmo de produção
+- Um vídeo por vez na nuvem (render 1440×2560 ≈ 3–3,5 h + produção ≈ 2–3 h): 2 por dia ocupam quase o dia inteiro.
+  Para não atrasar a postagem, manter **2 dias de vídeos prontos de folga** antes de começar a publicar no ritmo novo.
+- A cada 8–12 posts, olhar retenção e envios por formato e trocar o que render menos.
