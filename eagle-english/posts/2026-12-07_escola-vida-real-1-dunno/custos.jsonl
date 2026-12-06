@@ -1,0 +1,12 @@
+{"quando": "2026-12-06T08:19:10", "etapa": "voz", "modelo": "gemini-3.8-flash-tts", "tokens": {"entrada_texto": 7, "saida_audio": 48}, "usd": 0.000435}
+{"quando": "2026-12-06T08:21:45", "etapa": "voz", "modelo": "gemini-3.8-flash-lite-tts", "tokens": {"entrada_texto": 5, "saida_audio": 30}, "usd": 0.000273}
+{"quando": "2026-12-06T08:22:13", "etapa": "voz", "modelo": "gemini-3.8-flash-tts", "tokens": {"entrada_texto": 23, "saida_audio": 152}, "usd": 0.00138}
+{"quando": "2026-12-06T08:22:40", "etapa": "voz", "modelo": "gemini-3.8-flash-tts", "tokens": {"entrada_texto": 11, "saida_audio": 72}, "usd": 0.000654}
+{"quando": "2026-12-06T08:23:06", "etapa": "voz", "modelo": "gemini-3.8-flash-lite-tts", "tokens": {"entrada_texto": 3, "saida_audio": 24}, "usd": 0.000218}
+{"quando": "2026-12-06T08:23:34", "etapa": "voz", "modelo": "gemini-3.8-flash-lite-tts", "tokens": {"entrada_texto": 3, "saida_audio": 38}, "usd": 0.000344}
+{"quando": "2026-12-06T08:24:02", "etapa": "voz", "modelo": "gemini-3.8-flash-lite-tts", "tokens": {"entrada_texto": 3, "saida_audio": 26}, "usd": 0.000236}
+{"quando": "2026-12-06T08:24:30", "etapa": "voz", "modelo": "gemini-3.8-flash-tts", "tokens": {"entrada_texto": 14, "saida_audio": 105}, "usd": 0.000952}
+{"quando": "2026-12-06T08:24:58", "etapa": "voz", "modelo": "gemini-3.8-flash-tts", "tokens": {"entrada_texto": 14, "saida_audio": 107}, "usd": 0.00097}
+{"quando": "2026-12-06T08:25:26", "etapa": "voz", "modelo": "gemini-3.8-flash-tts", "tokens": {"entrada_texto": 20, "saida_audio": 112}, "usd": 0.001018}
+{"quando": "2026-12-06T08:25:55", "etapa": "voz", "modelo": "gemini-3.8-flash-tts", "tokens": {"entrada_texto": 20, "saida_audio": 108}, "usd": 0.000982}
+{"quando": "2026-12-06T08:26:23", "etapa": "voz", "modelo": "gemini-3.8-flash-tts", "tokens": {"entrada_texto": 20, "saida_audio": 97}, "usd": 0.000883}
