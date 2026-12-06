@@ -1,0 +1,354 @@
+{
+ "dir": "public",
+ "cues": [
+  {
+   "s": "eiffel/sfx/trilha-curiosidade",
+   "t": 0.0,
+   "alvo": -30,
+   "fi": 0.8,
+   "fo": 2.5,
+   "fim": 62.6,
+   "_": "trilha leve (fica sob a voz)"
+  },
+  {
+   "s": "eiffel/sfx/parque-paris",
+   "t": 0.0,
+   "alvo": -34,
+   "fi": 0.3,
+   "fo": 0.4,
+   "fim": 3.8,
+   "_": "Champ de Mars no verão"
+  },
+  {
+   "s": "sfx/transicoes/whoosh-sobe",
+   "t": 0.05,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "ELA CRESCE NO VERÃO"
+  },
+  {
+   "s": "eiffel/sfx/neve-cai",
+   "t": 3.7,
+   "alvo": -28,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "vira inverno"
+  },
+  {
+   "s": "eiffel/sfx/vento-inverno",
+   "t": 3.8,
+   "alvo": -31,
+   "fi": 0.3,
+   "fo": 0.4,
+   "fim": 6.9,
+   "_": "inverno"
+  },
+  {
+   "s": "eiffel/sfx/parque-paris",
+   "t": 6.6,
+   "alvo": -34,
+   "fi": 0.3,
+   "fo": 0.4,
+   "fim": 10.6,
+   "_": "volta o verão"
+  },
+  {
+   "s": "sfx/transicoes/impacto",
+   "t": 8.4,
+   "alvo": -21,
+   "fi": 0.01,
+   "fo": 0.5,
+   "_": "+15 cm",
+   "destaque": true,
+   "baixa": -5
+  },
+  {
+   "s": "sfx/transicoes/reverse-whoosh",
+   "t": 10.2,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "a câmera mergulha na viga"
+  },
+  {
+   "s": "eiffel/sfx/ferro-esquenta",
+   "t": 11.4,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.5,
+   "_": "o ferro esquenta"
+  },
+  {
+   "s": "sfx/materiais/metal-dilata",
+   "t": 15.9,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.5,
+   "_": "a viga estica"
+  },
+  {
+   "s": "sfx/transicoes/whoosh-sobe",
+   "t": 17.05,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "+3,5 mm"
+  },
+  {
+   "s": "eiffel/sfx/parque-paris",
+   "t": 19.2,
+   "alvo": -35,
+   "fi": 0.3,
+   "fo": 0.4,
+   "fim": 26.8
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 23.95,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "40 °C"
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 25.27,
+   "alvo": -24,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "a conta"
+  },
+  {
+   "s": "eiffel/sfx/time-lapse",
+   "t": 26.9,
+   "alvo": -26,
+   "fi": 0.02,
+   "fo": 0.4,
+   "_": "o dia passa"
+  },
+  {
+   "s": "sfx/ambiente/relogio",
+   "t": 27.2,
+   "alvo": -33,
+   "fi": 0.3,
+   "fo": 0.4,
+   "fim": 33.9,
+   "_": "time-lapse"
+  },
+  {
+   "s": "sfx/graficos-ui/suspense",
+   "t": 31.8,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.5,
+   "_": "INCLINA"
+  },
+  {
+   "s": "eiffel/sfx/parque-paris",
+   "t": 34.0,
+   "alvo": -36,
+   "fi": 0.3,
+   "fo": 0.4,
+   "fim": 39.2
+  },
+  {
+   "s": "sfx/graficos-ui/linha",
+   "t": 36.0,
+   "alvo": -28,
+   "fi": 0.02,
+   "fo": 0.3,
+   "fim": 38.4,
+   "_": "a curva sendo desenhada"
+  },
+  {
+   "s": "sfx/plateia/plateia-oooh",
+   "t": 37.0,
+   "alvo": -29,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "~15 cm"
+  },
+  {
+   "s": "eiffel/sfx/forja",
+   "t": 39.2,
+   "alvo": -30,
+   "fi": 0.3,
+   "fo": 0.4,
+   "fim": 46.2,
+   "_": "a oficina de 1889"
+  },
+  {
+   "s": "eiffel/sfx/rebite-martelo",
+   "t": 40.0,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.3
+  },
+  {
+   "s": "eiffel/sfx/rebite-martelo",
+   "t": 42.6,
+   "alvo": -26,
+   "fi": 0.02,
+   "fo": 0.3
+  },
+  {
+   "s": "eiffel/sfx/rebite-martelo",
+   "t": 45.0,
+   "alvo": -26,
+   "fi": 0.02,
+   "fo": 0.3
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 41.9,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "18 MIL PEÇAS"
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 43.55,
+   "alvo": -25,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "2,5 MILHÕES"
+  },
+  {
+   "s": "sfx/transicoes/whoosh-sobe",
+   "t": 46.1,
+   "alvo": -26,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "volta para a torre"
+  },
+  {
+   "s": "eiffel/sfx/parque-paris",
+   "t": 46.2,
+   "alvo": -35,
+   "fi": 0.3,
+   "fo": 0.4,
+   "fim": 50.6
+  },
+  {
+   "s": "sfx/materiais/metal-dilata",
+   "t": 47.2,
+   "alvo": -28,
+   "fi": 0.02,
+   "fo": 0.6,
+   "_": "a treliça se mexe"
+  },
+  {
+   "s": "eiffel/sfx/neve-cai",
+   "t": 50.5,
+   "alvo": -28,
+   "fi": 0.02,
+   "fo": 0.3
+  },
+  {
+   "s": "eiffel/sfx/vento-inverno",
+   "t": 50.6,
+   "alvo": -31,
+   "fi": 0.3,
+   "fo": 0.4,
+   "fim": 53.4
+  },
+  {
+   "s": "sfx/transicoes/reverse-whoosh",
+   "t": 51.9,
+   "alvo": -26,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "ENCOLHE"
+  },
+  {
+   "s": "eiffel/sfx/parque-paris",
+   "t": 53.3,
+   "alvo": -36,
+   "fi": 0.3,
+   "fo": 0.4,
+   "fim": 62.6
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 53.4,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "300 METROS"
+  },
+  {
+   "s": "sfx/transicoes/whoosh-sobe",
+   "t": 57.37,
+   "alvo": -23,
+   "fi": 0.02,
+   "fo": 0.2,
+   "_": "Engenheiro entra"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 57.75,
+   "alvo": -27,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "pergunta"
+  },
+  {
+   "s": "sfx/graficos-ui/carimbo",
+   "t": 57.98,
+   "alvo": -27,
+   "fi": 0.01,
+   "fo": 0.3,
+   "_": "2ª linha"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-curte",
+   "t": 59.09,
+   "alvo": -25,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "chip VERÃO"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-curte",
+   "t": 59.97,
+   "alvo": -25,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "chip INVERNO"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 60.85,
+   "alvo": -28,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "comenta"
+  },
+  {
+   "s": "sfx/graficos-ui/pop",
+   "t": 61.29,
+   "alvo": -29,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "ícone curte"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-segue",
+   "t": 61.46,
+   "alvo": -26,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "ícone segue"
+  },
+  {
+   "s": "sfx/graficos-ui/cta-manda",
+   "t": 61.62,
+   "alvo": -25,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "ícone manda"
+  }
+ ]
+}
