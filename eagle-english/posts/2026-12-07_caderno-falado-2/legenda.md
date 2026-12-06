@@ -1,4 +1,4 @@
-# "Caderno falado" #2 — 14 frases em casa · dom 06/12 (09h) · CTA: pc_mae
+# "Caderno falado" #2 — 14 frases em casa · seg 07/12 (12h28) · CTA: INGLÊS
 
 ## Legenda
 ```
