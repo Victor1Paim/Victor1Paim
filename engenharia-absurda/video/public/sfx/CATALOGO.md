@@ -3,14 +3,16 @@
 Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json`, ponha `"dir": "public/sfx"` e
 `"s": "<categoria>/<nome>"` (ex.: `transicoes/whoosh-sobe`). Pico = onde o som bate mais forte (alinhe ao quadro do evento).
 
-## ambiente (14)
+## ambiente (16)
 
 | nome | dur | pico | loop | origem | descrição |
 |---|---|---|---|---|---|
 | `autodromo` | 12.0 s | 10.09 s | sim | gimli | Small racetrack on race day: go-karts buzzing around in the distance, crowd chatter and cheering on bleachers, |
 | `carro` | 3.0 s | 2.01 s | sim | sonda | Small cartoon car driving along, light engine putter, playful. |
 | `cidade-antiga` | 12.0 s | 8.89 s | sim | biblioteca (lista de desejos) | 19th century city street: horse carriages on cobblestones, distant bells. No voices. |
+| `cidade-manha-rio` | 12.0 s | 3.07 s | sim | torres | Early morning across a wide river from a big city: calm water lapping, distant city hum, a few seagulls, light |
 | `escritorio` | 15.0 s | 0.52 s | sim | indiana | 1930s telephone exchange office room tone: switchboard cable plugs clicking, soft distant telephone bells, pap |
+| `escritorio-anos60` | 8.0 s | 3.48 s | sim | torres | 1960s engineering office: typewriter clacking in the background, pencil scratching on paper, slide rule clicks |
 | `espaco` | 15.0 s | 11.52 s | sim | sonda | Deep space ambience: very low soft rumble and faint electronic hum of a spacecraft, calm and vast. No voices,  |
 | `londres-rua` | 12.0 s | 0.73 s | sim | biblioteca (lista de desejos) | Modern busy city street: cars, buses, footsteps, distant sirens. No voices. |
 | `mar` | 22.0 s | 12.73 s | sim | vasa | Calm harbor ambience: gentle sea waves lapping against a wooden hull and stone quay, soft distant seagulls, li |
@@ -39,7 +41,7 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `ponte-pessoas` | 8.0 s | 1.88 s | sim | biblioteca (lista de desejos) | Large crowd walking in step across a footbridge, many footsteps, bridge rumbling. No voices. |
 | `sino-igreja` | 5.0 s | 0.02 s |  | biblioteca (lista de desejos) | Old church bell tower ringing, Italian town. |
 
-## agua-vento-fogo (20)
+## agua-vento-fogo (22)
 
 | nome | dur | pico | loop | origem | descrição |
 |---|---|---|---|---|---|
@@ -54,8 +56,10 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `entrada` | 3.0 s | 0.58 s |  | sonda | Violent atmospheric entry: roaring fiery wind, deep rumble and metal shaking, intense. |
 | `escorre` | 3.48 s | 0.25 s |  | vasa | Water pouring and streaming off a large wreck being lifted from the sea, dripping cascades. |
 | `forja` | 8.0 s | 0.47 s | sim | eiffel | Old blacksmith forge: coal fire roaring, bellows pumping air, crackling embers, no voices. |
+| `janela-carro-vento` | 8.0 s | 4.04 s | sim | aviao | Wind rushing past an open car window at highway speed, steady whoosh with road hum, no music, no voices. |
 | `lancamento` | 3.0 s | 0.76 s |  | vasa | Big wooden ship launched: heavy hull sliding off wooden rails with a deep rumble into the water, large splash  |
 | `mar-agitado` | 12.0 s | 11.43 s | sim | biblioteca (lista de desejos) | Rough sea with big waves crashing and strong wind. No music. |
+| `neblina-vento` | 10.0 s | 1.39 s | sim | torres | Thick fog over a city river: soft eerie wind, muffled distant foghorn once, quiet, no voices, no music. |
 | `rebocador` | 6.0 s | 0.58 s |  | biblioteca (lista de desejos) | Tugboat engine chugging and horn blowing, rough sea waves around. |
 | `tchibum` | 1.48 s | 0.08 s |  | vasa | Cartoon splash: a person and canoe tipping over and falling into water, big splash. |
 | `velas` | 4.0 s | 2.32 s |  | vasa | Large canvas sails flapping and snapping in strong wind, ropes creaking. |
@@ -152,7 +156,7 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `plateia-vaia` | 3.0 s | 0.36 s |  | biblioteca (lista de desejos) | Crowd booing and groaning in disappointment, playful, wordless. |
 | `vivas-multidao` | 4.0 s | 2.8 s |  | biblioteca (lista de desejos) | Excited crowd cheering and hooting in celebration, outdoors, wordless. No music. |
 
-## aviacao (12)
+## aviacao (14)
 
 | nome | dur | pico | loop | origem | descrição |
 |---|---|---|---|---|---|
@@ -160,9 +164,11 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `aviao-helice-passa` | 5.0 s | 2.02 s |  | biblioteca (lista de desejos) | WWII propeller airplane flying past overhead, engine roar doppler fly-by, outdoors. No music. |
 | `bombardeiro-baixo` | 6.0 s | 2.84 s |  | biblioteca (lista de desejos) | Heavy four-engine WWII bomber flying very low over water, deep droning propellers getting closer and passing. |
 | `cabine-aviao` | 12.0 s | 3.04 s | sim | biblioteca (lista de desejos) | Airliner cockpit ambience at cruise: steady engine hum, air flow, soft instrument clicks. No voices. |
+| `decolagem-jato` | 8.0 s | 3.47 s |  | aviao | Large four-engine passenger jet taking off: engines spooling up to full thrust, heavy roar, rumble of wheels o |
 | `estrondo-sonico` | 2.0 s | 0.23 s |  | biblioteca (lista de desejos) | Sonic boom: a sharp double crack-boom of a supersonic aircraft, outdoors, short. |
 | `hidroaviao-agua` | 5.0 s | 0.55 s |  | biblioteca (lista de desejos) | Giant seaplane racing across water with eight propeller engines roaring, spray and splashing hull. |
 | `jato-foguete` | 4.0 s | 1.95 s |  | biblioteca (lista de desejos) | Rocket plane engine igniting and roaring, intense hissing thrust, high altitude. |
+| `jato-longe` | 6.0 s | 1.34 s |  | torres | Large passenger jet airliner passing high overhead in the distance, muffled engine rumble rising and fading, n |
 | `jato-passa` | 4.0 s | 0.99 s |  | biblioteca (lista de desejos) | Fighter jet flying past at high speed, roaring jet engine fly-by with doppler. |
 | `motor-antigo` | 4.0 s | 3.46 s |  | biblioteca (lista de desejos) | Early 1900s small gasoline engine sputtering and clattering, propeller starting to spin. |
 | `motor-apagando` | 4.0 s | 0.39 s |  | biblioteca (lista de desejos) | Jet engine spooling down and shutting off in flight, whine fading to silence. |
@@ -214,7 +220,7 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `pedra-range` | 4.0 s | 0.94 s |  | biblioteca (lista de desejos) | Heavy stone tower grinding and creaking slowly, settling sound. |
 | `plastico-derrete` | 4.0 s | 0.85 s |  | biblioteca (lista de desejos) | Plastic melting and sizzling under intense heat, crackling and bubbling. |
 
-## obras (7)
+## obras (8)
 
 | nome | dur | pico | loop | origem | descrição |
 |---|---|---|---|---|---|
@@ -223,10 +229,11 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `guindaste-obra` | 8.0 s | 3.93 s | sim | biblioteca (lista de desejos) | Construction site: tower crane motor whirring, cables, distant hammering. No voices. |
 | `hidraulico` | 4.0 s | 0.02 s |  | biblioteca (lista de desejos) | Hydraulic pistons extending and retracting, pressurized hiss and mechanical clunks. |
 | `macacos-rosca` | 5.0 s | 3.53 s |  | biblioteca (lista de desejos) | Many screw jacks being turned together, ratcheting metal clicks in unison, wooden beams creaking. |
+| `obra-anos60` | 10.0 s | 8.86 s | sim | torres | 1960s skyscraper construction site: steel beams clanging, distant riveting guns, tower crane motor, wind at he |
 | `rebite-martelo` | 2.48 s | 1.5 s |  | eiffel | Blacksmith riveting: heavy hammer striking a hot iron rivet on a steel beam, three rhythmic metallic blows wit |
 | `solda-noite` | 5.0 s | 2.05 s |  | biblioteca (lista de desejos) | Welding at night: electric arc buzzing and crackling, sparks, quiet city behind. |
 
-## outros (20)
+## outros (21)
 
 | nome | dur | pico | loop | origem | descrição |
 |---|---|---|---|---|---|
@@ -249,4 +256,5 @@ Gerada por `scripts/biblioteca-sfx.py`. Para usar num vídeo novo: no `cues.json
 | `sirene-policia` | 4.0 s | 1.63 s |  | bc | Police car siren wailing and passing by on a city street, doppler, no voices. |
 | `terra-cai` | 2.0 s | 0.24 s |  | bc | Loose dirt and gravel pouring out of a bucket onto a pile on the floor, short, no voices. |
 | `trilha-curiosidade` | 75.0 s | 34.91 s |  | eiffel |  |
+| `trilha-seria` | 75.08 s | 52.71 s |  | torres |  |
 | `tunel-ambiente` | 12.0 s | 7.7 s | sim | bc | Cramped underground tunnel room tone: humming old window air conditioner, faint electrical buzz, distant water |

@@ -407,6 +407,18 @@
   "pico": 8.89,
   "lufs": -14.3
  },
+ "cidade-manha-rio": {
+  "arquivo": "sfx/ambiente/cidade-manha-rio.mp3",
+  "categoria": "ambiente",
+  "descricao": "Early morning across a wide river from a big city: calm water lapping, distant city hum, a few seagulls, light wind, no voices, no music.",
+  "loop": true,
+  "origem": "torres",
+  "md5": "200b94d8dfaf4ec4fe32d5b397d38707",
+  "dur": 12.0,
+  "onset": 0.0,
+  "pico": 3.07,
+  "lufs": -35.4
+ },
  "click-foco": {
   "arquivo": "sfx/graficos-ui/click-foco.mp3",
   "categoria": "graficos-ui",
@@ -539,6 +551,18 @@
   "pico": 0.0,
   "lufs": -18.8
  },
+ "decolagem-jato": {
+  "arquivo": "sfx/aviacao/decolagem-jato.mp3",
+  "categoria": "aviacao",
+  "descricao": "Large four-engine passenger jet taking off: engines spooling up to full thrust, heavy roar, rumble of wheels on the runway, then lifting off and roaring past, no voices.",
+  "loop": false,
+  "origem": "aviao",
+  "md5": "60aeab36f5574270322fe292db15d4a3",
+  "dur": 8.0,
+  "onset": 0.27,
+  "pico": 3.47,
+  "lufs": -8.6
+ },
  "digital-scan": {
   "arquivo": "sfx/outros/digital-scan.mp3",
   "categoria": "outros",
@@ -598,6 +622,18 @@
   "onset": 0.12,
   "pico": 0.52,
   "lufs": -27.7
+ },
+ "escritorio-anos60": {
+  "arquivo": "sfx/ambiente/escritorio-anos60.mp3",
+  "categoria": "ambiente",
+  "descricao": "1960s engineering office: typewriter clacking in the background, pencil scratching on paper, slide rule clicks, quiet room tone, no voices.",
+  "loop": true,
+  "origem": "torres",
+  "md5": "3876e74fff4c98427d18d90fbc3078e1",
+  "dur": 8.0,
+  "onset": 0.0,
+  "pico": 3.48,
+  "lufs": -16.3
  },
  "espaco": {
   "arquivo": "sfx/ambiente/espaco.mp3",
@@ -899,6 +935,18 @@
   "pico": 3.64,
   "lufs": -10.8
  },
+ "janela-carro-vento": {
+  "arquivo": "sfx/agua-vento-fogo/janela-carro-vento.mp3",
+  "categoria": "agua-vento-fogo",
+  "descricao": "Wind rushing past an open car window at highway speed, steady whoosh with road hum, no music, no voices.",
+  "loop": true,
+  "origem": "aviao",
+  "md5": "4a35b1612eab3937b11aca3511a1e847",
+  "dur": 8.0,
+  "onset": 0.0,
+  "pico": 4.04,
+  "lufs": -18.3
+ },
  "jato-foguete": {
   "arquivo": "sfx/aviacao/jato-foguete.mp3",
   "categoria": "aviacao",
@@ -910,6 +958,18 @@
   "onset": 0.0,
   "pico": 1.95,
   "lufs": -3.3
+ },
+ "jato-longe": {
+  "arquivo": "sfx/aviacao/jato-longe.mp3",
+  "categoria": "aviacao",
+  "descricao": "Large passenger jet airliner passing high overhead in the distance, muffled engine rumble rising and fading, no voices.",
+  "loop": false,
+  "origem": "torres",
+  "md5": "964a9b43b4e86e1ccef46a2b07366585",
+  "dur": 6.0,
+  "onset": 0.22,
+  "pico": 1.34,
+  "lufs": -13.4
  },
  "jato-passa": {
   "arquivo": "sfx/aviacao/jato-passa.mp3",
@@ -1175,6 +1235,18 @@
   "pico": 7.09,
   "lufs": -56.9
  },
+ "neblina-vento": {
+  "arquivo": "sfx/agua-vento-fogo/neblina-vento.mp3",
+  "categoria": "agua-vento-fogo",
+  "descricao": "Thick fog over a city river: soft eerie wind, muffled distant foghorn once, quiet, no voices, no music.",
+  "loop": true,
+  "origem": "torres",
+  "md5": "5dfe4a76119dd48f5a981213bc76376d",
+  "dur": 10.0,
+  "onset": 0.0,
+  "pico": 1.39,
+  "lufs": -63.1
+ },
  "neve-cai": {
   "arquivo": "sfx/transicoes/neve-cai.mp3",
   "categoria": "transicoes",
@@ -1186,6 +1258,18 @@
   "onset": 0.0,
   "pico": 0.05,
   "lufs": -12.6
+ },
+ "obra-anos60": {
+  "arquivo": "sfx/obras/obra-anos60.mp3",
+  "categoria": "obras",
+  "descricao": "1960s skyscraper construction site: steel beams clanging, distant riveting guns, tower crane motor, wind at height, no voices, no music.",
+  "loop": true,
+  "origem": "torres",
+  "md5": "9c3409513ee73ab856e7684364a5f629",
+  "dur": 10.0,
+  "onset": 0.0,
+  "pico": 8.86,
+  "lufs": -20.5
  },
  "ouro": {
   "arquivo": "sfx/graficos-ui/ouro.mp3",
@@ -2026,6 +2110,18 @@
   "onset": 0.03,
   "pico": 34.91,
   "lufs": -18.8
+ },
+ "trilha-seria": {
+  "arquivo": "sfx/outros/trilha-seria.mp3",
+  "categoria": "outros",
+  "descricao": "",
+  "loop": false,
+  "origem": "torres",
+  "md5": "bed495099c07fe1ae624de2ed7493050",
+  "dur": 75.08,
+  "onset": 0.56,
+  "pico": 52.71,
+  "lufs": -16.2
  },
  "tunel-ambiente": {
   "arquivo": "sfx/outros/tunel-ambiente.mp3",
