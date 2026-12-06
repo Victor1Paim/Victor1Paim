@@ -1,27 +1,24 @@
 #!/usr/bin/env python3
-"""CTA da legenda (05/12: curto e sempre pro link da bio = quiz; antes: pedido de comentário com palavra-chave). Cada palavra pedida bate com uma palavra-chave do robô
-(scripts/respostas_instagram.json), que responde no direct. Sem público específico (mãe, viagem…) por enquanto: pedido do usuário.
-Uso: python3 scripts/cta_comentario.py AAAA-MM-DD <09h|12h|19h>   → imprime a linha da legenda e a palavra pedida.
-No código: from cta_comentario import escolher; linha, palavra = escolher("2026-12-04", "12h")
+"""CTA da legenda (05/12 noite, pedido do usuário): SÓ DUAS palavras-chave.
+  INGLÊS   = padrão (todo post)       · APRENDER = aulas (Aula do verbo)
+Combina com o clipe do fim dos vídeos (assets/cta_produto/cta_comenta_ingles.mp4 / cta_comenta_aprender.mp4)
+e com o robô (scripts/respostas_instagram.json, regra "aprender" pega "ingl" e "aprender"), que manda o teste no direct.
+Uso: python3 scripts/cta_comentario.py AAAA-MM-DD <slot> [aula]  → imprime a linha da legenda e a palavra.
 """
 import sys
-from datetime import date
 
-VARIACOES = [   # 05/12 (pedido do usuário): CTA CURTO, sempre pro LINK DA BIO (quiz). Sem "comenta X que te mando no direct".
-    ("BIO", "🎯 Descubra onde você trava no inglês: teste de 1 minuto no link da bio!"),
-    ("BIO", "👉 Faz o teste rápido no link da bio e descobre o jeito mais fácil pra você."),
-    ("BIO", "📲 Teste de 1 minuto pra destravar seu inglês: link na bio!"),
-]
-SLOTS = {"09h": 0, "12h": 2, "19h": 4}   # deslocamentos diferentes: os 3 posts do dia nunca pedem a mesma palavra
+LINHAS = {
+    "INGLÊS": '💬 Quer aprender inglês? Comenta "INGLÊS" aqui embaixo que eu te mando no direct o teste de 1 minuto!',
+    "APRENDER": '💬 Quer aprender inglês do jeito fácil? Comenta "APRENDER" aqui embaixo que eu te mando no direct!',
+}
 
 
-def escolher(data, slot):
-    n = date.fromisoformat(data).toordinal()
-    palavra, linha = VARIACOES[(n + SLOTS.get(slot, 0)) % len(VARIACOES)]
-    return linha, palavra
+def escolher(data=None, slot=None, aula=False):
+    palavra = "APRENDER" if aula else "INGLÊS"
+    return LINHAS[palavra], palavra
 
 
 if __name__ == "__main__":
-    linha, palavra = escolher(sys.argv[1], sys.argv[2])
+    linha, palavra = escolher(aula="aula" in sys.argv[3:])
     print(linha)
     print("palavra:", palavra)

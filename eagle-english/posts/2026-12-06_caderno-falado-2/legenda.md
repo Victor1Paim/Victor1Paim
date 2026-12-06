@@ -4,7 +4,7 @@
 ```
 14 frases em inglês pra usar dentro de casa 🏠🇺🇸 Repete comigo!
 
-👉 Faz o teste rápido no link da bio e descobre o jeito mais fácil pra você.
+💬 Quer aprender inglês? Comenta "INGLÊS" aqui embaixo que eu te mando no direct o teste de 1 minuto!
 Salva pra treinar depois 📌
 
 

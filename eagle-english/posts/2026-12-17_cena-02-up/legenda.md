@@ -4,7 +4,7 @@
 ```
 Ele NÃO desiste de ajudar 😂🎈 E de quebra ensina a oferecer ajuda em inglês!
 
-🎯 Descubra onde você trava no inglês: teste de 1 minuto no link da bio!
+💬 Quer aprender inglês? Comenta "INGLÊS" aqui embaixo que eu te mando no direct o teste de 1 minuto!
 
 
 🎥 Créditos: cena de Up: Altas Aventuras (Disney/Pixar).

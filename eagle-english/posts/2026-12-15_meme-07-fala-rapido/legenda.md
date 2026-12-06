@@ -4,7 +4,7 @@
 ```
 Ele falou TUDO isso em 3 segundos 😵🇺🇸 E você, entendeu alguma coisa?
 
-👉 Faz o teste rápido no link da bio e descobre o jeito mais fácil pra você.
+💬 Quer aprender inglês? Comenta "INGLÊS" aqui embaixo que eu te mando no direct o teste de 1 minuto!
 
 
 🎥 Créditos: cena de série (autor original).

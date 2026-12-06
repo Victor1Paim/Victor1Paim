@@ -118,21 +118,20 @@ Idioma com o usuário: português do Brasil, direto e curto. Trabalhar dentro de
 - Variantes: `pc_mae`, `pc_ja_tentou`, `pc_viagem`, `pc_nao_so_prova` — **diferentes nos 2 vídeos do dia**.
 - Meme já tem a faixa do produto (não anexar CTA). Cena que ensina já termina na imagem cheia do produto (não anexar CTA).
 
-### Legenda (todo post) — CTA NOVO (05/12/2026, pedido do usuário; manda sobre as regras antigas de CTA)
-**CTA sempre CURTO e sempre pro LINK DA BIO, que leva ao QUIZ.** Nada de "comenta X que te mando no direct" e nada das
-linhas longas pc_* por público. Estrutura: 1 linha do tema · 1 pedido de engajamento DO CONTEÚDO (autoteste, "comenta sua
-idade em inglês", "segue pra parte 2") · 1 linha de CTA curto · 5 hashtags.
-- CTA curto (rodízio por `python3 scripts/cta_comentario.py <data> <slot>`):
-  "🎯 Descubra onde você trava no inglês: teste de 1 minuto no link da bio!" ·
-  "👉 Faz o teste rápido no link da bio e descobre o jeito mais fácil pra você." ·
-  "📲 Teste de 1 minuto pra destravar seu inglês: link na bio!"
-- Comentário fixado: dica curta + pergunta do conteúdo; pode fechar com "Teste de 1 minuto no link da bio 👆".
-- Fim do vídeo: CTA de engajamento curto; se couber, 2ª linha na tela "🎯 Teste no link da bio". Sem clipe de produto.
-- Stories: adesivo de link SEMPRE pro quiz (não mais para a oferta).
-- Bio do Instagram (o usuário atualiza): link 1 = quiz `https://eagle-viagem.vercel.app/?utm_source=instagram&utm_medium=bio&utm_campaign=bio`
+### Legenda e fim do vídeo — CTA DE COMENTÁRIO, SÓ 2 PALAVRAS (05/12/2026 noite, aprovado pelo usuário; manda sobre todas as regras antigas de CTA)
+**Só duas palavras-chave:** "INGLÊS" (padrão, todo post) e "APRENDER" (Aula do verbo). O robô (`scripts/respostas_instagram.json`,
+regra "aprender" com "ingl") manda o teste de 1 minuto no direct.
+- **Fim de TODO vídeo:** clipe do personagem na sala com lousa verde ("Ei, você aí! Quer aprender…? Então comenta … aqui embaixo
+  que eu te mando no direct o teste de um minuto!"): `python3 scripts/montar_cta_produto.py anexar posts/<post> comenta_ingles`
+  (aulas: `comenta_aprender`). ~9–10 s, guarda o original em video/final_sem_cta.mp4. Sem clipe de produto/preço.
+- **Legenda:** 1 linha do tema · 1 pedido do conteúdo (opcional) · linha do CTA (`python3 scripts/cta_comentario.py <data> <slot> [aula]`) · 5 hashtags:
+  INGLÊS: 💬 Quer aprender inglês? Comenta "INGLÊS" aqui embaixo que eu te mando no direct o teste de 1 minuto!
+  APRENDER: 💬 Quer aprender inglês do jeito fácil? Comenta "APRENDER" aqui embaixo que eu te mando no direct!
+- Carrossel: mesma linha INGLÊS na legenda.
+- Revisão de comentários/directs de **30 em 30 min** (8h–22h).
+- Stories: adesivo de link sempre pro quiz. Bio: link 1 = quiz `https://eagle-viagem.vercel.app/?utm_source=instagram&utm_medium=bio&utm_campaign=bio`
   · link 2 = teste da fé `https://eagle-viagem.vercel.app/fe-teste?utm_source=instagram&utm_medium=bio&utm_campaign=bio`.
-- O robô de palavras-chave (seção 7) continua respondendo quem comentar, mas os posts não pedem mais palavra-chave.
-- Legendas de 06/12 em diante já trocadas (05/12). Posts antigos ficam como foram postados.
+- Aplicado em 06/12 (caderno-falado-2, confunda-2, erro-comum-1, aula17 = APRENDER), 10/12 cena-01, 15/12 meme-07, 17/12 cena-02.
 
 ---
 

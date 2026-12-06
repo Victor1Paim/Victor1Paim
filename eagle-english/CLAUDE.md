@@ -494,3 +494,7 @@ em posts/anuncios-material-1 e anuncios-fe-1/ANUNCIOS.md). Ligar só com "aprova
 CTA sempre curto e sempre para o LINK DA BIO (quiz). Sem "comenta X que te mando no direct" e sem as linhas pc_* por público.
 Detalhes e frases na skill (seção "Legenda (todo post) — CTA NOVO"). `scripts/cta_comentario.py` agora devolve só as 3 frases curtas.
 Bio: link 1 = quiz, link 2 = teste da fé (com utm_medium=bio). Stories: adesivo sempre pro quiz. Legendas de 06/12 em diante trocadas.
+
+## CTA DE COMENTÁRIO — SÓ 2 PALAVRAS (05/12/2026 noite, aprovado; manda sobre "CTA NOVO" acima)
+"INGLÊS" (padrão) e "APRENDER" (aulas). Clipe no fim de todo vídeo (`montar_cta_produto.py anexar <post> comenta_ingles|comenta_aprender`)
++ linha na legenda (`cta_comentario.py`). Robô responde no direct com o teste. Revisão de comentários de 30 em 30 min. Detalhes na skill.

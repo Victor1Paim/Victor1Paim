@@ -4,7 +4,7 @@
 ```
 5 palavras que parecem português, mas enganam 😅🇺🇸
 
-👉 Faz o teste rápido no link da bio e descobre o jeito mais fácil pra você.
+💬 Quer aprender inglês? Comenta "INGLÊS" aqui embaixo que eu te mando no direct o teste de 1 minuto!
 
 
 #inglesparabrasileiros #falsoscognatos #inglesfacil #aprenderingles #dicasdeingles

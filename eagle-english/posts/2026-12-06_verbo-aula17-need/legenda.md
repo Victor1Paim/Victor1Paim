@@ -4,7 +4,7 @@
 ```
 Aula 17 de 100: o verbo NEED 🇺🇸
 
-👉 Faz o teste rápido no link da bio e descobre o jeito mais fácil pra você.
+💬 Quer aprender inglês do jeito fácil? Comenta "APRENDER" aqui embaixo que eu te mando no direct!
 Segue pra não perder a próxima aula 👇
 
 

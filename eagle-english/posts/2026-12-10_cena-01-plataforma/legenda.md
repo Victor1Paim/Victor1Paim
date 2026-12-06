@@ -4,7 +4,7 @@
 ```
 "Excuse me, can you tell me where…?" 🚂🇺🇸 A frase que salva qualquer viagem!
 
-📲 Teste de 1 minuto pra destravar seu inglês: link na bio!
+💬 Quer aprender inglês? Comenta "INGLÊS" aqui embaixo que eu te mando no direct o teste de 1 minuto!
 
 
 🎥 Créditos: cena de Harry Potter e a Pedra Filosofal (Warner Bros.).
