@@ -1,0 +1,249 @@
+{
+ "dir": "public",
+ "cues": [
+  {
+   "s": "torres2/sfx/trilha-seria",
+   "t": 0,
+   "alvo": -29,
+   "fi": 1.0,
+   "fo": 2.5,
+   "fim": 69.0,
+   "_": "trilha séria contínua"
+  },
+  {
+   "s": "torres2/sfx/cidade-manha-rio",
+   "t": 0,
+   "alvo": -34,
+   "fi": 0.3,
+   "fo": 0.4,
+   "fim": 6.6,
+   "_": "Manhattan, fumaça"
+  },
+  {
+   "s": "torres2/sfx/reverse-whoosh",
+   "t": 5.08,
+   "alvo": -33,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "whip"
+  },
+  {
+   "s": "torres2/sfx/incendio-andar",
+   "t": 6.6,
+   "alvo": -31,
+   "fi": 0.3,
+   "fo": 0.3,
+   "fim": 14.6,
+   "_": "andar em chamas"
+  },
+  {
+   "s": "torres2/sfx/placas-soltam",
+   "t": 11.4,
+   "alvo": -24,
+   "fi": 0.01,
+   "fo": 0.5,
+   "_": "a camada é arrancada",
+   "destaque": true,
+   "baixa": -6
+  },
+  {
+   "s": "torres2/sfx/incendio-andar",
+   "t": 14.6,
+   "alvo": -36,
+   "fi": 0.2,
+   "fo": 0.3,
+   "fim": 19.0,
+   "_": "diagrama: andares acendem"
+  },
+  {
+   "s": "torres2/sfx/reverse-whoosh",
+   "t": 14.88,
+   "alvo": -33,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "whip"
+  },
+  {
+   "s": "torres2/sfx/sinal",
+   "t": 15.0,
+   "alvo": -31,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "andares acendem"
+  },
+  {
+   "s": "torres2/sfx/incendio-andar",
+   "t": 19.0,
+   "alvo": -31,
+   "fi": 0.2,
+   "fo": 0.3,
+   "fim": 24.2,
+   "_": "o aço esquenta"
+  },
+  {
+   "s": "torres2/sfx/ferro-esquenta",
+   "t": 19.6,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.6,
+   "_": "600 graus"
+  },
+  {
+   "s": "torres2/sfx/rebite-martelo",
+   "t": 22.45,
+   "alvo": -31,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "metade da força (barras)"
+  },
+  {
+   "s": "torres2/sfx/reverse-whoosh",
+   "t": 24.58,
+   "alvo": -33,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "whip"
+  },
+  {
+   "s": "torres2/sfx/aco-cede",
+   "t": 26.6,
+   "alvo": -24,
+   "fi": 0.05,
+   "fo": 0.8,
+   "_": "pisos cedem e puxam a fachada"
+  },
+  {
+   "s": "torres2/sfx/vento-inverno",
+   "t": 30.3,
+   "alvo": -36,
+   "fi": 0.3,
+   "fo": 0.2,
+   "fim": 33.7,
+   "_": "a cidade, antes do corte"
+  },
+  {
+   "s": "torres2/sfx/tick-tock",
+   "t": 37.0,
+   "alvo": -33,
+   "fi": 0.05,
+   "fo": 0.4,
+   "fim": 41.3,
+   "_": "os minutos"
+  },
+  {
+   "s": "torres2/sfx/vento-inverno",
+   "t": 41.3,
+   "alvo": -35,
+   "fi": 0.5,
+   "fo": 0.6,
+   "fim": 46.1,
+   "_": "memorial à noite"
+  },
+  {
+   "s": "torres2/sfx/cidade-manha-rio",
+   "t": 46.1,
+   "alvo": -37,
+   "fi": 0.4,
+   "fo": 0.4,
+   "fim": 57.3,
+   "_": "o prédio de hoje"
+  },
+  {
+   "s": "torres2/sfx/reverse-whoosh",
+   "t": 46.23,
+   "alvo": -33,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "whip"
+  },
+  {
+   "s": "torres2/sfx/pop",
+   "t": 47.6,
+   "alvo": -29,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "+1 ESCADA"
+  },
+  {
+   "s": "torres2/sfx/pop",
+   "t": 50.25,
+   "alvo": -29,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "ELEVADOR"
+  },
+  {
+   "s": "torres2/sfx/pop",
+   "t": 51.6,
+   "alvo": -29,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "SINAL"
+  },
+  {
+   "s": "torres2/sfx/pop",
+   "t": 54.25,
+   "alvo": -29,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "PROTEÇÃO"
+  },
+  {
+   "s": "torres2/sfx/cidade-manha-rio",
+   "t": 57.3,
+   "alvo": -34,
+   "fi": 0.4,
+   "fo": 1.5,
+   "fim": 69.0,
+   "_": "amanhecer, as torres"
+  },
+  {
+   "s": "torres2/sfx/suspense",
+   "t": 60.9,
+   "alvo": -27,
+   "fi": 0.02,
+   "fo": 0.8,
+   "_": "O FOGO DERRUBOU"
+  },
+  {
+   "s": "torres2/sfx/whoosh-sobe",
+   "t": 62.2,
+   "alvo": -26,
+   "fi": 0.02,
+   "fo": 0.3,
+   "_": "CTA entra"
+  },
+  {
+   "s": "torres2/sfx/cta-curte",
+   "t": 64.6,
+   "alvo": -26,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "chip O IMPACTO"
+  },
+  {
+   "s": "torres2/sfx/cta-curte",
+   "t": 65.72,
+   "alvo": -26,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "chip O FOGO"
+  },
+  {
+   "s": "torres2/sfx/pop",
+   "t": 67.2,
+   "alvo": -29,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "comenta"
+  },
+  {
+   "s": "torres2/sfx/cta-segue",
+   "t": 67.5,
+   "alvo": -27,
+   "fi": 0,
+   "fo": 0.2,
+   "_": "ícone"
+  }
+ ]
+}

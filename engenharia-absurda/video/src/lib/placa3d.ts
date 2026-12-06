@@ -10,7 +10,10 @@ const texto = (linhas: string[], cor: string, fundo: string, w = 1024, h = 512) 
   g.fillStyle = cor; g.textAlign = "center"; g.textBaseline = "middle";
   const tam = linhas.length > 1 ? h * 0.34 : h * 0.56;
   linhas.forEach((l, i) => {
-    g.font = `800 ${i === 0 ? tam : tam * 0.62}px Montserrat, sans-serif`;
+    let px = i === 0 ? tam : tam * 0.62;
+    g.font = `800 ${px}px Montserrat, sans-serif`;
+    const larg = g.measureText(l).width;
+    if (larg > w * 0.88) { px *= (w * 0.88) / larg; g.font = `800 ${px}px Montserrat, sans-serif`; }   // cabe na placa
     g.fillText(l, w / 2, linhas.length > 1 ? h * (0.36 + i * 0.36) : h / 2);
   });
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
@@ -19,13 +22,13 @@ const texto = (linhas: string[], cor: string, fundo: string, w = 1024, h = 512) 
 
 export class Placa3D {
   grupo = new THREE.Group();
-  constructor(linhas: string[], largura: number, altura: number, moldura: THREE.Material, cor = "#ffc21a", fundo = "#1f2a44") {
+  constructor(linhas: string[], largura: number, altura: number, moldura: THREE.Material, cor = "#ffc21a", fundo = "#1f2a44", postes = true) {
     const prof = largura * 0.05, borda = largura * 0.04;
     const caixa = new THREE.Mesh(new THREE.BoxGeometry(largura + borda * 2, altura + borda * 2, prof), moldura);
-    const face = new THREE.Mesh(new THREE.PlaneGeometry(largura, altura), new THREE.MeshBasicMaterial({ map: texto(linhas, cor, fundo), toneMapped: false }));
+    const face = new THREE.Mesh(new THREE.PlaneGeometry(largura, altura), new THREE.MeshBasicMaterial({ map: texto(linhas, cor, fundo, 1024, Math.round(1024 * altura / largura)), toneMapped: false }));
     face.position.z = prof / 2 + 0.001 * largura;
     const poste = (x: number) => { const p = new THREE.Mesh(new THREE.BoxGeometry(borda, altura * 1.4, borda), moldura); p.position.set(x, -altura * 1.1, -prof * 0.2); return p; };
-    this.grupo.add(caixa, face, poste(-largura * 0.35), poste(largura * 0.35));
+    this.grupo.add(caixa, face); if (postes) this.grupo.add(poste(-largura * 0.35), poste(largura * 0.35));
     this.grupo.visible = false;
   }
 

@@ -10,6 +10,7 @@ import { Gimli, GIMLI_FRAMES } from "./videos/gimli/Gimli";
 import { Eiffel006, EIFFEL_FRAMES } from "./videos/eiffel/Eiffel";
 import { Torres1, TORRES1_FRAMES } from "./videos/torres/Torres";
 import { Aviao008, AVIAO_FRAMES } from "./videos/aviao/Aviao";
+import { Torres2, TORRES2_FRAMES } from "./videos/torres2/Torres2";
 import { Bc1, Bc2, BC1_FRAMES, BC2_FRAMES } from "./videos/bc/Bc";
 import { TransicoesDemo, TRANS_DEMO_FRAMES } from "./lib/Transicoes";
 import { useCurrentFrame } from "remotion";
@@ -26,6 +27,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="BcParte1" component={Bc1} durationInFrames={BC1_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="BcParte2" component={Bc2} durationInFrames={BC2_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Aviao008" component={Aviao008} durationInFrames={AVIAO_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="Torres007b" component={Torres2} durationInFrames={TORRES2_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Torres007a" component={Torres1} durationInFrames={TORRES1_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Eiffel006" component={Eiffel006} durationInFrames={EIFFEL_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Gimli004" component={Gimli} durationInFrames={GIMLI_FRAMES} fps={30} width={1080} height={1920} />
