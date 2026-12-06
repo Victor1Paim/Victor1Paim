@@ -33,6 +33,21 @@ estudos com amostra ou hipóteses de produção, e o relatório diz isso. Aqui: 
 13. **Frequência e horário:** 3 vídeos por semana em cada plataforma; testar 12h–14h e 18h–22h (Brasília),
     alternando dia e faixa; depois de 8–12 posts, seguir o analytics do próprio público.
 
+## Checklist de roteiro (referência 5: "20 coisas pra pedir no roteiro", recebida em 06/12/2026)
+Já cobertos acima: gancho em ≤5 s, frases curtas, um assunto por bloco, números concretos, tom de conversa, fonte de
+cada fato, fechar com pergunta. **Novos para os curtos:**
+- **Títulos antes do texto:** escrever 3–5 opções de título/gancho e escolher uma antes de redigir o roteiro.
+- **Entregar um pedaço da promessa cedo (até ~10 s):** um dado concreto do "como" logo no começo, sem resolver tudo.
+- **Pergunta que só se responde no fim:** uma lacuna explícita aberta no começo e fechada no payoff.
+- **Vilão claro:** nomear o antagonista; na engenharia ele é a força, o erro ou a restrição (o vento, a conta de
+  unidades, o calor, o prazo).
+- **Mostrar antes de explicar:** a imagem chega ~0,3–0,5 s antes da frase que a explica.
+- **Um fato raro por vídeo** (nos longos, um por minuto): algo que quase ninguém sabe, com fonte.
+- **Cortar ~20% do rascunho final** antes de gerar a voz.
+- **Puxar o próximo vídeo:** terminar apontando para a parte 2 ou para um vídeo relacionado do canal.
+Só para os vídeos longos do YouTube (quando começarem): zero introdução, nova promessa a cada ~90 s, virada forte no
+meio (~min 13 num vídeo de ~25 min), clímax guardado para o final.
+
 ## Testar (um fator por vez, 3+ observações por variante)
 - **Legenda:** 1 palavra (atual) x blocos de 2–5 palavras com a palavra-chave destacada.
 - **Gancho:** consequência visual x pergunta/contradição (bancos no relatório; 20 moldes).
