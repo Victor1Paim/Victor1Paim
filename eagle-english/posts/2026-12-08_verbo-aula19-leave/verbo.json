@@ -1,0 +1,234 @@
+{
+ "aula": 19,
+ "verbo": "LEAVE",
+ "significado": "SAIR / DEIXAR",
+ "fundo_inicio": 43,
+ "pronuncias": {
+  "LEAVE": "lív",
+  "LEFT": "léft",
+  "I leave at six.": "ái lív ét síks",
+  "Leave it there.": "lív it dér",
+  "She left early.": "xí léft ârli"
+ },
+ "passos": [
+  {
+   "pt": "pt1",
+   "caixas": [
+    [
+     "1 verbo por dia",
+     "am",
+     "min"
+    ],
+    [
+     "100 dias seguidos",
+     "vm"
+    ]
+   ],
+   "bloco": 1
+  },
+  {
+   "pt": "pt2",
+   "bloco": 1
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "LEAVE",
+     "am",
+     "g"
+    ],
+    [
+     "lív",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt3",
+   "caixas": [
+    [
+     "LEAVE",
+     "am",
+     "g"
+    ],
+    [
+     "lív",
+     "pr"
+    ],
+    [
+     "SAIR / DEIXAR",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "LEAVE",
+     "am",
+     "g"
+    ],
+    [
+     "lív",
+     "pr"
+    ],
+    [
+     "SAIR / DEIXAR",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt4",
+   "bloco": 1
+  },
+  {
+   "pt": "pt5",
+   "caixas": [
+    [
+     "Eu saio às seis",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en2",
+   "vezes": 2,
+   "caixas": [
+    [
+     "I leave at six.",
+     "am"
+    ],
+    [
+     "ái lív ét síks",
+     "pr"
+    ],
+    [
+     "Eu saio às seis",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt6",
+   "bloco": 1
+  },
+  {
+   "pt": "pt7",
+   "caixas": [
+    [
+     "Deixa aí.",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en3",
+   "vezes": 2,
+   "caixas": [
+    [
+     "Leave it there.",
+     "am"
+    ],
+    [
+     "lív it dér",
+     "pr"
+    ],
+    [
+     "Deixa aí.",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt8",
+   "bloco": 1
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "LEFT",
+     "am",
+     "g"
+    ],
+    [
+     "léft",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt9",
+   "caixas": [
+    [
+     "LEFT",
+     "am",
+     "g"
+    ],
+    [
+     "léft",
+     "pr"
+    ],
+    [
+     "PASSADO DE LEAVE",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "LEFT",
+     "am",
+     "g"
+    ],
+    [
+     "léft",
+     "pr"
+    ],
+    [
+     "PASSADO DE LEAVE",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt10",
+   "bloco": 1
+  },
+  {
+   "en": "en5",
+   "vezes": 2,
+   "caixas": [
+    [
+     "She left early.",
+     "am"
+    ],
+    [
+     "xí léft ârli",
+     "pr"
+    ],
+    [
+     "Ela saiu cedo.",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt11",
+   "fim": "SEGUE ✅\nE COMENTA\n“APRENDER”",
+   "bloco": 1
+  }
+ ]
+}

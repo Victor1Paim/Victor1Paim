@@ -1,0 +1,234 @@
+{
+ "aula": 18,
+ "verbo": "FIND",
+ "significado": "ACHAR / ENCONTRAR",
+ "fundo_inicio": 43,
+ "pronuncias": {
+  "FIND": "fáind",
+  "FOUND": "fáund",
+  "I can't find my keys.": "ái ként fáind mái kíz",
+  "You'll find it.": "iúl fáind it",
+  "I found it!": "ái fáund it"
+ },
+ "passos": [
+  {
+   "pt": "pt1",
+   "caixas": [
+    [
+     "1 verbo por dia",
+     "am",
+     "min"
+    ],
+    [
+     "100 dias seguidos",
+     "vm"
+    ]
+   ],
+   "bloco": 1
+  },
+  {
+   "pt": "pt2",
+   "bloco": 1
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "FIND",
+     "am",
+     "g"
+    ],
+    [
+     "fáind",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt3",
+   "caixas": [
+    [
+     "FIND",
+     "am",
+     "g"
+    ],
+    [
+     "fáind",
+     "pr"
+    ],
+    [
+     "ACHAR / ENCONTRAR",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "FIND",
+     "am",
+     "g"
+    ],
+    [
+     "fáind",
+     "pr"
+    ],
+    [
+     "ACHAR / ENCONTRAR",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt4",
+   "bloco": 1
+  },
+  {
+   "pt": "pt5",
+   "caixas": [
+    [
+     "Não acho minhas chaves",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en2",
+   "vezes": 2,
+   "caixas": [
+    [
+     "I can't find my keys.",
+     "am"
+    ],
+    [
+     "ái ként fáind mái kíz",
+     "pr"
+    ],
+    [
+     "Não acho minhas chaves",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt6",
+   "bloco": 1
+  },
+  {
+   "pt": "pt7",
+   "caixas": [
+    [
+     "Você vai achar.",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en3",
+   "vezes": 2,
+   "caixas": [
+    [
+     "You'll find it.",
+     "am"
+    ],
+    [
+     "iúl fáind it",
+     "pr"
+    ],
+    [
+     "Você vai achar.",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt8",
+   "bloco": 1
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "FOUND",
+     "am",
+     "g"
+    ],
+    [
+     "fáund",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt9",
+   "caixas": [
+    [
+     "FOUND",
+     "am",
+     "g"
+    ],
+    [
+     "fáund",
+     "pr"
+    ],
+    [
+     "PASSADO DE FIND",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "FOUND",
+     "am",
+     "g"
+    ],
+    [
+     "fáund",
+     "pr"
+    ],
+    [
+     "PASSADO DE FIND",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt10",
+   "bloco": 1
+  },
+  {
+   "en": "en5",
+   "vezes": 2,
+   "caixas": [
+    [
+     "I found it!",
+     "am"
+    ],
+    [
+     "ái fáund it",
+     "pr"
+    ],
+    [
+     "Achei!",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt11",
+   "fim": "SEGUE ✅\nE COMENTA\n“APRENDER”",
+   "bloco": 1
+  }
+ ]
+}

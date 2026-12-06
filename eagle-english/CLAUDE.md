@@ -511,3 +511,7 @@ anúncio). Usar com adesivo LINK pra /oferta (utm_campaign=story_parcela). Nunca
 - **06/12 (~10h30, "aprovado anúncios"):** Audience Network removida dos 2 conjuntos (publisher_platforms = facebook, instagram, messenger;
   todas as posições dessas plataformas). Motivo: nas 1ªs ~10 h, 93% do gasto (R$ 24 de R$ 26) foi pra AN com CTR 25–50% (clique acidental),
   1 InitiateCheckout em 73 cliques. API: limite de 1 alteração a cada 30 s; posições "video_feeds" e "explore" do IG estão obsoletas na v21.
+
+
+## 2 REELS POR DIA (06/12)
+Pedido do usuário: "eu não quero apenas um Reels por dia… pelo menos 2… adianta os dias". Grade: 9h Reel de aula/estoque (Aula do verbo continua: 18 FIND 07/12, 19 LEAVE 08/12, depois PUT, BUY, EAT…) + 18h30 Reel do formato de teste. Sempre manter ≥ 2 dias produzidos à frente. Aula nova: copiar modelo da Aula 17 (falas/verbo.json) e anexar `comenta_aprender`.

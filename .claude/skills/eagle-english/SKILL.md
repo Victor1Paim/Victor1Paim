@@ -38,7 +38,9 @@ Idioma com o usuário: português do Brasil, direto e curto. Trabalhar dentro de
 
 > **SEMANA DE TESTE 06–12/12 (plano do Muse, aceito em 05/12) — manda sobre a grade abaixo até 12/12:**
 > 1 Reel por dia às **18h30**, ~50 s (teto 55 s), **1 ideia por Reel**, pronúncia escrita na tela no 1º segundo.
-> Sem carrossel, sem Aula, nunca 2 posts no mesmo dia. Stories do produto seguem às 12h. Roteiro de cada dia em
+> **REGRA NOVA (06/12, pedido do usuário): MÍNIMO 2 REELS POR DIA, sempre.** 9h = Reel de aula/estoque (Aula do verbo
+> com clipe APRENDER, caderno falado, cena, meme) + 18h30 = Reel do formato de teste (clipe INGLÊS). Produzir dias
+> adiantados (fila em segundo plano). Sem carrossel. Stories do produto seguem às 12h. Roteiro de cada dia em
 > `docs/CALENDARIO.md` (erro comum · escola × vida real · pares mínimos · imigração · tradução literal · TOP 5 · Natal).
 > Montagem: `montar_verbo.py` com `"selo"` (ex.: "ERRO COMUM 1/3") e `"capa"` próprios (modelo
 > `posts/2026-12-06_erro-comum-1-idade`); TOP 5 pode usar `montar_lista12.py` com `"decrescente"`. Sem clipe de produto.
