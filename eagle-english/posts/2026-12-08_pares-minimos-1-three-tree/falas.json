@@ -1,0 +1,15 @@
+{
+ "vozes": {"pt": "Achird", "en": "Achird"},
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {"id": "gancho", "lingua": "pt", "tipo_gancho": "curiosidade", "texto": "Três ou árvore? Em inglês, essas duas soam quase iguais. Seu ouvido acerta?"},
+  {"id": "e1", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "Three."},
+  {"id": "p2", "lingua": "pt", "texto": "Three, o número três: a ponta da língua entre os dentes, e sopra."},
+  {"id": "e2", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "Tree."},
+  {"id": "p3", "lingua": "pt", "texto": "Tree, árvore: a língua não encosta nos dentes."},
+  {"id": "p4", "lingua": "pt", "texto": "Agora o teste. Ouve e responde de cabeça: three ou tree?"},
+  {"id": "e3", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "Three trees."},
+  {"id": "p5", "lingua": "pt", "texto": "E as respostas: um, tree. Dois, three. E o três: three trees, três árvores."},
+  {"id": "p6", "lingua": "pt", "texto": "Acertou? Comenta acertei ou errei!"}
+ ]
+}
