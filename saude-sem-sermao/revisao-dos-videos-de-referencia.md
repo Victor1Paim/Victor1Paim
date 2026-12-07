@@ -21,3 +21,13 @@ Os anexos entregam áudio misturado. A medição confirma volumes integrados pr�
 - Entram a colher, a tigela e a dica de aveia numa troca clara de plano. O texto destaca “beta-glucana” e “pode ajudar a reduzir o LDL”.
 - No plano animado definitivo, manter eixo e câmera estáveis, animar a inclinação da jarra e a queda da água com continuidade física e preservar largura e posição do inserto. A aveia entra em cena separada.
 - O animatic usa dois quadros fotorrealistas originais da Tia Rose, reenquadramentos, narração Gemini e efeitos locais. Mostra composição e montagem. O movimento da mão e do líquido dentro do plano ainda exige geração de vídeo ou filmagem.
+
+## Direção definitiva do teste UGC
+
+A Tia Rose é a apresentadora em cena. Sua fala em português brasileiro deve acompanhar os movimentos de lábios, olhos e mãos. A demonstração acontece enquanto ela fala, com gestos contínuos e objetos reagindo de forma crível. O animatic anterior serve apenas para consultar a composição.
+
+1. **Cozinha, plano médio, cerca de 6 s.** Tia Rose olha para a lente, inclina a jarra e diz “Tá vendo onde a água tem menos espaço pra passar? Olha aqui.” A água corre pela maquete com a restrição fixa. Ela indica o ponto com a mão livre e aproxima essa mão da câmera no final.
+2. **Bancada de preparo, cerca de 6 s.** Cortar durante o gesto e retomar a mão no mesmo sentido, desta vez descendo a colher sobre o iogurte. Ela alterna o olhar entre lente e tigela e diz “E a aveia? A fibra dela pode ajudar a baixar o LDL com o consumo regular.”
+3. **Mesa junto à janela, cerca de 5 s.** A câmera acompanha a tigela chegando à mesa. Tia Rose conclui olhando para a lente, com a tigela visível: “Bota um pouco no iogurte com fruta. Como você prefere comer aveia?”
+
+Usar o retrato de identidade em todos os planos e manter camiseta verde-sálvia, cabelo e argolas. Para o primeiro render, gerar apenas o plano 1 com movimento da jarra, mão e água, além de fala sincronizada. Confirmar esses pontos antes de gastar com os demais planos. A prioridade do teste é parecer um vídeo gravado pela Tia Rose no celular, com som de bancada discreto e legendas curtas.
