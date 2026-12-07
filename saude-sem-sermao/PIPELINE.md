@@ -11,7 +11,19 @@
 | legenda, trilha, efeitos, montagem | Remotion do projeto (`engenharia-absurda/video`: `Legenda`, `mix-sfx.py`, biblioteca de 201 sons, faster-whisper para os tempos) ou CapCut | ok (adaptar uma composição "UGC": clipes em sequência + legenda) |
 | CTA automático por DM | ManyChat (Instagram) | quando houver material a entregar |
 | publicação | rótulo de IA ligado; fontes na legenda | — |
-Higgsfield fica fora (regra do projeto).
+## Fluxo testado em 07/12/2026 (vídeo `testes/teste-001-acucar-na-lata.mp4`, 13,5 s)
+1. **Voz:** Gemini TTS `gemini-2.5-pro-preview-tts`, voz **Kore** (a mais fiel na transcrição; Aoede trocou palavras),
+   instrução "mulher carioca de 41 anos, calorosa…"; o texto inteiro numa tomada só e cortado por plano (faster-whisper).
+2. **Quadros:** `scripts/gerar-imagem.py` com rosto + look + cenário da pasta `persona/referencias/` (rosto fiel nos 3).
+3. **Animação (Higgsfield):** Seedance 2.5, `mode: omni_reference`, `start_image` = quadro, `audio_references` = voz do
+   plano, 5 s, 9:16, 720p → **35 créditos** (volta 50 % de cashback). Ele faz a transformação muito bem (refrigerante
+   virando cubos de açúcar), mas fala com a **voz dele**.
+4. **Voz fixa na boca:** Sync Lipsync 3 (`sync_so`) com a voz Kore, só no trecho da fala (`segments`), `sync_mode: cut_off`
+   → **~18 créditos** por plano. O resto do plano (o efeito) fica intocado.
+5. **Montagem:** `scripts/montar.py plano.json saida.mp4` (cortes, legenda palavra a palavra em mostarda, selo
+   "demonstração ilustrativa", efeitos ElevenLabs, trilha ElevenLabs Music a −27 dB, −14 LUFS).
+Custo do teste: 3 × 35 + 3 × 18 ≈ 160 créditos (≈ 105 líquidos com o cashback). Rede do ambiente: liberar
+`upload.higgsfield.ai`, `d2ol7oe51mr4n9.cloudfront.net` e `d8j0ntlcm91z4.cloudfront.net`.
 
 ## Passo a passo de um episódio
 1. **Pauta → roteiro** (`roteiros/NNN-tema.md`): fala por plano (≤ 8 s cada, ~20 palavras), a ação do objeto no plano,

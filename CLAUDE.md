@@ -6,7 +6,7 @@ Canal de séries em capítulos (@halftone.tv1). Série atual: **Ano Zero · T1 A
 - Bíblia: `halftone/series/ano-zero/biblia.md` · Plano-mestre: `halftone/docs/plano-mestre-novela-tiktok.md`.
 - Geração de mídia (placas, vozes, música): skill `openmontage` → submódulo `ferramentas/OpenMontage`.
 - Montagem: Remotion em `halftone/`; HyperFrames (skills `hyperframes*`) quando pedido.
-- Não usar Higgsfield.
+- Higgsfield: liberado pelo dono em 07/12/2026 só para a animação da Tia Rose (Seedance 2.5 + Sync Lipsync). Fora disso, não usar.
 - Sessão nova: rodar `scripts/preparar-sessao.sh` (submódulo + npm ci + pip + yt-dlp).
 - Skills do projeto em `.claude/skills/` — origem e adaptações em `.claude/skills/FONTES.md`. Instagram (`ig-*`): perfil de voz em `engenharia-absurda/instagram/voice.md`.
 - Antes de entregar um episódio: `cd halftone && npm run checar -- series/ano-zero/t1/epNN/ep.json`.

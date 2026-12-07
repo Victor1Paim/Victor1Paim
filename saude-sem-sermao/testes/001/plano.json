@@ -1,0 +1,6 @@
+{"planos":[{"arquivo":"<scratchpad>/tia/s1.mp4","ini":0.3,"fim":5.0},{"arquivo":"<scratchpad>/tia/s2.mp4","ini":0.0,"fim":4.05},{"arquivo":"<scratchpad>/tia/s3.mp4","ini":0.0,"fim":4.6}],
+ "efeitos":[{"arquivo":"<scratchpad>/tia/sfx/acucar-cubos-caem.mp3","t":0.1,"db":-10},{"arquivo":"<scratchpad>/tia/sfx/whoosh-sobe.mp3","t":4.55,"db":-16},
+  {"arquivo":"<scratchpad>/tia/sfx/colheres-tilintam.mp3","t":4.85,"db":-13},{"arquivo":"<scratchpad>/tia/sfx/pop.mp3","t":5.5,"db":-15},
+  {"arquivo":"<scratchpad>/tia/sfx/whoosh-sobe.mp3","t":8.6,"db":-16},{"arquivo":"<scratchpad>/tia/sfx/agua-gas-gelo.mp3","t":8.8,"db":-15}],
+ "trilha":{"arquivo":"<scratchpad>/tia/sfx/trilha-leve.mp3","db":-27},
+ "selo":{"texto":"demonstração ilustrativa","ini":0,"fim":4.7},"fonte":"<scratchpad>/tia/fonts"}
