@@ -1,3 +1,5 @@
+> **07/12/2026: canal ARQUIVADO.** O dono trocou o Engenharia Absurda pelo **Tia Rose | Saúde Sem Sermão** (`saude-sem-sermao/`). Não seguir o calendário abaixo sem pedido do dono; ele fica como registro e para reaproveitar ferramentas.
+
 # Passagem de bastão: Engenharia Absurda (pausado em 06/12/2026 para seguir no Codex)
 
 Branch: `claude/friendly-faraday-axanna` (repo Victor1Paim/Victor1Paim). Idioma com o dono: português do Brasil.

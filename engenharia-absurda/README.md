@@ -1,3 +1,5 @@
+> **ARQUIVADO em 07/12/2026.** O dono trocou este canal pelo **Tia Rose | Saúde Sem Sermão** (`saude-sem-sermao/`). O código, a biblioteca de sons, a voz e as ferramentas daqui continuam valendo e são reaproveitados. Produção parada no dia 4 (Torres parte 2 pronta para render; ver `PASSAGEM-CODEX.md`).
+
 # Engenharia Absurda
 
 Canal de vídeos curtos (e longos no YouTube) com **histórias reais de engenharia que parecem mentira**, explicadas
