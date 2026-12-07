@@ -33,3 +33,5 @@ O Saúde Sem Sermão já tem um formato vertical de 40 a 70 segundos, com Tito r
 - **Validação** — mostrar o checklist e a amostra em conteúdos relacionados. Medir cliques, downloads e interesse pelo kit antes de definir preço, garantia e página de venda.
 
 A [análise dos três vídeos, a proposta de persona e o piloto](persona-e-piloto.md) detalham a adaptação das referências enviadas.
+
+A [direção de câmera da Tia Rose](camera-tia-rose.md) adapta aproximação, ângulo e continuidade da Engenharia Absurda ao teste sobre aveia e colesterol.
