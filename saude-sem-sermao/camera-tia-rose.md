@@ -37,3 +37,5 @@ Para economizar no OpenHiggsfield, testar um único plano gerado em 9:16 com a i
 - [Montagem, câmera e impacto](https://github.com/Victor1Paim/Victor1Paim/blob/c1a959886b40cc1481f9d03c5834eda469fb865d/.claude/skills/biblia-historia-absurda/references/montagem.md)
 - [Movimento de personagens e câmera](https://github.com/Victor1Paim/Victor1Paim/blob/c1a959886b40cc1481f9d03c5834eda469fb865d/.claude/skills/biblia-historia-absurda/references/movimento.md)
 - [Decupagem do Vasa](https://github.com/Victor1Paim/Victor1Paim/blob/c1a959886b40cc1481f9d03c5834eda469fb865d/engenharia-absurda/roteiros/001-vasa-decupagem.md)
+
+Para produção recorrente, consulte a [biblioteca de sons](biblioteca-sons/README.md) e a [bíblia de ângulos e expressões](referencias-tia-rose/README.md).
