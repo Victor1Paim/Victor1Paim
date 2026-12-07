@@ -522,3 +522,6 @@ e foi ao ar na Aula 17. Corrigido no clipe (Aulas 18+ limpas). Correção salva:
 do `vozes.py`, e `checar` roda sozinho no fim do `montar_cta_produto.py` (clipe e anexar) e imprime "áudio: sem estalos" ou "!! ESTALO".
 **Antes de entregar qualquer vídeo:** `python3 scripts/checar_estalos.py posts/<post>/video/final.mp4` tem que dar OK (efeitos de tique/ding de
 contagem podem aparecer como "estouro": ouvir e ignorar só esses). Publicado não se corrige (usuário: "não precisa corrigir").
+
+## MODELO NOVO DE REEL (07/12)
+Gancho nos 2 s iniciais (rodízio curiosidade → problema → emoção → atenção), resposta no fim, CTA ~3 s sem clipe da lousa, Lista 12 com até 8 itens. Detalhes na skill `eagle-english`.

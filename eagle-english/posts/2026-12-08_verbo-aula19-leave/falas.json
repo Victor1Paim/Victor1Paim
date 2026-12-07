@@ -1,100 +1,101 @@
 {
- "vozes": {
-  "pt": "Achird",
-  "en": "Achird"
- },
- "modelo": "gemini-3.8-flash-tts",
- "falas": [
-  {
-   "id": "falas_en",
-   "lingua": "en",
-   "modelo": "gemini-3.8-flash-lite-tts",
-   "texto": "Leave.....\n\nI leave at six......\n\nLeave it there.....\n\nLeft.....\n\nShe left early."
+  "vozes": {
+    "pt": "Achird",
+    "en": "Achird"
   },
-  {
-   "id": "pt1",
-   "lingua": "pt",
-   "texto": "Um verbo por dia, cem dias seguidos. Aula dezenove."
-  },
-  {
-   "id": "pt2",
-   "lingua": "pt",
-   "texto": "Hoje, o verbo do dia é:"
-  },
-  {
-   "id": "pt3",
-   "lingua": "pt",
-   "texto": "Que quer dizer sair, ou deixar. Repita comigo:"
-  },
-  {
-   "id": "pt4",
-   "lingua": "pt",
-   "texto": "Vou te dar dois exemplos. O primeiro:"
-  },
-  {
-   "id": "pt5",
-   "lingua": "pt",
-   "texto": "Eu saio às seis."
-  },
-  {
-   "id": "pt6",
-   "lingua": "pt",
-   "texto": "E o outro:"
-  },
-  {
-   "id": "pt7",
-   "lingua": "pt",
-   "texto": "Deixa aí."
-  },
-  {
-   "id": "pt8",
-   "lingua": "pt",
-   "texto": "Agora presta atenção: no passado, esse verbo vira:"
-  },
-  {
-   "id": "pt9",
-   "lingua": "pt",
-   "texto": "Repita comigo:"
-  },
-  {
-   "id": "pt10",
-   "lingua": "pt",
-   "texto": "Por exemplo: ela saiu cedo!"
-  },
-  {
-   "id": "pt11",
-   "lingua": "pt",
-   "texto": "Segue o perfil pra não perder a próxima aula, e comenta aprender!"
-  },
-  {
-   "id": "en1",
-   "lingua": "en",
-   "texto": "Leave.",
-   "recorte": true
-  },
-  {
-   "id": "en2",
-   "lingua": "en",
-   "texto": "I leave at six.",
-   "recorte": true
-  },
-  {
-   "id": "en3",
-   "lingua": "en",
-   "texto": "Leave it there.",
-   "recorte": true
-  },
-  {
-   "id": "en4",
-   "lingua": "en",
-   "texto": "Left.",
-   "recorte": true
-  },
-  {
-   "id": "en5",
-   "lingua": "en",
-   "texto": "She left early.",
-   "recorte": true
-  }
- ]
+  "modelo": "gemini-3.8-flash-tts",
+  "falas": [
+    {
+      "id": "falas_en",
+      "lingua": "en",
+      "modelo": "gemini-3.8-flash-lite-tts",
+      "texto": "Leave.....\n\nI leave at six......\n\nLeave it there.....\n\nLeft.....\n\nShe left early."
+    },
+    {
+      "id": "gancho",
+      "lingua": "pt",
+      "texto": "Travou pra dizer ela saiu cedo, em inglês? A resposta tá no fim!",
+      "tipo_gancho": "problema"
+    },
+    {
+      "id": "pt2",
+      "lingua": "pt",
+      "texto": "Hoje, o verbo do dia é:"
+    },
+    {
+      "id": "pt3",
+      "lingua": "pt",
+      "texto": "Que quer dizer sair, ou deixar. Repita comigo:"
+    },
+    {
+      "id": "pt4",
+      "lingua": "pt",
+      "texto": "Vou te dar dois exemplos. O primeiro:"
+    },
+    {
+      "id": "pt5",
+      "lingua": "pt",
+      "texto": "Eu saio às seis."
+    },
+    {
+      "id": "pt6",
+      "lingua": "pt",
+      "texto": "E o outro:"
+    },
+    {
+      "id": "pt7",
+      "lingua": "pt",
+      "texto": "Deixa aí."
+    },
+    {
+      "id": "pt8",
+      "lingua": "pt",
+      "texto": "Agora presta atenção: no passado, esse verbo vira:"
+    },
+    {
+      "id": "pt9",
+      "lingua": "pt",
+      "texto": "Repita comigo:"
+    },
+    {
+      "id": "pt10",
+      "lingua": "pt",
+      "texto": "E a resposta do começo: ela saiu cedo, em inglês, é:"
+    },
+    {
+      "id": "pt11",
+      "lingua": "pt",
+      "texto": "Comenta aprender, que eu te mando o teste no direct!"
+    },
+    {
+      "id": "en1",
+      "lingua": "en",
+      "texto": "Leave.",
+      "recorte": true
+    },
+    {
+      "id": "en2",
+      "lingua": "en",
+      "texto": "I leave at six.",
+      "recorte": true
+    },
+    {
+      "id": "en3",
+      "lingua": "en",
+      "texto": "Leave it there.",
+      "recorte": true
+    },
+    {
+      "id": "en4",
+      "lingua": "en",
+      "texto": "Left.",
+      "recorte": true
+    },
+    {
+      "id": "en5",
+      "lingua": "en",
+      "texto": "She left early.",
+      "recorte": true
+    }
+  ]
 }

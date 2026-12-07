@@ -227,3 +227,17 @@ Stories com adesivo são postados à mão pelo usuário.
 `python3 scripts/checar_estalos.py posts/<post>/video/final.mp4` → tem que dar OK. Toda fala nova já passa por `limpar_pops` (vozes.py) e o
 `montar_cta_produto.py` confere o vídeo pronto sozinho. Se der "!! ESTALO": achar a fala com o Whisper (tempo da palavra), limpar com
 `python3 scripts/checar_estalos.py --limpar <fala.wav>`, remontar e conferir de novo. Tique/ding de contagem podem aparecer: ouvir e ignorar só esses.
+
+## Modelo novo de Reel — retenção (07/12, aprovado)
+Base: insights das Aulas 15/17 e Lista 12 (perdiam ~55–60% nos 2 primeiros segundos e caíam no CTA longo).
+- **Gancho nos 2 primeiros segundos** (fala `gancho` + caixas do passo 0): uma pergunta/frase que só se resolve no fim. Nada de abrir com "Um verbo por dia… Aula N".
+- **Resposta no fim** (pt10: "E a resposta do começo: X, em inglês, é:").
+- **CTA curto (~3 s) dentro do conteúdo**: pt11 "Comenta aprender, que eu te mando o teste no direct!". **SEM clipe da lousa no fim** (não rodar `montar_cta_produto.py anexar` nas aulas).
+- **Lista 12 → no máximo 8 itens** (ou mais rápida).
+- **Variar o tipo de gancho, em rodízio** (campo `tipo_gancho` no falas.json):
+  1. **Curiosidade** — "Você sabe dizer X em inglês? Fica até o fim!"
+  2. **Problema** — "Travou pra dizer X em inglês? A resposta tá no fim!"
+  3. **Emoção** — "Dá vergonha travar numa frase simples, né? Tipo: X."
+  4. **Chamar atenção** — "Para! Tenta dizer em inglês: X."
+  Rodízio começado: Aula 18 curiosidade · 19 problema · 20 emoção · 21 atenção · 22 volta à curiosidade. Vale para os outros formatos também (Erro comum, Dunno, Lista).
+- Gancho sem número inventado ("90% erra"), sem urgência falsa, ≤ ~4 s falado.

@@ -1,100 +1,101 @@
 {
- "vozes": {
-  "pt": "Achird",
-  "en": "Achird"
- },
- "modelo": "gemini-3.8-flash-tts",
- "falas": [
-  {
-   "id": "falas_en",
-   "lingua": "en",
-   "modelo": "gemini-3.8-flash-lite-tts",
-   "texto": "Buy.....\n\nI buy bread every day......\n\nLet's buy it!....\n\nBought.....\n\nI bought a new phone."
+  "vozes": {
+    "pt": "Achird",
+    "en": "Achird"
   },
-  {
-   "id": "pt1",
-   "lingua": "pt",
-   "texto": "Um verbo por dia, cem dias seguidos. Aula vinte e um."
-  },
-  {
-   "id": "pt2",
-   "lingua": "pt",
-   "texto": "Hoje, o verbo do dia é:"
-  },
-  {
-   "id": "pt3",
-   "lingua": "pt",
-   "texto": "Que quer dizer comprar. Repita comigo:"
-  },
-  {
-   "id": "pt4",
-   "lingua": "pt",
-   "texto": "Vou te dar dois exemplos. O primeiro:"
-  },
-  {
-   "id": "pt5",
-   "lingua": "pt",
-   "texto": "Compro pão todo dia."
-  },
-  {
-   "id": "pt6",
-   "lingua": "pt",
-   "texto": "E o outro:"
-  },
-  {
-   "id": "pt7",
-   "lingua": "pt",
-   "texto": "Vamos comprar!"
-  },
-  {
-   "id": "pt8",
-   "lingua": "pt",
-   "texto": "Agora presta atenção: no passado, esse verbo vira:"
-  },
-  {
-   "id": "pt9",
-   "lingua": "pt",
-   "texto": "Repita comigo:"
-  },
-  {
-   "id": "pt10",
-   "lingua": "pt",
-   "texto": "Por exemplo: comprei um celular novo!"
-  },
-  {
-   "id": "pt11",
-   "lingua": "pt",
-   "texto": "Segue o perfil pra não perder a próxima aula, e comenta aprender!"
-  },
-  {
-   "id": "en1",
-   "lingua": "en",
-   "texto": "Buy.",
-   "recorte": true
-  },
-  {
-   "id": "en2",
-   "lingua": "en",
-   "texto": "I buy bread every day.",
-   "recorte": true
-  },
-  {
-   "id": "en3",
-   "lingua": "en",
-   "texto": "Let's buy it!",
-   "recorte": true
-  },
-  {
-   "id": "en4",
-   "lingua": "en",
-   "texto": "Bought.",
-   "recorte": true
-  },
-  {
-   "id": "en5",
-   "lingua": "en",
-   "texto": "I bought a new phone.",
-   "recorte": true
-  }
- ]
+  "modelo": "gemini-3.8-flash-tts",
+  "falas": [
+    {
+      "id": "falas_en",
+      "lingua": "en",
+      "modelo": "gemini-3.8-flash-lite-tts",
+      "texto": "Buy.....\n\nI buy bread every day......\n\nLet's buy it!....\n\nBought.....\n\nI bought a new phone."
+    },
+    {
+      "id": "gancho",
+      "lingua": "pt",
+      "texto": "Para! Tenta dizer em inglês: comprei um celular novo. A resposta tá no fim!",
+      "tipo_gancho": "atencao"
+    },
+    {
+      "id": "pt2",
+      "lingua": "pt",
+      "texto": "Hoje, o verbo do dia é:"
+    },
+    {
+      "id": "pt3",
+      "lingua": "pt",
+      "texto": "Que quer dizer comprar. Repita comigo:"
+    },
+    {
+      "id": "pt4",
+      "lingua": "pt",
+      "texto": "Vou te dar dois exemplos. O primeiro:"
+    },
+    {
+      "id": "pt5",
+      "lingua": "pt",
+      "texto": "Compro pão todo dia."
+    },
+    {
+      "id": "pt6",
+      "lingua": "pt",
+      "texto": "E o outro:"
+    },
+    {
+      "id": "pt7",
+      "lingua": "pt",
+      "texto": "Vamos comprar!"
+    },
+    {
+      "id": "pt8",
+      "lingua": "pt",
+      "texto": "Agora presta atenção: no passado, esse verbo vira:"
+    },
+    {
+      "id": "pt9",
+      "lingua": "pt",
+      "texto": "Repita comigo:"
+    },
+    {
+      "id": "pt10",
+      "lingua": "pt",
+      "texto": "E a resposta do começo: comprei um celular novo, em inglês, é:"
+    },
+    {
+      "id": "pt11",
+      "lingua": "pt",
+      "texto": "Comenta aprender, que eu te mando o teste no direct!"
+    },
+    {
+      "id": "en1",
+      "lingua": "en",
+      "texto": "Buy.",
+      "recorte": true
+    },
+    {
+      "id": "en2",
+      "lingua": "en",
+      "texto": "I buy bread every day.",
+      "recorte": true
+    },
+    {
+      "id": "en3",
+      "lingua": "en",
+      "texto": "Let's buy it!",
+      "recorte": true
+    },
+    {
+      "id": "en4",
+      "lingua": "en",
+      "texto": "Bought.",
+      "recorte": true
+    },
+    {
+      "id": "en5",
+      "lingua": "en",
+      "texto": "I bought a new phone.",
+      "recorte": true
+    }
+  ]
 }
