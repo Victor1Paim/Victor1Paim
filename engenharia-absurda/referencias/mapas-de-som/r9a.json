@@ -1,0 +1,612 @@
+{
+"duracao": 22.7,
+"eventos": [
+{
+"t": 0.12,
+"forca": 241.7,
+"centroide": 3274,
+"graves": 0.05,
+"agudos": 0.38,
+"dur": 0.38,
+"sob_voz": true,
+"tipo": "whoosh/ar"
+},
+{
+"t": 0.64,
+"forca": 244.4,
+"centroide": 2689,
+"graves": 0.06,
+"agudos": 0.27,
+"dur": 0.43,
+"sob_voz": true,
+"tipo": "whoosh/ar"
+},
+{
+"t": 0.99,
+"forca": 374.9,
+"centroide": 2784,
+"graves": 0.05,
+"agudos": 0.32,
+"dur": 0.34,
+"sob_voz": true,
+"tipo": "whoosh/ar"
+},
+{
+"t": 2.28,
+"forca": 277.3,
+"centroide": 1676,
+"graves": 0.05,
+"agudos": 0.1,
+"dur": 0.19,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 3.24,
+"forca": 618.4,
+"centroide": 2087,
+"graves": 0.08,
+"agudos": 0.16,
+"dur": 0.44,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 4.33,
+"forca": 294.8,
+"centroide": 3169,
+"graves": 0.04,
+"agudos": 0.33,
+"dur": 0.38,
+"sob_voz": false,
+"tipo": "whoosh/ar"
+},
+{
+"t": 4.76,
+"forca": 257.0,
+"centroide": 4209,
+"graves": 0.02,
+"agudos": 0.46,
+"dur": 0.13,
+"sob_voz": false,
+"tipo": "brilho/chime"
+},
+{
+"t": 5.94,
+"forca": 307.5,
+"centroide": 2530,
+"graves": 0.08,
+"agudos": 0.23,
+"dur": 0.39,
+"sob_voz": true,
+"tipo": "brilho/chime"
+},
+{
+"t": 6.26,
+"forca": 392.1,
+"centroide": 2664,
+"graves": 0.08,
+"agudos": 0.28,
+"dur": 0.31,
+"sob_voz": true,
+"tipo": "whoosh/ar"
+},
+{
+"t": 8.05,
+"forca": 379.8,
+"centroide": 1578,
+"graves": 0.11,
+"agudos": 0.13,
+"dur": 0.17,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 9.17,
+"forca": 957.6,
+"centroide": 3067,
+"graves": 0.08,
+"agudos": 0.36,
+"dur": 0.39,
+"sob_voz": true,
+"tipo": "whoosh/ar"
+},
+{
+"t": 11.55,
+"forca": 271.5,
+"centroide": 2015,
+"graves": 0.1,
+"agudos": 0.15,
+"dur": 0.45,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 12.07,
+"forca": 418.7,
+"centroide": 4330,
+"graves": 0.06,
+"agudos": 0.58,
+"dur": 0.49,
+"sob_voz": true,
+"tipo": "whoosh/ar"
+},
+{
+"t": 13.13,
+"forca": 516.0,
+"centroide": 1782,
+"graves": 0.07,
+"agudos": 0.1,
+"dur": 0.49,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 14.18,
+"forca": 346.3,
+"centroide": 3377,
+"graves": 0.05,
+"agudos": 0.37,
+"dur": 0.58,
+"sob_voz": true,
+"tipo": "whoosh/ar"
+},
+{
+"t": 15.33,
+"forca": 370.0,
+"centroide": 2615,
+"graves": 0.08,
+"agudos": 0.28,
+"dur": 0.45,
+"sob_voz": true,
+"tipo": "whoosh/ar"
+},
+{
+"t": 15.65,
+"forca": 386.4,
+"centroide": 3286,
+"graves": 0.07,
+"agudos": 0.42,
+"dur": 0.35,
+"sob_voz": true,
+"tipo": "whoosh/ar"
+},
+{
+"t": 16.23,
+"forca": 324.8,
+"centroide": 3393,
+"graves": 0.07,
+"agudos": 0.41,
+"dur": 0.51,
+"sob_voz": true,
+"tipo": "whoosh/ar"
+},
+{
+"t": 16.56,
+"forca": 227.5,
+"centroide": 2776,
+"graves": 0.08,
+"agudos": 0.3,
+"dur": 0.45,
+"sob_voz": true,
+"tipo": "whoosh/ar"
+},
+{
+"t": 17.1,
+"forca": 372.3,
+"centroide": 2091,
+"graves": 0.09,
+"agudos": 0.2,
+"dur": 0.44,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 17.87,
+"forca": 461.1,
+"centroide": 1685,
+"graves": 0.07,
+"agudos": 0.07,
+"dur": 0.39,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 19.08,
+"forca": 266.4,
+"centroide": 3241,
+"graves": 0.08,
+"agudos": 0.38,
+"dur": 0.43,
+"sob_voz": true,
+"tipo": "whoosh/ar"
+},
+{
+"t": 19.66,
+"forca": 307.5,
+"centroide": 1567,
+"graves": 0.1,
+"agudos": 0.09,
+"dur": 0.37,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 19.93,
+"forca": 293.4,
+"centroide": 2407,
+"graves": 0.08,
+"agudos": 0.22,
+"dur": 0.46,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 20.26,
+"forca": 368.9,
+"centroide": 3024,
+"graves": 0.05,
+"agudos": 0.35,
+"dur": 0.58,
+"sob_voz": true,
+"tipo": "whoosh/ar"
+},
+{
+"t": 20.72,
+"forca": 305.4,
+"centroide": 4361,
+"graves": 0.07,
+"agudos": 0.59,
+"dur": 0.21,
+"sob_voz": true,
+"tipo": "brilho/chime"
+},
+{
+"t": 21.34,
+"forca": 404.5,
+"centroide": 1475,
+"graves": 0.08,
+"agudos": 0.09,
+"dur": 0.44,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 22.14,
+"forca": 758.9,
+"centroide": 4126,
+"graves": 0.05,
+"agudos": 0.5,
+"dur": 0.19,
+"sob_voz": true,
+"tipo": "brilho/chime"
+},
+{
+"t": 22.41,
+"forca": 567.7,
+"centroide": 5456,
+"graves": 0.01,
+"agudos": 0.71,
+"dur": 0.19,
+"sob_voz": false,
+"tipo": "brilho/chime"
+}
+],
+"palavras": [
+[
+0.0,
+0.24,
+" This"
+],
+[
+0.24,
+0.38,
+" is"
+],
+[
+0.38,
+0.56,
+" what"
+],
+[
+0.56,
+0.88,
+" baking"
+],
+[
+0.88,
+1.3,
+" soda"
+],
+[
+1.3,
+1.68,
+" pulls"
+],
+[
+1.68,
+1.96,
+" out"
+],
+[
+1.96,
+2.08,
+" of"
+],
+[
+2.08,
+2.2,
+" your"
+],
+[
+2.2,
+2.54,
+" gut"
+],
+[
+2.54,
+2.94,
+" in"
+],
+[
+2.94,
+3.18,
+" only"
+],
+[
+3.18,
+3.54,
+" 10"
+],
+[
+3.54,
+3.98,
+" days."
+],
+[
+4.34,
+4.4,
+" Just"
+],
+[
+4.4,
+4.72,
+" watch."
+],
+[
+5.78,
+6.26,
+" Baking"
+],
+[
+6.26,
+6.6,
+" soda,"
+],
+[
+6.92,
+7.22,
+" lemon,"
+],
+[
+7.6,
+7.98,
+" salt,"
+],
+[
+8.3,
+8.54,
+" cold"
+],
+[
+8.54,
+8.96,
+" water,"
+],
+[
+9.16,
+9.4,
+" and"
+],
+[
+9.4,
+9.68,
+" something"
+],
+[
+9.68,
+9.92,
+" else"
+],
+[
+9.92,
+10.1,
+" I'll"
+],
+[
+10.1,
+10.24,
+" have"
+],
+[
+10.24,
+10.34,
+" to"
+],
+[
+10.34,
+10.56,
+" send"
+],
+[
+10.56,
+10.7,
+" you"
+],
+[
+10.7,
+11.08,
+" privately."
+],
+[
+11.58,
+11.8,
+" Nothing"
+],
+[
+11.8,
+12.16,
+" reaches"
+],
+[
+12.16,
+12.56,
+" this."
+],
+[
+12.98,
+13.08,
+" Not"
+],
+[
+13.08,
+13.68,
+" dieting,"
+],
+[
+13.94,
+14.02,
+" not"
+],
+[
+14.02,
+14.5,
+" exercise."
+],
+[
+15.02,
+15.24,
+" Only"
+],
+[
+15.24,
+15.58,
+" baking"
+],
+[
+15.58,
+16.0,
+" soda"
+],
+[
+16.0,
+16.4,
+" gets"
+],
+[
+16.4,
+16.9,
+" inside"
+],
+[
+16.9,
+17.1,
+" and"
+],
+[
+17.1,
+17.36,
+" pulls"
+],
+[
+17.36,
+17.52,
+" it"
+],
+[
+17.52,
+17.72,
+" out."
+],
+[
+17.9,
+18.16,
+" Comment"
+],
+[
+18.16,
+18.58,
+" yes"
+],
+[
+18.58,
+19.0,
+" and"
+],
+[
+19.0,
+19.14,
+" I'll"
+],
+[
+19.14,
+19.34,
+" send"
+],
+[
+19.34,
+19.46,
+" you"
+],
+[
+19.46,
+19.58,
+" the"
+],
+[
+19.58,
+19.86,
+" full"
+],
+[
+19.86,
+20.2,
+" baking"
+],
+[
+20.2,
+20.52,
+" soda"
+],
+[
+20.52,
+21.08,
+" recipe."
+],
+[
+21.3,
+21.58,
+" Follow"
+],
+[
+21.58,
+21.76,
+" me"
+],
+[
+21.76,
+21.92,
+" for"
+],
+[
+21.92,
+22.1,
+" more"
+],
+[
+22.1,
+22.4,
+" tips."
+]
+]
+}

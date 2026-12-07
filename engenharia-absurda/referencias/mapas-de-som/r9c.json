@@ -1,0 +1,757 @@
+{
+"duracao": 25.8,
+"eventos": [
+{
+"t": 0.05,
+"forca": 263.0,
+"centroide": 2781,
+"graves": 0.03,
+"agudos": 0.27,
+"dur": 0.26,
+"sob_voz": true,
+"tipo": "whoosh/ar"
+},
+{
+"t": 1.08,
+"forca": 228.4,
+"centroide": 1523,
+"graves": 0.1,
+"agudos": 0.09,
+"dur": 0.41,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 1.36,
+"forca": 307.5,
+"centroide": 1756,
+"graves": 0.07,
+"agudos": 0.12,
+"dur": 0.37,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 1.74,
+"forca": 205.6,
+"centroide": 3027,
+"graves": 0.05,
+"agudos": 0.31,
+"dur": 0.23,
+"sob_voz": true,
+"tipo": "brilho/chime"
+},
+{
+"t": 2.69,
+"forca": 339.8,
+"centroide": 1211,
+"graves": 0.08,
+"agudos": 0.06,
+"dur": 0.52,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 3.53,
+"forca": 190.3,
+"centroide": 2031,
+"graves": 0.07,
+"agudos": 0.17,
+"dur": 0.38,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 3.98,
+"forca": 171.8,
+"centroide": 1444,
+"graves": 0.09,
+"agudos": 0.1,
+"dur": 0.44,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 6.72,
+"forca": 186.1,
+"centroide": 2854,
+"graves": 0.06,
+"agudos": 0.27,
+"dur": 0.22,
+"sob_voz": true,
+"tipo": "brilho/chime"
+},
+{
+"t": 7.3,
+"forca": 227.4,
+"centroide": 1571,
+"graves": 0.11,
+"agudos": 0.08,
+"dur": 0.37,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 8.21,
+"forca": 323.4,
+"centroide": 2287,
+"graves": 0.07,
+"agudos": 0.23,
+"dur": 0.33,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 8.96,
+"forca": 408.4,
+"centroide": 1335,
+"graves": 0.08,
+"agudos": 0.07,
+"dur": 0.3,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 9.52,
+"forca": 168.6,
+"centroide": 2274,
+"graves": 0.06,
+"agudos": 0.21,
+"dur": 0.28,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 9.87,
+"forca": 416.5,
+"centroide": 2758,
+"graves": 0.03,
+"agudos": 0.28,
+"dur": 0.35,
+"sob_voz": true,
+"tipo": "whoosh/ar"
+},
+{
+"t": 11.22,
+"forca": 249.2,
+"centroide": 2066,
+"graves": 0.03,
+"agudos": 0.16,
+"dur": 0.29,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 11.6,
+"forca": 186.1,
+"centroide": 1765,
+"graves": 0.07,
+"agudos": 0.14,
+"dur": 0.39,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 12.7,
+"forca": 215.8,
+"centroide": 1569,
+"graves": 0.1,
+"agudos": 0.1,
+"dur": 0.39,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 13.12,
+"forca": 185.5,
+"centroide": 2646,
+"graves": 0.06,
+"agudos": 0.24,
+"dur": 0.23,
+"sob_voz": true,
+"tipo": "brilho/chime"
+},
+{
+"t": 13.61,
+"forca": 198.3,
+"centroide": 2410,
+"graves": 0.09,
+"agudos": 0.17,
+"dur": 0.38,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 14.51,
+"forca": 314.0,
+"centroide": 1598,
+"graves": 0.06,
+"agudos": 0.09,
+"dur": 0.51,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 16.43,
+"forca": 168.3,
+"centroide": 1973,
+"graves": 0.01,
+"agudos": 0.12,
+"dur": 0.28,
+"sob_voz": false,
+"tipo": "pop/tonal"
+},
+{
+"t": 17.81,
+"forca": 194.8,
+"centroide": 2363,
+"graves": 0.05,
+"agudos": 0.21,
+"dur": 0.41,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 18.87,
+"forca": 190.3,
+"centroide": 1352,
+"graves": 0.11,
+"agudos": 0.08,
+"dur": 0.46,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 19.19,
+"forca": 258.0,
+"centroide": 1396,
+"graves": 0.14,
+"agudos": 0.09,
+"dur": 0.31,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 19.74,
+"forca": 441.2,
+"centroide": 2488,
+"graves": 0.06,
+"agudos": 0.23,
+"dur": 0.27,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 20.75,
+"forca": 174.2,
+"centroide": 2109,
+"graves": 0.1,
+"agudos": 0.18,
+"dur": 0.3,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 21.46,
+"forca": 224.9,
+"centroide": 1959,
+"graves": 0.06,
+"agudos": 0.15,
+"dur": 0.31,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 22.0,
+"forca": 296.6,
+"centroide": 1840,
+"graves": 0.07,
+"agudos": 0.11,
+"dur": 0.41,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 22.4,
+"forca": 216.5,
+"centroide": 2095,
+"graves": 0.1,
+"agudos": 0.14,
+"dur": 0.3,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 23.02,
+"forca": 258.7,
+"centroide": 2565,
+"graves": 0.01,
+"agudos": 0.22,
+"dur": 0.31,
+"sob_voz": false,
+"tipo": "brilho/chime"
+},
+{
+"t": 23.42,
+"forca": 155.2,
+"centroide": 1891,
+"graves": 0.05,
+"agudos": 0.13,
+"dur": 0.38,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 24.01,
+"forca": 185.8,
+"centroide": 1214,
+"graves": 0.09,
+"agudos": 0.07,
+"dur": 0.56,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 24.58,
+"forca": 231.0,
+"centroide": 1856,
+"graves": 0.09,
+"agudos": 0.16,
+"dur": 0.39,
+"sob_voz": true,
+"tipo": "pop/tonal"
+},
+{
+"t": 25.25,
+"forca": 343.3,
+"centroide": 2814,
+"graves": 0.1,
+"agudos": 0.27,
+"dur": 0.24,
+"sob_voz": true,
+"tipo": "brilho/chime"
+}
+],
+"palavras": [
+[
+0.0,
+0.24,
+" This"
+],
+[
+0.24,
+0.36,
+" is"
+],
+[
+0.36,
+0.54,
+" what"
+],
+[
+0.54,
+0.84,
+" sugar"
+],
+[
+0.84,
+1.06,
+" is"
+],
+[
+1.06,
+1.3,
+" doing"
+],
+[
+1.3,
+1.52,
+" to"
+],
+[
+1.52,
+1.66,
+" your"
+],
+[
+1.66,
+2.02,
+" face"
+],
+[
+2.02,
+2.84,
+" and"
+],
+[
+2.84,
+3.26,
+" nobody"
+],
+[
+3.26,
+3.5,
+" you"
+],
+[
+3.5,
+3.74,
+" know"
+],
+[
+3.74,
+3.98,
+" is"
+],
+[
+3.98,
+4.28,
+" telling"
+],
+[
+4.28,
+4.52,
+" you"
+],
+[
+4.52,
+4.82,
+" this."
+],
+[
+5.74,
+6.26,
+" One"
+],
+[
+6.26,
+6.48,
+" good"
+],
+[
+6.48,
+6.8,
+" piece"
+],
+[
+6.8,
+6.96,
+" of"
+],
+[
+6.96,
+7.22,
+" fresh"
+],
+[
+7.22,
+7.66,
+" ginger,"
+],
+[
+7.96,
+8.16,
+" one"
+],
+[
+8.16,
+8.62,
+" teaspoon"
+],
+[
+8.62,
+8.92,
+" of"
+],
+[
+8.92,
+9.34,
+" turmeric"
+],
+[
+9.34,
+9.84,
+" and"
+],
+[
+9.84,
+10.12,
+" two"
+],
+[
+10.12,
+10.5,
+" cinnamon"
+],
+[
+10.5,
+10.92,
+" sticks."
+],
+[
+11.3,
+11.42,
+" Drink"
+],
+[
+11.42,
+11.7,
+" this"
+],
+[
+11.7,
+12.0,
+" every"
+],
+[
+12.0,
+12.42,
+" morning"
+],
+[
+12.42,
+12.86,
+" and"
+],
+[
+12.86,
+13.02,
+" your"
+],
+[
+13.02,
+13.32,
+" face"
+],
+[
+13.32,
+13.58,
+" will"
+],
+[
+13.58,
+14.0,
+" change"
+],
+[
+14.0,
+14.4,
+" but"
+],
+[
+14.4,
+14.52,
+" the"
+],
+[
+14.52,
+14.74,
+" drink"
+],
+[
+14.74,
+15.08,
+" only"
+],
+[
+15.08,
+15.48,
+" handles"
+],
+[
+15.48,
+16.04,
+" today's"
+],
+[
+16.04,
+16.4,
+" damage."
+],
+[
+16.68,
+16.96,
+" Comment"
+],
+[
+16.96,
+17.34,
+" yes"
+],
+[
+17.34,
+17.62,
+" and"
+],
+[
+17.62,
+17.76,
+" I"
+],
+[
+17.76,
+17.88,
+" will"
+],
+[
+17.88,
+18.14,
+" send"
+],
+[
+18.14,
+18.32,
+" you"
+],
+[
+18.32,
+18.44,
+" the"
+],
+[
+18.44,
+18.72,
+" one"
+],
+[
+18.72,
+19.08,
+" thing"
+],
+[
+19.08,
+19.34,
+" to"
+],
+[
+19.34,
+19.52,
+" help"
+],
+[
+19.52,
+19.92,
+" reduce"
+],
+[
+19.92,
+20.18,
+" your"
+],
+[
+20.18,
+20.94,
+" cravings"
+],
+[
+20.94,
+21.1,
+" and"
+],
+[
+21.1,
+21.26,
+" get"
+],
+[
+21.26,
+21.4,
+" your"
+],
+[
+21.4,
+21.66,
+" face"
+],
+[
+21.66,
+21.96,
+" back"
+],
+[
+21.96,
+22.16,
+" to"
+],
+[
+22.16,
+22.32,
+" where"
+],
+[
+22.32,
+22.46,
+" it"
+],
+[
+22.46,
+22.64,
+" should"
+],
+[
+22.64,
+22.94,
+" be."
+],
+[
+23.12,
+23.22,
+" Just"
+],
+[
+23.22,
+23.42,
+" make"
+],
+[
+23.42,
+23.66,
+" sure"
+],
+[
+23.66,
+23.84,
+" you"
+],
+[
+23.84,
+23.94,
+" are"
+],
+[
+23.94,
+24.32,
+" following"
+],
+[
+24.32,
+24.6,
+" me"
+],
+[
+24.6,
+24.8,
+" so"
+],
+[
+24.8,
+24.94,
+" I"
+],
+[
+24.94,
+25.08,
+" can"
+],
+[
+25.08,
+25.3,
+" reach"
+],
+[
+25.3,
+25.56,
+" you."
+]
+]
+}
