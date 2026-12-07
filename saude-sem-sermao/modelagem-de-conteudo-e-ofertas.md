@@ -31,3 +31,5 @@ O Saúde Sem Sermão já tem um formato vertical de 40 a 70 segundos, com Tito r
 - **Produto inicial** — kit digital para planejar pausas, com agenda semanal editável, opções de lembretes e um exemplo preenchido.
 - **Promessa** — ajudar a organizar pausas em função dos horários da pessoa. A amostra preenchida demonstra a entrega.
 - **Validação** — mostrar o checklist e a amostra em conteúdos relacionados. Medir cliques, downloads e interesse pelo kit antes de definir preço, garantia e página de venda.
+
+A [análise dos três vídeos, a proposta de persona e o piloto](persona-e-piloto.md) detalham a adaptação das referências enviadas.
