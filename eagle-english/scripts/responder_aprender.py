@@ -10,7 +10,7 @@ from datetime import datetime, timedelta, timezone
 
 IG = "17841427307076698"
 API = "https://graph.facebook.com/v21.0"
-TOKEN = open(_meta_token.padrao()).read().strip()
+TOKEN = _meta_token.ler()
 ESTADO = os.environ.get("APRENDER_ESTADO", os.path.join(os.path.dirname(_meta_token.padrao()), "aprender_respondidos.json"))
 LINK = "https://eagle-viagem.vercel.app/?utm_source=instagram&utm_medium=dm&utm_campaign=aprender"
 PUBLICAS = [
@@ -30,7 +30,7 @@ DIRECT = ("Oi! 🦅 Que bom que você quer aprender! Faz esse teste rápido de 1
 
 
 def api(metodo, caminho, **params):
-    params["access_token"] = TOKEN
+    if TOKEN: params["access_token"] = TOKEN
     url = f"{API}/{caminho}"
     if metodo == "GET":
         req = urllib.request.Request(url + "?" + urllib.parse.urlencode(params))

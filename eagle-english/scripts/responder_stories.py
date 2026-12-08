@@ -22,7 +22,7 @@ TEXTOS = [
 
 
 def api(metodo, caminho, token, **p):
-    p["access_token"] = token
+    if token: p["access_token"] = token
     url = f"{API}/{caminho}"
     req = (urllib.request.Request(url + "?" + urllib.parse.urlencode(p)) if metodo == "GET"
            else urllib.request.Request(url, data=urllib.parse.urlencode(p).encode(), method="POST"))
@@ -37,7 +37,7 @@ def main():
     h = (datetime.now(timezone.utc) - timedelta(hours=3)).hour
     if not teste and not 8 <= h < 22:
         print("Fora do horário (8h às 22h de Brasília): nada enviado."); return
-    tok = open(TOK_FILE).read().strip()
+    tok = _meta_token.ler()
     pt = next((a["access_token"] for a in api("GET", "me/accounts", tok, fields="id,access_token").get("data", []) if a["id"] == PAGINA), None)
     if not pt:
         sys.exit("sem token da página (token do Instagram sumiu ou perdeu permissão)")

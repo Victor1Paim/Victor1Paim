@@ -14,11 +14,11 @@ from pathlib import Path
 IG = "17841427307076698"
 API = "https://graph.facebook.com/v21.0"
 PROJ = Path(__file__).resolve().parents[1]
-TOKEN = open(_meta_token.padrao()).read().strip()
+TOKEN = _meta_token.ler()
 
 
 def api(metodo, caminho, **p):
-    p["access_token"] = TOKEN
+    if TOKEN: p["access_token"] = TOKEN
     url = f"{API}/{caminho}"
     req = (urllib.request.Request(url + "?" + urllib.parse.urlencode(p)) if metodo == "GET"
            else urllib.request.Request(url, data=urllib.parse.urlencode(p).encode(), method="POST"))
