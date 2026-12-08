@@ -53,6 +53,7 @@ CSS = """<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;8
 .c b{display:block;font-weight:900;font-size:76px;line-height:1}
 .c p{font-weight:600;font-size:24px;margin-top:6px}
 .c i{display:inline-block;margin-top:14px;background:#E63946;color:#fff;font-style:normal;font-weight:900;font-size:30px;padding:12px 26px;border-radius:16px}
+.ch{display:flex;gap:10px;justify-content:center;margin-top:12px}.ch span{background:#0e9f5c;color:#fff;font-weight:900;font-size:25px;padding:10px 14px;border-radius:14px}.ch span+span{background:#0B1F4B}
 .fundo{position:absolute;inset:0;background:#0B1F4B}
 </style>"""
 
@@ -114,8 +115,9 @@ def main(nome):
         if b.get("gancho"): camadas.append(f'<div class="g">{b["gancho"]}</div>')
         if b.get("legenda"): camadas.append(f'<div class="l{" lt" if b.get("card") else (" lb" if b["visual"][0] != "cena" else "")}"><span>{b["legenda"]}</span></div>')
         if b.get("card"):
-            camadas.append('<div class="c"><small>EAGLE PRIMEIRA CLASSE</small><b>R$ 29,90</b>'
-                           '<p>pagamento único · até 5x no cartão<br>tem desconto no Pix · 7 dias de garantia</p><i>Toca no botão 👇</i></div>')
+            camadas.append('<div class="c"><small>CONHECIMENTO NINGUÉM TE TIRA 🦅</small><b>R$ 29,90</b>'
+                           '<div class="ch"><span>💠 DESCONTO NO PIX</span><span>💳 ATÉ 5x NO CARTÃO</span></div>'
+                           '<p>pagamento único · acesso na hora · 7 dias de garantia</p><i>Toca no botão 👇</i></div>')
         if camadas:
             ov = tmp / f"o{k}.png"; png("".join(camadas), ov)
             v2 = tmp / f"b{k}o.mp4"

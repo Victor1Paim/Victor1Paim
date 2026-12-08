@@ -1,6 +1,34 @@
-{"vozes": {"pt": "Achird", "en": "Achird"}, "modelo": "gemini-3.8-flash-tts", "falas": [
- {"id": "n1", "lingua": "pt", "texto": "Estudou anos e, na hora de falar, a frase não sai?"},
- {"id": "n2", "lingua": "pt", "texto": "O problema não foi você. Foi a decoreba."},
- {"id": "n3", "lingua": "pt", "texto": "Aqui é uma frase de verdade por vez, com a pronúncia escrita, organizada por situação."},
- {"id": "n4", "lingua": "pt", "texto": "Quinze minutos por dia, com um guia de vinte e um dias e dez aulas em vídeo."},
- {"id": "n5", "lingua": "pt", "texto": "Vinte e nove e noventa, sem mensalidade. Toca no botão!"}]}
+{
+ "vozes": {
+  "pt": "Achird",
+  "en": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "n1",
+   "lingua": "pt",
+   "texto": "Estudou anos e, na hora de falar, a frase não sai?"
+  },
+  {
+   "id": "n2",
+   "lingua": "pt",
+   "texto": "O problema não foi você. Foi a decoreba."
+  },
+  {
+   "id": "n3",
+   "lingua": "pt",
+   "texto": "Aqui é uma frase de verdade por vez, com a pronúncia escrita, organizada por situação."
+  },
+  {
+   "id": "n4",
+   "lingua": "pt",
+   "texto": "Quinze minutos por dia, com um guia de vinte e um dias e dez aulas em vídeo."
+  },
+  {
+   "id": "n5",
+   "lingua": "pt",
+   "texto": "Conhecimento ninguém tira de você. Vinte e nove e noventa, em até cinco vezes no cartão, e no Pix ainda tem desconto. Toca no botão!"
+  }
+ ]
+}

@@ -1,6 +1,34 @@
-{"vozes": {"pt": "Achird", "en": "Achird"}, "modelo": "gemini-3.8-flash-tts", "falas": [
- {"id": "n1", "lingua": "pt", "texto": "Sabe o que dá pra fazer com as crianças nessas férias, sem pagar cursinho?"},
- {"id": "n2", "lingua": "pt", "texto": "Inglês do jeito leve: aula curtinha e frases que dá pra usar de verdade."},
- {"id": "n3", "lingua": "pt", "texto": "Dez aulas em vídeo, e cada frase vem com a pronúncia escrita. Até você acompanha."},
- {"id": "n4", "lingua": "pt", "texto": "Duas mil e cem frases do dia a dia, separadas por situação."},
- {"id": "n5", "lingua": "pt", "texto": "Vinte e nove e noventa, pagamento único. Toca no botão!"}]}
+{
+ "vozes": {
+  "pt": "Achird",
+  "en": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "n1",
+   "lingua": "pt",
+   "texto": "Sabe o que dá pra fazer com as crianças nessas férias, sem pagar cursinho?"
+  },
+  {
+   "id": "n2",
+   "lingua": "pt",
+   "texto": "Inglês do jeito leve: aula curtinha e frases que dá pra usar de verdade."
+  },
+  {
+   "id": "n3",
+   "lingua": "pt",
+   "texto": "Dez aulas em vídeo, e cada frase vem com a pronúncia escrita. Até você acompanha."
+  },
+  {
+   "id": "n4",
+   "lingua": "pt",
+   "texto": "Duas mil e cem frases do dia a dia, separadas por situação."
+  },
+  {
+   "id": "n5",
+   "lingua": "pt",
+   "texto": "Conhecimento ninguém tira de você. Vinte e nove e noventa, em até cinco vezes no cartão, e no Pix ainda tem desconto. Toca no botão!"
+  }
+ ]
+}
