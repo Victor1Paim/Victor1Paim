@@ -12,7 +12,7 @@ P = Path(__file__).resolve().parent
 CENAS, INS = P / "cenas", P / "insumos"
 W, H, FPS = 720, 1280, 30
 # segundos a cortar do início de cada cena (transição da imagem de referência)
-CORTE = {"a1": 0.0, "a2": 0.4, "a3": 0.8, "v1-1": 0.4, "v1-2": 0.0, "v1-3": 6.3, "v2-1": 1.5, "v2-2": 1.5, "v2-3": 2.0, "v3-1": 2.0, "v3-2": 1.5, "v3-3": 1.5}
+CORTE = {"a1": 0.0, "a2": 0.4, "a3": 0.8, "v1-1": 0.4, "v1-2": 0.0, "v1-3": 6.3, "v2-1": 1.5, "v2-2": 1.5, "v2-3": 2.0, "v3-1": 1.5, "v3-2": 1.5, "v3-3": 1.0}
 
 ROTEIROS = {
     "v1": [
