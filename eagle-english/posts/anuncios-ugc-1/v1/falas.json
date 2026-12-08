@@ -1,0 +1,11 @@
+{
+ "vozes": {"pt": "Achird", "en": "Achird"},
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {"id": "n1", "lingua": "pt", "texto": "Vai viajar e tem medo de travar no inglês?"},
+  {"id": "n2", "lingua": "pt", "texto": "Você não precisa ser fluente. Precisa saber o que dizer em cada situação."},
+  {"id": "n3", "lingua": "pt", "texto": "São duas mil e cem frases prontas, separadas por situação, com a pronúncia escrita do jeito que se lê."},
+  {"id": "n4", "lingua": "pt", "texto": "E dez aulas em vídeo, pra treinar a fala antes de embarcar."},
+  {"id": "n5", "lingua": "pt", "texto": "Vinte e nove e noventa, pagamento único. Toca no botão!"}
+ ]
+}
