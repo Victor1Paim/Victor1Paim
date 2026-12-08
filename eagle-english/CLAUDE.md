@@ -525,3 +525,15 @@ contagem podem aparecer como "estouro": ouvir e ignorar só esses). Publicado n�
 
 ## MODELO NOVO DE REEL (07/12)
 Gancho nos 2 s iniciais (rodízio curiosidade → problema → emoção → atenção), resposta no fim, CTA ~3 s sem clipe da lousa, Lista 12 com até 8 itens. Detalhes na skill `eagle-english`.
+
+## 08/12 — Remodelagem (site, quiz, Pix, anúncios)
+- Cakto cobra do COMPRADOR "Taxa de serviço" R$ 0,99 em todo pedido (fees_retrieve) → Pix do PC sai R$ 27,90, não R$ 26,91.
+  Decisão do usuário: site e materiais só dizem **"tem desconto no Pix"**, sem % nem valor.
+- Quiz (/) caiu de 6 para 3 perguntas (objetivo · nível · trava), "30 segundos"; resultado mostra preço + "desconto no Pix".
+- Termos/privacidade: Kiwify → Cakto. Publicado 08/12 (branch estudio-ofertas, commit 0688f44).
+- Deploy: token da Vercel é Network secret (api.vercel.com). `npx vercel@latest deploy --prod --yes --token proxyinjected`
+  (sem hífen) em ofertas/projetos/eagle-english/pagina, com `.vercel/project.json` (team_gEwNyVRxmrAZJQuZItULm1nK /
+  prj_j2xzdxWMXwnJSkEhMElDNCbkIIMp) e `config.privado.js` (gitignored; recuperar do site publicado se faltar, nunca commitar).
+- Anúncios: estrutura 1-3-1 (1 campanha, 3 conjuntos × 1 criativo, ~R$ 15/conjunto) com destino DIRETO no checkout
+  pay.cakto.com.br/kaye7ja_1413923 + UTM. Orgânico continua no quiz. UGC: posts/anuncios-ugc-1 (Muse faz só cenas ≤ 8 s, sem fala;
+  narração Achird aqui).
