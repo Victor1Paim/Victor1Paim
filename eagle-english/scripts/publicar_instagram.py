@@ -6,6 +6,7 @@ Uso (em eagle-english/, com a mídia já commitada e enviada ao GitHub):
 Travas: só publica post com a data de hoje no nome; não publica de novo se a 1ª linha da legenda já está num post recente.
 Carrossel = slides/*.png · Reels = video/final.mp4 + video/capa.png. Legenda e comentário vêm do legenda.md.
 """
+import _meta_token
 import json, os, re, subprocess, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -13,7 +14,7 @@ from pathlib import Path
 IG = "17841427307076698"
 API = "https://graph.facebook.com/v21.0"
 PROJ = Path(__file__).resolve().parents[1]
-TOKEN = open(os.environ.get("META_TOKEN_FILE", "/tmp/claude-0/-home-user-Victor1Paim/47b42f0e-b7c1-5615-b6eb-ba2706ed2548/scratchpad/meta.token")).read().strip()
+TOKEN = open(_meta_token.padrao()).read().strip()
 
 
 def api(metodo, caminho, **p):

@@ -5,13 +5,14 @@ Só envia das 8h às 22h (Brasília). Roda nos avisos 8h50/11h50/18h50.
 Uso (em eagle-english/): python3 scripts/responder_stories.py [--teste]
 Token: <scratchpad>/meta.token (gera o token da página na hora). Estado fora do git.
 """
+import _meta_token
 import json, os, random, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
 IG = "17841427307076698"
 PAGINA = "1468837552975125"
 API = "https://graph.facebook.com/v21.0"
-TOK_FILE = os.environ.get("META_TOKEN_FILE", "/tmp/claude-0/-home-user-Victor1Paim/47b42f0e-b7c1-5615-b6eb-ba2706ed2548/scratchpad/meta.token")
+TOK_FILE = _meta_token.padrao()
 ESTADO = os.path.join(os.path.dirname(TOK_FILE), "stories_respondidos.json")
 LINK = "https://eagle-viagem.vercel.app/?utm_source=instagram&utm_medium=dm&utm_campaign=story"
 TEXTOS = [

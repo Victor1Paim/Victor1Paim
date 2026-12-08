@@ -4,13 +4,14 @@
 Uso (em eagle-english/): python3 scripts/responder_aprender.py [--dias 7] [--teste]   (--teste só lista, não envia)
 Token: <scratchpad>/meta.token (env META_TOKEN_FILE). Estado (quem já foi respondido) fica FORA do git (tem nome de usuário).
 """
+import _meta_token
 import json, os, random, re, sys, time, unicodedata, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
 IG = "17841427307076698"
 API = "https://graph.facebook.com/v21.0"
-TOKEN = open(os.environ.get("META_TOKEN_FILE", "/tmp/claude-0/-home-user-Victor1Paim/47b42f0e-b7c1-5615-b6eb-ba2706ed2548/scratchpad/meta.token")).read().strip()
-ESTADO = os.environ.get("APRENDER_ESTADO", os.path.join(os.path.dirname(os.environ.get("META_TOKEN_FILE", "/tmp/claude-0/-home-user-Victor1Paim/47b42f0e-b7c1-5615-b6eb-ba2706ed2548/scratchpad/meta.token")), "aprender_respondidos.json"))
+TOKEN = open(_meta_token.padrao()).read().strip()
+ESTADO = os.environ.get("APRENDER_ESTADO", os.path.join(os.path.dirname(_meta_token.padrao()), "aprender_respondidos.json"))
 LINK = "https://eagle-viagem.vercel.app/?utm_source=instagram&utm_medium=dm&utm_campaign=aprender"
 PUBLICAS = [
     "Te mandei no direct a solução pra destravar seu inglês 📩🦅",
