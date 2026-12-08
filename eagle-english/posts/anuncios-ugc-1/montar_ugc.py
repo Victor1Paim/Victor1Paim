@@ -51,9 +51,9 @@ CSS = """<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;8
  box-shadow:0 16px 40px rgba(0,0,0,.35);border:5px solid #0B1F4B;color:#0B1F4B}
 .c small{display:block;font-weight:800;font-size:22px;letter-spacing:.08em;color:#E63946}
 .c b{display:block;font-weight:900;font-size:76px;line-height:1}
-.c p{font-weight:600;font-size:24px;margin-top:6px}
+.c p{font-weight:600;font-size:20px;margin-top:6px}
 .c i{display:inline-block;margin-top:14px;background:#E63946;color:#fff;font-style:normal;font-weight:900;font-size:30px;padding:12px 26px;border-radius:16px}
-.ch{display:flex;gap:10px;justify-content:center;margin-top:12px}.ch span{background:#0e9f5c;color:#fff;font-weight:900;font-size:25px;padding:10px 14px;border-radius:14px}.ch span+span{background:#0B1F4B}
+.ch{display:flex;gap:10px;justify-content:center;margin-top:12px}.ch span{white-space:nowrap;background:#0e9f5c;color:#fff;font-weight:900;font-size:22px;padding:10px 12px;border-radius:14px}.ch span+span{background:#0B1F4B}
 .fundo{position:absolute;inset:0;background:#0B1F4B}
 </style>"""
 
