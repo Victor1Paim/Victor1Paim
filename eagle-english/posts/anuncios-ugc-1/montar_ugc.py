@@ -12,7 +12,7 @@ P = Path(__file__).resolve().parent
 CENAS, INS = P / "cenas", P / "insumos"
 W, H, FPS = 720, 1280, 30
 # segundos a cortar do início de cada cena (transição da imagem de referência)
-CORTE = {"a1": 0.0, "a2": 0.4, "a3": 0.8, "v1-1": 0.4, "v1-2": 0.0, "v1-3": 6.3}
+CORTE = {"a1": 0.0, "a2": 0.4, "a3": 0.8, "v1-1": 0.4, "v1-2": 0.0, "v1-3": 6.3, "v2-1": 1.5, "v2-2": 1.5, "v2-3": 2.0, "v3-1": 2.0, "v3-2": 1.5, "v3-3": 1.5}
 
 ROTEIROS = {
     "v1": [
@@ -21,6 +21,20 @@ ROTEIROS = {
         {"fala": "n3", "visual": ("mapas", ["mapa-aeroporto.webp", "mapa-saude.webp"]), "legenda": "2.100 frases prontas<br>com a pronúncia escrita"},
         {"fala": "n4", "visual": ("aula", "aula-preview.mp4"), "legenda": "+ 10 aulas em vídeo"},
         {"pausa": 2.5, "visual": ("cena", "v1-3")},
+        {"fala": "n5", "visual": ("cena", "a3"), "card": True, "fim": 1.2},
+    ],
+    "v2": [
+        {"fala": "n1", "visual": ("cena", "v2-1"), "gancho": "ESTUDOU ANOS<br>E NÃO FALA? 😓"},
+        {"fala": "n2", "visual": ("cena", "v2-2"), "legenda": "O problema não foi você.<br>Foi a decoreba."},
+        {"fala": "n3", "visual": ("mapas", ["sumario-ebook.webp", "mapa-aeroporto.webp"]), "legenda": "1 frase de verdade por vez<br>com a pronúncia escrita"},
+        {"fala": "n4", "visual": ("cena", "v2-3"), "legenda": "15 min por dia · guia de 21 dias<br>+ 10 aulas em vídeo"},
+        {"fala": "n5", "visual": ("cena", "a3"), "card": True, "fim": 1.2},
+    ],
+    "v3": [
+        {"fala": "n1", "visual": ("cena", "v3-1"), "gancho": "INGLÊS PRAS CRIANÇAS<br>NAS FÉRIAS 🧒"},
+        {"fala": "n2", "visual": ("cena", "v3-2"), "legenda": "Aula curtinha e frases<br>pra usar de verdade"},
+        {"fala": "n3", "visual": ("aula", "aula-preview.mp4"), "legenda": "10 aulas em vídeo<br>com a pronúncia escrita"},
+        {"fala": "n4", "visual": ("cena", "v3-3"), "legenda": "2.100 frases do dia a dia"},
         {"fala": "n5", "visual": ("cena", "a3"), "card": True, "fim": 1.2},
     ],
 }
