@@ -62,8 +62,7 @@
  {
   "arquivo": "assets/fundos/maldivas/m13.mp4",
   "origem_s": 780,
-  "cena": "passarela dos bangalôs",
-  "evitar": true
+  "cena": "passarela dos bangalôs"
  },
  {
   "arquivo": "assets/fundos/maldivas/m14.mp4",
@@ -78,8 +77,7 @@
  {
   "arquivo": "assets/fundos/maldivas/m16.mp4",
   "origem_s": 1020,
-  "cena": "banco de areia com barcos",
-  "evitar": true
+  "cena": "banco de areia com barcos"
  },
  {
   "arquivo": "assets/fundos/maldivas/m17.mp4",
@@ -149,8 +147,7 @@
  {
   "arquivo": "assets/fundos/maldivas/m30.mp4",
   "origem_s": 750,
-  "cena": "praia com vegetação",
-  "evitar": true
+  "cena": "praia com vegetação"
  },
  {
   "arquivo": "assets/fundos/maldivas/m31.mp4",
