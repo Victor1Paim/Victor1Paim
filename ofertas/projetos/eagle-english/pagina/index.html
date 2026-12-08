@@ -142,7 +142,7 @@ function resultado() {
     <div class="oferta-res">
       <h3>Seu plano: ${esc(C.nomeAvancado || "Eagle Primeira Classe")}</h3>
       <ul><li>10 aulas gravadas + caderno de exercícios</li><li>2.100 frases com pronúncia escrita</li><li>Guia de 21 dias + mapas mentais de gramática</li></ul>
-      <div class="pr">${preco} · pagamento único ou até 5x no cartão${C.pixDesconto ? ` · <span style="color:#0a7a3d">R$ ${(parseFloat(String(C.precoAvancadoCheio).replace(",", ".")) * (1 - C.pixDesconto / 100) + (C.taxaServico || 0)).toFixed(2).replace(".", ",")} no Pix</span>` : ""}</div>
+      <div class="pr">${preco} · pagamento único ou até 5x no cartão${C.pixDesconto ? ` · <span style="color:#0a7a3d">desconto no Pix</span>` : ""}</div>
       ${ck ? `<a class="btn btn-green btn-block" id="comprar" href="${ck}">Quero destravar meu inglês</a>` : ""}
       <p class="mini" style="margin-top:10px">Acesso no e-mail na hora · ${C.garantiaDias || 7} dias de garantia</p>
     </div>

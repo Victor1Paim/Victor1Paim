@@ -28,14 +28,14 @@
   const brl = v => v.toFixed(2).replace(".", ",");
   const preco = C.lancamento ? C.precoAvancado : C.precoAvancadoCheio;
   const parc = n => `ou em <b>até ${n}x no cartão</b>`;
-  const pix = C.pixDesconto ? `<span class="promo">💠 ${C.pixDesconto}% OFF no Pix: R$ ${brl(num(preco) * (1 - C.pixDesconto / 100) + (C.taxaServico || 0))}</span>` : "";
+  const pix = C.pixDesconto ? `<span class="promo">💠 Tem desconto no Pix</span>` : "";
   const pa = document.getElementById("preco-avancado");
   pa.innerHTML = (C.lancamento ? `<div class="de">De R$ ${C.precoAvancadoCheio}</div>` : "")
     + `<div class="por"><small>R$</small> ${preco}</div><div class="unico">pagamento único ${parc(C.parcelasAvancado || 5)}</div>` + pix;
   const ps = document.getElementById("preco-simples");
-  if (ps && C.pixDesconto) ps.insertAdjacentHTML("beforeend", `<span class="promo">💠 ${C.pixDesconto}% OFF no Pix: R$ ${brl(num(C.precoSimples) * (1 - C.pixDesconto / 100) + (C.taxaServico || 0))}</span>`);
+  if (ps && C.pixDesconto) ps.insertAdjacentHTML("beforeend", `<span class="promo">💠 Tem desconto no Pix</span>`);
   const tp = document.getElementById("topo-txt");
-  if (tp) tp.innerHTML = `<b>Pagamento único</b> · até ${C.parcelasAvancado || 5}x no cartão` + (C.pixDesconto ? ` · <b>${C.pixDesconto}% OFF no Pix</b>` : "");
+  if (tp) tp.innerHTML = `<b>Pagamento único</b> · até ${C.parcelasAvancado || 5}x no cartão` + (C.pixDesconto ? ` · <b>desconto no Pix</b>` : "");
   if (C.aulasLiberadasEm) document.getElementById("aulas-nota").textContent = "pronúncia e fala, com exercícios · liberadas a partir de " + C.aulasLiberadasEm;
 
   // preço por dia nos 21 dias do guia (conta real, muda sozinha com o preço)

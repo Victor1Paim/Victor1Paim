@@ -15,7 +15,7 @@
   // Pix (só nas páginas de venda direta; upsell 1 clique não tem desconto no Pix)
   document.querySelectorAll("[data-pix]").forEach(el => {
     if (!C.pixDesconto) { el.hidden = true; return; }
-    el.innerHTML = `💠 <b>${C.pixDesconto}% OFF no Pix</b>: R$ ${brl(num(el.dataset.pix) * (1 - C.pixDesconto / 100) + (C.taxaServico || 0))}`;
+    el.innerHTML = `💠 <b>Tem desconto no Pix</b>`;
   });
   // Pixel da Meta
   if (C.pixelMeta) {
