@@ -6,11 +6,11 @@
 <meta name="color-scheme" content="only light">
 <meta name="theme-color" content="#0B1F4B">
 <title>Onde você trava no inglês? · Eagle English</title>
-<meta name="description" content="Teste de 1 minuto: descubra o jeito mais fácil de aprender inglês, pra você ou pro seu filho, sem decoreba.">
+<meta name="description" content="Teste de 30 segundos: descubra o jeito mais fácil de aprender inglês, pra você ou pro seu filho, sem decoreba.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="favicon.png" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:title" content="Por que o inglês ainda não pegou?"><meta property="og:description" content="Teste de 1 minuto: descubra o jeito mais fácil de aprender, sem decoreba."><meta property="og:image" content="https://eagle-viagem.vercel.app/og.jpg">
+<meta property="og:title" content="Por que o inglês ainda não pegou?"><meta property="og:description" content="Teste de 30 segundos: descubra o jeito mais fácil de aprender, sem decoreba."><meta property="og:image" content="https://eagle-viagem.vercel.app/og.jpg">
 <link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body class="quiz-body">
@@ -37,27 +37,20 @@ const PERGUNTAS = [
   { k: "obj", t: "Pra que você quer o inglês?", o: [
     ["filho", "👩‍👦 Pro meu filho aprender, sem pagar cursinho caro"], ["curso", "😓 Já fiz curso (ou a escola) e não aprendi"],
     ["viagem", "✈️ Vou viajar e não quero travar"], ["carreira", "📚 Concurso, prova ou trabalho"], ["vida", "🗣️ Entender e conversar no dia a dia"] ] },
-  { k: "hist", t: "Como foi a experiência com inglês até hoje?", o: [
-    ["nunca", "Nunca estudei de verdade"], ["escola", "Só o da escola: decorei pra prova e esqueci"],
-    ["caro", "Paguei cursinho e senti que só gastei dinheiro"], ["app", "Usei aplicativo, mas larguei"] ] },
   { k: "nivel", t: "Como está o inglês hoje?", o: [
     ["zero", "Quase nada"], ["palavras", "Entendo algumas palavras, mas não falo"],
     ["trava", "Leio bem, mas travo na hora de falar"], ["viro", "Me viro, mas quero mais segurança"] ] },
   { k: "trava", t: "Na hora de falar, o que mais pesa?", o: [
     ["frase", "A frase não vem: sei o que quero dizer, mas não sai"], ["vergonha", "Vergonha da pronúncia, medo de errar"],
     ["decoreba", "Muita regra na cabeça e nenhuma frase pronta"], ["tempo", "Começo animado e paro quando a rotina aperta"] ] },
-  { k: "tempo", t: "Quanto tempo por dia dá pra treinar?", o: [
-    ["5", "5 minutos"], ["15", "15 minutos"], ["30", "30 minutos ou mais"] ] },
-  { k: "sonho", t: "Como vai ser quando a frase finalmente sair na hora?", o: [
-    ["orgulho", "😌 Vou sentir orgulho de mim, enfim"], ["livre", "✈️ Viajar sem medo, falando com qualquer pessoa"],
-    ["filho", "🥹 Ver meu filho falando inglês com confiança"], ["carreira", "💼 Mais segurança no trabalho e nas provas"] ] },
 ];
 // mensagem de empatia que aparece na pergunta seguinte (sem números inventados)
 const EMPATIA = {
-  hist: { escola: "Isso é mais comum do que parece: a escola ensina regra pra prova, não frase pra usar.",
-          caro: "Não foi falta de esforço seu. Pagar caro por um método de decoreba frustra qualquer um.",
-          app: "Aplicativo sozinho cansa porque ninguém explica e você não treina falar em voz alta.",
-          nunca: "Ótimo: você começa do jeito certo, sem vícios de decoreba." },
+  obj: { filho: "Ótima escolha: criança aprende rápido quando é frase de verdade, não decoreba.",
+         curso: "Não foi falta de esforço seu. Decorar pra prova faz qualquer um esquecer depois.",
+         viagem: "Pra viajar você não precisa ser fluente: precisa da frase certa na hora certa.",
+         carreira: "Base boa se constrói um pouco por dia, sem decoreba.",
+         vida: "O dia a dia é o melhor lugar pra começar: frases que você usa de verdade." },
   trava: { frase: "Essa é a trava mais comum. E tem solução simples: frase pronta, treinada em voz alta.",
            vergonha: "Vergonha some quando você sabe exatamente como a palavra sai. Isso dá pra resolver.",
            decoreba: "Regra demais e frase de menos: o problema é o método, não você.",
@@ -77,6 +70,8 @@ const TRAVA = {
   decoreba: ["NA DECOREBA", "Muita regra na cabeça e nenhuma frase pronta pra usar.", "Uma frase de verdade por vez, com a gramática só no essencial (em cards de 1 página)."],
   tempo:    ["NA CONSTÂNCIA", "Você começa com força e para quando a rotina aperta.", "Guia de 21 dias com 15 minutos por dia e aula curtinha: dá pra encaixar em qualquer rotina."],
 };
+// 08/12: quiz encurtado para 3 perguntas; o "imagina" agora sai do objetivo
+const IMAGINA_OBJ = { viagem: "livre", filho: "filho", carreira: "carreira", curso: "orgulho", vida: "orgulho" };
 const IMAGINA = {
   orgulho: "Imagina abrir a boca e a frase sair, sem travar. Aquele orgulho de \"eu consegui\".",
   livre: "Imagina pedir no restaurante, falar no aeroporto e resolver tudo sozinho, sem medo.",
@@ -97,9 +92,9 @@ if (C.pixelMeta) {
 
 function perfil() { return PERFIS[r.obj] ? r.obj : "vida"; }
 function abertura() {
-  card.innerHTML = `<span class="selo">Teste rápido · 1 minuto</span>
+  card.innerHTML = `<span class="selo">Teste rápido · 30 segundos</span>
     <h1 class="disp" style="margin-top:14px">Você sabe o que quer dizer… mas a frase <em>não sai</em>? 🤔</h1>
-    <p>Responda 6 perguntas rápidas e descubra <b>onde você trava no inglês</b> e o caminho mais curto pra destravar, pra você ou pro seu filho. Sem decoreba e sem mensalidade.</p>
+    <p>Responda 3 perguntas rápidas e descubra <b>onde você trava no inglês</b> e o caminho mais curto pra destravar, pra você ou pro seu filho. Sem decoreba e sem mensalidade.</p>
     <button class="btn btn-green btn-block" id="go">Descobrir onde eu travo</button>
     <p class="mini">🦅 Mais de 13 mil pessoas acompanham o Eagle English nas redes</p>
     <p class="mini"><a href="oferta.html${location.search}">Prefiro ver os planos direto →</a></p>`;
@@ -122,15 +117,15 @@ function pergunta() {
   card.querySelector(".op").focus({ preventScroll: true });
 }
 function analise() {
-  const passos = ["Lendo suas respostas…", "Encontrando onde você trava…", "Montando seu caminho pra destravar…"];
+  const passos = ["Encontrando onde você trava…", "Montando seu caminho pra destravar…"];
   card.innerHTML = `<div class="prog"><i style="width:100%"></i></div><div class="analise">${passos.map(p => `<p>⏳ ${p}</p>`).join("")}</div>`;
   const ps = card.querySelectorAll(".analise p");
-  ps.forEach((p, k) => setTimeout(() => { p.classList.add("ok"); p.textContent = "✅ " + passos[k].replace("…", ""); }, 600 * (k + 1)));
-  setTimeout(resultado, 600 * passos.length + 400);
+  ps.forEach((p, k) => setTimeout(() => { p.classList.add("ok"); p.textContent = "✅ " + passos[k].replace("…", ""); }, 450 * (k + 1)));
+  setTimeout(resultado, 450 * passos.length + 300);
 }
 function resultado() {
   const p = PERFIS[perfil()], t = TRAVA[r.trava] || TRAVA.frase;
-  const min = r.tempo === "5" ? "5 minutos" : r.tempo === "30" ? "30 minutos" : "15 minutos";
+  const min = "15 minutos";
   const q = utms(); q.set("obj", perfil());
   const preco = C.lancamento ? `<s>R$ ${C.precoAvancadoCheio}</s> R$ ${C.precoAvancado}` : `R$ ${C.precoAvancadoCheio}`;
   let ck = C.checkoutAvancado || ""; if (ck) { const u = new URL(ck); utms().forEach((v, k) => u.searchParams.set(k, v)); ck = u.toString(); }
@@ -139,7 +134,7 @@ function resultado() {
     <div class="trava-box"><small>Onde você trava</small><b>${t[0]}</b><p>${t[1]}</p></div>
     <h2 class="disp">${p.tit}</h2>
     <p>${p.txt}</p>
-    <div class="imagine">${IMAGINA[r.sonho] || IMAGINA.orgulho}</div>
+    <div class="imagine">${IMAGINA[IMAGINA_OBJ[r.obj]] || IMAGINA.orgulho}</div>
     <ul class="res-lista">
       <li><b>O que destrava você:</b> ${t[2]}</li>
       <li>Treine <b>${min} por dia</b>, em voz alta.</li>
@@ -147,7 +142,7 @@ function resultado() {
     <div class="oferta-res">
       <h3>Seu plano: ${esc(C.nomeAvancado || "Eagle Primeira Classe")}</h3>
       <ul><li>10 aulas gravadas + caderno de exercícios</li><li>2.100 frases com pronúncia escrita</li><li>Guia de 21 dias + mapas mentais de gramática</li></ul>
-      <div class="pr">${preco} · pagamento único ou até 5x no cartão</div>
+      <div class="pr">${preco} · pagamento único ou até 5x no cartão${C.pixDesconto ? ` · <span style="color:#0a7a3d">R$ ${(parseFloat(String(C.precoAvancadoCheio).replace(",", ".")) * (1 - C.pixDesconto / 100) + (C.taxaServico || 0)).toFixed(2).replace(".", ",")} no Pix</span>` : ""}</div>
       ${ck ? `<a class="btn btn-green btn-block" id="comprar" href="${ck}">Quero destravar meu inglês</a>` : ""}
       <p class="mini" style="margin-top:10px">Acesso no e-mail na hora · ${C.garantiaDias || 7} dias de garantia</p>
     </div>

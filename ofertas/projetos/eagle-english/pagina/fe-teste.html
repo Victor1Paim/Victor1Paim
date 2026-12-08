@@ -167,7 +167,7 @@ function analise() {
 function resultado() {
   const p = PERFIS[perfil()], t = TRAVA[r.afasta] || TRAVA.correria, e = ESTADO[r.estado] || ESTADO.sedenta;
   const min = r.tempo === "5" ? "5 minutos" : r.tempo === "15" ? "15 minutos" : "10 minutos";
-  const pix = C.pixDesconto ? `💠 ${C.pixDesconto}% OFF no Pix: R$ ${brl(num(C.precoFe) * (1 - C.pixDesconto / 100))}` : "";
+  const pix = C.pixDesconto ? `💠 ${C.pixDesconto}% OFF no Pix: R$ ${brl(num(C.precoFe) * (1 - C.pixDesconto / 100) + (C.taxaServico || 0))}` : "";
   const ck = comUtm(C.checkoutFe), ckS = comUtm(C.checkoutFeDownsell);
   card.innerHTML = `<div class="prog"><i style="width:100%"></i></div>
     <span class="res-perfil">Seu chamado: ${esc(p.nome)}</span>

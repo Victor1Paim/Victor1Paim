@@ -34,7 +34,8 @@ window.EAGLE = {
   parcelasAvancado: 5,      // cartão: 5x de R$ 6,88 (total R$ 34,40, juros do cliente)
   parcelasFe: 6,            // cartão: 6x de R$ 7,16 (total R$ 42,96, juros do cliente)
   precoFe: "37,00",
-  pixDesconto: 10,          // ligado no painel em 05/12 (PC R$ 26,91 · Palavra Viva R$ 33,30 · Bagagem R$ 17,91)
+  pixDesconto: 10,
+  taxaServico: 0.99,       // 08/12: "Taxa de serviço" da Cakto cobrada do COMPRADOR em todo pedido (fees_retrieve). Pix PC = 26,91 + 0,99 = R$ 27,90          // ligado no painel em 05/12 (PC R$ 26,91 · Palavra Viva R$ 33,30 · Bagagem R$ 17,91)
 
   garantiaDias: 7,
   email: "eagleenglish.suporte12@gmail.com",
