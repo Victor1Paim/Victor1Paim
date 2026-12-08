@@ -42,3 +42,17 @@ Toque em Saiba mais e veja por dentro.
 Descrição: `Pagamento único · acesso na hora`
 
 Regras: preço só no anúncio/página; nada de "sem juros"; sem "você é cristão?"; sem promessa de bênção; KJV/WEB; capas são ilustrações de IA → marcar conteúdo de IA.
+
+## 08/12 — Campanha "Eagle | PC | 1-3-1 | Checkout" (destino direto no checkout)
+Resultado até 08/12 (anúncios com início de checkout): pc_mapas 7 IC (R$ 5,41) · pc_kit 2 IC (R$ 22,88) · fe_kit 2 IC. Os demais: 0 → excluir.
+3 conjuntos × 1 anúncio (só imagem): pc_mapas · pc_kit · pc_recibo (novo, `recibo.py`).
+URL: `https://pay.cakto.com.br/kaye7ja_1413923?utm_source=meta&utm_medium=ads&utm_campaign=pc131&utm_content=<criativo>` · botão Comprar agora.
+Texto principal (Pix SEM valor, decisão de 08/12):
+```
+2.100 frases de inglês prontas, com a pronúncia escrita do jeito que se lê 👇
+
+Eagle Primeira Classe: 10 aulas em vídeo + 350 mapas por situação (aeroporto, hotel, restaurante, trabalho…) + guia de 21 dias com 15 minutos por dia.
+
+R$ 29,90 no pagamento único, sem mensalidade. Até 5x no cartão e tem desconto no Pix. Acesso no e-mail na hora e 7 dias de garantia.
+```
+Título: igual ao da tabela de cima (pc_recibo: `Tudo isso por R$ 29,90`) · Descrição: `Pagamento único · acesso na hora`
