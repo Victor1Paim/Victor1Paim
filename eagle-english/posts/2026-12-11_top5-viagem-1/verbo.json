@@ -1,0 +1,22 @@
+{
+ "aula": 0,
+ "selo": "TOP 5 · VIAGEM ✈️",
+ "verbo": "VIAGEM",
+ "significado": "",
+ "fundo_inicio": 45,
+ "capa": [["5 FRASES QUE SALVAM SUA VIAGEM ✈️", "am", "min"], ["a nº 1 é a que mais faz falta 👀", "vm"]],
+ "passos": [
+  {"pt": "gancho", "caixas": [["5 FRASES QUE SALVAM SUA VIAGEM ✈️", "am", "min"], ["a nº 1 é a que mais faz falta 👀", "vm"]], "bloco": 1},
+  {"pt": "p5", "caixas": [["5️⃣ É LONGE?", "vm"]]},
+  {"en": "e5", "vezes": 2, "caixas": [["Is it far?", "am", "min"], ["íz it fár", "pr"], ["É longe?", "br"]], "pausa": 0.3},
+  {"pt": "p4", "caixas": [["4️⃣ O PREÇO", "vm"]]},
+  {"en": "e4", "vezes": 2, "caixas": [["How much is this?", "am", "min"], ["ráu mâtch íz dís", "pr"], ["Quanto custa isso?", "br"]], "pausa": 0.3},
+  {"pt": "p3", "caixas": [["3️⃣ A ESTAÇÃO", "vm"]]},
+  {"en": "e3", "vezes": 2, "caixas": [["Where is the station?", "am", "min"], ["uér íz dâ stêishân", "pr"], ["Onde fica a estação?", "br"]], "pausa": 0.3},
+  {"pt": "p2", "caixas": [["2️⃣ O TÁXI", "vm"]]},
+  {"en": "e2", "vezes": 2, "caixas": [["Where can I get a taxi?", "am", "min"], ["uér kén ái guét a tékssi", "pr"], ["Onde pego um táxi?", "br"]], "pausa": 0.3},
+  {"pt": "p1", "caixas": [["1️⃣ A MAIS IMPORTANTE 🏆", "vm"]], "bloco": 1},
+  {"en": "e1", "vezes": 2, "caixas": [["Could you speak slowly, please?", "am", "min"], ["kúd iú spík slôuli, plíz", "pr"], ["Pode falar devagar, por favor?", "br"]], "pausa": 0.5},
+  {"pt": "p6", "fim": "COMENTA\n“VIAGEM” ✈️👇", "bloco": 1}
+ ]
+}

@@ -1,0 +1,2 @@
+{"quando": "2026-12-08T18:53:36", "etapa": "voz", "modelo": "gemini-3.8-flash-tts", "tokens": {"entrada_texto": 29, "saida_audio": 144}, "usd": 0.001311}
+{"quando": "2026-12-08T19:01:10", "etapa": "voz", "modelo": "gemini-3.8-flash-lite-tts", "tokens": {"entrada_texto": 5, "saida_audio": 24}, "usd": 0.000218}
