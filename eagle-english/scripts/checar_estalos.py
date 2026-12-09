@@ -63,7 +63,7 @@ def limpar_pops(arq):
     return len(ps)
 
 
-def cortar_rajada_final(arq, gap_db=-45, max_ms=200):
+def cortar_rajada_final(arq, gap_db=-40, max_ms=200):
     """09/12: o TTS deixa uma rajada alta (~-7 dB, 40–100 ms) logo DEPOIS de um respiro curto no fim da fala, que o
     aparar/limpar_pops não pegam (o fade do aparar só a encurta). Se o último trecho com som tiver <= max_ms e vier depois
     de >= 10 ms abaixo de gap_db, corta no respiro com fade de 30 ms. Devolve True se cortou."""

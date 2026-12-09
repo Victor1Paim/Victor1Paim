@@ -1,10 +1,40 @@
-{"gancho": "ELA NÃO SOUBE\nAJUDAR A *FILHA*", "fala_cta": "m6",
+{
+ "gancho": "ELA NÃO SOUBE\nAJUDAR A *FILHA*",
+ "fala_cta": "m6",
  "cta": "INGLÊS PRA VOCÊ\nE PRO SEU FILHO\n*LINK NA BIO*",
- "cta_story": "RESPONDA\n*APRENDER*\nQUE EU TE MANDO\nO LINK",
  "segmentos": [
-  {"clipe": "m1", "ss": 4.0, "fala": "m1", "leg": "A filha pediu ajuda na lição de inglês..."},
-  {"clipe": "m2", "ss": 1.0, "fala": "m2", "leg": "e ela não soube responder."},
-  {"clipe": "m3", "ss": 1.2, "fala": "m3", "leg": "Então, toda noite, ela tirou uns minutinhos pra aprender."},
-  {"clipe": "m4", "ss": 1.5, "fala": "m4", "leg": "Um tempo depois, era ela quem explicava."},
-  {"clipe": "m5", "ss": 4.5, "fala": "m5", "leg": "E agora as duas aprendem juntas.", "efeito": "ding", "folga": 2.0}
- ]}
+  {
+   "clipe": "m1",
+   "ss": 4.0,
+   "fala": "m1",
+   "leg": "A filha pediu ajuda na lição de inglês..."
+  },
+  {
+   "clipe": "m2",
+   "ss": 1.0,
+   "fala": "m2",
+   "leg": "e ela não soube responder."
+  },
+  {
+   "clipe": "m3",
+   "ss": 1.2,
+   "fala": "m3",
+   "leg": "Então, toda noite, ela tirou uns minutinhos pra aprender."
+  },
+  {
+   "clipe": "m4",
+   "ss": 1.5,
+   "fala": "m4",
+   "leg": "Um tempo depois, era ela quem explicava."
+  },
+  {
+   "clipe": "m5",
+   "ss": 4.5,
+   "fala": "m5",
+   "leg": "E agora as duas aprendem juntas.",
+   "efeito": "ding",
+   "folga": 2.0
+  }
+ ],
+ "fundo_cta": "m5"
+}
