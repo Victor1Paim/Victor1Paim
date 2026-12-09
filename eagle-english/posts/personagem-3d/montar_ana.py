@@ -9,11 +9,20 @@ C = json.loads((P/"montagem.json").read_text()); T = P/"tmp"; T.mkdir(exist_ok=T
 SFX = Path(__file__).resolve().parent/"../../assets/sfx"; W, H = 720, 1280
 def run(*a): sp.run(["ffmpeg","-nostdin","-v","error","-y",*map(str,a)], check=True)
 def dur(f): return float(sp.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",str(f)]))
-def aud(n): f = P/"audio"/f"{n}.wav"; return f if f.exists() else SFX/f"{n}.wav"
+def aud(n):
+    """Voz: tira o silêncio das pontas e encurta pausas internas > 0,25 s para 0,2 s (sem 'travadas'). Efeito: arquivo do sfx."""
+    f = P/"audio"/f"{n}.wav"
+    if not f.exists(): return SFX/f"{n}.wav"
+    o = T/f"voz_{n}.wav"
+    if not o.exists():
+        run("-i", f, "-af", "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03:"
+            "stop_periods=-1:stop_duration=0.25:stop_threshold=-45dB:stop_silence=0.2,"
+            "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse", o)
+    return o
 segs = C["segmentos"] + [{"cartao": True, "fala": "scta" if STORY else C["fala_cta"]}]
 partes, t0, subs, extras = [], 0.0, [], []
 for i, s in enumerate(segs):
-    t_f = s.get("t", 0.25); d = round(dur(aud(s["fala"])) + t_f + s.get("folga", 0.4), 2)
+    t_f = s.get("t", 0.12); d = round(dur(aud(s["fala"])) + t_f + s.get("folga", 0.25), 2)
     v = T/f"v{i}.mp4"
     if "clipe" in s:
         src = (P/"cenas"/f"{s['clipe']}.mp4") if "/" not in s["clipe"] else (P/(s["clipe"]+".mp4"))

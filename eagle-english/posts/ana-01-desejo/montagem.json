@@ -1,10 +1,10 @@
 {"gancho": "QUANTAS VEZES O INGLÊS\nTE *TRAVOU?*", "fala_cta": "d8", "fundo_cta": "c8",
  "cta": "DESCUBRA ONDE\nVOCÊ TRAVA\n*LINK NA BIO*",
  "segmentos": [
-  {"clipe": "c1", "ss": 1.0, "fala": "d1", "t": 0.3, "leg": "Quantas vezes você deixou de fazer alguma coisa por causa do inglês?"},
+  {"clipe": "c1", "ss": 1.0, "fala": "d1", "leg": "Quantas vezes você deixou de fazer alguma coisa por causa do inglês?"},
   {"clipe": "c2", "ss": 2.0, "fala": "d2", "leg": "Apontar o cardápio, sem conseguir falar nada."},
-  {"clipe": "c3", "ss": 1.2, "fala": "d3", "t": 0.3, "leg": "Travar no aeroporto.", "folga": 1.0},
-  {"clipe": "c4", "ss": 4.0, "fala": "d4", "t": 0.3, "leg": "Não conseguir ajudar seu filho na lição."},
+  {"clipe": "c3", "ss": 1.2, "fala": "d3", "leg": "Travar no aeroporto.", "folga": 1.0},
+  {"clipe": "c4", "ss": 4.0, "fala": "d4", "leg": "Não conseguir ajudar seu filho na lição."},
   {"virada": "E SE FOSSE\n*O CONTRÁRIO?*", "fala": "d5", "t": 0.3},
   {"clipe": "c6", "ss": 1.0, "fala": "d6a", "leg": "Pedir sem medo."},
   {"clipe": "c7", "ss": 1.0, "fala": "d6b", "leg": "Responder sem travar."},
