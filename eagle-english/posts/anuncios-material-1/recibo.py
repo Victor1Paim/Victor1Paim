@@ -26,9 +26,9 @@ h1{{position:absolute;top:50px;left:60px;right:60px;text-align:center;font-weigh
 .cab{{text-align:center;border-bottom:3px dashed #0d1b3e;padding-bottom:14px;margin-bottom:12px}}
 .cab b{{font-size:34px;letter-spacing:.05em}} .cab small{{display:block;font-size:20px;color:#555}}
 .it{{display:flex;justify-content:space-between;align-items:center;padding:5px 0;border-bottom:1px dotted #bbb}}
-.it b{{font-size:25px;display:block}} .it small{{font-size:18px;color:#666}} .it span{{font-size:26px;color:#0d1b3e;font-weight:700;white-space:nowrap}} .so{{display:flex;justify-content:space-between;align-items:baseline;font-size:26px;margin-top:10px;color:#666}} .so s{{color:#e0313f}}
-.tot{{display:flex;justify-content:space-between;align-items:baseline;border-top:3px dashed #0d1b3e;margin-top:14px;padding-top:12px}}
-.tot b{{font-size:26px}} .tot strong{{font-size:58px;color:#e0313f}}
+.it b{{font-size:25px;display:block}} .it small{{font-size:18px;color:#666}} .it span{{font-size:26px;color:#9a9a9a;font-weight:700;white-space:nowrap;text-decoration:line-through;text-decoration-thickness:3px;text-decoration-color:#8a8a8a}} .so{{display:flex;justify-content:space-between;align-items:baseline;font-size:26px;margin-top:10px;color:#666}} .so s{{color:#e0313f}}
+.tot{{display:flex;justify-content:space-between;align-items:center;border-top:3px dashed #0d1b3e;margin-top:14px;padding-top:22px;padding-bottom:8px}}
+.tot b{{font-size:26px}} .tot strong{{font-size:58px;color:#e0313f;position:relative;padding:4px 22px}} .tot strong::after{{content:'';position:absolute;inset:-14px -12px -10px -16px;border:5px solid #e0313f;border-radius:50%;transform:rotate(-4deg)}}
 .pg{{font-size:20px;text-align:right;color:#444}} .fim{{text-align:center;font-size:19px;color:#666;margin-top:12px}}
 .rod{{position:absolute;left:60px;right:60px;bottom:60px;text-align:center;z-index:6}}
 .bt{{display:inline-block;background:#e0313f;color:#fff;font-weight:900;font-size:36px;padding:18px 40px;border-radius:18px;box-shadow:0 8px 0 rgba(0,0,0,.25)}}
