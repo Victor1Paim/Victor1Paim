@@ -18,6 +18,10 @@ Imagens de referência: `biblia/` (anexar SEMPRE a 01 e a 02 no Muse; as outras 
 | `biblia/11_figurantes.png` | figurantes fixos: 1 garçom · 2 atendente aérea · 3 recepcionista · 4 barista |
 | `biblia/12_panico.png` | pânico (close) — anexar em todo plano de "trava" |
 | `biblia/13_close_rosto.png` | close do rosto em alta — anexar em planos fechados |
+| `biblia/14_ana_15anos.png` | Ana aos 15 (escola): rabo de cavalo, sem brinco, camiseta branca gola azul, calça de moletom azul, tênis preto, mochila |
+| `biblia/15_ana_21anos.png` | Ana aos 21 (cursinho): cabelo solto, brinco dourado, moletom lilás, jeans claro, tênis branco, apostila espiral |
+| `biblia/16_escola.png` | sala de aula de escola pública (manhã, lousa verde, ventilador) |
+| `biblia/17_cursinho.png` | sala de cursinho (noite, luz fria, quadro branco) |
 
 ## 1. Personagem
 
