@@ -106,20 +106,53 @@ def bloco_video(v, dur, saida):
              "-c:v", "libx264", "-pix_fmt", "yuv420p", str(saida)])
 
 
+TEXTO_FIXO = {"n5a": "Conhecimento ninguém tira de você.", "n5b": "Dá pra parcelar em até 5x no cartão,",
+              "n5c": "e no Pix ainda tem desconto. Toca no botão!"}
+NUMEROS = [("duas mil e cem", "2.100"), ("Duas mil e cem", "2.100"), ("Dez aulas", "10 aulas"), ("dez aulas", "10 aulas"),
+           ("Quinze minutos", "15 minutos"), ("vinte e um dias", "21 dias"), ("cinco vezes", "5x")]
+
+
+def queimar_legenda(pasta, falas_t, final):
+    """Legenda da narração (blocos de até 4 palavras, tempo proporcional às letras), Poppins com contorno, no meio-baixo."""
+    import json
+    textos = {f["id"]: f["texto"] for f in json.loads((pasta / "falas.json").read_text())["falas"]}
+    ts = lambda x: f"{int(x // 3600)}:{int(x % 3600 // 60):02d}:{x % 60:05.2f}"
+    ev = []
+    for fid, ini, dur in falas_t:
+        txt = TEXTO_FIXO.get(fid) or textos[fid]
+        for a, b in NUMEROS: txt = txt.replace(a, b)
+        pal = txt.split(); grupos = [" ".join(pal[i:i + 4]) for i in range(0, len(pal), 4)]
+        tot = sum(len(g) for g in grupos); t0 = ini
+        for g in grupos:
+            t1 = t0 + dur * len(g) / tot
+            ev.append(f"Dialogue: 0,{ts(t0)},{ts(t1)},L,,0,0,{700 if fid == 'n5c' else 500},,{g.upper()}"); t0 = t1
+    ass = pasta / "tmp" / "leg.ass"
+    ass.write_text("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\n\n[V4+ Styles]\n"
+                   "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, "
+                   "ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
+                   "Style: L,Poppins ExtraBold,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,6,2,2,70,70,700,1\n\n"
+                   "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n" + "\n".join(ev) + "\n")
+    tmpf = final.with_name("final_leg.mp4")
+    run(["ffmpeg", "-v", "error", "-y", "-i", str(final), "-vf", f"subtitles={ass}", "-c:v", "libx264", "-pix_fmt", "yuv420p",
+         "-c:a", "copy", str(tmpf)])
+    tmpf.replace(final)
+
+
 def main(nome):
     pasta = P / nome; tmp = pasta / "tmp"; tmp.mkdir(exist_ok=True)
     blocos, audios, t = [], [], 0.0
+    falas_t = []
     for k, b in enumerate(ROTEIROS[nome]):
         if "fala" in b:
             wav = pasta / "audio" / f"{b['fala']}.wav"; d = dur_wav(wav) + 0.25 + b.get("fim", 0)
-            audios.append((wav, t))
+            audios.append((wav, t)); falas_t.append((b["fala"], t, dur_wav(wav)))
         else:
             d = b["pausa"]
         vid = tmp / f"b{k}.mp4"; bloco_video(b["visual"], d, vid)
         # sobreposições
         camadas = []
         if b.get("gancho"): camadas.append(f'<div class="g">{b["gancho"]}</div>')
-        if b.get("legenda"): camadas.append(f'<div class="l{" lt" if b.get("card") else (" lb" if b["visual"][0] != "cena" else "")}"><span>{b["legenda"]}</span></div>')
+        if b.get("legenda") and b["visual"][0] != "cena": camadas.append(f'<div class="l{" lt" if b.get("card") else (" lb" if b["visual"][0] != "cena" else "")}"><span>{b["legenda"]}</span></div>')
         if b.get("card"):
             camadas.append('<div class="c"><small>CONHECIMENTO NINGUÉM TE TIRA 🦅</small><b>R$ 29,90</b>'
                            '<div class="ch"><span>💠 DESCONTO NO PIX</span><span>💳 ATÉ 5x NO CARTÃO</span></div>'
@@ -140,6 +173,7 @@ def main(nome):
     final = pasta / "video" / "final.mp4"; final.parent.mkdir(exist_ok=True)
     run(["ffmpeg", "-v", "error", "-y", "-i", str(mudo), *ins, "-filter_complex", mix, "-map", "0:v", "-map", "[aud]",
          "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", f"{t:.2f}", str(final)])
+    queimar_legenda(pasta, falas_t, final)
     run(["ffmpeg", "-v", "error", "-y", "-ss", "1.0", "-i", str(final), "-frames:v", "1", str(pasta / "video" / "capa.png")])
     print(f"OK {final} ({t:.1f} s)")
 
