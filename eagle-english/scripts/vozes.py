@@ -302,6 +302,9 @@ def conferir(saida, texto, lingua):
         from checar_estalos import limpar_pops
         if limpar_pops(saida):
             print("  estouro isolado removido (checar_estalos)")
+        from checar_estalos import cortar_rajada_final
+        if cortar_rajada_final(saida):
+            print("  rajada final removida (cortar_rajada_final)")
     except Exception as e:
         print("  aviso: checar_estalos falhou:", e)
     # o TTS às vezes "escorrega" de idioma em fala curta (ex.: "Un sino" em espanhol): detecta a língua e reprova

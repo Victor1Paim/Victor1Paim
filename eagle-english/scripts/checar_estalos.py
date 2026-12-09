@@ -63,8 +63,38 @@ def limpar_pops(arq):
     return len(ps)
 
 
+def cortar_rajada_final(arq, gap_db=-45, max_ms=200):
+    """09/12: o TTS deixa uma rajada alta (~-7 dB, 40–100 ms) logo DEPOIS de um respiro curto no fim da fala, que o
+    aparar/limpar_pops não pegam (o fade do aparar só a encurta). Se o último trecho com som tiver <= max_ms e vier depois
+    de >= 10 ms abaixo de gap_db, corta no respiro com fade de 30 ms. Devolve True se cortou."""
+    import numpy as np, wave
+    with wave.open(str(arq)) as w:
+        p = w.getparams(); x = np.frombuffer(w.readframes(p.nframes), np.int16).reshape(-1, p.nchannels).astype(float)
+    sr = p.framerate; k = sr // 100; m = x.mean(1) / 32768; n = len(m) // k
+    if n < 10:
+        return False
+    e = 20 * np.log10(np.sqrt((m[:n * k].reshape(n, k) ** 2).mean(1)) + 1e-9)
+    som = np.nonzero(e > gap_db)[0]
+    if not len(som):
+        return False
+    fim = som[-1]; ini = fim
+    while ini > 0 and e[ini - 1] > gap_db:
+        ini -= 1
+    if (fim - ini + 1) * 10 > max_ms or ini == 0 or e[ini:fim + 1].max() < -20:
+        return False
+    corte = ini * k; y = x.copy(); f = min(corte, int(sr * 0.03))
+    y[corte - f:corte] *= np.linspace(1, 0, f)[:, None]; y[corte:] = 0
+    with wave.open(str(arq), "wb") as w:
+        w.setparams(p); w.writeframes(y.astype(np.int16).tobytes())
+    return True
+
+
 if __name__ == "__main__":
     args = sys.argv[1:]
+    if args and args[0] == "--rajada":
+        for a in args[1:]:
+            print(a, "rajada final cortada:", cortar_rajada_final(a))
+        sys.exit(0)
     if args and args[0] == "--limpar":
         for a in args[1:]:
             print(a, "estouros removidos:", limpar_pops(a))
