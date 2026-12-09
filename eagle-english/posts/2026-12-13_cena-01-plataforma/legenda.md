@@ -1,4 +1,4 @@
-# CENA DE FILME 01 — "Excuse me, can you tell me where…?" (Harry Potter) · qui 10/12 (19h)
+# CENA DE FILME 01 — "Excuse me, can you tell me where…?" (Harry Potter) · sáb 13/12 (18h30)
 
 ## Legenda
 ```
