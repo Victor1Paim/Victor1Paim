@@ -5,10 +5,14 @@ import os
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 P = Path(__file__).resolve().parent
-ITENS = [("10 aulas em vídeo", "pronúncia e fala"), ("350 mapas visuais", "2.100 frases prontas"), ("Guia de 21 dias", "15 min por dia"),
-         ("Cards de gramática", "do to be ao present perfect"), ("Mapas mentais", "resumos de 1 página"),
-         ("100 combinações de verbos", "com exercícios"), ("500 frases do dia a dia", "versão de bolso"), ("Caderno de exercícios", "com gabarito")]
-linhas = "".join(f'<div class="it"><div><b>{a}</b><small>{b}</small></div><span>✓</span></div>' for a, b in ITENS)
+# Valores avulsos definidos pelo usuário em 09/12.
+ITENS = [("10 aulas em vídeo", "pronúncia e fala", 37.00), ("350 mapas visuais", "2.100 frases prontas", 19.90),
+         ("Guia de 21 dias", "15 min por dia", 14.90), ("Cards de gramática", "do to be ao present perfect", 14.90),
+         ("Mapas mentais", "resumos de 1 página", 14.90), ("100 combinações de verbos", "com exercícios", 9.90),
+         ("500 frases do dia a dia", "versão de bolso", 9.90), ("Caderno de exercícios", "com gabarito", 14.90)]
+brl = lambda v: "R$ " + f"{v:.2f}".replace(".", ",")
+SOMA = sum(v for *_, v in ITENS)
+linhas = "".join(f'<div class="it"><div><b>{a}</b><small>{b}</small></div><span>{brl(v)}</span></div>' for a, b, v in ITENS)
 HTML = f"""<html><head><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet"><style>
 *{{margin:0;padding:0;box-sizing:border-box}} html,body{{width:1080px;height:1350px;overflow:hidden}}
 body{{background:#f6f1e6;font-family:Poppins,sans-serif;color:#0d1b3e;position:relative}}
@@ -21,10 +25,10 @@ h1{{position:absolute;top:50px;left:60px;right:60px;text-align:center;font-weigh
  background:linear-gradient(135deg,#fff 50%,transparent 50%) 0 0/36px 18px,linear-gradient(-135deg,#fff 50%,transparent 50%) 18px 0/36px 18px}}
 .cab{{text-align:center;border-bottom:3px dashed #0d1b3e;padding-bottom:14px;margin-bottom:12px}}
 .cab b{{font-size:34px;letter-spacing:.05em}} .cab small{{display:block;font-size:20px;color:#555}}
-.it{{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px dotted #bbb}}
-.it b{{font-size:25px;display:block}} .it small{{font-size:18px;color:#666}} .it span{{font-size:30px;color:#0e9f5c;font-weight:700}}
+.it{{display:flex;justify-content:space-between;align-items:center;padding:5px 0;border-bottom:1px dotted #bbb}}
+.it b{{font-size:25px;display:block}} .it small{{font-size:18px;color:#666}} .it span{{font-size:26px;color:#0d1b3e;font-weight:700;white-space:nowrap}} .so{{display:flex;justify-content:space-between;align-items:baseline;font-size:26px;margin-top:10px;color:#666}} .so s{{color:#e0313f}}
 .tot{{display:flex;justify-content:space-between;align-items:baseline;border-top:3px dashed #0d1b3e;margin-top:14px;padding-top:12px}}
-.tot b{{font-size:30px}} .tot strong{{font-size:58px;color:#e0313f}}
+.tot b{{font-size:26px}} .tot strong{{font-size:58px;color:#e0313f}}
 .pg{{font-size:20px;text-align:right;color:#444}} .fim{{text-align:center;font-size:19px;color:#666;margin-top:12px}}
 .rod{{position:absolute;left:60px;right:60px;bottom:60px;text-align:center;z-index:6}}
 .bt{{display:inline-block;background:#e0313f;color:#fff;font-weight:900;font-size:36px;padding:18px 40px;border-radius:18px;box-shadow:0 8px 0 rgba(0,0,0,.25)}}
@@ -33,7 +37,8 @@ h1{{position:absolute;top:50px;left:60px;right:60px;text-align:center;font-weigh
 <h1>Seu inglês inteiro<br>numa <span class="hl">nota só.</span></h1>
 <div class="nota"><div class="cab"><b>EAGLE PRIMEIRA CLASSE</b><small>pagamento único · acesso no e-mail na hora</small></div>
 {linhas}
-<div class="tot"><b>TOTAL</b><strong>R$ 29,90</strong></div>
+<div class="so"><span>Separado:</span><s>{brl(SOMA)}</s></div>
+<div class="tot"><b>NO PRIMEIRA CLASSE</b><strong>R$ 29,90</strong></div>
 <div class="pg">ou até 5x no cartão · tem desconto no Pix</div>
 <div class="fim">sem mensalidade · 7 dias de garantia</div></div>
 <div class="rod"><div class="sub">Frases prontas com a pronúncia escrita do jeito que se lê.</div><span class="bt">Comprar agora 👇</span></div>
