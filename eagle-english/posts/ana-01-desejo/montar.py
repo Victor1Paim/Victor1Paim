@@ -16,13 +16,15 @@ SEG = [
  ("c7",1.0,2.6,[("d6b",0.2)],"Responder sem travar.",None),
  ("c8",6.0,3.6,[("d6c",0.2),("ding",2.2)],"Ensinar quem você ama.",None),
  ("c9",2.9,3.2,[("d7",0.1)],"Não é dom. É só começar do jeito certo.",None),
- (None,0,5.0,[("d8",0.3)],"",("prev",0.6)),
+ (None,0,5.0,[("d8",0.3)],"",("card",0)),
 ]
 partes, t0, subs = [], 0.0, []
 for i,(c,ss,d,auds,leg,fz) in enumerate(SEG):
     v = T/f"v{i}.mp4"
     if c:
         run("-ss",ss,"-i",P/"cenas"/f"{c}.mp4","-t",d,"-vf",f"scale={W}:{H},fps=30,setsar=1","-an","-c:v","libx264","-pix_fmt","yuv420p","-crf","18",v)
+    elif fz[0] == "card":  # cartão final azul-marinho da marca, entra com flash branco
+        run("-f","lavfi","-i",f"color=c=0x0B1F4B:s={W}x{H}:r=30:d={d}","-vf","fade=in:st=0:d=0.25:color=white,setsar=1","-c:v","libx264","-pix_fmt","yuv420p","-crf","18",v)
     else:  # quadro congelado do segmento anterior, escurecido, com flash branco
         q = T/f"q{i}.png"; run("-sseof","-0.1","-i",partes[-1][0],"-frames:v",1,q)
         run("-loop",1,"-i",q,"-t",d,"-vf",f"scale={W}:{H},fps=30,eq=brightness=-0.25:saturation={fz[1]},fade=in:st=0:d=0.25:color=white,setsar=1","-c:v","libx264","-pix_fmt","yuv420p","-crf","18",v)
