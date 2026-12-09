@@ -241,3 +241,13 @@ Base: insights das Aulas 15/17 e Lista 12 (perdiam ~55–60% nos 2 primeiros seg
   4. **Chamar atenção** — "Para! Tenta dizer em inglês: X."
   Rodízio começado: Aula 18 curiosidade · 19 problema · 20 emoção · 21 atenção · 22 volta à curiosidade. Vale para os outros formatos também (Erro comum, Dunno, Lista).
 - Gancho sem número inventado ("90% erra"), sem urgência falsa, ≤ ~4 s falado.
+
+## CONFERÊNCIA DE ÁUDIO OBRIGATÓRIA (09/12, pedido do usuário)
+Antes de entregar QUALQUER vídeo: (1) `scripts/checar_estalos.py video/*.mp4` = OK; (2) Whisper palavra a palavra no vídeo final
+(`model small`, `word_timestamps=True`) e conferir que TODA frase termina inteira (última sílaba presente, ex.: "juntas" e não "junto");
+(3) nada de efeito sonoro solto no meio da fala (o "ding" de vitória foi tirado dos vídeos da Ana). `cortar_rajada_final` fica em -45 dB:
+em -40 ele cortou fim de palavra. Pausas entre frases ~0,4 s (montar_ana encurta pausas internas > 0,25 s).
+
+## VÍDEOS DA ANA (personagem 3D, 09/12) — `posts/personagem-3d/` (bíblias + refs) e `montar_ana.py <post> [--story]`
+Story com CTA "Responde APRENDER" (publicado pela API, sem adesivo) → 24 h depois vira Reels EXTRA (fora da grade diária) com capa
+(video/capa.png) e legenda.md. Clipes do Muse (≤ 8 s, sem fala); narração Achird aqui.
