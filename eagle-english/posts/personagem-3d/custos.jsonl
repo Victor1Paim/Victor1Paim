@@ -6,3 +6,8 @@
 {"quando": "2026-12-09T15:29:49", "etapa": "imagem", "modelo": "gemini-2.5-flash-image", "tokens": {"entrada_texto": 401, "saida_imagem": 1290}, "usd": 0.03882}
 {"quando": "2026-12-09T15:29:58", "etapa": "imagem", "modelo": "gemini-2.5-flash-image", "tokens": {"entrada_texto": 386, "saida_imagem": 1290}, "usd": 0.038816}
 {"quando": "2026-12-09T15:30:06", "etapa": "imagem", "modelo": "gemini-2.5-flash-image", "tokens": {"entrada_texto": 378, "saida_imagem": 1290}, "usd": 0.038813}
+{"quando": "2026-12-09T15:36:59", "etapa": "imagem", "modelo": "gemini-2.5-flash-image", "tokens": {"entrada_texto": 402, "saida_imagem": 1290}, "usd": 0.038821}
+{"quando": "2026-12-09T15:37:06", "etapa": "imagem", "modelo": "gemini-2.5-flash-image", "tokens": {"entrada_texto": 406, "saida_imagem": 1290}, "usd": 0.038822}
+{"quando": "2026-12-09T15:37:16", "etapa": "imagem", "modelo": "gemini-2.5-flash-image", "tokens": {"entrada_texto": 422, "saida_imagem": 1290}, "usd": 0.038827}
+{"quando": "2026-12-09T15:37:23", "etapa": "imagem", "modelo": "gemini-2.5-flash-image", "tokens": {"entrada_texto": 385, "saida_imagem": 1290}, "usd": 0.038815}
+{"quando": "2026-12-09T15:37:30", "etapa": "imagem", "modelo": "gemini-2.5-flash-image", "tokens": {"entrada_texto": 366, "saida_imagem": 1290}, "usd": 0.03881}

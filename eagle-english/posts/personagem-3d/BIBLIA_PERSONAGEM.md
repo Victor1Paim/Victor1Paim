@@ -13,6 +13,11 @@ Imagens de referência: `biblia/` (anexar SEMPRE a 01 e a 02 no Muse; as outras 
 | `biblia/03_expressoes.png` | 8 expressões numeradas |
 | `biblia/04_figurinos.png` | figurinos A (padrão), B (viagem), C (jantar), D (casa) |
 | `biblia/05_restaurante.png` … `08_cafeteria.png` | cenários-base |
+| `biblia/09_filha.png` | filha da Ana (~10 anos): frente, perfil, 4 expressões |
+| `biblia/10_casa.png` | cenário casa (sala + mesa da lição), figurino D |
+| `biblia/11_figurantes.png` | figurantes fixos: 1 garçom · 2 atendente aérea · 3 recepcionista · 4 barista |
+| `biblia/12_panico.png` | pânico (close) — anexar em todo plano de "trava" |
+| `biblia/13_close_rosto.png` | close do rosto em alta — anexar em planos fechados |
 
 ## 1. Personagem
 
@@ -23,6 +28,11 @@ Imagens de referência: `biblia/` (anexar SEMPRE a 01 e a 02 no Muse; as outras 
   > brown expressive eyes, small gold stud earrings, friendly round face, average build. 3D animated feature-film style,
   > soft stylized proportions, warm cinematic lighting, family-friendly comedy. Keep face, hair, skin tone and proportions identical.
 - **Personalidade:** simpática, um pouco ansiosa, exagera nas reações (pânico cômico), comemora quando acerta.
+
+## 1b. Filha (Lia, nome interno)
+Brasileira, ~10 anos, mesma pele e olhos da mãe, rabo de cavalo castanho-escuro com xuxinha amarela, camiseta azul-clara com
+estrelinha, bermuda jeans, tênis branco. Aparece em cenas de casa/lição. Descrição em inglês:
+> Brazilian girl about 10, tan skin, brown eyes, dark brown ponytail with a yellow scrunchie, light blue t-shirt with a small star, denim shorts, white sneakers (same as reference 09_filha.png).
 
 ## 2. Figurinos (não misturar dentro de um mesmo vídeo)
 
@@ -48,8 +58,9 @@ O pânico na folha ficou suave: no Muse, pedir "exaggerated comedic panic, froze
 | Aeroporto (check-in, painéis sem texto legível) | B | atendente da companhia aérea, uniforme azul-marinho |
 | Hotel (recepção moderna, sininho) | B | recepcionista de blazer cinza |
 | Cafeteria (balcão, lousa sem texto legível) | A | barista de avental marrom |
+| Casa (sala, sofá bege, mesa da lição) | D | filha (09) |
 
-Os figurantes também ficam iguais em todos os vídeos do mesmo cenário (gerar e guardar o 1º frame bom como referência).
+Figurantes: anexar `11_figurantes.png` e citar o número. Os figurantes também ficam iguais em todos os vídeos do mesmo cenário (gerar e guardar o 1º frame bom como referência).
 
 ## 5. Regras de edição / para a IA de vídeo (Muse)
 

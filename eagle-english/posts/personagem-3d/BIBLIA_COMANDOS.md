@@ -15,12 +15,15 @@ Aqui: **como pedir cada clipe ao Muse**, como a fala casa com a boca, e como a m
 ## 1. Bloco fixo (colar no início de TODO prompt do Muse)
 
 ```
-Anexos: 01_ref_base.png + 04_figurinos.png (+ o cenário: 05/06/07/08).
+Anexos: 01_ref_base.png + 04_figurinos.png + o cenário (05–08, 10 casa) + 11_figurantes.png se houver figurante
++ 12_panico.png nos planos de trava + 13_close_rosto.png nos closes + 09_filha.png se a filha aparecer.
 Same 3D animated woman as the reference images: Brazilian, about 40, tan skin, shoulder-length dark brown wavy hair,
 brown expressive eyes, small gold stud earrings, friendly round face, average build. 3D animated feature-film style,
 soft stylized proportions, warm cinematic lighting, family-friendly comedy. Keep face, hair, skin tone, proportions and
 outfit identical across all shots. Vertical 9:16. Duration: {N} seconds (max 8). No dialogue audio, no subtitles,
-no on-screen text, no logos, no readable signs. Start with 1 second of the character almost still (this second will be cut).
+no on-screen text, no logos, no readable signs. Only the characters described; no extra people in focus (background
+people blurred and still). Natural hands with five fingers; objects (passport, menu, phone) stay in the same hand.
+Start with 1 second of the character almost still (this second will be cut) and keep the last 0.5 second nearly still.
 ```
 
 ## 2. Movimento de fala (boca × áudio do Gemini)
@@ -47,6 +50,7 @@ A voz é dublada depois, então o Muse só precisa de boca mexendo **no tempo ce
 | P5 resposta | ela acerta | `Medium shot, she smiles confidently and talks from 1.0s to {t}s, small hand gesture, warm eye contact with the {figurante} (off-camera right).` |
 | P6 reação figurante | fecha a troca | `Medium shot of the {figurante}, smiles and nods, gives a thumbs up. Mouth closed.` |
 | P7 vitória | final | `Medium shot, she does a happy little victory fist pump and laughs, proud. Mouth closed. Slight camera push-in.` |
+| P9 filha | cena da lição | `At the dining table in the living room (10_casa), the daughter (09_filha) shows her English homework and asks something, talking from 1.0s to {t}s; the mother (figurino D) listens. Mother mouth closed.` |
 | P8 casa | abertura/fecho opcional | `At home on the sofa in figurino D, she studies on a phone (screen not visible), then looks at camera and smiles.` |
 
 ## 4. Câmera e continuidade
