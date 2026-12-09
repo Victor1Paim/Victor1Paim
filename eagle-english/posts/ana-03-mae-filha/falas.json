@@ -1,8 +1,44 @@
-{"vozes":{"pt":"Achird","en":"Achird"},"modelo":"gemini-3.8-flash-tts","falas":[
-{"id":"m1","lingua":"pt","texto":"A filha pediu ajuda na lição de inglês..."},
-{"id":"m2","lingua":"pt","texto":"e ela não soube responder."},
-{"id":"m3","lingua":"pt","texto":"Então, toda noite, ela tirou uns minutinhos pra aprender."},
-{"id":"m4","lingua":"pt","texto":"Um tempo depois, era ela quem explicava."},
-{"id":"m5","lingua":"pt","texto":"E agora as duas aprendem juntas."},
-{"id":"m6","lingua":"pt","texto":"Inglês pra você e pro seu filho, sem mensalidade cara. Conheça o Ígol Primeira Classe. O link tá na bio."}
-]}
+{
+ "vozes": {
+  "pt": "Achird",
+  "en": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "m1",
+   "lingua": "pt",
+   "texto": "A filha pediu ajuda na lição de inglês..."
+  },
+  {
+   "id": "m2",
+   "lingua": "pt",
+   "texto": "e ela não soube responder."
+  },
+  {
+   "id": "m3",
+   "lingua": "pt",
+   "texto": "Então, toda noite, ela tirou uns minutinhos pra aprender."
+  },
+  {
+   "id": "m4",
+   "lingua": "pt",
+   "texto": "Um tempo depois, era ela quem explicava."
+  },
+  {
+   "id": "m5",
+   "lingua": "pt",
+   "texto": "E agora as duas aprendem juntas."
+  },
+  {
+   "id": "m6",
+   "lingua": "pt",
+   "texto": "Inglês pra você e pro seu filho, sem mensalidade cara. Conheça o Ígol Primeira Classe. O link tá na bio."
+  },
+  {
+   "id": "scta",
+   "lingua": "pt",
+   "texto": "Responde APRENDER aqui no story, que eu te mando o link pra descobrir onde você trava no inglês."
+  }
+ ]
+}

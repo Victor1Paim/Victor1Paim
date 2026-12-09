@@ -1,10 +1,54 @@
-{"vozes":{"pt":"Achird","en":"Achird"},"modelo":"gemini-3.8-flash-tts","falas":[
-{"id":"d1","lingua":"pt","texto":"Quantas vezes você deixou de fazer alguma coisa... por causa do inglês?"},
-{"id":"d2","lingua":"pt","texto":"Apontar o cardápio, sem conseguir falar nada."},
-{"id":"d3","lingua":"pt","texto":"Travar no aeroporto."},
-{"id":"d4","lingua":"pt","texto":"Não conseguir ajudar seu filho na lição."},
-{"id":"d5","lingua":"pt","texto":"Agora imagina o contrário."},
-{"id":"d6","lingua":"pt","texto":"Pedir sem medo. Responder sem travar. Ensinar quem você ama."},
-{"id":"d7","lingua":"pt","texto":"Não é dom. É só começar do jeito certo."},
-{"id":"d8","lingua":"pt","texto":"Faz o teste de trinta segundos e descobre onde você trava. O link tá na bio!"}
-]}
+{
+ "vozes": {
+  "pt": "Achird",
+  "en": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "d1",
+   "lingua": "pt",
+   "texto": "Quantas vezes você deixou de fazer alguma coisa... por causa do inglês?"
+  },
+  {
+   "id": "d2",
+   "lingua": "pt",
+   "texto": "Apontar o cardápio, sem conseguir falar nada."
+  },
+  {
+   "id": "d3",
+   "lingua": "pt",
+   "texto": "Travar no aeroporto."
+  },
+  {
+   "id": "d4",
+   "lingua": "pt",
+   "texto": "Não conseguir ajudar seu filho na lição."
+  },
+  {
+   "id": "d5",
+   "lingua": "pt",
+   "texto": "Agora imagina o contrário."
+  },
+  {
+   "id": "d6",
+   "lingua": "pt",
+   "texto": "Pedir sem medo. Responder sem travar. Ensinar quem você ama."
+  },
+  {
+   "id": "d7",
+   "lingua": "pt",
+   "texto": "Não é dom. É só começar do jeito certo."
+  },
+  {
+   "id": "d8",
+   "lingua": "pt",
+   "texto": "Faz o teste de trinta segundos e descobre onde você trava. O link tá na bio!"
+  },
+  {
+   "id": "scta",
+   "lingua": "pt",
+   "texto": "Responde APRENDER aqui no story, que eu te mando o link pra descobrir onde você trava no inglês."
+  }
+ ]
+}

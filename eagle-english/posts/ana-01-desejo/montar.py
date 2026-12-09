@@ -3,6 +3,7 @@ import subprocess as sp, json
 from pathlib import Path
 P = Path(__file__).parent; T = P/"tmp"; T.mkdir(exist_ok=True); SFX = P/"../../assets/sfx"
 W, H = 720, 1280
+import os; STORY = os.environ.get("STORY") == "1"   # versão story: CTA "responda APRENDER"
 def run(*a): sp.run(["ffmpeg","-nostdin","-v","error","-y",*map(str,a)], check=True)
 def dur(f): return float(sp.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",str(f)]))
 # (clipe, inicio, duracao, [(audio, t)], legenda, freeze)
@@ -16,7 +17,7 @@ SEG = [
  ("c7",1.0,2.6,[("d6b",0.2)],"Responder sem travar.",None),
  ("c8",6.0,3.6,[("d6c",0.2),("ding",2.2)],"Ensinar quem você ama.",None),
  ("c9",2.9,3.2,[("d7",0.1)],"Não é dom. É só começar do jeito certo.",None),
- (None,0,5.0,[("d8",0.3)],"",("card",0)),
+ (None,0,5.6 if STORY else 5.0,[("scta" if STORY else "d8",0.3)],"",("card",0)),
 ]
 partes, t0, subs = [], 0.0, []
 for i,(c,ss,d,auds,leg,fz) in enumerate(SEG):
@@ -53,8 +54,8 @@ ass = ["[Script Info]","PlayResX: 720","PlayResY: 1280","[V4+ Styles]",
 for a,b,txt in subs: ass.append(f"Dialogue: 0,{ts(a)},{ts(b)},L,,0,0,0,,{txt.upper()}")
 ass.append(f"Dialogue: 0,{ts(0)},{ts(4.4)},G,,0,0,0,,QUANTAS VEZES O INGLÊS\\NTE TRAVOU?")
 i5 = sum(s[2] for s in SEG[:4]); ass.append(f"Dialogue: 0,{ts(i5+0.2)},{ts(i5+2.2)},C,,0,0,0,,E SE FOSSE\\N{{\\c&H0000E5FF&}}O CONTRÁRIO?")
-i9 = sum(s[2] for s in SEG[:9]); ass.append(f"Dialogue: 0,{ts(i9+0.3)},{ts(t0)},C,,0,0,0,,DESCUBRA ONDE\\NVOCÊ TRAVA\\N{{\\c&H0000E5FF&}}LINK NA BIO")
+i9 = sum(s[2] for s in SEG[:9]); ass.append(f"Dialogue: 0,{ts(i9+0.3)},{ts(t0)},C,,0,0,0,," + ("RESPONDA\\N{\\c&H0000E5FF&}APRENDER{\\c&H00FFFFFF&}\\NQUE EU TE MANDO\\NO LINK" if STORY else "DESCUBRA ONDE\\NVOCÊ TRAVA\\N{\\c&H0000E5FF&}LINK NA BIO"))
 (T/"leg.ass").write_text("\n".join(ass), encoding="utf-8")
 (P/"video").mkdir(exist_ok=True)
-run("-i",T/"video.mp4","-i",T/"audio.wav","-vf",f"subtitles={T/'leg.ass'}","-c:v","libx264","-crf","19","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-shortest","-movflags","+faststart",P/"video/final.mp4")
+run("-i",T/"video.mp4","-i",T/"audio.wav","-vf",f"subtitles={T/'leg.ass'}","-c:v","libx264","-crf","19","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-shortest","-movflags","+faststart",P/("video/story.mp4" if STORY else "video/final.mp4"))
 print("ok", round(t0,1), "s")
