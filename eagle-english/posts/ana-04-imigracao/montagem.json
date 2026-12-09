@@ -1,0 +1,14 @@
+{
+ "gancho": "ELA TINHA MEDO DA\n*IMIGRAÇÃO*",
+ "fala_cta": "i7",
+ "cta": "INGLÊS PRA VIAJAR\nSEM TRAVAR\n*LINK NA BIO*",
+ "segmentos": [
+  {"clipe": "i1", "ss": 1.0, "fala": "i1", "leg": "A Ana ia visitar o filho que mora fora..."},
+  {"clipe": "i2", "ss": 1.0, "fala": "i2", "leg": "mas morria de medo da imigração."},
+  {"clipe": "i3", "ss": 1.0, "fala": "i3", "leg": "Então, todo dia, ela treinou as respostas um pouquinho."},
+  {"clipe": "i4", "ss": 1.0, "fala": "i4", "leg": "What's the purpose of your visit?\n(qual o motivo da visita?)"},
+  {"clipe": "i5", "ss": 1.0, "fala": "i5", "leg": "Visiting my son.\n(visitando meu filho)", "folga": 1.2},
+  {"clipe": "i6", "ss": 1.0, "fala": "i6", "leg": "E ela passou sorrindo.", "folga": 2.0}
+ ],
+ "fundo_cta": "i6"
+}
