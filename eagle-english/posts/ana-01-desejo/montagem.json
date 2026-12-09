@@ -8,6 +8,6 @@
   {"virada": "E SE FOSSE\n*O CONTRÁRIO?*", "fala": "d5", "t": 0.3},
   {"clipe": "c6", "ss": 1.0, "fala": "d6a", "leg": "Pedir sem medo."},
   {"clipe": "c7", "ss": 1.0, "fala": "d6b", "leg": "Responder sem travar."},
-  {"clipe": "c8", "ss": 6.0, "fala": "d6c", "leg": "Ensinar quem você ama.", "efeito": "ding"},
+  {"clipe": "c8", "ss": 6.0, "fala": "d6c", "leg": "Ensinar quem você ama."},
   {"clipe": "c9", "ss": 2.9, "fala": "d7", "t": 0.1, "leg": "Não é dom. É só começar do jeito certo."}
  ]}
