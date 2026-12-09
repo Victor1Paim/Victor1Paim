@@ -1,0 +1,13 @@
+{"gancho": "EU TENTEI\nDE *TUDO*", "fala_cta": "j9",
+ "cta": "CONHEÇA O\n*EAGLE PRIMEIRA CLASSE*\nLINK NA BIO",
+ "cta_story": "RESPONDA\n*APRENDER*\nQUE EU TE MANDO\nO LINK",
+ "segmentos": [
+  {"clipe": "j1", "ss": 1.0, "fala": "j1", "leg": "Na escola, era decoreba."},
+  {"clipe": "j2", "ss": 1.5, "fala": "j2", "leg": "Verbo to be o ano inteiro... e nada."},
+  {"clipe": "j3", "ss": 1.0, "fala": "j3", "leg": "No cursinho, mensalidade cara e gramática sem fim."},
+  {"clipe": "j4", "ss": 1.0, "fala": "j4", "leg": "E ela desistiu, achando que o problema era ela."},
+  {"clipe": "../ana-01-desejo/cenas/c2", "ss": 2.0, "fala": "j5", "leg": "Aí, na hora de pedir um prato... travou."},
+  {"clipe": "j5", "ss": 2.0, "fala": "j6", "leg": "Até que ela descobriu: o problema nunca foi ela. Era o método."},
+  {"clipe": "../ana-01-desejo/cenas/c6", "ss": 0.8, "fala": "j7", "leg": "Aula curtinha, frase pronta e pronúncia escrita do jeito que se fala."},
+  {"clipe": "j6", "ss": 3.3, "fala": "j8", "leg": "Hoje ela pede, responde e conversa.", "efeito": "ding"}
+ ]}
