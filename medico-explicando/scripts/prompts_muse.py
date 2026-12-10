@@ -77,7 +77,7 @@ def clipes(post):
         elif "No face" in acao or c.get("sem_rosto"):  # POV / detalhe: só as mãos dele (estilo apresentador + POV)
             cab = [cab[0], "The video starts EXACTLY on the first attached image (start frame): same framing, same light, "
                    f"same objects, same hands. Photorealistic UGC smartphone video, natural light, vertical 9:16. Duration: {n} seconds "
-                   "(max 10). ONLY HIS HANDS AND FOREARMS in frame: strong sun-tanned hands, silver ring on the right hand, rolled "
+                   "(max 10). ONLY HIS HANDS AND FOREARMS in frame: strong sun-tanned hands with smooth firm skin of a fit man who looks about 50 (NOT elderly): even sun-tanned tone, few fine lines, no wrinkled or crepey skin, no age spots, no bulging veins, no bony knuckles (same youthful hands the whole clip), silver ring on the right hand, rolled "
                    "light-blue denim sleeves. NO FACE, no head, no hat. No subtitles, no on-screen text, no logos, no readable labels, "
                    "no music. Every object stays where it is in the start frame unless the hands move it. Smooth continuous motion from "
                    "the first frame, no sudden camera jumps; keep the last 0.5 second nearly still."]

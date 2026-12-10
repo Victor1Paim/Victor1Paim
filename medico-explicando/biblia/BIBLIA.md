@@ -145,6 +145,8 @@ Regras de ouro: 1 receita, 1 copo, 1 benefício; ingredientes de mercado (beterr
 gengibre, canela, aveia, mel, couve, melancia); ritual "de manhã, em jejum"; áudio original; palavra do benefício
 em caixa alta; funciona sem som.
 
+**Mãos no POV (11/12/2026):** nos planos de cima as mãos saíam envelhecidas (pele enrugada, veias, nós dos dedos), sem bater com o rosto/corpo jovem. Regra: mãos de homem em forma que aparenta ~50 anos, pele firme e lisa, bronzeada por igual, sem manchas, veias saltadas ou pele fina. Já está no prompt dos quadros (`quadros.py`, MAOS) e no cabeçalho POV do Muse (`prompts_muse.py`). Ao revisar quadros e clipes, reprovar mão envelhecida.
+
 ## 6c. Fluxo de criação de cada vídeo (a partir do post 03b)
 
 | # | Etapa | Quem | Ferramenta | Sai |

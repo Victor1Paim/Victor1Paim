@@ -16,7 +16,7 @@ from _comum import PROJ  # noqa: E402
 from imagem import gerar  # noqa: E402
 
 REF = PROJ / "persona" / "referencias"
-MAOS = ("Hands of a fit 62-year-old Brazilian countryside man: strong sun-tanned hands with short clean nails, a silver ring on the right hand, "
+MAOS = ("Hands of a fit 62-year-old Brazilian countryside man: strong sun-tanned hands with short clean nails, smooth firm skin of a fit man who looks about 50 (NOT elderly): even sun-tanned tone, few fine lines, no wrinkled or crepey skin, no age spots, no bulging veins, no bony knuckles, a silver ring on the right hand, "
         "rolled light-blue faded denim shirt sleeves at the forearms. Photorealistic, natural light, shot on a smartphone. "
         "NO FACE, no head, no hat in frame.")
 
