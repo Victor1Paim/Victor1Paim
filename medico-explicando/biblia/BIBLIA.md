@@ -218,6 +218,7 @@ Cortes, ângulos, movimentos e transições: **`biblia/DIRECAO.md`**. Montagem f
 | 10/12/2026 | 1ª proposta: "Vô Tião" (vô mineiro). |
 | 10/12/2026 | Trocado para coroa jovem de chapéu, perfil em espanhol (Don Chema). |
 | 12/12/2026 | **Menos cortes:** 6–7 planos por vídeo, tomadas de 3–6 s aproveitando o movimento do clipe; maioria POV; um clipe POV pode levar 2 ingredientes seguidos (DIRECAO 7c). Fala com boca sincronizada em estudo (HeyGen). |
+| 12/12/2026 | **Gancho de transformação + HeyGen** (post 03b): plano E = efeito em 1 clipe Muse com START + END FRAME (`quadro_fim` no post.json → `quadros/<id>_fim.png`, edição do inicial); se o Muse errar, corta no último quadro bom e encadeia. Planos falados com `"fonte": "heygen"` (foto = quadro, áudio = fala Iapetus) saem do pacote do Muse. Metáfora com OBJETO (busto de costureira), nunca corpo real. Ver `referencias/ANALISE_02-04.md`. |
 | 12/12/2026 | **Quadros iniciais em 9:16 exato (1080×1920)**: em 2:3 o Muse às vezes saía 768×1152. `quadros.py` gera nativo em 9:16; zip pelo `pacote_muse.py`; clipe fora do formato é recortado na montagem. |
 | 12/12/2026 | **Legenda curta + comentário fixado:** a legenda do post é 1 linha + chamada "A receita tá no comentário fixado 👇" + 3 hashtags; a receita completa e o aviso de saúde vão no comentário fixado (campo `comentario_fixado` no post.json). |
 | 12/12/2026 | Perfil Saúde sem Sermão vira Seu Tião: foto amarela (perfil-a), bio nova, destaques SEU TIÃO/RECEITAS/SUCOS/CHÁS, capa padrão (`scripts/capa.py`). Kit em `perfil/KIT_PERFIL.md`. |

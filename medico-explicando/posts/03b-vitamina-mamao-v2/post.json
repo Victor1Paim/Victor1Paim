@@ -1,0 +1,177 @@
+{
+ "tema": "Vitamina de mamão com ameixa — REFEITA no formato novo (7 planos, gancho de transformação, fala via HeyGen)",
+ "idioma": "pt",
+ "pilar": "B",
+ "formato": "narrador",
+ "estilo": "apresentador-pov-v2",
+ "palavra": "CURTE E SEGUE",
+ "legenda_estilo": "condensada",
+ "nota_quadro": "Objects identical to the top-down papaya table reference (blender, papaya, prunes, oats, flaxseeds, water jug).",
+ "grupos": {
+  "E": "Efeito — gancho de transformação (a 'barriga' de espuma derrete)",
+  "A": "Apresentador falando (HeyGen Avatar IV, lip-sync)",
+  "B": "POV preparo — de cima, só as mãos, DOIS ingredientes por tomada",
+  "C": "O segredo na lente e indo pro copo (uma tomada só)",
+  "D": "Bater e servir (uma tomada só)"
+ },
+ "_montagem": "E1 (efeito, voz f1 em off) -> A2 HeyGen f2 -> B1 f3 -> B2 f4 -> C1 f5 -> D1 f6 -> A3 HeyGen f7 (CTA). 7 planos, cortes secos, cada tomada usada inteira (3-6 s).",
+ "receita": "2 fatias de mamão + 2 ameixas secas sem caroço + 1 colher de aveia + 1 copo de água + o segredo: 1 colher de linhaça. Bate bem e toma de manhã, antes do café.",
+ "clipes": [
+  {
+   "id": "E1",
+   "grupo": "E",
+   "plano": "EFEITO",
+   "dur": 5,
+   "anexos": [
+    "01_rosto_base",
+    "02_corpo_figurino",
+    "14_cenario_cozinha_mesa"
+   ],
+   "resumo": "GANCHO: ao lado dele, um busto de costureira com uma 'barriga' enorme de espuma branca de bolhas (o gás). Ele despeja a vitamina de mamão por cima; a espuma derrete e escorre, revelando a barriga lisa. Corta antes de terminar.",
+   "quadro": "Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen, framed from the waist up, face in the upper third, straw hat on. On the table to his left, a small plain beige fabric tailor's dress form (headless torso mannequin on a short wooden stand) standing on the table, its belly swollen by a huge round mass of dense white soap-like foam bubbles bulging forward (the 'bloated belly'), bubbles of many sizes, glossy. He holds the glass blender jar full of creamy pale-orange papaya smoothie raised above the top of the foam, about to pour. He looks at the foam belly with a curious half-smile, three-quarter profile, mouth closed.",
+   "quadro_fim": "the white foam belly has completely melted away: the dress form's belly is now flat and smooth (clean beige fabric), a few last foam drips sliding down and a small puddle of foam and pale-orange smoothie on the table at its base; the blender jar in his hand is now half empty; he looks at the flat belly, eyebrows raised, impressed, mouth closed.",
+   "acao": "Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen, framed from the waist up, face in the upper third, straw hat on. Next to him, a small plain beige fabric tailor's dress form (headless torso mannequin on a short wooden stand) standing on the table with a huge white bubbly foam belly. 0-1 s: he pours a thick stream of creamy pale-orange papaya smoothie onto the top of the foam; it runs down over the bubbles. 1-2 s: the bubbles start popping and the foam sags, tinted pale orange. 2-4 s: the foam belly collapses and melts away in big sliding chunks from top to bottom, revealing a flat smooth fabric belly; foam drips onto the table. He watches it, impressed, eyebrows raised. Static camera. Mouth closed the whole time.",
+   "fala": {
+    "id": "f1",
+    "texto": "Se a sua barriga vive estufada, presta atenção nisso aqui."
+   }
+  },
+  {
+   "id": "A2",
+   "grupo": "A",
+   "plano": "APR",
+   "fonte": "heygen",
+   "dur": 4,
+   "anexos": [
+    "01_rosto_base",
+    "02_corpo_figurino",
+    "14_cenario_cozinha_mesa",
+    "quadros/E1_fim"
+   ],
+   "resumo": "Ele olha pra lente e apresenta a vitamina (lip-sync).",
+   "quadro": "Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen, framed from the waist up, face in the upper third, straw hat on. On the table to his left, a small plain beige fabric tailor's dress form (headless torso mannequin on a short wooden stand) standing on the table with a flat smooth belly (a little foam puddle at its base, as in the last attached image). In his right hand (silver ring) a tall glass full of creamy pale-orange papaya smoothie held at chest height. He looks straight into the lens, friendly, mouth closed, relaxed shoulders.",
+   "heygen": "looks into the lens, warm confident tone, small nod, lifts the glass slightly when saying 'vitamina'",
+   "fala": {
+    "id": "f2",
+    "texto": "Essa é a vitamina de mamão que eu tomo toda manhã."
+   }
+  },
+  {
+   "id": "B1",
+   "grupo": "B",
+   "plano": "POV",
+   "dur": 5,
+   "anexos": [
+    "04_maos",
+    "16_cenario_mesa_cima_mamao"
+   ],
+   "resumo": "MAMÃO + AMEIXAS numa tomada: põe as duas fatias de mamão no copo do liquidificador e em seguida as duas ameixas.",
+   "quadro": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. His right hand holds two thick slices of ripe papaya (orange flesh, no seeds) just above the open empty glass blender jar; the cutting board with the rest of the papaya, the small white bowl of dark dried prunes, oats, flaxseeds and the water jug around it.",
+   "acao": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. He drops the two papaya slices into the jar, then picks two dark dried prunes from the small bowl and drops them in, one after the other. Natural handheld micro-sway.",
+   "fala": {
+    "id": "f3",
+    "texto": "Duas fatias de mamão e duas ameixas secas."
+   }
+  },
+  {
+   "id": "B2",
+   "grupo": "B",
+   "plano": "POV",
+   "dur": 5,
+   "anexos": [
+    "04_maos",
+    "16_cenario_mesa_cima_mamao"
+   ],
+   "resumo": "AVEIA + ÁGUA numa tomada: colher de aveia no copo e logo depois o copo de água.",
+   "quadro": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. Inside the open glass blender jar: papaya slices and two prunes. His right hand holds a spoon heaped with rolled oats over the jar; the glass of water and the rest of the kit beside it.",
+   "acao": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. He tips the spoon of oats into the jar, sets the spoon down, picks up the glass of water and pours it into the jar. Natural handheld micro-sway.",
+   "fala": {
+    "id": "f4",
+    "texto": "Uma colher de aveia e um copo de água."
+   }
+  },
+  {
+   "id": "C1",
+   "grupo": "C",
+   "plano": "LENTE",
+   "dur": 7,
+   "anexos": [
+    "04_maos",
+    "16_cenario_mesa_cima_mamao"
+   ],
+   "resumo": "O SEGREDO: a colher de pau com linhaça vem na lente, em foco, e numa tomada só desce e vira no copo.",
+   "quadro": "Extreme close POV shot, NO FACE: his right hand (silver ring, rolled light-blue denim sleeve) holds a small wooden spoon heaped with shiny brown flaxseeds very close to the lens, in sharp focus; below and behind it, very blurred, the wooden table seen from above with the blender jar (papaya, prunes, oats and water inside). No face, no head, no body.",
+   "acao": "POV, his hand slowly tilts the spoon of flaxseeds close to the lens to show the shiny seeds (sharp focus), holds it a second, then moves it down to the open blender jar and tips the seeds in. Handheld. No face.",
+   "fala": {
+    "id": "f5",
+    "texto": "E o segredo: uma colher de linhaça. É ela que ajuda o intestino a funcionar."
+   }
+  },
+  {
+   "id": "D1",
+   "grupo": "D",
+   "plano": "POV",
+   "dur": 6,
+   "anexos": [
+    "04_maos",
+    "16_cenario_mesa_cima_mamao"
+   ],
+   "resumo": "BATER E SERVIR numa tomada: liquidificador batendo, ele desliga e despeja no copo alto.",
+   "quadro": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. The glass blender jar, lid on, sits on its base full of papaya, prunes, oats, flaxseeds and water; his left hand rests on the lid, right index finger on the switch; an empty tall glass next to it.",
+   "acao": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. He switches the blender on: the contents spin into a creamy pale-orange smoothie. After 2 seconds he switches it off, lifts the jar and pours the smoothie into the tall glass until it is full. Natural handheld micro-sway.",
+   "fala": {
+    "id": "f6",
+    "texto": "Bate bem e toma de manhã, antes do café."
+   }
+  },
+  {
+   "id": "A3",
+   "grupo": "A",
+   "plano": "APR",
+   "fonte": "heygen",
+   "dur": 6,
+   "anexos": [
+    "01_rosto_base",
+    "02_corpo_figurino",
+    "14_cenario_cozinha_mesa",
+    "quadros/E1_fim"
+   ],
+   "resumo": "CTA falado (lip-sync): pede curtida e follow, ergue o copo no fim.",
+   "quadro": "Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen, framed from the waist up, face in the upper third, straw hat on. On the table to his left, a small plain beige fabric tailor's dress form (headless torso mannequin on a short wooden stand) standing on the table with a flat smooth belly. He holds the full tall glass of creamy pale-orange papaya smoothie in his right hand (silver ring) near his chest, about to toast, a warm smile, looking into the lens, mouth closed.",
+   "heygen": "friendly and warm, small nod on 'curte e segue', raises the glass in a toast at the end",
+   "fala": {
+    "id": "f7",
+    "texto": "Gostou? Curte e segue o Seu Tião, que amanhã tem mais receita do sítio."
+   }
+  }
+ ],
+ "tela": [
+  {
+   "texto": "CURTE ❤ E SEGUE",
+   "t": 0,
+   "dur": 2.9,
+   "tipo": "cta"
+  },
+  {
+   "texto": "Saúde sem sermão.",
+   "t": 0,
+   "dur": 1.25,
+   "tipo": "assinatura"
+  }
+ ],
+ "sfx": [],
+ "trilha": {
+  "nome": "trilha-viola",
+  "db": -25
+ },
+ "legenda_post": "Barriga estufada de manhã? Essa vitamina é do sítio 🌾 A receita tá no comentário fixado 👇\n\n#receitasdositio #intestinopreso #vitaminacaseira",
+ "comentario_fixado": "VITAMINA DE MAMÃO COM AMEIXA (1 copo grande)\n• 2 fatias de mamão\n• 2 ameixas secas sem caroço\n• 1 colher de aveia\n• 1 copo de água\n• o segredo: 1 colher de linhaça\n\nBate bem e toma de manhã, antes do café. Bebe água ao longo do dia, que a fibra precisa dela.\n\nSalva pra fazer amanhã cedo e segue o Seu Tião: todo dia tem receita do sítio.\n\nDica de tradição, não substitui orientação médica. Intestino preso há muito tempo, dor, sangue ou se toma remédio: pergunta pro seu médico antes.",
+ "capa": {
+  "arquivo": "capa.jpg",
+  "texto": [
+   "BARRIGA ESTUFADA?",
+   "*OLHA O QUE ISSO FAZ"
+  ],
+  "base": "quadros/E1.png"
+ }
+}

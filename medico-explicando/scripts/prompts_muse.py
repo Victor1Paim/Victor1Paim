@@ -31,6 +31,8 @@ def clipes(post):
     fixo = bloco_fixo()
     lista = []
     for c in p["clipes"]:
+        if c.get("fonte") == "heygen":  # plano falado com lip-sync: vai pro HeyGen (foto = quadro + áudio da fala), não pro Muse
+            continue
         acao, fala, d, fim = c["acao"], None, None, None
         narrador = p.get("formato") == "narrador"
         if narrador:
@@ -58,7 +60,10 @@ def clipes(post):
         anexos = c.get("anexos", ["01_rosto_base", "02_corpo_figurino", "05_plano_padrao", c.get("cena", "06_cenario_varanda")])
         cab = fixo.replace("{N}", str(n)).split("\n", 1)
         qd = post / "quadros" / f"{c['id']}.png"
+        qf = post / "quadros" / f"{c['id']}_fim.png"
+        anexos = [a for a in anexos if not a.startswith("quadros/")]
         cab[0] = ("Attachments: " + (f"START FRAME {c['id']}.png (first) + " if qd.exists() else "") +
+                  (f"END FRAME {c['id']}_fim.png (the video must END exactly on this image) + " if qf.exists() else "") +
                   " + ".join(a + ".png" for a in anexos) + ".")
         if "No people" in acao:  # plano sem gente: sem descrição do Seu Tião (evita o Muse colocar ele no quadro)
             cab = [cab[0], "The video starts EXACTLY on the first attached image (start frame): same framing, same light, "
@@ -97,8 +102,16 @@ def main(post):
             linha_fala = f"*Fala ({c['dur_fala']:.2f}s, {org}):* \"{c['fala']}\""
         else:
             linha_fala = "*Sem fala.*"
-        out += [f"## {c['id']} — {c['n']} s · plano {c['plano']}", "", f"*Anexos:* {('quadros/' + c['id'] + ' + ') if c['quadro'] else ''}{' + '.join(c['anexos'])}",
+        fimq = f"quadros/{c['id']}_fim (END FRAME) + " if (post / "quadros" / f"{c['id']}_fim.png").exists() else ""
+        out += [f"## {c['id']} — {c['n']} s · plano {c['plano']}", "", f"*Anexos:* {('quadros/' + c['id'] + ' + ') if c['quadro'] else ''}{fimq}{' + '.join(c['anexos'])}",
                 linha_fala, "", "```", c["prompt"], "```", ""]
+    hg = [c for c in p["clipes"] if c.get("fonte") == "heygen"]
+    if hg:
+        out += ["# HeyGen — planos falados (Avatar IV, lip-sync)", "",
+                "Foto = quadro do plano (1080x1920); áudio = a fala já gerada (voz Iapetus). Não vão pro Muse.", ""]
+        for c in hg:
+            out += [f"## {c['id']} — {c.get('resumo', '')}", "", f"*Foto:* quadros/{c['id']}.png · *Áudio:* audio/{c['fala']['id']}.wav",
+                    f"*Fala:* \"{c['fala']['texto']}\"", f"*Movimento:* {c.get('heygen', 'natural head nods, small hand gestures, warm smile')}", ""]
     (post / "PROMPT_MUSE.md").write_text("\n".join(out), encoding="utf-8")
     print("ok", (post / "PROMPT_MUSE.md").relative_to(PROJ))
 

@@ -18,14 +18,17 @@ def jpg(arq, q):
 
 def main(post):
     post = Path(post).resolve(); p = json.loads((post / "post.json").read_text(encoding="utf-8"))
-    for c in p["clipes"]:
+    muse = [c for c in p["clipes"] if c.get("fonte") != "heygen"]  # planos HeyGen não vão pro Muse
+    for c in muse:
         para_916(post / "quadros" / f"{c['id']}.png")
-    refs = sorted({a for c in p["clipes"] for a in c["anexos"]})
+    refs = sorted({a for c in muse for a in c["anexos"] if not a.startswith("quadros/")})
     z = PROJ / "entregas" / f"Seu-Tiao_Anexos-Muse_{post.name}.zip"
     for q in (88, 80, 70, 60):
         with zipfile.ZipFile(z, "w", zipfile.ZIP_STORED) as f:
-            for c in p["clipes"]:
+            for c in muse:
                 f.writestr(f"quadros-iniciais/{c['id']}.jpg", jpg(post / "quadros" / f"{c['id']}.png", q))
+                if (post / "quadros" / f"{c['id']}_fim.png").exists():
+                    f.writestr(f"quadros-iniciais/{c['id']}_fim.jpg", jpg(post / "quadros" / f"{c['id']}_fim.png", q))
             for r in refs:
                 f.writestr(f"referencias/{r}.jpg", jpg(PROJ / "persona" / "referencias" / f"{r}.png", q))
             f.writestr("PROMPT_MUSE.md", (post / "PROMPT_MUSE.md").read_text(encoding="utf-8").replace(".png", ".jpg"))

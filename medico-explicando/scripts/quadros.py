@@ -4,6 +4,9 @@ referências da bíblia listadas em "anexos". O Muse começa o clipe nessa image
 
   python3 scripts/quadros.py posts/<post> [--so C1 C3] [--refazer]
 
+Efeito de transformação: um clipe com "quadro_fim" ganha também <id>_fim.png, gerado como EDIÇÃO do quadro inicial
+(mesma luz, câmera e posição) — vai pro Muse como END FRAME. Anexo "quadros/X" usa um quadro do próprio post.
+
 Custo registrado em posts/<post>/custos.jsonl (via imagem.py)."""
 import argparse, json, sys
 from concurrent.futures import ThreadPoolExecutor
@@ -50,12 +53,22 @@ def main():
                   (" Keep the hands, silver ring and denim sleeves identical to the references. " if sem_rosto else
                    " Keep his face, straw hat, open light-blue denim shirt and silver ring identical to the references. ")
                   + p.get("nota_quadro", "Objects identical to the tea kit reference.") + " No text, no labels, no other people. Photorealistic, vertical 9:16.")
-        tarefas.append((c["id"], prompt, saida, [str(REF / f"{r}.png") for r in c["anexos"]]))
+        refs = [str(post / f"{r}.png") if r.startswith("quadros/") else str(REF / f"{r}.png") for r in c["anexos"]]
+        fim = None
+        if c.get("quadro_fim"):
+            fim = (base + "\n\nEDIT the FIRST attached image (the start frame) into the END FRAME of the same shot: keep EXACTLY the same "
+                   "camera, framing, light, background, his position and every object; change only this: " + c["quadro_fim"] +
+                   " No text, no labels, no other people. Photorealistic, vertical 9:16.")
+        tarefas.append((c["id"], prompt, saida, refs, fim))
 
     def fazer(t):
-        cid, prompt, saida, refs = t
+        cid, prompt, saida, refs, fim = t
         try:
-            gerar(prompt, str(saida), str(post), "9:16", refs); para_916(saida); return f"ok {cid}"
+            gerar(prompt, str(saida), str(post), "9:16", refs); para_916(saida)
+            if fim:
+                sf = saida.with_name(f"{cid}_fim.png")
+                gerar(fim, str(sf), str(post), "9:16", [str(saida)] + refs[:2]); para_916(sf)
+            return f"ok {cid}"
         except Exception as e:  # noqa: BLE001
             return f"ERRO {cid}: {e}"
     with ThreadPoolExecutor(4) as ex:

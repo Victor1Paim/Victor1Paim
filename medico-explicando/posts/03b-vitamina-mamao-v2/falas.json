@@ -1,0 +1,43 @@
+{
+ "vozes": {
+  "pt": "Iapetus"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "f1",
+   "lingua": "pt",
+   "texto": "Se a sua barriga vive estufada, presta atenção nisso aqui."
+  },
+  {
+   "id": "f2",
+   "lingua": "pt",
+   "texto": "Essa é a vitamina de mamão que eu tomo toda manhã."
+  },
+  {
+   "id": "f3",
+   "lingua": "pt",
+   "texto": "Duas fatias de mamão e duas ameixas secas."
+  },
+  {
+   "id": "f4",
+   "lingua": "pt",
+   "texto": "Uma colher de aveia e um copo de água."
+  },
+  {
+   "id": "f5",
+   "lingua": "pt",
+   "texto": "E o segredo: uma colher de linhaça. É ela que ajuda o intestino a funcionar."
+  },
+  {
+   "id": "f6",
+   "lingua": "pt",
+   "texto": "Bate bem e toma de manhã, antes do café."
+  },
+  {
+   "id": "f7",
+   "lingua": "pt",
+   "texto": "Gostou? Curte e segue o Seu Tião, que amanhã tem mais receita do sítio."
+  }
+ ]
+}
