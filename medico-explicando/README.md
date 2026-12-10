@@ -20,3 +20,7 @@ Bíblia de imagens: `python3 scripts/biblia_imagens.py` (OpenAI gpt-image-2, `pe
 - [ ] Documento de apoio do Muse (imagens, movimentos, reações, cenários, roupas, elementos)
 - [ ] Fonte Montserrat ExtraBold em `assets/fontes/` e faster-whisper instalado
 - [ ] Checar arrobas e automação da DM por palavra-chave
+
+## Documentos de apoio (PDF)
+
+`python3 scripts/documentos_apoio.py tudo posts/<post>` → `entregas/Seu-Tiao_Referencias-Visuais.pdf` e `entregas/Seu-Tiao_Comandos-Muse_<post>.pdf`. Rodar de novo quando mudar a bíblia, uma imagem ou o post.

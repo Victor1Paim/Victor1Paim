@@ -1,6 +1,6 @@
 # Muse — Água de canela, cravo e mel (pilar B: açúcar) (palavra: CANELA)
 
-Colar o BLOCO FIXO no início de cada prompt, trocando {N} pela duração do clipe. Entregar como M1.mp4, M2.mp4… em `cenas/`.
+Cada prompt abaixo já vem completo (bloco fixo + cena): copiar o bloco inteiro. Entregar como M1.mp4, M2.mp4… em `cenas/`.
 
 ## Bloco fixo
 
@@ -22,7 +22,7 @@ stay in the same hand. Start with 1 second almost still and keep the last 0.5 se
 *Sem fala.*
 
 ```
-Attachments: 01_rosto_base.png + 02_corpo_figurino.png + 05_plano_padrao.png + the scene (06 mesa do sítio / 07 de cima / 08 fogão a lenha / 09 horta) [+ 04_maos.png on hand close-ups].
+Attachments: 01_rosto_base.png + 02_corpo_figurino.png + 05_plano_padrao.png + 06_cenario_varanda.png.
 Same man as the reference images: Seu Tião, Brazilian countryside man, 62 but looks younger, very fit
 (broad shoulders, defined chest and abs), sun-tanned light-brown skin, short salt-and-pepper hair, neat short white-and-gray beard
 and mustache, brown eyes, playful smile. Worn natural straw hat with thin black band, light-blue faded
@@ -41,7 +41,7 @@ Medium shot at the rustic light wooden farm table. On the table stands a small h
 *Fala (4.87s, medida):* "Escuta aqui: no sítio, essa água é tradição pra quem cuida do açúcar."
 
 ```
-Attachments: 01_rosto_base.png + 02_corpo_figurino.png + 05_plano_padrao.png + the scene (06 mesa do sítio / 07 de cima / 08 fogão a lenha / 09 horta) [+ 04_maos.png on hand close-ups].
+Attachments: 01_rosto_base.png + 02_corpo_figurino.png + 05_plano_padrao.png + 06_cenario_varanda.png.
 Same man as the reference images: Seu Tião, Brazilian countryside man, 62 but looks younger, very fit
 (broad shoulders, defined chest and abs), sun-tanned light-brown skin, short salt-and-pepper hair, neat short white-and-gray beard
 and mustache, brown eyes, playful smile. Worn natural straw hat with thin black band, light-blue faded
@@ -60,7 +60,7 @@ Medium shot behind the table, the sugar figure now half clean beside him. He loo
 *Fala (3.40s, medida):* "Um pau de canela, que é conhecida por ajudar."
 
 ```
-Attachments: 01_rosto_base.png + 02_corpo_figurino.png + 05_plano_padrao.png + the scene (06 mesa do sítio / 07 de cima / 08 fogão a lenha / 09 horta) [+ 04_maos.png on hand close-ups].
+Attachments: 01_rosto_base.png + 02_corpo_figurino.png + 05_plano_padrao.png + 06_cenario_varanda.png.
 Same man as the reference images: Seu Tião, Brazilian countryside man, 62 but looks younger, very fit
 (broad shoulders, defined chest and abs), sun-tanned light-brown skin, short salt-and-pepper hair, neat short white-and-gray beard
 and mustache, brown eyes, playful smile. Worn natural straw hat with thin black band, light-blue faded
@@ -79,7 +79,7 @@ Medium shot, he picks up one cinnamon stick, shows it to the camera and talks to
 *Fala (4.32s, medida):* "Três cravinhos, pro sabor. E água morna."
 
 ```
-Attachments: 01_rosto_base.png + 02_corpo_figurino.png + 05_plano_padrao.png + the scene (06 mesa do sítio / 07 de cima / 08 fogão a lenha / 09 horta) [+ 04_maos.png on hand close-ups].
+Attachments: 01_rosto_base.png + 04_maos.png + 07_cenario_cima.png.
 Same man as the reference images: Seu Tião, Brazilian countryside man, 62 but looks younger, very fit
 (broad shoulders, defined chest and abs), sun-tanned light-brown skin, short salt-and-pepper hair, neat short white-and-gray beard
 and mustache, brown eyes, playful smile. Worn natural straw hat with thin black band, light-blue faded
@@ -98,7 +98,7 @@ Top-down shot of the rustic farm table (07_cenario_cima): his hands drop three c
 *Fala (6.38s, medida):* "E isso aqui... ninguém te conta. Uma colherzinha de mel, só uma."
 
 ```
-Attachments: 01_rosto_base.png + 02_corpo_figurino.png + 05_plano_padrao.png + the scene (06 mesa do sítio / 07 de cima / 08 fogão a lenha / 09 horta) [+ 04_maos.png on hand close-ups].
+Attachments: 01_rosto_base.png + 02_corpo_figurino.png + 05_plano_padrao.png + 06_cenario_varanda.png.
 Same man as the reference images: Seu Tião, Brazilian countryside man, 62 but looks younger, very fit
 (broad shoulders, defined chest and abs), sun-tanned light-brown skin, short salt-and-pepper hair, neat short white-and-gray beard
 and mustache, brown eyes, playful smile. Worn natural straw hat with thin black band, light-blue faded
@@ -117,7 +117,7 @@ Medium close-up, he looks left and right as if someone could hear, leans in hold
 *Fala (5.19s, medida):* "Comenta CANELA que eu te mando a receita completa. E segue, que amanhã tem mais."
 
 ```
-Attachments: 01_rosto_base.png + 02_corpo_figurino.png + 05_plano_padrao.png + the scene (06 mesa do sítio / 07 de cima / 08 fogão a lenha / 09 horta) [+ 04_maos.png on hand close-ups].
+Attachments: 01_rosto_base.png + 02_corpo_figurino.png + 05_plano_padrao.png + 06_cenario_varanda.png.
 Same man as the reference images: Seu Tião, Brazilian countryside man, 62 but looks younger, very fit
 (broad shoulders, defined chest and abs), sun-tanned light-brown skin, short salt-and-pepper hair, neat short white-and-gray beard
 and mustache, brown eyes, playful smile. Worn natural straw hat with thin black band, light-blue faded

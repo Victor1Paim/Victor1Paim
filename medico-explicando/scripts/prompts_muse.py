@@ -22,17 +22,16 @@ def bloco_fixo():
     return re.search(r"## 2\. Bloco fixo.*?```\n(.*?)```", txt, re.S).group(1).strip()
 
 
-def main(post):
+def clipes(post):
+    """Lista de clipes prontos: id, n (s), plano, anexos, fala, dur_fala, boca, resumo, prompt completo."""
     post = Path(post).resolve()
     p = json.loads((post / "post.json").read_text(encoding="utf-8"))
     dur_arq = post / "audio" / "duracoes.json"
     durs = json.loads(dur_arq.read_text()) if dur_arq.exists() else {}
     fixo = bloco_fixo()
-    out = [f"# Muse — {p['tema']} (palavra: {p['palavra']})", "",
-           "Colar o BLOCO FIXO no início de cada prompt, trocando {N} pela duração do clipe. "
-           "Entregar como M1.mp4, M2.mp4… em `cenas/`.", "", "## Bloco fixo", "", "```", fixo, "```", ""]
+    lista = []
     for c in p["clipes"]:
-        acao = c["acao"]
+        acao, fala, d, fim = c["acao"], None, None, None
         if c.get("fala"):
             fid = c["fala"]["id"]
             d = durs.get(fid) or round(len(c["fala"]["texto"].split()) / 2.8, 1)
@@ -42,16 +41,37 @@ def main(post):
                 print(f"AVISO {c['id']}: fala de {d}s não cabe em {MAX}s; divida o clipe")
             trecho = (f"talks to the camera from 1.0s to {fim:.1f}s (clear natural mouth movement, small nods, hand "
                       f"gestures), then stops talking, mouth closed")
+            em_off = "{fala_dur}" in acao
             acao = acao.replace("{fala}", trecho).replace("{fala_dur}", f"{d:.1f}")  # {fala_dur}: voz em off, sem boca
-            origem = "medida" if fid in durs else "ESTIMADA (gere a voz antes)"
-            linha_fala = f"*Fala ({d:.2f}s, {origem}):* \"{c['fala']['texto']}\""
+            fala = c["fala"]["texto"]
+            if em_off:
+                fim = None
         else:
             n = min(MAX, c.get("dur", 6))
             acao = acao.rstrip(". ") + ". Mouth closed."
+        anexos = c.get("anexos", ["01_rosto_base", "02_corpo_figurino", "05_plano_padrao", c.get("cena", "06_cenario_varanda")])
+        cab = fixo.replace("{N}", str(n)).split("\n", 1)
+        cab[0] = "Attachments: " + " + ".join(a + ".png" for a in anexos) + "."
+        lista.append(dict(id=c["id"], n=n, plano=c.get("plano", "?"), anexos=anexos, fala=fala, dur_fala=d,
+                          medida=bool(c.get("fala")) and c["fala"]["id"] in durs, boca=fim, resumo=c.get("resumo", ""),
+                          prompt="\n".join(cab) + "\n\n" + acao))
+    return p, fixo, lista
+
+
+def main(post):
+    post = Path(post).resolve()
+    p, fixo, lista = clipes(post)
+    out = [f"# Muse — {p['tema']} (palavra: {p['palavra']})", "",
+           "Cada prompt abaixo já vem completo (bloco fixo + cena): copiar o bloco inteiro. "
+           "Entregar como M1.mp4, M2.mp4… em `cenas/`.", "", "## Bloco fixo", "", "```", fixo, "```", ""]
+    for c in lista:
+        if c["fala"]:
+            org = "medida" if c["medida"] else "ESTIMADA (gere a voz antes)"
+            linha_fala = f"*Fala ({c['dur_fala']:.2f}s, {org}):* \"{c['fala']}\""
+        else:
             linha_fala = "*Sem fala.*"
-        anexos = " + ".join(c.get("anexos", ["01_rosto_base", "02_corpo_figurino", "05_plano_padrao", c.get("cena", "06_cenario_varanda")]))
-        out += [f"## {c['id']} — {n} s · plano {c.get('plano', '?')}", "", f"*Anexos:* {anexos}", linha_fala, "",
-                "```", fixo.replace("{N}", str(n)), "", acao, "```", ""]
+        out += [f"## {c['id']} — {c['n']} s · plano {c['plano']}", "", f"*Anexos:* {' + '.join(c['anexos'])}",
+                linha_fala, "", "```", c["prompt"], "```", ""]
     (post / "PROMPT_MUSE.md").write_text("\n".join(out), encoding="utf-8")
     print("ok", (post / "PROMPT_MUSE.md").relative_to(PROJ))
 

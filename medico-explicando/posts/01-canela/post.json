@@ -18,7 +18,8 @@
      "dur": 3.2,
      "tipo": "selo"
     }
-   ]
+   ],
+   "resumo": "Gancho sem fala: boneco de açúcar na mesa; ele polvilha canela e o açúcar derrete e escorre. Sobrancelha erguida."
   },
   {
    "id": "M2",
@@ -35,7 +36,8 @@
      "dur": 1.6,
      "tipo": "gigante"
     }
-   ]
+   ],
+   "resumo": "Promessa: olha na lente e fala; boneco meio limpo ao lado; termina com sorriso orgulhoso."
   },
   {
    "id": "M3",
@@ -44,7 +46,8 @@
     "id": "f2",
     "texto": "Um pau de canela, que é conhecida por ajudar."
    },
-   "acao": "Medium shot, he picks up one cinnamon stick, shows it to the camera and {fala}, then drops it into a tall glass of warm water on the right side of the table."
+   "acao": "Medium shot, he picks up one cinnamon stick, shows it to the camera and {fala}, then drops it into a tall glass of warm water on the right side of the table.",
+   "resumo": "Receita (rosto): pega um pau de canela, mostra para a câmera falando e solta no copo de água morna à direita."
   },
   {
    "id": "M3b",
@@ -59,7 +62,8 @@
     "id": "f2b",
     "texto": "Três cravinhos, pro sabor. E água morna."
    },
-   "acao": "Top-down shot of the rustic farm table (07_cenario_cima): his hands drop three cloves into the tall glass, then pour warm water from a clay water jug. Steady, unhurried. No face. His voice is heard off-screen, mouth not visible; the action lasts about {fala_dur} seconds."
+   "acao": "Top-down shot of the rustic farm table (07_cenario_cima): his hands drop three cloves into the tall glass, then pour warm water from a clay water jug. Steady, unhurried. No face. His voice is heard off-screen, mouth not visible; the action lasts about {fala_dur} seconds.",
+   "resumo": "Receita (de cima): só as mãos põem três cravos no copo e despejam água da moringa. Voz em off, sem rosto."
   },
   {
    "id": "M4",
@@ -68,7 +72,8 @@
     "id": "f3",
     "texto": "E isso aqui... ninguém te conta. Uma colherzinha de mel, só uma."
    },
-   "acao": "Medium close-up, he looks left and right as if someone could hear, leans in holding a small honey jar and {fala}; then he drips one small spoon of honey into the glass and winks."
+   "acao": "Medium close-up, he looks left and right as if someone could hear, leans in holding a small honey jar and {fala}; then he drips one small spoon of honey into the glass and winks.",
+   "resumo": "Segredo: olha para os lados, inclina para a câmera com o pote de mel, fala baixo, pinga uma colher e pisca."
   },
   {
    "id": "M5",
@@ -85,7 +90,8 @@
      "dur": 4.0,
      "tipo": "cta"
     }
-   ]
+   ],
+   "resumo": "CTA: ajeita a aba do chapéu com dois dedos, sorri e fala com gesto de \"vem cá\"."
   }
  ],
  "sfx": [
