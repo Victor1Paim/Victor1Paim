@@ -37,7 +37,7 @@ Subir o PNG inteiro (o Instagram recorta o círculo central; tudo que importa j�
 Seu Tião | Receitas sem Sermão
 ```
 
-**Bio (144 de 150 caracteres):**
+**Bio (143 de 150 caracteres):**
 ```
 62 anos, criado no sítio 🌾
 Sucos, chás e receitas da roça, sem bronca e sem milagre
