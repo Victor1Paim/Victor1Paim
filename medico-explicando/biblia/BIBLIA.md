@@ -157,6 +157,19 @@ em caixa alta; funciona sem som.
 | 6 | Montagem: corte na palavra, legenda condensada, SFX, trilha, capa | Claude | HyperFrames + ffmpeg | `final.mp4`, `capa.jpg` |
 | 7 | Legenda curta + comentário fixado + custo do post | Claude | — | `post.json`, tabela US$/R$ |
 
+**Estimativa de gasto (sempre):** ao apresentar o roteiro (etapa 1), mostrar ao usuário a ESTIMATIVA de custo do post antes de gerar qualquer coisa; no fim (etapa 7), o custo REAL (`custos.py relatorio`) ao lado da estimativa. Preços médios medidos nos posts 01–03b:
+
+| Item | Preço médio | Post típico (formato novo) |
+|---|---|---|
+| Quadro gpt-image-2 (1080×1920) | ~US$ 0,07 cada | 8 quadros → ~US$ 0,57 |
+| Fala Gemini TTS | ~US$ 0,001 cada | 7 falas (+ refações) → ~US$ 0,01 |
+| Efeito ElevenLabs | ~US$ 0,05 cada | 0–3 novos (reaproveitar a biblioteca) → até ~US$ 0,15 |
+| Plano falado HeyGen | ~1,5 crédito do plano (US$ 0 de API) | 2 planos → 3 créditos |
+| Clipes Muse | plano do usuário (fora da API) | — |
+| Whisper, ffmpeg, render | grátis | — |
+
+Faixa esperada por post: **US$ 0,60–0,80 (R$ 3–4,50)** + ~3 créditos HeyGen. Refazer quadro soma ~US$ 0,07 por tentativa.
+
 A voz é sempre a mesma (Iapetus): o HeyGen só sincroniza a boca no áudio que já geramos; nos planos do Muse a mesma voz entra por cima.
 
 ## 7. Pilares e proporção semanal
