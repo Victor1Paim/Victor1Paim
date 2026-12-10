@@ -36,5 +36,6 @@ Bíblia de imagens: `python3 scripts/biblia_imagens.py` (OpenAI gpt-image-2, `pe
 - Análise quadro a quadro da referência: `referencias/ref-estilo-01/ANALISE.md`.
 - Clipes em grupos A (apresentador), B (POV preparo, um ingrediente por clipe), C (segredo na lente), D (bater e servir);
   `grupos`, `cortes_planejados` (corte na palavra) e `doc` (textos da bíblia do vídeo) no post.json.
+- Quadros iniciais sempre 1080×1920 (9:16 exato) e zip do Muse com `python3 scripts/pacote_muse.py posts/<post>` (< 25 MB).
 - Clipe com "No face" → bloco só de mãos no Muse e âncora só de mãos no quadro inicial.
 - `"legenda_estilo": "condensada"` → legenda Anton itálico, 2 palavras, ativa amarela (`montar_narrador.py`).

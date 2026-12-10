@@ -18,6 +18,19 @@ MAOS = ("Hands of a fit 62-year-old Brazilian countryside man: strong sun-tanned
         "NO FACE, no head, no hat in frame.")
 
 
+def para_916(arq):
+    """Quadro inicial SEMPRE 1080x1920 (9:16 exato). Com o quadro em 2:3 (1024x1536) o Muse às vezes devolvia
+    o clipe em 768x1152: ele puxa a proporção da 1ª imagem anexada (relato da produção, post 03)."""
+    from PIL import Image
+    im = Image.open(arq)
+    if im.size == (1080, 1920):
+        return
+    r = max(1080 / im.width, 1920 / im.height)
+    im = im.resize((round(im.width * r), round(im.height * r)), Image.LANCZOS)
+    x, y = (im.width - 1080) // 2, (im.height - 1920) // 2
+    im.crop((x, y, x + 1080, y + 1920)).save(arq)
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("post"); ap.add_argument("--so", nargs="*"); ap.add_argument("--refazer", action="store_true")
     a = ap.parse_args()
@@ -42,7 +55,7 @@ def main():
     def fazer(t):
         cid, prompt, saida, refs = t
         try:
-            gerar(prompt, str(saida), str(post), "9:16", refs); return f"ok {cid}"
+            gerar(prompt, str(saida), str(post), "9:16", refs); para_916(saida); return f"ok {cid}"
         except Exception as e:  # noqa: BLE001
             return f"ERRO {cid}: {e}"
     with ThreadPoolExecutor(4) as ex:

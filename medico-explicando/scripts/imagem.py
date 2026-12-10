@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _comum import carregar_env, chave, registrar  # noqa: E402
 
 MODELO = os.environ.get("IMG_MODELO", "gpt-image-2")
-TAMANHO = {"9:16": "1024x1536", "3:4": "1024x1536", "1:1": "1024x1024", "16:9": "1536x1024"}
+TAMANHO = {"9:16": "1088x1920", "3:4": "1024x1536", "1:1": "1024x1024", "16:9": "1536x1024"}
 
 
 def gerar(prompt, saida, pasta, proporcao="9:16", refs=(), modelo=MODELO):

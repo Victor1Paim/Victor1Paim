@@ -23,6 +23,17 @@ Complementa `BIBLIA.md` (quem é o Seu Tião, figurino, cenários).
 ```
 Fala maior que 7 s → dividir em 2 clipes (troca de plano no meio: rosto → mãos).
 
+## 1b. Formato dos anexos (regra desde 12/12, post 03)
+
+- **Quadro inicial sempre 1080×1920 (9:16 exato).** Com o quadro em 2:3 (1024×1536) o Muse às vezes devolvia o clipe
+  em 768×1152: ele puxa a proporção da 1ª imagem anexada, mesmo com "9:16" no texto. `scripts/quadros.py` já gera em
+  9:16 nativo (gpt-image-2 1088×1920) e acerta para 1080×1920; `scripts/pacote_muse.py posts/<post>` monta o zip
+  (JPG, < 25 MB) e reconverte qualquer quadro antigo.
+- Conferir cada clipe recebido: 720×1280. Se vier 768×1152 e não der para refazer, a montagem recorta sozinha para
+  9:16 (`object-fit: cover`, perde um pouco das laterais): serve em plano de cima e close de copo, evitar em plano do
+  apresentador.
+- Arquivo de vídeo para o Drive com **menos de 10 MB** (limite do conector que baixa os clipes).
+
 ## 2. Bloco fixo (colar no início de TODO prompt)
 
 ```

@@ -217,6 +217,7 @@ Cortes, ângulos, movimentos e transições: **`biblia/DIRECAO.md`**. Montagem f
 |---|---|
 | 10/12/2026 | 1ª proposta: "Vô Tião" (vô mineiro). |
 | 10/12/2026 | Trocado para coroa jovem de chapéu, perfil em espanhol (Don Chema). |
+| 12/12/2026 | **Quadros iniciais em 9:16 exato (1080×1920)**: em 2:3 o Muse às vezes saía 768×1152. `quadros.py` gera nativo em 9:16; zip pelo `pacote_muse.py`; clipe fora do formato é recortado na montagem. |
 | 12/12/2026 | **Legenda curta + comentário fixado:** a legenda do post é 1 linha + chamada "A receita tá no comentário fixado 👇" + 3 hashtags; a receita completa e o aviso de saúde vão no comentário fixado (campo `comentario_fixado` no post.json). |
 | 12/12/2026 | Perfil Saúde sem Sermão vira Seu Tião: foto amarela (perfil-a), bio nova, destaques SEU TIÃO/RECEITAS/SUCOS/CHÁS, capa padrão (`scripts/capa.py`). Kit em `perfil/KIT_PERFIL.md`. |
 | 12/12/2026 | **Estilo apresentador + POV** (referência `referencias/ref-estilo-01`): gancho com demonstração visual, preparo em POV de cima com o ingrediente entrando na palavra, segredo na lente, legenda condensada, trilha a −25 dB. Cenários C6/C7. Clipes divididos em grupos A/B/C/D. Primeiro post: `posts/02-suco-vermelho`. |
