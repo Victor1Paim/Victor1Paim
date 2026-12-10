@@ -1,0 +1,16 @@
+{
+ "narradora": {
+  "voice_id": "oJebhZNaPllxk6W0LSBA",
+  "nome": "Carla - Children's Story Narrator (biblioteca)"
+ },
+ "bolota": {
+  "voice_id": "5BnFa7zacuENOp4AJ8pT",
+  "nome": "Xande e Bolota - bolota",
+  "amostra": "bolota_b_3"
+ },
+ "lua": {
+  "voice_id": "0vNc4tnXA9S3MkX1armS",
+  "nome": "Xande e Bolota - lua",
+  "amostra": "lua_3"
+ }
+}

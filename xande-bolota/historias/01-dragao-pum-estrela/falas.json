@@ -1,0 +1,215 @@
+{
+ "_sobre": "Falas por quadro, na ordem. falante: narradora|bolota|lua|xande|sfx. Xande = gravações reais (fora do git, em <scratchpad>/audios-xande). pausa = silêncio depois (s).",
+ "01": [
+  [
+   "sfx",
+   "vento",
+   0
+  ],
+  [
+   "narradora",
+   "Era uma noite tranquila. O quartinho estava escurinho, a Lua espiava pela janela... e o Xande já estava quase, quase dormindo.",
+   0.8
+  ]
+ ],
+ "02": [
+  [
+   "narradora",
+   "Até que ele ouviu um barulhinho...",
+   0.3
+  ],
+  [
+   "sfx",
+   "toc",
+   0.6
+  ]
+ ],
+ "03": [
+  [
+   "xande",
+   "11",
+   0.3
+  ],
+  [
+   "narradora",
+   "O Xande abriu um olho só... e lá fora, na janela, tinha um dragão! Um dragãozinho azul, de asas pequenininhas e uma barriga enorme.",
+   0.4
+  ],
+  [
+   "bolota",
+   "Oi! Desculpa a hora... Eu preciso de ajuda!",
+   0.6
+  ]
+ ],
+ "04": [
+  [
+   "xande",
+   "02",
+   0.4
+  ],
+  [
+   "bolota",
+   "Bom... esse é o problema. Olha só.",
+   0.5
+  ]
+ ],
+ "05": [
+  [
+   "narradora",
+   "O Bolota encheu as bochechas, apertou os olhos, fez muita, muita força...",
+   0.4
+  ]
+ ],
+ "06": [
+  [
+   "sfx",
+   "estrelas",
+   0.0
+  ],
+  [
+   "xande",
+   "12",
+   0.2
+  ],
+  [
+   "narradora",
+   "...e soltou um pum! Mas não era um pum qualquer: saíram centenas de estrelinhas brilhantes, que encheram o quarto inteiro!",
+   0.2
+  ],
+  [
+   "xande",
+   "10r",
+   0.3
+  ]
+ ],
+ "07": [
+  [
+   "xande",
+   "06",
+   0.6
+  ]
+ ],
+ "08": [
+  [
+   "narradora",
+   "O Bolota ficou vermelhinho de vergonha.",
+   0.3
+  ],
+  [
+   "bolota",
+   "Todo dragão solta fogo... Eu só solto estrelinha.",
+   0.6
+  ]
+ ],
+ "09": [
+  [
+   "bolota",
+   "Ontem eu tentei assustar um cavaleiro... e acabei decorando o capacete dele!",
+   0.8
+  ]
+ ],
+ "10": [
+  [
+   "narradora",
+   "As risadas foram tão altas que a Lua apareceu na janela.",
+   0.3
+  ],
+  [
+   "lua",
+   "Shhh... meninos, vocês vão acordar as nuvens.",
+   0.3
+  ],
+  [
+   "xande",
+   "07",
+   0.6
+  ]
+ ],
+ "11": [
+  [
+   "lua",
+   "Sabe, Bolota... você não precisa soltar fogo. Espalhar estrelas pelo céu é um dom muito bonito.",
+   0.4
+  ],
+  [
+   "narradora",
+   "E o Xande, todo orgulhoso, completou:",
+   0.2
+  ],
+  [
+   "xande",
+   "08",
+   0.4
+  ],
+  [
+   "narradora",
+   "Os dois riram juntinhos. Afinal, especial e engraçado... era o Bolota também!",
+   0.6
+  ]
+ ],
+ "12": [
+  [
+   "narradora",
+   "A vergonha do Bolota virou alegria. Ele deu um pulinho, fez puf...",
+   0.1
+  ],
+  [
+   "sfx",
+   "puf",
+   0.2
+  ],
+  [
+   "narradora",
+   "...e uma estrelinha dourada caiu bem em cima do travesseiro.",
+   0.3
+  ],
+  [
+   "bolota",
+   "Essa é pra te fazer companhia nos sonhos.",
+   0.7
+  ]
+ ],
+ "13": [
+  [
+   "xande",
+   "09",
+   0.4
+  ],
+  [
+   "bolota",
+   "Volto! Mas nada de feijão no jantar... senão eu ilumino o planeta inteiro!",
+   0.9
+  ]
+ ],
+ "14": [
+  [
+   "narradora",
+   "O Bolota deu um bocejo bem grande. A Lua diminuiu o brilho, devagarinho... e as nuvens começaram a flutuar, bem devagar.",
+   1.0
+  ]
+ ],
+ "15": [
+  [
+   "narradora",
+   "O Xande fechou os olhos... e imaginou dragõezinhos, estrelas e nuvens fofinhas. E dormiu sorrindo.",
+   1.2
+  ]
+ ],
+ "16": [
+  [
+   "narradora",
+   "E se hoje você vir uma estrela piscando três vezes no céu...",
+   0.2
+  ],
+  [
+   "sfx",
+   "piscadas",
+   0.3
+  ],
+  [
+   "narradora",
+   "pode ser o Bolota, tentando soltar fogo... e errando de novo. Boa noite, Xande.",
+   2.5
+  ]
+ ]
+}

@@ -26,3 +26,35 @@
 {"quando": "2026-12-10T13:00:58", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 130, "entrada_imagem": 0, "saida_imagem": 1372}, "usd": 0.04181}
 {"quando": "2026-12-10T13:00:58", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 162, "entrada_imagem": 3072, "saida_imagem": 1372}, "usd": 0.066546}
 {"quando": "2026-12-10T13:01:00", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 170, "entrada_imagem": 3072, "saida_imagem": 1372}, "usd": 0.066586}
+{"quando": "2026-12-10T13:17:22", "etapa": "efeitos", "modelo": "elevenlabs-sound", "tokens": {"segundos": 2.5}, "usd": 0.0225}
+{"quando": "2026-12-10T13:17:24", "etapa": "efeitos", "modelo": "elevenlabs-sound", "tokens": {"segundos": 4}, "usd": 0.036}
+{"quando": "2026-12-10T13:17:26", "etapa": "efeitos", "modelo": "elevenlabs-sound", "tokens": {"segundos": 2}, "usd": 0.018}
+{"quando": "2026-12-10T13:17:28", "etapa": "efeitos", "modelo": "elevenlabs-sound", "tokens": {"segundos": 1.5}, "usd": 0.0135}
+{"quando": "2026-12-10T13:17:29", "etapa": "efeitos", "modelo": "elevenlabs-sound", "tokens": {"segundos": 1}, "usd": 0.009}
+{"quando": "2026-12-10T13:17:31", "etapa": "efeitos", "modelo": "elevenlabs-sound", "tokens": {"segundos": 10}, "usd": 0.09}
+{"quando": "2026-12-10T13:17:33", "etapa": "efeitos", "modelo": "elevenlabs-sound", "tokens": {"segundos": 4}, "usd": 0.036}
+{"quando": "2026-12-10T13:17:35", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 203, "entrada_imagem": 1536, "saida_imagem": 1372}, "usd": 0.054463}
+{"quando": "2026-12-10T13:17:51", "etapa": "musica", "modelo": "elevenlabs-music", "tokens": {"segundos": 240}, "usd": 3.19992}
+{"quando": "2026-12-10T13:20:56", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 126}, "usd": 0.0378}
+{"quando": "2026-12-10T13:20:57", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 34}, "usd": 0.0102}
+{"quando": "2026-12-10T13:20:58", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 131}, "usd": 0.0393}
+{"quando": "2026-12-10T13:20:58", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 43}, "usd": 0.0129}
+{"quando": "2026-12-10T13:20:59", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 34}, "usd": 0.0102}
+{"quando": "2026-12-10T13:21:00", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 73}, "usd": 0.0219}
+{"quando": "2026-12-10T13:21:01", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 122}, "usd": 0.0366}
+{"quando": "2026-12-10T13:21:01", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 39}, "usd": 0.0117}
+{"quando": "2026-12-10T13:21:01", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 49}, "usd": 0.0147}
+{"quando": "2026-12-10T13:21:02", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 76}, "usd": 0.0228}
+{"quando": "2026-12-10T13:21:03", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 56}, "usd": 0.0168}
+{"quando": "2026-12-10T13:21:03", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 45}, "usd": 0.0135}
+{"quando": "2026-12-10T13:21:04", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 95}, "usd": 0.0285}
+{"quando": "2026-12-10T13:21:04", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 37}, "usd": 0.0111}
+{"quando": "2026-12-10T13:21:05", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 77}, "usd": 0.0231}
+{"quando": "2026-12-10T13:21:06", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 66}, "usd": 0.0198}
+{"quando": "2026-12-10T13:21:07", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 60}, "usd": 0.018}
+{"quando": "2026-12-10T13:21:07", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 41}, "usd": 0.0123}
+{"quando": "2026-12-10T13:21:07", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 74}, "usd": 0.0222}
+{"quando": "2026-12-10T13:21:09", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 120}, "usd": 0.036}
+{"quando": "2026-12-10T13:21:10", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 98}, "usd": 0.0294}
+{"quando": "2026-12-10T13:21:11", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 60}, "usd": 0.018}
+{"quando": "2026-12-10T13:21:12", "etapa": "falas", "modelo": "elevenlabs-eleven_multilingual_v2", "tokens": {"caracteres": 79}, "usd": 0.0237}
