@@ -307,15 +307,14 @@
  "tela": [
   {
    "texto": "CURTE ❤ E SEGUE",
-   "t": 0,
-   "dur": 0,
-   "tipo": "cta",
-   "_obs": "na palavra 'Curte' da f6"
+   "t": 26.2,
+   "dur": 2.9,
+   "tipo": "cta"
   },
   {
    "texto": "Saúde sem sermão.",
-   "t": 0,
-   "dur": 0,
+   "t": 29.65,
+   "dur": 1.25,
    "tipo": "assinatura"
   }
  ],
@@ -325,43 +324,44 @@
    "texto": "quiet farmhouse kitchen morning ambience, distant birds and a rooster far away through an open window, very soft room tone",
    "dur": 22,
    "em": 0.0,
-   "db": -30
+   "db": -30,
+   "ate": 30.9
   },
   {
    "nome": "bexiga-murchando",
    "texto": "a party balloon slowly deflating, soft long air hiss, gentle and funny",
    "dur": 3,
-   "db": -17
+   "db": -17,
+   "em": 3.8
   },
   {
    "nome": "mamao-no-copo",
    "texto": "soft fruit slices dropped into a glass blender jar, two soft wet thuds",
    "dur": 1.5,
-   "db": -15
+   "db": -15,
+   "em": 6.0
   },
   {
    "nome": "aveia-no-copo",
    "texto": "a spoonful of rolled oats poured into a glass jar, light dry rustle, spoon tapping the rim",
    "dur": 1.5,
-   "db": -17
+   "db": -17,
+   "em": 9.75
   },
   {
    "nome": "agua-no-copo",
    "texto": "water poured from a glass jug into a glass blender jar",
    "dur": 2,
-   "db": -15
+   "db": -15,
+   "em": 11.1
   },
   {
    "nome": "liquidificador",
    "texto": "a kitchen blender switched on and blending liquid and vegetables at high speed, then switched off",
    "dur": 3,
-   "db": -17
-  },
-  {
-   "nome": "vitamina-no-copo",
-   "texto": "thick creamy smoothie poured from a blender jar into a tall glass, slow thick pouring",
-   "dur": 2.5,
-   "db": -14
+   "db": -17,
+   "em": 21.0,
+   "ate": 22.3
   }
  ],
  "trilha": {
@@ -398,5 +398,80 @@
   "transicoes": "<b>Transições:</b> só cortes secos, na palavra de cada ingrediente; segredo na palavra \"segredo\"; volta ao apresentador no \"Gostou?\". Nenhuma fusão.",
   "ritmo": "<b>Ritmo:</b> ~28–30 s; POV de 1,2–3 s por plano; CTA nos últimos ~6 s sobre ação.",
   "checklist_objetos": "Bexiga lisa sem estampa; objetos da mesa iguais ao quadro inicial (liquidificador com tampa preta, tábua com mamão, tigelinhas de ameixa e aveia, potinho de linhaça, jarra, pano xadrez)."
+ },
+ "narracao": {
+  "f1": 0.3,
+  "f2": 5.5,
+  "f3": 12.4,
+  "f4": 16.3,
+  "f5": 21.2,
+  "f6": 25.1
+ },
+ "edicao": [
+  [
+   "A1",
+   0.3,
+   2.4
+  ],
+  [
+   "A2",
+   3.0,
+   2.9
+  ],
+  [
+   "B2",
+   0.0,
+   4.3
+  ],
+  [
+   "B3",
+   0.2,
+   1.35
+  ],
+  [
+   "B4",
+   0.3,
+   2.35
+  ],
+  [
+   "C1",
+   0.4,
+   2.3
+  ],
+  [
+   "C2",
+   0.3,
+   2.9
+  ],
+  [
+   "A3",
+   0.2,
+   2.4
+  ],
+  [
+   "D1",
+   2.6,
+   1.4
+  ],
+  [
+   "D3",
+   0.3,
+   2.6
+  ],
+  [
+   "A4",
+   2.0,
+   6.0
+  ]
+ ],
+ "fusoes": [],
+ "_edicao_obs": "B1 (mamão, 10,8 MB) não baixou do Drive e D2 não chegou: B2 começa com o mamão no copo e cobre 'mamão'; D3 cobre o servir. Boca: A3 só até 2,6 s; A4 de 2,0 a 8,0 s (o 'ahh' depois do gole fica); C3 fora (fala de 2,2 a 5 s).",
+ "capa": {
+  "arquivo": "capa.jpg",
+  "texto": [
+   "BARRIGA ESTUFADA?",
+   "*TOMA ISSO CEDO"
+  ],
+  "base": "perfil/imagens/capa-03-base.png"
  }
 }

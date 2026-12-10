@@ -24,7 +24,8 @@ BIB = PROJ / "biblioteca-sons"
 
 
 # Legenda condensada (estilo ref-estilo-01): Anton, itálico, maior, contorno preto grosso, um pouco acima do meio-baixo.
-COND = """  .g{font-family:'Anton','Oswald',sans-serif;font-weight:400;font-style:italic;font-size:112px;line-height:1.0;top:1130px;
+COND = """  @font-face{font-family:'Anton';src:url('../assets/fonts/Anton-Regular.ttf') format('truetype');font-weight:400;font-style:normal;}
+  .g{font-family:'Anton',sans-serif;font-weight:400;font-style:italic;font-size:112px;line-height:1.0;top:1130px;
       letter-spacing:1px;-webkit-text-stroke:7px #141217;padding:0 70px;}
   .g span{display:inline-block;transform:skewX(-8deg);}"""
 
@@ -81,12 +82,13 @@ def gerar(post, render=False):
     total = round(t, 3)
 
     # ---------------------------------------------------------------- narração + legenda karaokê
-    legs = []
+    legs, legs_ids = [], []  # falas alternam pistas 2/3 (o fim em silêncio de uma pode encostar na próxima)
     for fid, em in p["narracao"].items():
         wav = post / "audio" / f"{fid}.wav"
         shutil.copy2(wav, a / "voz" / wav.name)
         media.append(f'      <audio id="a{fid}" class="clip" src="assets/voz/{wav.name}" data-start="{em:.3f}" '
-                     f'data-duration="{min(durs[fid], total - em):.3f}" data-track-index="3" data-volume="1"></audio>')
+                     f'data-duration="{min(durs[fid], total - em):.3f}" data-track-index="{2 + len(legs_ids) % 2}" data-volume="1"></audio>')
+        legs_ids.append(fid)
         legs += [(w, s + em, f + em) for w, s, f in palavras_da_fala(wav, falas[fid], idioma)]
 
     # ---------------------------------------------------------------- som diegético + trilha
@@ -98,7 +100,7 @@ def gerar(post, render=False):
         fim = min(e.get("ate", total), total, e["em"] + duracao(arq))
         amb = "ate" in e or e.get("dur", 0) > 6
         media.append(f'      <audio id="s{i}" class="clip" src="assets/sfx/{arq.name}" data-start="{e["em"]:.3f}" '
-                     f'data-duration="{fim - e["em"]:.3f}" data-track-index="{4 + (i % 3)}" '
+                     f'data-duration="{fim - e["em"]:.3f}" data-track-index="{7 if e.get("dur", 0) > 6 else 4 + (i % 3)}" '
                      f'data-volume="{10 ** (e.get("db", -15) / 20):.3f}"' +
                      (' data-fade-in="0.6" data-fade-out="0.8"' if amb else ' data-fade-out="0.15"') + '></audio>')
     tr = p.get("trilha")
@@ -112,7 +114,10 @@ def gerar(post, render=False):
                          f'data-track-index="8" data-volume="{10 ** (tr.get("db", -28) / 20):.3f}" data-fade-in="0.5" data-fade-out="1.2"></audio>')
 
     # ---------------------------------------------------------------- legendas
-    cond = p.get("legenda_estilo") == "condensada"  # estilo ref-estilo-01: condensada itálica, 2–3 palavras, ativa amarela
+    cond = p.get("legenda_estilo") == "condensada"
+    if cond:  # Anton embutido (sem @font-face o render em nuvem troca a fonte)
+        (a / "fonts").mkdir(exist_ok=True)
+        shutil.copy2(PROJ / "assets" / "fontes" / "Anton-Regular.ttf", a / "fonts" / "Anton-Regular.ttf")  # estilo ref-estilo-01: condensada itálica, 2–3 palavras, ativa amarela
     gs = grupos(legs, 2 if cond else 3)
     divs, tl = [], []
     for gi, g in enumerate(gs):

@@ -22,3 +22,10 @@
 {"quando": "2026-12-10T15:46:04", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 215, "entrada_imagem": 1536, "saida_imagem": 1372}, "usd": 0.054523}
 {"quando": "2026-12-10T16:00:08", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 270, "entrada_imagem": 2560, "saida_imagem": 1325}, "usd": 0.06158}
 {"quando": "2026-12-10T16:00:54", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 227, "entrada_imagem": 2560, "saida_imagem": 1325}, "usd": 0.061365}
+{"quando": "2026-12-10T16:04:26", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 22.0}, "usd": 0.198}
+{"quando": "2026-12-10T16:04:28", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 3.0}, "usd": 0.027}
+{"quando": "2026-12-10T16:04:30", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 1.5}, "usd": 0.0135}
+{"quando": "2026-12-10T16:04:32", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 1.5}, "usd": 0.0135}
+{"quando": "2026-12-10T16:04:34", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 2.0}, "usd": 0.018}
+{"quando": "2026-12-10T16:04:35", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 3.0}, "usd": 0.027}
+{"quando": "2026-12-10T16:15:55", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 338, "entrada_imagem": 4096, "saida_imagem": 1325}, "usd": 0.074208}
