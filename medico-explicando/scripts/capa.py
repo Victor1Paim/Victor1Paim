@@ -2,7 +2,10 @@
 """Capa do Reel (1080x1920) com o título no padrão Seu Tião: Anton itálico, branco + linha de destaque amarela,
 contorno preto grosso. O texto fica dentro do recorte 3:4 do feed (1080x1440 central). Também gera a prévia do feed.
 
-  python3 scripts/capa.py <imagem-base> <saida.jpg> "LINHA 1" "LINHA DESTAQUE" ["LINHA 3"]
+  python3 scripts/capa.py <imagem-base> <saida.jpg> "LINHA 1" "LINHA DESTAQUE" ["LINHA 3"] [--desce=260]
+
+--desce=N empurra a foto N px para baixo (o topo é completado com a própria foto desfocada), para o título
+não cobrir o rosto quando ele está no terço de cima.
 
 A última linha passada em CAIXA ALTA e com * no começo sai em amarelo (ex.: "*ACORDA O CORPO")."""
 import sys
@@ -41,8 +44,15 @@ def linha(txt, tam, cor, y, base):
     return int(tam * 1.12)
 
 
-def capa(base_img, saida, linhas, selo="SEU TIÃO · RECEITA DO SÍTIO"):
-    img = cobrir(Image.open(base_img).convert("RGB")).convert("RGBA")
+def capa(base_img, saida, linhas, selo="SEU TIÃO · RECEITA DO SÍTIO", desce=0):
+    img = cobrir(Image.open(base_img).convert("RGB"))
+    if desce:
+        fundo = img.crop((0, 0, W, 200)).resize((W, desce + 200)).filter(ImageFilter.GaussianBlur(35))
+        tela = Image.new("RGB", (W, H)); tela.paste(fundo, (0, 0))
+        m = Image.new("L", (1, H - desce)); suave = 220  # a foto entra com degradê, sem emenda reta
+        [m.putpixel((0, y), int(255 * min(1, y / suave))) for y in range(H - desce)]
+        tela.paste(img.crop((0, 0, W, H - desce)), (0, desce), m.resize((W, H - desce))); img = tela
+    img = img.convert("RGBA")
     # degradê escuro suave no topo para o título ler em qualquer foto
     g = Image.new("L", (1, H)); [g.putpixel((0, y), int(150 * max(0, 1 - y / 900))) for y in range(H)]
     img.alpha_composite(Image.merge("RGBA", [Image.new("L", (W, H), 0)] * 3 + [g.resize((W, H))]))
@@ -62,4 +72,6 @@ def capa(base_img, saida, linhas, selo="SEU TIÃO · RECEITA DO SÍTIO"):
 
 
 if __name__ == "__main__":
-    print(capa(sys.argv[1], sys.argv[2], sys.argv[3:]))
+    op = [a for a in sys.argv[3:] if a.startswith("--desce=")]
+    txt = [a for a in sys.argv[3:] if not a.startswith("--desce=")]
+    print(capa(sys.argv[1], sys.argv[2], txt, desce=int(op[0].split("=")[1]) if op else 0))

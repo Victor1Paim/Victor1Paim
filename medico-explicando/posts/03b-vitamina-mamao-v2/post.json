@@ -217,7 +217,8 @@
    "BARRIGA ESTUFADA?",
    "*OLHA O QUE ISSO FAZ"
   ],
-  "base": "quadros/E1.png"
+  "base": "quadros/E1.png",
+  "desce": 300
  },
  "narracao": {
   "f1": 0.3,

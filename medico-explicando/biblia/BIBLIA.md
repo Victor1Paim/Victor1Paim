@@ -157,6 +157,8 @@ em caixa alta; funciona sem som.
 | 6 | Montagem: corte na palavra, legenda condensada, SFX, trilha, capa | Claude | HyperFrames + ffmpeg | `final.mp4`, `capa.jpg` |
 | 7 | Legenda curta + comentário fixado + custo do post | Claude | — | `post.json`, tabela US$/R$ |
 
+**Entrega de cada post (sempre):** enviar ao usuário o vídeo, a CAPA (`capa.jpg`, arquivo anexo) e, no texto, cada peça num bloco de código SEPARADO pronto pra copiar e colar: (1) legenda do post, (2) comentário fixado, (3) texto da capa (se for editar no app). Sem comentário dentro dos blocos. Se o título da capa cobrir o rosto, usar `capa.py ... --desce=N`.
+
 **Estimativa de gasto (sempre):** ao apresentar o roteiro (etapa 1), mostrar ao usuário a ESTIMATIVA de custo do post antes de gerar qualquer coisa; no fim (etapa 7), o custo REAL (`custos.py relatorio`) ao lado da estimativa. Preços médios medidos nos posts 01–03b:
 
 | Item | Preço médio | Post típico (formato novo) |
