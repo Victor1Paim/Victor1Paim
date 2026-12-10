@@ -1,0 +1,43 @@
+{
+ "vozes": {
+  "pt": "Iapetus"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "f1",
+   "lingua": "pt",
+   "texto": "Esse chá, meu avô tomava todo santo dia, depois do almoço."
+  },
+  {
+   "id": "f2",
+   "lingua": "pt",
+   "texto": "Escuta aqui, que é simples: só três coisas do sítio."
+  },
+  {
+   "id": "f3",
+   "lingua": "pt",
+   "texto": "Meio litro de água no fogo, e um pau de canela."
+  },
+  {
+   "id": "f4",
+   "lingua": "pt",
+   "texto": "Três cravinhos, e deixa ferver uns cinco minutos."
+  },
+  {
+   "id": "f5",
+   "lingua": "pt",
+   "texto": "E isso aqui... ninguém te conta: casca de laranja. Tampa, tira do fogo e abafa dez minutos."
+  },
+  {
+   "id": "f6",
+   "lingua": "pt",
+   "texto": "Coa, e toma morninho. No sítio, a gente toma pra ajudar na digestão."
+  },
+  {
+   "id": "f7",
+   "lingua": "pt",
+   "texto": "Gostou? Curte, e segue o Seu Tião, que amanhã tem mais receita do sítio."
+  }
+ ]
+}

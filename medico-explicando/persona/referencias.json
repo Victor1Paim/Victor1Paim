@@ -76,6 +76,30 @@
     "06_cenario_varanda"
    ],
    "prompt": "Instagram profile photo: the SAME man at the farm table, chest-up, holding a tall glass of red beet juice, big warm smile, looking at the camera. Background softly blurred. Center the face for a circular crop."
+  },
+  {
+   "id": "11_cenario_varanda_banco",
+   "proporcao": "9:16",
+   "refs": [
+    "06_cenario_varanda"
+   ],
+   "prompt": "Same farm as the reference image. The covered front porch of a simple whitewashed Brazilian countryside farmhouse with blue wooden window frames: a long rustic wooden bench against the wall, a striped cotton hammock hanging at one end, clay pots with green plants and red geraniums, a small low wooden side table. Beyond the porch railing, a green pasture and soft hills, morning sun from the left. No people. Photorealistic, smartphone photo, vertical 9:16."
+  },
+  {
+   "id": "12_objetos_cha",
+   "proporcao": "9:16",
+   "refs": [
+    "08_cenario_fogao"
+   ],
+   "prompt": "Still life on a weathered wooden kitchen counter, warm morning window light from the left: an old black cast-iron kettle, a white enamel mug with a blue rim, a small white enamel saucepan with lid, a cloth coffee strainer on a wooden stand (coador de pano), three cinnamon sticks, a small wooden bowl with whole cloves, one ripe orange and a long spiral strip of orange peel, a clay water jug. Everything clearly visible, no labels, no text. Photorealistic, vertical 9:16."
+  },
+  {
+   "id": "13_cenario_bancada_janela",
+   "proporcao": "9:16",
+   "refs": [
+    "08_cenario_fogao"
+   ],
+   "prompt": "Same farm kitchen as the reference image, another angle: a rustic wooden work counter under an open wooden window, the lit wood-burning stove visible on the right side of the frame, garlic braid and hanging herbs, morning sun entering from the window on the left making visible light rays in a little smoke. No people. Photorealistic, smartphone photo, vertical 9:16."
   }
  ]
 }

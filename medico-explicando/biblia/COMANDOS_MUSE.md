@@ -26,25 +26,27 @@ Fala maior que 7 s → dividir em 2 clipes (troca de plano no meio: rosto → m�
 ## 2. Bloco fixo (colar no início de TODO prompt)
 
 ```
-Attachments: 01_rosto_base.png + 02_corpo_figurino.png + 05_plano_padrao.png + the scene (06 mesa do sítio / 07 de cima / 08 fogão a lenha / 09 horta) [+ 04_maos.png on hand close-ups].
+Attachments: the START FRAME image first, then 01_rosto_base.png + 02_corpo_figurino.png (+ 04_maos.png on hand close-ups).
+The video starts EXACTLY on the first attached image (start frame): same framing, same light, same objects.
 Same man as the reference images: Seu Tião, Brazilian countryside man, 62 but looks younger, very fit
 (broad shoulders, defined chest and abs), sun-tanned light-brown skin, short salt-and-pepper hair, neat short white-and-gray beard
 and mustache, brown eyes, playful smile. Worn natural straw hat with thin black band, light-blue faded
 denim shirt fully unbuttoned and open, sleeves rolled to the elbows, faded blue jeans, brown leather belt. Silver
 ring on his right hand. Photorealistic UGC smartphone video, natural light, vertical 9:16. Keep face, hat, shirt and
-proportions identical to the references. Duration: {N} seconds (max 10). No subtitles, no on-screen text, no logos,
+proportions identical to the references. Duration: {N} seconds (max 10). HE NEVER TALKS: mouth closed or a natural
+closed-mouth smile the whole clip (a narration voice-over is added later). No subtitles, no on-screen text, no logos,
 no flags, no readable labels, no music. Only him in frame (no other people). Natural hands with five fingers; objects
-stay in the same hand. Start with 1 second almost still and keep the last 0.5 second nearly still.
+stay in the same hand. Smooth continuous motion from the first frame, no sudden camera jumps; keep the last 0.5 second nearly still.
 ```
 
-## 3. Boca × voz (dublagem Gemini)
+## 3. Narrador (voz em off) — regra desde 12/12
 
-- O Muse só precisa mexer a boca **no tempo certo**; a voz entra na montagem.
-- Sempre em segundos, contando o respiro de 1 s:
-  `From 1.0s to {1.0 + dur}s he talks to the camera naturally (clear mouth movement, small head nods, hand gestures);
-  after that he stops talking and keeps a {expressão} expression, mouth closed.`
-- Clipe sem fala: `mouth closed` (evita boca mexendo sem voz).
-- Tolerância de encaixe ±0,2 s. Se a boca parar antes da voz: cortar para o plano das mãos (M3) e deixar a voz seguir em off.
+- Seu Tião **não fala no vídeo**: a narração (Gemini, Iapetus) entra por cima na montagem. No Muse ele só atua:
+  olhar, sorriso de boca fechada, aceno, sobrancelha, gesto com a mão, ação na receita.
+- Por isso o clipe **não precisa** ter a duração da fala: a fala atravessa cortes (J/L-cut). Pedir o clipe com
+  1–2 s a mais que o trecho narrado sobre ele.
+- Cada clipe parte de um **quadro inicial** (`posts/<post>/quadros/Cn.png`, gerado por `scripts/quadros.py`), anexado
+  em 1º lugar. O Muse começa nele, então o corte de entrada é curto (≈0,3 s) e não há "salto".
 
 ### Aprendido no post 01 (clipes reais)
 
@@ -53,6 +55,7 @@ stay in the same hand. Start with 1 second almost still and keep the last 0.5 se
 - A boca **não segue** o tempo pedido no prompt (ex.: M5 pedia 1,0–6,2 s e falou ~3,0–5,0 s). Depois de receber os
   clipes: `python3 scripts/boca.py posts/<post>` (MediaPipe, grátis) + quadros a 4 fps, e ajustar `atraso` da voz.
 - Clipe pedido com 6–7 s pode voltar com 10 s: sem problema, o `usar` limita.
+- (12/12) Formato com fala na boca descontinuado: virou narrador + quadro inicial por clipe.
 
 ## 4. Planos-modelo
 
@@ -61,11 +64,11 @@ stay in the same hand. Start with 1 second almost still and keep the last 0.5 se
 | **G1 gancho-metáfora** | 0–3 s, sem fala | `Medium shot at the rustic farm table (06_cenario_varanda). He slowly pours {ingrediente} over {objeto-metáfora}; the {objeto} visibly {transformação} as it touches it. He watches it with a raised eyebrow. Mouth closed. Static camera.` |
 | **G2 gancho-copo** | 0–3 s, pilar A | `Close-up of the counter: his hand pours a vivid {cor} juice into a tall glass, whole {ingredientes} beside it. Slow push-in. No face needed.` |
 | **G3 gancho-segredo** | 0–3 s | `Medium close-up, he leans toward the camera holding {ingrediente secreto} up next to his face, mischievous half smile, one eyebrow up. Mouth closed.` |
-| **P promessa** | 3–6 s | `Medium shot behind the table, he looks straight into the lens and talks from 1.0s to {t}s, confident, small nod; then a proud smile.` |
-| **R1 receita-rosto** | ingredientes | `Medium shot, he picks up {ingrediente} and shows it to the camera while talking from 1.0s to {t}s, then drops it into the blender.` |
+| **P promessa** | 3–6 s | `Medium shot behind the table, he looks straight into the lens with a warm closed-mouth smile, small nod, opens one hand as if welcoming. Slow push-in.` |
+| **R1 receita-rosto** | ingredientes | `Medium shot, he picks up {ingrediente} and shows it to the camera while then drops it into the blender.` |
 | **R2 receita-cima** | ingredientes | `Top-down shot of the farm table (07_cenario_cima): his hands add {ingrediente 1}, then {ingrediente 2}, into the glass blender, steady and unhurried. No face. ` |
-| **S segredo** | 20–25 s | `Medium close-up, he looks left and right as if someone could hear, leans in and talks from 1.0s to {t}s in a low confidential way, holding {ingrediente secreto}; then winks.` |
-| **C CTA** | 25–30 s | `Medium shot, he adjusts the brim of his straw hat with two fingers, smiles widely and talks from 1.0s to {t}s with a "come here" hand gesture toward the camera.` |
+| **S segredo** | 20–25 s | `Medium close-up, he looks left and right as if someone could hear, leans in holding {ingrediente secreto} next to his face, mischievous closed-mouth smile, one eyebrow up; then winks.` |
+| **C CTA** | fim | `Medium shot, he raises the mug toward the camera in a small toast, then touches the brim of his straw hat with two fingers and points at the camera with a friendly wink, closed-mouth smile.` |
 | **B brinde** | fecho opcional | `Medium shot, he raises the full glass toward the camera, drinks a sip, satisfied "ahh" face. Mouth closed after.` |
 
 ## 5. Câmera e continuidade

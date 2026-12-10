@@ -155,7 +155,7 @@ def gerar(post, so, sem_conferir):
     for c in p["clipes"]:
         if c.get("fala") and c["fala"]["id"] in dur:
             d = dur[c["fala"]["id"]]
-            aviso = "  <- PASSA DE 7 s: encurte a frase ou divida o clipe" if d > 7.0 else ""
+            aviso = "  <- PASSA DE 7 s: encurte a frase ou divida o clipe" if d > 7.0 and p.get("formato") != "narrador" else ""
             print(f"{c['id']}: fala {d:.2f}s{aviso}")
     return r
 

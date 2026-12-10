@@ -63,12 +63,21 @@ Nunca dois planos seguidos com a mesma escala e o mesmo ângulo (vira "pulo").
 
 | Momento | Transição | Duração | Som |
 |---|---|---|---|
+| Dentro do mesmo cenário | **Corte seco no gesto** (mão soltando, tampa fechando) | — | o som do próprio gesto + ambiente contínuo |
+| Troca de cenário (cozinha → varanda) | **Fusão curta** = passagem de tempo ("abafa 10 minutos") | 10–12 q | ambiente de um cenário cruza com o do outro |
+| Fim | **Loop**: último plano volta à caneca do 1º | — | — |
+
+**Regra 12/12 (dono: "muitos erros de transição e efeitos"):** nada de freeze, zoom digital, pop, ding, whoosh,
+selo pulsando, palavra gigante "pulando". O corte acontece dentro do clipe já em movimento (o clipe parte do quadro
+inicial, então não há salto). Texto entra com fade/deslize curto (6–8 q) e sai do mesmo jeito.
+
+Tabela antiga (v1, descontinuada):
+
+| Momento | Transição | Duração | Som |
+|---|---|---|---|
 | Gancho → promessa | Corte seco no fim da transformação | — | "pop" na palavra gigante |
-| Promessa → receita | Corte seco no gesto / J-cut do líquido | — | som do ingrediente |
-| Ingrediente → ingrediente | Corte seco; **match cut** quando der (cor do suco → próximo copo) | 2–4 q de alinhamento | — |
-| Receita → segredo | **Freeze** 0,3 s + push-in 1,0→1,12 | 8–10 q | "ding" |
+| Receita → segredo | Freeze 0,3 s + push-in 1,0→1,12 | 8–10 q | "ding" |
 | Segredo → CTA | Wipe pela mão/chapéu passando na frente da lente | 6–15 q | whoosh curto |
-| Fim | **Loop**: último quadro volta à composição do 1º (copo na mesa) | — | — |
 
 Proibido: cartelas que cobrem a tela, glitch, flash repetido, zoom digital rápido, rotação.
 

@@ -2,8 +2,11 @@
 
 > Projeto interno: **Médico Explicando** (formato em `../INICIALIZACAO_PROJETO.md`).
 > Público: **Brasil, 40+**. Tudo em português do Brasil.
-> **Status: PROPOSTA — aguardando aprovação** (nome, visual, bordões, voz). Aprovada, vira regra e só muda com
-> registro na seção 13.
+> **Status: VIGENTE** (rosto 1, voz Iapetus, formato narrador). Só muda com registro na seção 13.
+>
+> **Formato (12/12, regra do dono):** Seu Tião é o **NARRADOR**. A voz dele narra por cima das cenas; no vídeo ele
+> **atua de boca fechada** (olhar, sorriso, gesto, mão na receita). Nada de dublagem labial. A **receita completa
+> sai no próprio vídeo** (não existe receita/e-book para mandar na DM). **CTA = curtir e seguir.**
 
 > ⚠️ "Médico" é só nome interno. Perfil, personagem e legendas **nunca** usam "médico", "doutor", "Dr.",
 > "nutricionista" nem jaleco. A autoridade vem do sítio e do corpo dele.
@@ -55,6 +58,14 @@ a smartphone, vertical 9:16.
 Objetos fixos: liquidificador de vidro com base metálica, copo americano e copo alto, moringa de barro, caneca
 esmaltada, colher de pau, tábua redonda, faca de cabo de madeira, pano de prato xadrez vermelho.
 
+Novos (12/12): **C4 Varanda do banco** (`11_cenario_varanda_banco`: banco de madeira, rede, vasos, vista do pasto)
+e **C5 Bancada da janela** (`13_cenario_bancada_janela`: bancada de madeira sob janela aberta, luz lateral).
+Kit do chá (`12_objetos_cha`): chaleira de ferro preta, caneca esmaltada branca de borda azul, panelinha esmaltada
+branca com tampa, coador de pano, pau de canela, cravos numa tigelinha de madeira, laranja.
+
+**Quadro inicial por clipe:** cada clipe tem uma imagem `posts/<post>/quadros/Cn.png` (gerada com as referências)
+que o Muse usa como 1º quadro. Isso acaba com o "salto" do clipe começando no plano padrão.
+
 ## 4. Voz e fala
 
 - **Uma voz para a série inteira**, Gemini TTS em `pt-BR`. Candidatas para o teste:
@@ -70,10 +81,13 @@ esmaltada, colher de pau, tábua redonda, faca de cabo de madeira, pano de prato
 |---|---|
 | **"Escuta aqui..."** | Promessa (3–6 s) |
 | **"E isso aqui... ninguém te conta."** | Ingrediente secreto (20–25 s) |
-| **"Comenta ____ que eu te mando a receita completa."** | CTA (+ "E segue, que amanhã tem mais.") |
-| **"Saúde sem sermão."** | Fecho opcional, com a piscadela (só se couber no clipe do CTA; senão vai no selo final da tela) |
+| **"Gostou? Curte e segue o Seu Tião, que amanhã tem mais receita do sítio."** | CTA (sempre curtir + seguir; **nunca** "comenta que eu te mando": não há receita para mandar) |
+| **"Saúde sem sermão."** | Selo final na tela (não precisa ser falado) |
 
-Gesto-assinatura: **ajeita a aba do chapéu com dois dedos** antes do CTA.
+Gesto-assinatura: **ajeita a aba do chapéu com dois dedos** no CTA, depois aponta para a câmera ("segue aí").
+
+Narração: frases em off, uma ideia por frase, ligadas ao que aparece na tela (ingrediente na mão = ingrediente
+na fala). A fala pode atravessar o corte (J/L-cut), porque não há boca para sincronizar.
 
 ## 5. Atuação (`persona/referencias/03_expressoes.png`)
 
@@ -85,7 +99,18 @@ Gesto-assinatura: **ajeita a aba do chapéu com dois dedos** antes do CTA.
 | Segredo | Olha para os lados, inclina para a câmera, voz baixa; pilar C: piscadela |
 | CTA | Sorriso aberto, gesto de "vem cá" com a mão |
 
-## 6. Estrutura do Reel (25–30 s = 4 a 5 clipes do Muse de até 10 s)
+## 6. Estrutura do Reel (30–35 s = 7 clipes do Muse de até 10 s, todos de boca fechada, voz em off)
+
+| Tempo | Bloco | Clipe (exemplo do post 01) |
+|---|---|---|
+| 0–4 s | Gancho visual + frase do avô | C1 detalhe bonito (chá caindo na caneca, vapor na luz) |
+| 4–8 s | Apresentação: ele olha a lente, sorri | C2 médio |
+| 8–20 s | Receita completa, 1 ingrediente por plano, quantidade na tela | C3, C4 detalhes |
+| 20–27 s | Segredo ("E isso aqui... ninguém te conta") | C5 médio-close conspirando |
+| 27–31 s | Servir + benefício (troca de cenário) | C6 varanda |
+| 31–35 s | CTA curtir e seguir | C7 brinde + chapéu + aponta |
+
+Tabela antiga (formato com fala na boca, descontinuado em 12/12):
 
 | Tempo | Bloco | Clipe |
 |---|---|---|
@@ -110,18 +135,20 @@ em caixa alta; funciona sem som.
 Pilar C: humor popular ("pra acordar o garotão", "pro cavalo não cansar no meio do caminho"), **nunca explícito**,
 sem nudez além do figurino, sem gesto obsceno. A insinuação vem do alimento e da cara dele.
 
-## 8. Palavras-chave de CTA (uma por vídeo)
+## 8. CTA
 
-`CANELA` · `RECEITA` · `QUERO` · `CHÁ` · `VERDE` · `DICA` · `ENERGIA` · `SEGREDO`. A mesma palavra na fala, na tela,
-na legenda do post e na automação da DM (ManyChat ou respostas automáticas do Instagram).
+Sempre **curtir + seguir** (fala + selo "CURTE ❤ E SEGUE" na tela + legenda do post). Palavra-chave na DM fica
+**suspensa** até existir um material (receita em PDF/e-book) para entregar.
 
 ## 9. Tela (na montagem)
 
 - Legenda palavra a palavra: Montserrat ExtraBold, caixa alta, branco com contorno, **palavra falada em
   amarelo-palha `#F2C230`**, na altura do peito, longe das mãos e do copo. Conferir acentos (NÃO, AÇÚCAR, VOCÊ).
 - **Palavra-benefício gigante** (CIRCULAÇÃO, ENERGIA, SONO) na promessa, com "pop".
-- Selo da palavra-chave: creme sobre vermelho `#B3262E`, pulsando.
-- Selo "ilustração" no gancho com metáfora visual. Rótulo de IA ligado na publicação.
+- **Etiquetas da receita**: quantidade + ingrediente no momento em que aparece ("½ LITRO DE ÁGUA", "1 PAU DE CANELA",
+  "3 CRAVOS", "5 MIN FERVENDO"): fazem o vídeo ser salvo.
+- Selo do CTA: "CURTE ❤ E SEGUE" creme sobre vermelho `#B3262E`, entra uma vez (sem pulsar sem parar).
+- Selo final pequeno: "Saúde sem sermão." Selo "ilustração" só se houver metáfora visual. Rótulo de IA ligado.
 
 ## 10. Som
 
@@ -129,8 +156,10 @@ na legenda do post e na automação da DM (ManyChat ou respostas automáticas do
 - Texto da fala com palavra em CAIXA ALTA: o TTS recebe em minúsculas ("CANELA" saía "cá nela"); a caixa alta fica só na tela.
 
 - Voz −14 LUFS. Trilha de viola caipira/violão bem baixa (−26 a −28 dB), alegre.
-- Efeitos ElevenLabs no instante do gesto (líquido, liquidificador, colher no copo, canela caindo, "pop" na palavra,
-  "ding" no segredo). Todo efeito aprovado vai para `biblioteca-sons/`.
+- **Só efeitos diegéticos** (o som do que se vê), no quadro exato do gesto medido no clipe: líquido, fervura, fogo
+  de lenha, colher, tampa, gole, passarinhos na varanda. **Proibido** pop, ding, whoosh, "sparkle" (12/12: soaram
+  falsos). Ambiente contínuo por cenário (cozinha: fogo de lenha; varanda: passarinhos) para colar os cortes.
+  Todo efeito aprovado vai para `biblioteca-sons/`.
 
 ## 10b. Direção e montagem
 
@@ -162,5 +191,6 @@ Cortes, ângulos, movimentos e transições: **`biblia/DIRECAO.md`**. Montagem f
 |---|---|
 | 10/12/2026 | 1ª proposta: "Vô Tião" (vô mineiro). |
 | 10/12/2026 | Trocado para coroa jovem de chapéu, perfil em espanhol (Don Chema). |
+| 12/12/2026 | **Refeito do zero:** Seu Tião vira narrador (voz em off, boca fechada no vídeo); receita completa no vídeo; CTA = curtir e seguir; só efeitos diegéticos; transições mínimas; quadro inicial por clipe; cenários C4/C5 e kit do chá. Post v1 em `posts/_descartados/`. |
 | 11/12/2026 | Rosto 1 aprovado; voz Iapetus; nome "Receitas sem Sermão" + assinatura "Saúde sem sermão"; conferência de áudio obrigatória; montagem em HyperFrames; direção em DIRECAO.md. |
 | 11/12/2026 | **Público volta a ser o Brasil, em pt-BR.** Mantido o visual do coroa jovem de chapéu, agora **Seu Tião \| Receitas do Sítio**. Aguardando aprovação e teste de voz. |

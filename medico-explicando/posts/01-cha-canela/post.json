@@ -1,0 +1,352 @@
+{
+ "tema": "Chá de canela, cravo e casca de laranja (o chá do avô)",
+ "idioma": "pt",
+ "pilar": "B",
+ "formato": "narrador",
+ "palavra": "CURTE E SEGUE",
+ "clipes": [
+  {
+   "id": "C1",
+   "plano": "G2",
+   "dur": 7,
+   "cena": "13_cenario_bancada_janela",
+   "anexos": [
+    "01_rosto_base",
+    "04_maos",
+    "13_cenario_bancada_janela",
+    "12_objetos_cha"
+   ],
+   "resumo": "Gancho: só a mão dele despeja chá cor de âmbar da chaleira de ferro na caneca esmaltada; vapor contra a luz da janela.",
+   "fala": {
+    "id": "f1",
+    "texto": "Esse chá, meu avô tomava todo santo dia, depois do almoço."
+   },
+   "quadro": "Close-up on the rustic wooden counter under the open window, morning sun from the left backlighting rising steam. His right hand (silver ring) holds an old black cast-iron kettle tilted over a white enamel mug with a blue rim; a thin stream of amber tea is just starting to fall into the mug. Only his hand and forearm with the rolled light-blue denim sleeve are visible. Cinnamon sticks and the orange beside the mug. Shallow depth of field.",
+   "acao": "Close-up, his hand keeps pouring amber tea from the cast-iron kettle into the enamel mug until it is almost full, steam rising and glowing in the sunlight from the window, then he gently sets the kettle down beside the mug. Very slow push-in toward the mug. Handheld smartphone, almost static. No face."
+  },
+  {
+   "plano": "Abertura",
+   "dur": 6,
+   "anexos": [
+    "11_cenario_varanda_banco",
+    "06_cenario_varanda"
+   ],
+   "resumo": "Plano aberto da casa do sítio ao amanhecer, fumaça saindo da chaminé da cozinha. Sem pessoas.",
+   "quadro": "Wide establishing shot of a simple whitewashed Brazilian farmhouse with blue window frames and a clay-tile roof at sunrise, thin smoke rising from the kitchen chimney, the covered porch with the wooden bench and hammock, green pasture and soft hills, golden light from the left. No people.",
+   "acao": "Wide shot, very slow push-in toward the farmhouse, the chimney smoke drifts slowly in the golden morning light, birds crossing the sky far away. No people.",
+   "id": "I1"
+  },
+  {
+   "plano": "Macro",
+   "dur": 5,
+   "anexos": [
+    "13_cenario_bancada_janela",
+    "12_objetos_cha"
+   ],
+   "resumo": "Macro do vapor subindo da caneca contra a luz da janela.",
+   "quadro": "Macro close-up of the white enamel mug with a blue rim full of amber cinnamon tea on the wooden counter, thick steam rising and glowing in the backlight from the window, dark warm background. No people.",
+   "acao": "Macro, slow-motion steam curls rising from the tea in the enamel mug, glowing in the window backlight. Static camera. No people.",
+   "id": "I2"
+  },
+  {
+   "id": "C2",
+   "plano": "P",
+   "dur": 7,
+   "cena": "08_cenario_fogao",
+   "anexos": [
+    "01_rosto_base",
+    "02_corpo_figurino",
+    "08_cenario_fogao",
+    "12_objetos_cha"
+   ],
+   "resumo": "Apresentação: ele ao lado do fogão a lenha aceso, olha a lente, sorriso de boca fechada, aceno, abre a mão convidando.",
+   "fala": {
+    "id": "f2",
+    "texto": "Escuta aqui, que é simples: só três coisas do sítio."
+   },
+   "quadro": "Medium shot (waist up) of Seu Tião standing beside the lit wood-burning stove in the farm kitchen, small white enamel saucepan on the stove top, warm window light from the left, flames visible. He looks straight into the lens with a warm closed-mouth smile, hands relaxed.",
+   "acao": "Medium shot, he looks into the lens with a warm closed-mouth smile, gives a small confident nod, then opens his right hand toward the stove as if inviting the viewer into the kitchen. Slow gentle push-in toward his face, about 8% closer over the clip. Mouth closed the whole time."
+  },
+  {
+   "plano": "Detalhe",
+   "dur": 6,
+   "anexos": [
+    "04_maos",
+    "08_cenario_fogao"
+   ],
+   "resumo": "Close no fogo do fogão a lenha; a mão dele põe um pedaço de lenha.",
+   "quadro": "Close-up of the open firebox of the wood-burning stove, orange flames and glowing embers, his hand with the silver ring and rolled light-blue denim sleeve holding a split piece of firewood just at the opening. No face.",
+   "acao": "Close-up, his hand pushes the piece of firewood into the firebox, sparks rise and the flames grow and crackle. Handheld smartphone, almost static. No face.",
+   "id": "I3"
+  },
+  {
+   "id": "C3",
+   "plano": "R1",
+   "dur": 8,
+   "cena": "08_cenario_fogao",
+   "anexos": [
+    "04_maos",
+    "01_rosto_base",
+    "08_cenario_fogao",
+    "12_objetos_cha"
+   ],
+   "resumo": "Receita: a mão despeja água da moringa na panelinha esmaltada sobre o fogão; depois solta um pau de canela na água.",
+   "fala": {
+    "id": "f3",
+    "texto": "Meio litro de água no fogo, e um pau de canela."
+   },
+   "quadro": "Detail shot at 45 degrees of the iron top of the lit wood-burning stove. In the center sits a SMALL WHITE ENAMEL SAUCEPAN WITH A HANDLE, NO LID, EMPTY. His hands hold a clay water jug tilted directly over the saucepan and a clear stream of water is falling INTO THE SAUCEPAN. NO mug in the frame. Only his forearms with rolled light-blue denim sleeves and the silver ring on the right hand are visible, no face. Flames glowing below the iron plate, window light from the left.",
+   "acao": "Detail shot, he pours water from the clay jug into the small enamel saucepan on the wood stove, sets the jug aside, then picks up one cinnamon stick and drops it into the water. Handheld smartphone, almost static, the camera gently follows his hand. No face."
+  },
+  {
+   "plano": "Macro",
+   "dur": 5,
+   "anexos": [
+    "08_cenario_fogao",
+    "12_objetos_cha"
+   ],
+   "resumo": "Macro lateral do pau de canela caindo na água da panelinha, respingo em câmera lenta.",
+   "quadro": "EXTREME MACRO, camera at the rim of the small white enamel saucepan looking across the surface of CRYSTAL CLEAR hot water (transparent, not milky), tiny bubbles on the white enamel bottom, wisps of steam. A single cinnamon stick held by two fingertips (silver ring visible) hangs vertically 3 cm above the water surface. Very shallow depth of field, warm firelight. No face, no torso.",
+   "acao": "Macro, slow motion: the cinnamon stick drops into the water with a small splash and ripples, then floats while tiny bubbles rise. Static camera. No face.",
+   "id": "I4"
+  },
+  {
+   "id": "C4",
+   "plano": "R2",
+   "dur": 7,
+   "cena": "08_cenario_fogao",
+   "anexos": [
+    "04_maos",
+    "08_cenario_fogao",
+    "12_objetos_cha"
+   ],
+   "resumo": "Receita: close de cima da panelinha fervendo com a canela; os dedos soltam três cravos, um por um; vapor sobe.",
+   "fala": {
+    "id": "f4",
+    "texto": "Três cravinhos, e deixa ferver uns cinco minutos."
+   },
+   "quadro": "Close-up from above of the small white enamel saucepan on the wood stove: water starting to simmer with one cinnamon stick floating, small bubbles, light steam. His fingers (silver ring) hold three whole cloves just above the water, a small wooden bowl of cloves at the edge of the frame.",
+   "acao": "Close-up from above, his fingers drop three cloves one by one into the simmering water with the cinnamon stick, then his hand leaves the frame; the water keeps bubbling gently and steam rises. Almost static camera. No face."
+  },
+  {
+   "plano": "Reação",
+   "dur": 7,
+   "anexos": [
+    "01_rosto_base",
+    "02_corpo_figurino",
+    "08_cenario_fogao",
+    "12_objetos_cha"
+   ],
+   "resumo": "Ele olha a panelinha fervendo, mexe com a colher de pau e aprova com a cabeça.",
+   "quadro": "Medium close-up of Seu Tião next to the wood stove, looking down at the steaming enamel saucepan, a wooden spoon in his right hand (silver ring), calm concentrated face, warm firelight and window light from the left.",
+   "acao": "Medium close-up, he stirs the simmering tea slowly with the wooden spoon, smells the steam, then looks into the lens and gives a small approving nod with a closed-mouth smile. Mouth closed the whole time.",
+   "id": "I5"
+  },
+  {
+   "plano": "Macro",
+   "dur": 7,
+   "anexos": [
+    "04_maos",
+    "13_cenario_bancada_janela",
+    "12_objetos_cha"
+   ],
+   "resumo": "Macro das mãos descascando a laranja numa tira espiral com a faquinha, perto da janela.",
+   "quadro": "Macro close-up at the wooden counter by the window: his hands (silver ring on the right) hold a ripe orange and a small wooden-handled knife, a long spiral strip of peel already hanging down, sunlight from the left making the peel glow. No face.",
+   "acao": "Macro, his hands keep peeling the orange in one continuous spiral strip with the small knife, a fine mist of citrus oil sparkles in the sunlight. Static camera. No face.",
+   "id": "I6"
+  },
+  {
+   "id": "C5",
+   "plano": "S",
+   "dur": 9,
+   "cena": "08_cenario_fogao",
+   "anexos": [
+    "01_rosto_base",
+    "02_corpo_figurino",
+    "08_cenario_fogao",
+    "12_objetos_cha"
+   ],
+   "resumo": "Segredo: ele olha para os lados, inclina para a câmera com uma tira de casca de laranja ao lado do rosto, sobrancelha erguida; solta na panela e tampa.",
+   "fala": {
+    "id": "f5",
+    "texto": "E isso aqui... ninguém te conta: casca de laranja. Tampa, tira do fogo e abafa dez minutos."
+   },
+   "quadro": "Medium close-up (chest up) of Seu Tião next to the wood stove, leaning slightly toward the camera, holding a long spiral strip of fresh orange peel up next to his face with his right hand (silver ring), one eyebrow raised, mischievous closed-mouth smile. The small enamel saucepan steaming on the stove beside him, lid in his left hand. Window light from the left.",
+   "acao": "Medium close-up, he glances to the left and to the right as if someone could hear, then looks back into the lens with a raised eyebrow and a mischievous closed-mouth smile, holding the orange peel next to his face; then he drops the peel into the steaming saucepan and puts the enamel lid on. Mouth closed the whole time. Slow push-in."
+  },
+  {
+   "plano": "Detalhe",
+   "dur": 6,
+   "anexos": [
+    "04_maos",
+    "08_cenario_fogao",
+    "12_objetos_cha"
+   ],
+   "resumo": "Close: a panelinha tampada; ele arrasta para a beirada do fogão, longe do fogo; vapor escapa pela tampa.",
+   "quadro": "Close-up of the white enamel saucepan with its lid on, on the iron top of the wood stove, a little steam escaping from the lid edge, his hand holding the handle. No face.",
+   "acao": "Close-up, his hand slides the lidded saucepan slowly away from the fire to the cooler edge of the stove top and lets go; a little steam keeps escaping from the lid edge. Almost static camera. No face.",
+   "id": "I7"
+  },
+  {
+   "plano": "Detalhe",
+   "dur": 7,
+   "anexos": [
+    "04_maos",
+    "11_cenario_varanda_banco",
+    "12_objetos_cha"
+   ],
+   "resumo": "Na varanda, ele coa o chá da panelinha no coador de pano para a caneca.",
+   "quadro": "Close-up on the low wooden side table on the farmhouse porch: a cloth coffee strainer on its wooden stand over the white enamel mug, his hands holding the enamel saucepan tilted above it, pasture blurred in the background, morning sun from the left. No face.",
+   "acao": "Close-up, he pours the amber tea from the saucepan through the cloth strainer into the mug, steam rising, the mug fills up. Handheld smartphone, very subtle sway. No face.",
+   "id": "I8"
+  },
+  {
+   "id": "C6",
+   "plano": "B",
+   "dur": 8,
+   "cena": "11_cenario_varanda_banco",
+   "anexos": [
+    "01_rosto_base",
+    "02_corpo_figurino",
+    "11_cenario_varanda_banco",
+    "12_objetos_cha"
+   ],
+   "resumo": "Servir (troca de cenário): na varanda, sentado no banco, ele toma um gole da caneca, fecha os olhos satisfeito.",
+   "fala": {
+    "id": "f6",
+    "texto": "Coa, e toma morninho. No sítio, a gente toma pra ajudar na digestão."
+   },
+   "quadro": "Medium shot of Seu Tião sitting on the long wooden bench on the farmhouse porch, holding the white enamel mug with a blue rim in both hands near his chest, light steam rising, hammock and red geraniums behind him, green pasture beyond the railing, morning sun from the left. Calm closed-mouth smile.",
+   "acao": "Medium shot on the porch, he blows lightly over the mug, takes one slow sip, lowers the mug and closes his eyes for a second with a satisfied closed-mouth smile, then looks at the pasture. Handheld smartphone, very subtle natural sway."
+  },
+  {
+   "plano": "Aberto",
+   "dur": 6,
+   "anexos": [
+    "01_rosto_base",
+    "02_corpo_figurino",
+    "11_cenario_varanda_banco"
+   ],
+   "resumo": "Plano aberto da varanda vista do pasto: ele sentado no banco com a caneca, rede ao lado.",
+   "quadro": "Wide shot from the pasture side looking at the farmhouse porch: Seu Tião sits on the long wooden bench holding the enamel mug, hammock beside him, red geraniums, whitewashed wall, morning sun from the left.",
+   "acao": "Wide shot, slow sideways dolly along the porch railing; he sits calmly on the bench, takes a small sip and looks at the pasture. Mouth closed.",
+   "id": "I9"
+  },
+  {
+   "id": "C7",
+   "plano": "C",
+   "dur": 8,
+   "cena": "11_cenario_varanda_banco",
+   "anexos": [
+    "01_rosto_base",
+    "02_corpo_figurino",
+    "11_cenario_varanda_banco",
+    "12_objetos_cha"
+   ],
+   "resumo": "CTA: na varanda, ergue a caneca num brinde para a câmera, toca a aba do chapéu com dois dedos e aponta para a câmera com uma piscadela.",
+   "fala": {
+    "id": "f7",
+    "texto": "Gostou? Curte, e segue o Seu Tião, que amanhã tem mais receita do sítio."
+   },
+   "quadro": "Medium shot of Seu Tião standing on the farmhouse porch by the wooden railing, holding the white enamel mug in his left hand, looking into the lens with a friendly closed-mouth smile, pasture and hills behind him in the morning sun from the left.",
+   "acao": "Medium shot, he raises the mug toward the camera in a small toast, then touches the brim of his straw hat with two fingers of his right hand and points at the camera with a friendly wink and a closed-mouth smile. Slow gentle push-in. Mouth closed the whole time."
+  },
+  {
+   "plano": "Loop",
+   "dur": 5,
+   "anexos": [
+    "11_cenario_varanda_banco",
+    "12_objetos_cha"
+   ],
+   "resumo": "Fim em loop: a caneca fumegando sozinha no banco da varanda, sol da manhã.",
+   "quadro": "Close-up of the white enamel mug with a blue rim full of tea, steaming, resting on the wooden bench of the porch, his straw hat beside it, blurred pasture and morning sun behind. No people.",
+   "acao": "Close-up, steam rises slowly from the mug in the morning sun, a light breeze moves the hammock in the background. Static camera. No people.",
+   "id": "I10"
+  }
+ ],
+ "tela": [
+  {
+   "clipe": "C1",
+   "texto": "O CHÁ DO MEU AVÔ",
+   "em": 0.3,
+   "dur": 3.0,
+   "tipo": "titulo"
+  },
+  {
+   "clipe": "C3",
+   "texto": "½ LITRO DE ÁGUA",
+   "em": 0.2,
+   "dur": 2.0,
+   "tipo": "etiqueta"
+  },
+  {
+   "clipe": "C3",
+   "texto": "1 PAU DE CANELA",
+   "em": 2.4,
+   "dur": 2.4,
+   "tipo": "etiqueta"
+  },
+  {
+   "clipe": "C4",
+   "texto": "3 CRAVOS",
+   "em": 0.2,
+   "dur": 2.0,
+   "tipo": "etiqueta"
+  },
+  {
+   "clipe": "C4",
+   "texto": "FERVE 5 MIN",
+   "em": 2.4,
+   "dur": 2.2,
+   "tipo": "etiqueta"
+  },
+  {
+   "clipe": "C5",
+   "texto": "CASCA DE LARANJA",
+   "em": 2.0,
+   "dur": 2.6,
+   "tipo": "etiqueta"
+  },
+  {
+   "clipe": "C5",
+   "texto": "ABAFA 10 MIN",
+   "em": 5.0,
+   "dur": 2.2,
+   "tipo": "etiqueta"
+  },
+  {
+   "clipe": "C6",
+   "texto": "COA E TOMA MORNO",
+   "em": 0.3,
+   "dur": 2.2,
+   "tipo": "etiqueta"
+  },
+  {
+   "clipe": "C7",
+   "texto": "CURTE ❤ E SEGUE",
+   "em": 1.0,
+   "dur": 4.0,
+   "tipo": "cta"
+  },
+  {
+   "clipe": "C7",
+   "texto": "Saúde sem sermão.",
+   "em": 4.5,
+   "dur": 2.0,
+   "tipo": "assinatura"
+  }
+ ],
+ "transicoes": {
+  "C5>C6": {
+   "tipo": "fusao",
+   "dur": 0.4
+  }
+ },
+ "sfx": "definir depois dos clipes: só diegéticos, no quadro medido (fogo de lenha contínuo na cozinha, passarinhos na varanda)",
+ "trilha": {
+  "nome": "trilha-viola",
+  "db": -28
+ },
+ "legenda_post": "O chá que meu avô tomava todo santo dia depois do almoço 🌾\n\n½ litro de água, 1 pau de canela, 3 cravos: ferve 5 minutos. Tira do fogo, põe a casca de 1 laranja, tampa e abafa 10 minutos. Coa e toma morninho.\n\nSalva pra fazer amanhã e segue o Seu Tião, que todo dia tem receita do sítio.\n\nDica de tradição, não substitui orientação médica. Gestante, quem tem gastrite ou toma remédio: pergunta pro seu médico antes.\nPersonagem virtual · conteúdo informativo.\n\n#receitasdositio #chadecanela #receitacaseira",
+ "_montagem": "Narrador: a narração corre contínua (f1…f7); os clipes I* são planos de apoio intercalados. Ordem da lista = ordem sugerida de edição; cada plano usa 2–4 s."
+}

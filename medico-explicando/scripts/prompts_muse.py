@@ -32,7 +32,13 @@ def clipes(post):
     lista = []
     for c in p["clipes"]:
         acao, fala, d, fim = c["acao"], None, None, None
-        if c.get("fala"):
+        narrador = p.get("formato") == "narrador"
+        if narrador:
+            # Narrador (12/12): ele nunca fala no clipe; a duração é a do plano, a voz entra por cima na montagem.
+            n = min(MAX, c.get("dur", 7))
+            if c.get("fala"):
+                fala = c["fala"]["texto"]; d = durs.get(c["fala"]["id"])
+        elif c.get("fala"):
             fid = c["fala"]["id"]
             d = durs.get(fid) or round(len(c["fala"]["texto"].split()) / 2.8, 1)
             fim = 1.0 + d
@@ -51,10 +57,18 @@ def clipes(post):
             acao = acao.rstrip(". ") + ". Mouth closed."
         anexos = c.get("anexos", ["01_rosto_base", "02_corpo_figurino", "05_plano_padrao", c.get("cena", "06_cenario_varanda")])
         cab = fixo.replace("{N}", str(n)).split("\n", 1)
-        cab[0] = "Attachments: " + " + ".join(a + ".png" for a in anexos) + "."
+        qd = post / "quadros" / f"{c['id']}.png"
+        cab[0] = ("Attachments: " + (f"START FRAME {c['id']}.png (first) + " if qd.exists() else "") +
+                  " + ".join(a + ".png" for a in anexos) + ".")
+        if "No people" in acao:  # plano sem gente: sem descrição do Seu Tião (evita o Muse colocar ele no quadro)
+            cab = [cab[0], "The video starts EXACTLY on the first attached image (start frame): same framing, same light, "
+                   f"same objects. Photorealistic UGC smartphone video, natural light, vertical 9:16. Duration: {n} seconds "
+                   "(max 10). NO PEOPLE in frame. No subtitles, no on-screen text, no logos, no readable labels, no music. "
+                   "Smooth continuous motion from the first frame, no sudden camera jumps; keep the last 0.5 second nearly still."]
         lista.append(dict(id=c["id"], n=n, plano=c.get("plano", "?"), anexos=anexos, fala=fala, dur_fala=d,
                           medida=bool(c.get("fala")) and c["fala"]["id"] in durs, boca=fim, resumo=c.get("resumo", ""),
-                          prompt="\n".join(cab) + "\n\n" + acao))
+                          prompt="\n".join(cab) + "\n\n" + acao, quadro=qd if qd.exists() else None,
+                          narrador=narrador, plano_nome=c.get("plano", "?")))
     return p, fixo, lista
 
 
@@ -65,12 +79,14 @@ def main(post):
            "Cada prompt abaixo já vem completo (bloco fixo + cena): copiar o bloco inteiro. "
            "Entregar como M1.mp4, M2.mp4… em `cenas/`.", "", "## Bloco fixo", "", "```", fixo, "```", ""]
     for c in lista:
-        if c["fala"]:
+        if c["narrador"]:
+            linha_fala = (f"*Narração por cima (não é dublagem):* \"{c['fala']}\"" if c["fala"] else "*Plano de apoio, sem narração própria.*")
+        elif c["fala"]:
             org = "medida" if c["medida"] else "ESTIMADA (gere a voz antes)"
             linha_fala = f"*Fala ({c['dur_fala']:.2f}s, {org}):* \"{c['fala']}\""
         else:
             linha_fala = "*Sem fala.*"
-        out += [f"## {c['id']} — {c['n']} s · plano {c['plano']}", "", f"*Anexos:* {' + '.join(c['anexos'])}",
+        out += [f"## {c['id']} — {c['n']} s · plano {c['plano']}", "", f"*Anexos:* {('quadros/' + c['id'] + ' + ') if c['quadro'] else ''}{' + '.join(c['anexos'])}",
                 linha_fala, "", "```", c["prompt"], "```", ""]
     (post / "PROMPT_MUSE.md").write_text("\n".join(out), encoding="utf-8")
     print("ok", (post / "PROMPT_MUSE.md").relative_to(PROJ))

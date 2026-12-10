@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+"""Gera o QUADRO INICIAL de cada clipe (posts/<post>/quadros/Cn.png) com o gpt-image-2 (images/edits), usando as
+referências da bíblia listadas em "anexos". O Muse começa o clipe nessa imagem: sem salto no corte.
+
+  python3 scripts/quadros.py posts/<post> [--so C1 C3] [--refazer]
+
+Custo registrado em posts/<post>/custos.jsonl (via imagem.py)."""
+import argparse, json, sys
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _comum import PROJ  # noqa: E402
+from imagem import gerar  # noqa: E402
+
+REF = PROJ / "persona" / "referencias"
+
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("post"); ap.add_argument("--so", nargs="*"); ap.add_argument("--refazer", action="store_true")
+    a = ap.parse_args()
+    post = Path(a.post).resolve(); p = json.loads((post / "post.json").read_text(encoding="utf-8"))
+    ancora = json.loads((PROJ / "persona" / "referencias.json").read_text(encoding="utf-8"))["ancora"]
+    (post / "quadros").mkdir(exist_ok=True)
+    tarefas = []
+    for c in p["clipes"]:
+        if a.so and c["id"] not in a.so:
+            continue
+        saida = post / "quadros" / f"{c['id']}.png"
+        if saida.exists() and not a.refazer:
+            print("já existe", saida.name); continue
+        prompt = (ancora + "\n\nSTART FRAME of a vertical smartphone video. " + c["quadro"] +
+                  " Keep his face, straw hat, open light-blue denim shirt and silver ring identical to the references. "
+                  "Objects identical to the tea kit reference. No text, no labels, no other people. Photorealistic, vertical 9:16.")
+        tarefas.append((c["id"], prompt, saida, [str(REF / f"{r}.png") for r in c["anexos"]]))
+
+    def fazer(t):
+        cid, prompt, saida, refs = t
+        try:
+            gerar(prompt, str(saida), str(post), "9:16", refs); return f"ok {cid}"
+        except Exception as e:  # noqa: BLE001
+            return f"ERRO {cid}: {e}"
+    with ThreadPoolExecutor(4) as ex:
+        for r in ex.map(fazer, tarefas):
+            print(r)
+
+
+if __name__ == "__main__":
+    main()

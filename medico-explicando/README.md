@@ -24,3 +24,9 @@ Bíblia de imagens: `python3 scripts/biblia_imagens.py` (OpenAI gpt-image-2, `pe
 ## Documentos de apoio (PDF)
 
 `python3 scripts/documentos_apoio.py tudo posts/<post>` → `entregas/Seu-Tiao_Referencias-Visuais.pdf` e `entregas/Seu-Tiao_Comandos-Muse_<post>.pdf`. Rodar de novo quando mudar a bíblia, uma imagem ou o post.
+
+### Formato narrador (12/12)
+
+- Quadros iniciais: `python3 scripts/quadros.py posts/<post>` (gpt-image-2, anexado em 1º no Muse).
+- Sincronia não é mais necessária (ele não fala no vídeo); `scripts/boca.py` só confere se a boca ficou fechada.
+- 3 PDFs por post: `documentos_apoio.py tudo posts/<post>` → bíblia mestre (referências), bíblia do vídeo e comandos do Muse.

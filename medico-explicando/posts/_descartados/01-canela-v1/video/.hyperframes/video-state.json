@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "historyId": "8a3e3da1-6155-4376-88e6-7b48f8b8ce65",
+  "currentRevision": "1372cddd-4815-4a9b-be5b-7064faf74a8f",
+  "pendingChanges": false,
+  "files": {
+    "assets/sfx/agua-despejada.mp3": {
+      "hash": "deec1b9b15bc42703ba9797d0dfb752aaa0602bfc0ac0818c7ac13b39491021b",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/de/deec1b9b15bc42703ba9797d0dfb752aaa0602bfc0ac0818c7ac13b39491021b"
+    },
+    "assets/sfx/canela-cai.mp3": {
+      "hash": "91a7ed4e3f2edcc3a279e907810311c6ad3b21b488c7a2aba77cc44a23e03826",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/91/91a7ed4e3f2edcc3a279e907810311c6ad3b21b488c7a2aba77cc44a23e03826"
+    },
+    "assets/sfx/chapeu-palha.mp3": {
+      "hash": "598e66256c1def8ca35e234dbb86492ff01d139a687d358683fb6e6554694614",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/59/598e66256c1def8ca35e234dbb86492ff01d139a687d358683fb6e6554694614"
+    },
+    "assets/sfx/cravos-no-copo.mp3": {
+      "hash": "a26690f431b7cd816e92517b818a084a795c75e39784effcff275020f6af23a5",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/a2/a26690f431b7cd816e92517b818a084a795c75e39784effcff275020f6af23a5"
+    },
+    "assets/sfx/cristais-deslizam.mp3": {
+      "hash": "87995ba54fac57de8300503a4dc20882b561fcb51d3ee36531566cf9a0c8c3a3",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/87/87995ba54fac57de8300503a4dc20882b561fcb51d3ee36531566cf9a0c8c3a3"
+    },
+    "assets/sfx/ding-segredo.mp3": {
+      "hash": "ecb3d27a5142bf72ad36b0a8860405cc5965e16bf4f748ecacb3d36938f155de",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/ec/ecb3d27a5142bf72ad36b0a8860405cc5965e16bf4f748ecacb3d36938f155de"
+    },
+    "assets/sfx/mel-escorrendo.mp3": {
+      "hash": "a7c68a7eb5d58bd046fdbefa9d8be9a8063f87f21f95ece0d7db895ce97fe6db",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/a7/a7c68a7eb5d58bd046fdbefa9d8be9a8063f87f21f95ece0d7db895ce97fe6db"
+    },
+    "assets/sfx/pau-canela-agua.mp3": {
+      "hash": "ae06e46c56e90d7691eda8849a544523c007235862c1719954a9f96ac66ddc99",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/ae/ae06e46c56e90d7691eda8849a544523c007235862c1719954a9f96ac66ddc99"
+    },
+    "assets/sfx/pop.mp3": {
+      "hash": "5ddbad4ada53952aa81f60f9c0767718bdb6a2204b1ab3dfb054cf678dbc45cf",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/5d/5ddbad4ada53952aa81f60f9c0767718bdb6a2204b1ab3dfb054cf678dbc45cf"
+    },
+    "assets/sfx/trilha-viola.mp3": {
+      "hash": "b18f360ce5c4deca1ed5d114134be74996e97f569a6265f4562f7df2874ce52e",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/b1/b18f360ce5c4deca1ed5d114134be74996e97f569a6265f4562f7df2874ce52e"
+    },
+    "assets/vendor/gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "assets/voz/f1.wav": {
+      "hash": "3988fa70459e9b18eeca348a6bb70f461471a19966191efd0d1a89a8a82bd5f1",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/39/3988fa70459e9b18eeca348a6bb70f461471a19966191efd0d1a89a8a82bd5f1"
+    },
+    "assets/voz/f2.wav": {
+      "hash": "8aa967f25eba983497a9f8b997ec261739dc178214dcb3dda537863e2d8874ad",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/8a/8aa967f25eba983497a9f8b997ec261739dc178214dcb3dda537863e2d8874ad"
+    },
+    "assets/voz/f2b.wav": {
+      "hash": "0a98d78ffebe49ff766d2829ac2cafea3560017035f601098e882e881becb883",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/0a/0a98d78ffebe49ff766d2829ac2cafea3560017035f601098e882e881becb883"
+    },
+    "assets/voz/f3.wav": {
+      "hash": "f3a57fa5a56e24d034b197b4af670db561468a5e8cd48fc134626beb2273d226",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/f3/f3a57fa5a56e24d034b197b4af670db561468a5e8cd48fc134626beb2273d226"
+    },
+    "assets/voz/f4.wav": {
+      "hash": "e8ccdbd3e6b85263506e2392e983a41e6eb38adebc464451b3fc8ecec328462f",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/e8/e8ccdbd3e6b85263506e2392e983a41e6eb38adebc464451b3fc8ecec328462f"
+    },
+    "compositions/legendas.html": {
+      "hash": "342f1418ddc61edc7aee5dccb0a1573122ee73ab9aba93d180bb7f7440f24d04",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/34/342f1418ddc61edc7aee5dccb0a1573122ee73ab9aba93d180bb7f7440f24d04"
+    },
+    "compositions/textos.html": {
+      "hash": "1899f1913da310b1195cf36c5812565fab1f2187e1c7405481fbb9cb0fd49e61",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/18/1899f1913da310b1195cf36c5812565fab1f2187e1c7405481fbb9cb0fd49e61"
+    },
+    "hyperframes.json": {
+      "hash": "5a4e2911a955449041760863f59ee1359c5bcbab287ab4ce4c899a9fa42a89c9",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/5a/5a4e2911a955449041760863f59ee1359c5bcbab287ab4ce4c899a9fa42a89c9"
+    },
+    "index.html": {
+      "hash": "9f743131b3fdb8f0d9c912a11d9d032a260c30d95bf2dfc1b55b02e41afd2625",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/9f/9f743131b3fdb8f0d9c912a11d9d032a260c30d95bf2dfc1b55b02e41afd2625"
+    },
+    "package.json": {
+      "hash": "f3817a303131000736fff5fa67eb49015318df772ba47bcea7359be4e9757af8",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/f3/f3817a303131000736fff5fa67eb49015318df772ba47bcea7359be4e9757af8"
+    },
+    "assets/clipes/M1.mp4": {
+      "hash": "32f8423a914344298b5330dd9d5c03664e1cea39cddf2ae50e31c9699428f3f9",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/32/32f8423a914344298b5330dd9d5c03664e1cea39cddf2ae50e31c9699428f3f9"
+    },
+    "assets/clipes/M2.mp4": {
+      "hash": "3e4b8364513b97404796d306358dbbbf2679c5be827a3b6bd62cc727f180ac6d",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/3e/3e4b8364513b97404796d306358dbbbf2679c5be827a3b6bd62cc727f180ac6d"
+    },
+    "assets/clipes/M3.mp4": {
+      "hash": "332fcdc9f033c5b48cd409766979948d1ff097708562a46fe81aaa65e6ee17eb",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/33/332fcdc9f033c5b48cd409766979948d1ff097708562a46fe81aaa65e6ee17eb"
+    },
+    "assets/clipes/M3b.mp4": {
+      "hash": "6e1a4ada649005b58b7d0e48306443eeb5661de47102bf71bf111845c60fd492",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/6e/6e1a4ada649005b58b7d0e48306443eeb5661de47102bf71bf111845c60fd492"
+    },
+    "assets/clipes/M4.mp4": {
+      "hash": "6940c97f0d62743a1e142635690a727d5dfc2d6d31f407e2c0788fd6eaf168ea",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/69/6940c97f0d62743a1e142635690a727d5dfc2d6d31f407e2c0788fd6eaf168ea"
+    },
+    "assets/clipes/M5.mp4": {
+      "hash": "28b01beb0aea4a6da3ef2b68f02beb62c53dcc664147213176794fbe090df86a",
+      "content": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/28/28b01beb0aea4a6da3ef2b68f02beb62c53dcc664147213176794fbe090df86a"
+    }
+  },
+  "revisions": {
+    "1372cddd-4815-4a9b-be5b-7064faf74a8f": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796872566255,
+      "endedAt": 1796872566262,
+      "files": {
+        "compositions/legendas.html": {
+          "before": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/13/13effbfac70a5819fc079e3679c35357bc5e6580a6d8c039c81cbb6dcce43ed3",
+          "after": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/34/342f1418ddc61edc7aee5dccb0a1573122ee73ab9aba93d180bb7f7440f24d04"
+        },
+        "compositions/textos.html": {
+          "before": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/f0/f004478c21e5548cd1fe88c5c77ce6163c8de0817929bc98735d75fa32e32fa3",
+          "after": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/18/1899f1913da310b1195cf36c5812565fab1f2187e1c7405481fbb9cb0fd49e61"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/fc/fca31cacf609ca7a008357ea8367c90e19dfbde97ba2445fb9655fb3ce2bd9fc",
+          "after": "/root/.cache/hyperframes/history/8a3e3da1-6155-4376-88e6-7b48f8b8ce65/blobs/9f/9f743131b3fdb8f0d9c912a11d9d032a260c30d95bf2dfc1b55b02e41afd2625"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "1372cddd-4815-4a9b-be5b-7064faf74a8f",
+      "id": "9faff8ac-aabd-4099-9379-806a63896261"
+    },
+    "revisions": {
+      "1372cddd-4815-4a9b-be5b-7064faf74a8f": [
+        {
+          "id": "9faff8ac-aabd-4099-9379-806a63896261",
+          "scope": "project",
+          "report": "/home/user/Victor1Paim/medico-explicando/posts/01-canela/video/.hyperframes/artifacts/checks/9faff8ac-aabd-4099-9379-806a63896261.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "contrast": true,
+              "strict": false,
+              "snapshots": false,
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796872574207,
+          "contentHash": "ab51eff761d61d81f5c444fb87da895396ecd7c901abc857af3b9fa3866beea3",
+          "revision": "1372cddd-4815-4a9b-be5b-7064faf74a8f",
+          "inputFingerprint": "1886e7cd446a49c252f1a5ddf6a0d6a49d5a58e7ec326442d1d7c374532beab6",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "b1884eed-6229-4ce9-a649-68cee5dc4f71",
+        "scope": "project",
+        "report": "/home/user/Victor1Paim/medico-explicando/posts/01-canela/video/.hyperframes/artifacts/checks/b1884eed-6229-4ce9-a649-68cee5dc4f71.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "contrast": true,
+            "strict": false,
+            "snapshots": false,
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796872356154,
+        "contentHash": "57d02a323cc176ad507ee5d8a5ae83e73b48cb1e9c9c02cad5fd9ca0565e8e3d",
+        "revision": null,
+        "inputFingerprint": "72a96439741291f83cc8a948bbe6be01ea44d9a09d25fdf769bbc7ac33bc2ec7",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "695e0fda-94cd-4a67-9dd4-896f6678b4d7",
+      "completedAt": 1796872718598,
+      "output": "/home/user/Victor1Paim/medico-explicando/posts/01-canela/video/renders/bruto.mp4",
+      "status": "completed",
+      "revision": "1372cddd-4815-4a9b-be5b-7064faf74a8f"
+    },
+    "retainedRevisions": [
+      "1372cddd-4815-4a9b-be5b-7064faf74a8f"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

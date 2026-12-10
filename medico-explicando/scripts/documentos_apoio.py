@@ -3,10 +3,12 @@
 
   python3 scripts/documentos_apoio.py referencias              -> entregas/Seu-Tiao_Referencias-Visuais.pdf
   python3 scripts/documentos_apoio.py comandos posts/<post>    -> entregas/Seu-Tiao_Comandos-Muse_<post>.pdf
+  python3 scripts/documentos_apoio.py video posts/<post>       -> entregas/Seu-Tiao_Biblia-Video_<post>.pdf
   python3 scripts/documentos_apoio.py tudo posts/<post>
 
 Grátis (só reportlab + Pillow, sem API). Rodar de novo sempre que mudar a bíblia, uma imagem ou o post."""
 import io
+import json
 import sys
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -55,7 +57,7 @@ def P(txt, st="p"):
 
 def foto(nome, larg=None, alt=None):
     """Imagem da bíblia reduzida a JPEG (o PNG original tem ~2,5 MB) e encaixada na caixa larg × alt."""
-    im = Image.open(REF / f"{nome}.png").convert("RGB")
+    im = Image.open(nome if isinstance(nome, Path) else REF / f"{nome}.png").convert("RGB")
     im.thumbnail((1100, 1100))
     buf = io.BytesIO()
     im.save(buf, "JPEG", quality=82)
@@ -136,6 +138,15 @@ FICHAS = [
       "Fim de tarde, luz quente da janela à esquerda"]),
     ("09_cenario_horta", "Cenário C3: horta", "Gancho colhendo o ingrediente.",
      ["Canteiros, pé de limão, bananeira ao fundo", "Sol da manhã"]),
+    ("11_cenario_varanda_banco", "Cenário C4: varanda do banco", "Servir, tomar, CTA. Troca de cenário depois da cozinha.",
+     ["Casa caiada com janelas azuis, banco comprido de madeira, rede listrada", "Gerânios vermelhos em vasos de barro",
+      "Pasto e morros ao fundo, sol da manhã pela esquerda"]),
+    ("12_objetos_cha", "Kit do chá (objetos)", "Anexar em todo clipe de preparo: mantém os objetos iguais.",
+     ["Chaleira de ferro preta; caneca esmaltada branca de borda azul", "Panelinha esmaltada branca com tampa; coador de pano",
+      "Pau de canela, cravos na tigelinha de madeira, laranja e casca em espiral, moringa de barro"]),
+    ("13_cenario_bancada_janela", "Cenário C5: bancada da janela", "Detalhes bonitos com contraluz (caneca, vapor, laranja).",
+     ["Bancada de madeira sob a janela aberta", "Fogão a lenha à direita; réstia de alho e ervas penduradas",
+      "Raios de sol entrando pela esquerda"]),
     ("10_retrato_perfil", "Foto de perfil", "Foto do Instagram. <b>Não</b> anexar no Muse.",
      ["Recorte redondo: rosto e chapéu centralizados"]),
 ]
@@ -145,9 +156,11 @@ def referencias():
     h = [Spacer(1, 18 * mm), P("Seu Tião", "capa"), P("Receitas sem Sermão", "sub"), Spacer(1, 3 * mm),
          P("Bíblia visual: referências para gerar no Muse", "sub"), Spacer(1, 8 * mm)]
     nomes = [f[0] for f in FICHAS]
-    grade = [[foto(n, 33 * mm, 58 * mm) for n in nomes[i:i + 5]] for i in (0, 5)]
-    leg = [[P(n, "leg") for n in nomes[i:i + 5]] for i in (0, 5)]
-    t = Table([grade[0], leg[0], grade[1], leg[1]], colWidths=[LARG / 5] * 5)
+    linhas = []
+    for i in range(0, len(nomes), 5):
+        g = nomes[i:i + 5] + [None] * (5 - len(nomes[i:i + 5]))
+        linhas += [[foto(n, 31 * mm, 50 * mm) if n else '' for n in g], [P(n, 'leg') if n else '' for n in g]]
+    t = Table(linhas, colWidths=[LARG / 5] * 5)
     t.setStyle(TableStyle([("ALIGN", (0, 0), (-1, -1), "CENTER"), ("VALIGN", (0, 0), (-1, -1), "MIDDLE")]))
     h += [t, Spacer(1, 8 * mm),
           caixa(P("<b>Como usar:</b> cada página mostra uma referência, quando anexá-la no Muse e o que conferir no "
@@ -196,26 +209,25 @@ def referencias():
 
     # Atuação, gestos, planos e câmera
     h += [P("Atuação: expressão por momento do Reel", "h1"),
-          tabela([["Momento", "Expressão", "Gesto"],
-                  ["Gancho (0–3 s)", "Concentrado na ação, sobrancelha erguida", "Mexe no objeto-metáfora; boca fechada"],
-                  ["Promessa (3–6 s)", "Olho na lente, sorriso de canto", "Aceno curto de cabeça"],
-                  ["Ingredientes", "Olha a mão, volta à lente a cada benefício", "Mostra o ingrediente perto do rosto"],
-                  ["Segredo (20–25 s)", "Olha para os lados, voz baixa; piscadela", "Inclina para a câmera"],
-                  ["CTA (25–30 s)", "Sorriso aberto", "Ajeita a aba do chapéu com dois dedos (assinatura), depois "
-                                                      "\"vem cá\" com a mão"]],
+          tabela([["Momento", "Expressão (sempre boca fechada: ele é o narrador)", "Gesto"],
+                  ["Gancho", "Não aparece ou aparece de longe: o detalhe bonito é a estrela", "Mão na chaleira, vapor"],
+                  ["Apresentação", "Olho na lente, sorriso de boca fechada", "Aceno curto; abre a mão para a cozinha"],
+                  ["Receita", "Concentrado, olha a panela; volta à lente e aprova", "Mostra o ingrediente; mexe com a colher de pau"],
+                  ["Segredo", "Olha para os lados, sobrancelha erguida, sorriso maroto", "Inclina para a câmera com o ingrediente ao lado do rosto"],
+                  ["Servir", "Olhos fechados de satisfação no gole", "Sopra a caneca, toma um gole, olha o pasto"],
+                  ["CTA", "Sorriso aberto de boca fechada, piscadela", "Brinde com a caneca, toca a aba do chapéu, aponta para a câmera (\"segue aí\")"]],
                  [32 * mm, 70 * mm, LARG - 102 * mm]),
           Spacer(1, 4 * mm), foto("03_expressoes", LARG, 110 * mm), PageBreak(),
           P("Planos: a ordem que conta a receita", "h1"),
           tabela([["Plano", "Enquadramento", "Para quê", "Clipe"],
-                  ["Médio", "Cintura para cima, atrás da mesa, rosto no terço de cima", "Fala, promessa, CTA", "M2, M5"],
-                  ["Médio-close", "Peito para cima, objeto ao lado do rosto", "Segredo, reação, piscadela", "M4"],
-                  ["Detalhe", "Mãos e copo, frontal ou 30–45°", "Ingrediente entrando, líquido, cor", "M3"],
-                  ["De cima", "Mesa vista de cima, mãos entrando no quadro", "Preparo, ingredientes lado a lado", "M3b"],
-                  ["Gancho", "Médio com o objeto-metáfora na frente", "Transformação (açúcar derretendo)", "M1"]],
+                  ["Aberto", "Casa, varanda, pasto: situa o lugar", "Abertura e troca de cenário", "I1, I9"],
+                  ["Médio", "Cintura para cima, rosto no terço de cima", "Apresentação, CTA", "C2, C7"],
+                  ["Médio-close", "Peito para cima, objeto ao lado do rosto", "Segredo, reação", "C5, I5"],
+                  ["Detalhe", "Mãos e objeto, frontal ou 30–45°", "Ingrediente entrando, líquido, fogo", "C3, I3, I7, I8"],
+                  ["Macro / de cima", "Bem perto: vapor, respingo, casca, fervura", "Planos que prendem o olho", "C1, C4, I2, I4, I6, I10"]],
                  [24 * mm, 64 * mm, 60 * mm, LARG - 148 * mm]),
           Spacer(1, 3 * mm),
-          P("Sequência: <b>gancho → médio → detalhe/de cima → médio-close → médio</b>. Nunca dois planos seguidos com a "
-            "mesma escala e o mesmo ângulo."),
+          P("Alternar escala a cada plano (aberto → detalhe → médio → macro…). Nunca dois planos seguidos com a mesma escala e o mesmo ângulo."),
           P("Ângulo: lente na altura do peito/olhos (1,3–1,6 m), lente de 35–50 mm. Nada de câmera muito baixa ou muito "
             "alta no rosto. Eixo: Seu Tião no centro-esquerda, copo à direita, em todos os clipes do vídeo."),
           Spacer(1, 3 * mm), P("Movimentos de câmera (pedir no Muse)", "h1"),
@@ -240,93 +252,117 @@ PLANOS = {"G1": "Gancho (metáfora)", "G2": "Gancho (copo)", "G3": "Gancho (segr
           "R1": "Receita (rosto)", "R2": "Receita (de cima)", "S": "Segredo", "C": "CTA", "B": "Brinde"}
 
 
-def comandos(post):
+def _clipes(post):
     import prompts_muse
     post = Path(post).resolve()
     p, _, lista = prompts_muse.clipes(post)
-    total = sum(c["n"] for c in lista)
-    h = [P(f"Comandos do Muse · Post {post.name}", "h1"), P(f"<b>{escape(p['tema'])}</b> · palavra do CTA: "
-                                                          f"<b>{p['palavra']}</b> · {len(lista)} clipes · "
-                                                          f"{total} s gerados no Muse"),
-         Spacer(1, 3 * mm), P("Passo a passo", "h2")]
-    passos = ["Abra um clipe por vez (M1, M2…). Anexe <b>exatamente</b> as imagens da linha \"Anexos\" "
-              "(estão em <i>persona/referencias/</i> e no PDF de referências).",
-              "Copie a caixa cinza <b>inteira</b> (já tem o bloco fixo do Seu Tião + a cena) e cole como prompt.",
-              "Ajuste a duração no Muse para o número de segundos do título do clipe (máximo 10 s).",
-              "Gere. Confira com a lista do fim deste PDF. Se rosto, chapéu, camisa ou mãos saírem errados, "
-              "gere de novo <b>só esse clipe</b>.",
-              f"Salve como <b>M1.mp4, M2.mp4…</b> (mesmo nome do título) e mande para mim, ou coloque em "
-              f"<i>posts/{post.name}/cenas/</i>. O áudio do Muse é descartado: a voz (Iapetus) já está pronta e "
-              f"conferida."]
-    h += [P(f"{i}. {t}") for i, t in enumerate(passos, 1)]
-    h += [Spacer(1, 3 * mm), P("Por que o tempo de boca importa", "h2"),
-          P("Cada clipe começa com <b>1 s quase parado</b> (é cortado na montagem). A boca mexe só no intervalo "
-            "indicado (ex.: de 1,0 s a 5,9 s), que vem da duração real da voz gravada. Assim a dublagem encaixa sem "
-            "boca mexendo sem som. O último meio segundo fica quase parado para o corte ficar limpo."),
-          Spacer(1, 3 * mm), P("Resumo dos clipes", "h2"),
-          tabela([["Clipe", "Dur.", "Plano", "O que acontece", "Boca"]] +
-                 [[f"<b>{c['id']}</b>", f"{c['n']} s", PLANOS.get(c["plano"], c["plano"]), escape(c["resumo"]),
-                   (f"{1.0:.1f}–{c['boca']:.1f} s" if c["boca"] else ("voz em off" if c["fala"] else "fechada"))]
-                  for c in lista],
-                 [14 * mm, 12 * mm, 28 * mm, LARG - 82 * mm, 28 * mm]),
-          PageBreak()]
+    durs = json.loads((post / "audio" / "duracoes.json").read_text()) if (post / "audio" / "duracoes.json").exists() else {}
+    return post, p, lista, durs
 
+
+def _miniaturas(c, larg=28 * mm, alt=44 * mm):
+    itens = ([("QUADRO INICIAL " + c["id"], c["quadro"])] if c["quadro"] else []) + [(a, a) for a in c["anexos"]]
+    t = Table([[foto(x, larg, alt) for _, x in itens], [P(n, "leg") for n, _ in itens]],
+              colWidths=[larg + 3 * mm] * len(itens), hAlign="LEFT")
+    t.setStyle(TableStyle([("ALIGN", (0, 0), (-1, -1), "CENTER"), ("VALIGN", (0, 0), (-1, -1), "BOTTOM"),
+                           ("BOX", (0, 0), (0, 1), 1.2, VERMELHO) if c["quadro"] else ("ALIGN", (0, 0), (0, 0), "CENTER")]))
+    return t
+
+
+def comandos(post):
+    post, p, lista, _ = _clipes(post)
+    total = sum(c["n"] for c in lista)
+    h = [P(f"Comandos do Muse · Post {post.name}", "h1"), P(f"<b>{escape(p['tema'])}</b> · formato <b>narrador</b> · "
+                                                          f"{len(lista)} clipes · {total} s gerados no Muse"),
+         Spacer(1, 3 * mm), P("Passo a passo", "h2")]
+    passos = ["Um clipe por vez, na ordem que quiser (não há limite: dá para gerar de novo e alternar versões).",
+              "Anexe <b>primeiro o QUADRO INICIAL</b> (borda vermelha; está em <i>posts/" + post.name + "/quadros/</i>) "
+              "e depois as referências da linha de anexos. O Muse começa o vídeo nesse quadro.",
+              "Copie a caixa cinza <b>inteira</b> e cole como prompt. Duração: a do título (máximo 10 s).",
+              "Ele <b>não fala</b> no vídeo: a narração do Seu Tião entra por cima na montagem. Se a boca mexer como se "
+              "falasse, gere de novo.",
+              "Salve com o nome do clipe (<b>C1.mp4, I1.mp4…</b>) e me mande. Versões extras: <b>C1b.mp4</b>, <b>C1c.mp4</b>."]
+    h += [P(f"{i}. {t}") for i, t in enumerate(passos, 1)]
+    h += [Spacer(1, 3 * mm), P("Lista de clipes (ordem de edição)", "h2"),
+          tabela([["Clipe", "Dur.", "Plano", "O que acontece", "Narração por cima"]] +
+                 [[f"<b>{c['id']}</b>", f"{c['n']} s", escape(str(c["plano_nome"])), escape(c["resumo"]),
+                   escape(c["fala"]) if c["fala"] else "<i>(apoio)</i>"] for c in lista],
+                 [12 * mm, 11 * mm, 19 * mm, LARG - 102 * mm, 60 * mm], fonte=7.8),
+          PageBreak()]
     for c in lista:
-        thumbs = [[foto(a, 30 * mm, 46 * mm) for a in c["anexos"]], [P(a, "leg") for a in c["anexos"]]]
-        tt = Table(thumbs, colWidths=[34 * mm] * len(c["anexos"]), hAlign="LEFT")
-        tt.setStyle(TableStyle([("ALIGN", (0, 0), (-1, -1), "CENTER"), ("VALIGN", (0, 0), (-1, -1), "BOTTOM")]))
-        if c["fala"]:
-            boca = (f"boca mexe de <b>1,0 s a {c['boca']:.1f} s</b>".replace(".", ",") if c["boca"]
-                    else "<b>voz em off</b>: o rosto não aparece")
-            fala = (f"<b>Fala dublada</b> ({c['dur_fala']:.2f} s): \"{escape(c['fala'])}\" · {boca}")
-        else:
-            fala = "<b>Sem fala</b> · boca fechada o clipe inteiro"
+        fala = (f"<b>Narração por cima</b> (não é dublagem): \"{escape(c['fala'])}\"" if c["fala"]
+                else "<b>Plano de apoio</b>: entra intercalado, por baixo da narração")
         prompt = escape(c["prompt"]).replace("\n\n", "<br/><br/>").replace("\n", " ")
         h += [KeepTogether([
-            P(f"{c['id']} · {c['n']} s · {PLANOS.get(c['plano'], c['plano'])}", "h1"),
-            P(escape(c["resumo"])), Spacer(1, 2 * mm),
+            P(f"{c['id']} · {c['n']} s · {escape(str(c['plano_nome']))}", "h1"), P(escape(c["resumo"])), Spacer(1, 2 * mm),
             caixa(P(fala), colors.HexColor("#FBF3D6")), Spacer(1, 3 * mm),
-            P("Anexos (nesta ordem)", "h2"), tt, Spacer(1, 3 * mm),
+            P("Anexos (nesta ordem; o 1º é o quadro inicial)", "h2"), _miniaturas(c), Spacer(1, 3 * mm),
             P("Prompt (copiar a caixa inteira)", "h2"), caixa(P(prompt, "mono"))]), PageBreak()]
-
     h += [P("Conferência de cada clipe antes de me mandar", "h1")]
     h += [P(f"☐ {t}") for t in [
-        "Rosto igual ao 01_rosto_base (barba, olhos, idade aparente).",
-        "Chapéu de palha com faixa preta; camisa jeans azul-clara aberta; mangas no cotovelo.",
+        "Começa no quadro inicial (mesmo enquadramento e luz), sem pulo de câmera.",
+        "Rosto igual ao 01_rosto_base; chapéu com faixa preta; camisa jeans azul-clara aberta.",
         "Anel de prata na mão direita; mãos com cinco dedos; objeto não troca de mão.",
-        "Copo/liquidificador à direita da mesa; luz vindo da esquerda.",
-        "Primeiro segundo quase parado; boca fechada antes de 1,0 s.",
-        "Boca mexendo só no intervalo indicado; clipe sem fala com a boca fechada.",
-        "Sem texto, legenda, logo, rótulo legível ou outra pessoa no quadro.",
-        "Câmera sem giro e sem zoom rápido."]]
-    h += [Spacer(1, 6 * mm), P("Planos-modelo para os próximos posts", "h1"),
-          P("Frases em inglês que vão depois do bloco fixo. Eu monto os prompts completos de cada post; esta tabela é "
-            "só para consulta."),
-          tabela([["Plano", "Comando"],
-                  ["Gancho metáfora", "Medium shot at the rustic farm table. He slowly pours {ingredient} over "
-                                      "{metaphor object}; the object visibly {transformation} as it touches it. He "
-                                      "watches with a raised eyebrow. Mouth closed. Static camera."],
-                  ["Gancho copo", "Close-up of the table: his hand pours a vivid {color} juice into a tall glass, "
-                                  "whole {ingredients} beside it. Slow push-in. No face needed."],
-                  ["Promessa", "Medium shot behind the table, he looks straight into the lens and talks from 1.0s to "
-                               "{t}s, confident, small nod; then a proud smile."],
-                  ["Receita rosto", "Medium shot, he picks up {ingredient} and shows it to the camera while talking "
-                                    "from 1.0s to {t}s, then drops it into the blender."],
-                  ["Receita de cima", "Top-down shot of the farm table: his hands add {ingredient 1}, then "
-                                      "{ingredient 2}, into the glass blender, steady and unhurried. No face."],
-                  ["Segredo", "Medium close-up, he looks left and right as if someone could hear, leans in and talks "
-                              "from 1.0s to {t}s in a low confidential way, holding {secret ingredient}; then winks."],
-                  ["CTA", "Medium shot, he adjusts the brim of his straw hat with two fingers, smiles widely and talks "
-                          "from 1.0s to {t}s with a come-here hand gesture toward the camera."],
-                  ["Brinde", "Medium shot, he raises the full glass toward the camera, drinks a sip, satisfied face. "
-                             "Mouth closed after."]],
-                 [30 * mm, LARG - 30 * mm], fonte=8.2)]
+        "Boca fechada (ou sorriso de boca fechada) o clipe inteiro.",
+        "Objetos do kit do chá iguais (chaleira de ferro, caneca branca de borda azul, panelinha esmaltada).",
+        "Sem texto, rótulo legível ou outra pessoa no quadro. Planos 'sem pessoas' sem ninguém."]]
     montar(SAIDA / f"Seu-Tiao_Comandos-Muse_{post.name}.pdf", f"Comandos do Muse · {post.name}", h)
+
+
+def biblia_video(post):
+    post, p, lista, durs = _clipes(post)
+    falas = [(c["id"], c["fala"], durs.get(next(x["fala"]["id"] for x in p["clipes"] if x["id"] == c["id"]))) for c in lista if c["fala"]]
+    total_voz = sum(d or 0 for _, _, d in falas)
+    h = [P(f"Bíblia do vídeo · {post.name}", "h1"), P(f"<b>{escape(p['tema'])}</b>"),
+         caixa(P("<b>Formato narrador:</b> Seu Tião narra em off; no vídeo ele atua de boca fechada. Receita completa no "
+                 "vídeo. CTA = curtir e seguir. Só sons do que se vê; transições mínimas (corte no gesto; uma fusão na "
+                 "troca de cenário).")),
+         Spacer(1, 3 * mm), P("Roteiro da narração (voz Iapetus, conferida)", "h2"),
+         tabela([["#", "Sobre o plano", "Texto", "Duração"]] +
+                [[str(i), cid, escape(t), f"{d:.1f} s" if d else "—"] for i, (cid, t, d) in enumerate(falas, 1)] +
+                [["", "", "<b>Total de voz</b>", f"<b>{total_voz:.1f} s</b>"]],
+                [8 * mm, 22 * mm, LARG - 52 * mm, 22 * mm]),
+         Spacer(1, 3 * mm), P("Receita (como aparece na tela)", "h2"),
+         P(" → ".join(escape(x["texto"]) for x in p.get("tela", []) if x["tipo"] == "etiqueta")),
+         Spacer(1, 3 * mm), P("Cenários e continuidade", "h2"),
+         tabela([["Bloco", "Cenário", "Continuidade"],
+                 ["Gancho", "Bancada da janela (13)", "Caneca branca de borda azul à direita da chaleira; contraluz da janela"],
+                 ["Receita", "Fogão a lenha (08)", "Panelinha esmaltada sempre no centro do fogão; fogo aceso; luz da esquerda"],
+                 ["Segredo", "Fogão a lenha (08)", "Casca de laranja em espiral na mão direita; tampa na esquerda"],
+                 ["Servir + CTA", "Varanda do banco (11)", "Caneca na mão; rede e gerânios atrás; pasto ao fundo"]],
+                [26 * mm, 42 * mm, LARG - 68 * mm]),
+         PageBreak(), P("Storyboard: quadros iniciais na ordem de edição", "h1")]
+    cel = []
+    for c in lista:
+        cel.append([foto(c["quadro"], 30 * mm, 50 * mm) if c["quadro"] else "", P(f"<b>{c['id']}</b> · {c['n']} s", "leg"),
+                    P(escape(c["resumo"][:90]), "leg")])
+    linhas = []
+    for i in range(0, len(cel), 5):
+        g = cel[i:i + 5] + [["", "", ""]] * (5 - len(cel[i:i + 5]))
+        linhas += [[x[0] for x in g], [x[1] for x in g], [x[2] for x in g]]
+    t = Table(linhas, colWidths=[LARG / 5] * 5)
+    t.setStyle(TableStyle([("ALIGN", (0, 0), (-1, -1), "CENTER"), ("VALIGN", (0, 0), (-1, -1), "TOP")]))
+    h += [t, PageBreak(), P("Tela, som e transições", "h1"),
+          tabela([["Plano", "Texto na tela", "Tipo"]] +
+                 [[x["clipe"], escape(x["texto"]), x["tipo"]] for x in p.get("tela", [])], [20 * mm, LARG - 50 * mm, 30 * mm]),
+          Spacer(1, 3 * mm),
+          P("<b>Som:</b> só diegético, no quadro do gesto (medido nos clipes): chá caindo na caneca, fogo de lenha (ambiente "
+            "contínuo na cozinha), lenha entrando, água na panelinha, canela caindo, cravos, fervura, colher de pau, faca na "
+            "laranja, tampa, chá no coador, gole, passarinhos (ambiente da varanda). Trilha de viola bem baixa (−28 dB). "
+            "<b>Sem</b> pop, ding, whoosh."),
+          P("<b>Transições:</b> corte seco no gesto dentro da cozinha; <b>uma fusão de 0,4 s</b> na troca cozinha → varanda "
+            "(passagem do tempo do \"abafa dez minutos\"); fim em loop na caneca fumegando (I10 → volta ao C1)."),
+          P("<b>Ritmo:</b> planos de 2–4 s; a narração corre contínua por cima e atravessa os cortes."),
+          Spacer(1, 3 * mm), P("Legenda do post", "h2"), caixa(P(escape("".join(ch for ch in p.get("legenda_post", "") if ord(ch) < 0x2190 or ch == "❤")).replace("\n", "<br/>")))]
+    montar(SAIDA / f"Seu-Tiao_Biblia-Video_{post.name}.pdf", f"Bíblia do vídeo · {post.name}", h)
 
 
 if __name__ == "__main__":
     modo = sys.argv[1] if len(sys.argv) > 1 else "tudo"
     if modo in ("referencias", "tudo"):
         referencias()
+    alvo = sys.argv[2] if len(sys.argv) > 2 else PROJ / "posts" / "01-cha-canela"
     if modo in ("comandos", "tudo"):
-        comandos(sys.argv[2] if len(sys.argv) > 2 else PROJ / "posts" / "01-canela")
+        comandos(alvo)
+    if modo in ("video", "tudo"):
+        biblia_video(alvo)
