@@ -9,6 +9,7 @@ No post.json, a "acao" do clipe usa {fala} onde entra o trecho de fala, ex.:
 Voz em off (plano sem rosto, ex.: de cima): use {fala_dur} em vez de {fala} — vira a duração da fala, sem boca.
 O {fala} vira: "talks to the camera from 1.0s to X.Xs (clear natural mouth movement, small nods, hand gestures),
 then stops talking, mouth closed". Clipe sem fala recebe "Mouth closed." no fim."""
+import os
 import json, math, re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -30,7 +31,10 @@ def clipes(post):
     durs = json.loads(dur_arq.read_text()) if dur_arq.exists() else {}
     fixo = bloco_fixo()
     lista = []
+    so = set(os.environ.get("SO_CLIPES", "").split()) or None  # SO_CLIPES="B2": pacote só de correção
     for c in p["clipes"]:
+        if so and c["id"] not in so:
+            continue
         if c.get("fonte") == "heygen":  # plano falado com lip-sync: vai pro HeyGen (foto = quadro + áudio da fala), não pro Muse
             continue
         acao, fala, d, fim = c["acao"], None, None, None
@@ -105,15 +109,17 @@ def main(post):
         fimq = f"quadros/{c['id']}_fim (END FRAME) + " if (post / "quadros" / f"{c['id']}_fim.png").exists() else ""
         out += [f"## {c['id']} — {c['n']} s · plano {c['plano']}", "", f"*Anexos:* {('quadros/' + c['id'] + ' + ') if c['quadro'] else ''}{fimq}{' + '.join(c['anexos'])}",
                 linha_fala, "", "```", c["prompt"], "```", ""]
-    hg = [c for c in p["clipes"] if c.get("fonte") == "heygen"]
+    hg = [c for c in p["clipes"] if c.get("fonte") == "heygen" and not os.environ.get("SO_CLIPES")]
     if hg:
         out += ["# HeyGen — planos falados (Avatar IV, lip-sync)", "",
                 "Foto = quadro do plano (1080x1920); áudio = a fala já gerada (voz Iapetus). Não vão pro Muse.", ""]
         for c in hg:
             out += [f"## {c['id']} — {c.get('resumo', '')}", "", f"*Foto:* quadros/{c['id']}.png · *Áudio:* audio/{c['fala']['id']}.wav",
                     f"*Fala:* \"{c['fala']['texto']}\"", f"*Movimento:* {c.get('heygen', 'natural head nods, small hand gestures, warm smile')}", ""]
-    (post / "PROMPT_MUSE.md").write_text("\n".join(out), encoding="utf-8")
-    print("ok", (post / "PROMPT_MUSE.md").relative_to(PROJ))
+    so = os.environ.get("SO_CLIPES", "").split()
+    nome = f"PROMPT_MUSE_correcao-{'-'.join(so)}.md" if so else "PROMPT_MUSE.md"
+    (post / nome).write_text("\n".join(out), encoding="utf-8")
+    print("ok", (post / nome).relative_to(PROJ))
 
 
 if __name__ == "__main__":

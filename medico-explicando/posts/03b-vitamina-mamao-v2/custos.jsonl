@@ -11,3 +11,4 @@
 {"quando": "2026-12-10T17:06:02", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 375, "entrada_imagem": 5604, "saida_imagem": 1325}, "usd": 0.086457}
 {"quando": "2026-12-10T17:06:03", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 389, "entrada_imagem": 5604, "saida_imagem": 1325}, "usd": 0.086527}
 {"quando": "2026-12-10T18:40:00", "etapa": "heygen", "modelo": "avatar-6-turbo (plano Creator)", "tokens": {}, "creditos_plano": 3, "usd": 0.0, "obs": "A2 2,9 s + A3 5,4 s; créditos da assinatura, sem custo extra"}
+{"quando": "2026-12-10T20:02:00", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 224, "entrada_imagem": 2532, "saida_imagem": 1325}, "usd": 0.061126}

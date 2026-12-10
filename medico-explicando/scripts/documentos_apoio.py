@@ -8,6 +8,7 @@
 
 Grátis (só reportlab + Pillow, sem API). Rodar de novo sempre que mudar a bíblia, uma imagem ou o post."""
 import io
+import os
 import json
 import sys
 from pathlib import Path
@@ -317,7 +318,8 @@ def comandos(post):
         "Boca fechada (ou sorriso de boca fechada) o clipe inteiro.",
         p.get("doc", {}).get("checklist_objetos", "Objetos do kit do chá iguais (chaleira de ferro, caneca branca de borda azul, panelinha esmaltada)."),
         "Sem texto, rótulo legível ou outra pessoa no quadro. Planos 'sem pessoas' sem ninguém."]]
-    montar(SAIDA / f"Seu-Tiao_Comandos-Muse_{post.name}.pdf", f"Comandos do Muse · {post.name}", h)
+    so = os.environ.get("SO_CLIPES", "").split()
+    montar(SAIDA / f"Seu-Tiao_Comandos-Muse_{post.name}{('_correcao-' + '-'.join(so)) if so else ''}.pdf", f"Comandos do Muse · {post.name}", h)
 
 
 def biblia_video(post):
