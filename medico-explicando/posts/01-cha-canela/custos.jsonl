@@ -30,3 +30,16 @@
 {"quando": "2026-12-10T03:39:23", "etapa": "voz", "modelo": "gemini-3.8-flash-tts", "tokens": {"entrada_texto": 25, "saida_audio": 131}, "usd": 0.001191}
 {"quando": "2026-12-10T03:41:48", "etapa": "voz", "modelo": "gemini-3.8-flash-tts", "tokens": {"entrada_texto": 25, "saida_audio": 124}, "usd": 0.001128}
 {"quando": "2026-12-10T03:45:30", "etapa": "voz", "modelo": "gemini-3.8-flash-tts", "tokens": {"entrada_texto": 24, "saida_audio": 184}, "usd": 0.001668}
+{"quando": "2026-12-10T04:05:08", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 22.0}, "usd": 0.198}
+{"quando": "2026-12-10T04:05:10", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 3.0}, "usd": 0.027}
+{"quando": "2026-12-10T04:05:13", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 1.6}, "usd": 0.0144}
+{"quando": "2026-12-10T04:05:17", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 2.0}, "usd": 0.018}
+{"quando": "2026-12-10T04:05:20", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 1.0}, "usd": 0.009}
+{"quando": "2026-12-10T04:05:21", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 1.8}, "usd": 0.0162}
+{"quando": "2026-12-10T04:05:24", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 3.0}, "usd": 0.027}
+{"quando": "2026-12-10T04:05:27", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 1.8}, "usd": 0.0162}
+{"quando": "2026-12-10T04:05:29", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 1.0}, "usd": 0.009}
+{"quando": "2026-12-10T04:05:31", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 1.5}, "usd": 0.0135}
+{"quando": "2026-12-10T04:05:33", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 14.0}, "usd": 0.126}
+{"quando": "2026-12-10T04:05:35", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 3.0}, "usd": 0.027}
+{"quando": "2026-12-10T04:05:37", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 1.0}, "usd": 0.009}

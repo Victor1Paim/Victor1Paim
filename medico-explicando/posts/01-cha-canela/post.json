@@ -266,87 +266,274 @@
  ],
  "tela": [
   {
-   "clipe": "C1",
    "texto": "O CHÁ DO MEU AVÔ",
-   "em": 0.3,
-   "dur": 3.0,
+   "t": 0.3,
+   "dur": 2.6,
    "tipo": "titulo"
   },
   {
-   "clipe": "C3",
    "texto": "½ LITRO DE ÁGUA",
-   "em": 0.2,
-   "dur": 2.0,
+   "t": 9.8,
+   "dur": 1.9,
    "tipo": "etiqueta"
   },
   {
-   "clipe": "C3",
    "texto": "1 PAU DE CANELA",
-   "em": 2.4,
-   "dur": 2.4,
+   "t": 11.8,
+   "dur": 2.3,
    "tipo": "etiqueta"
   },
   {
-   "clipe": "C4",
    "texto": "3 CRAVOS",
-   "em": 0.2,
-   "dur": 2.0,
+   "t": 14.2,
+   "dur": 1.8,
    "tipo": "etiqueta"
   },
   {
-   "clipe": "C4",
    "texto": "FERVE 5 MIN",
-   "em": 2.4,
-   "dur": 2.2,
+   "t": 16.1,
+   "dur": 1.5,
    "tipo": "etiqueta"
   },
   {
-   "clipe": "C5",
    "texto": "CASCA DE LARANJA",
-   "em": 2.0,
-   "dur": 2.6,
+   "t": 20.7,
+   "dur": 1.8,
    "tipo": "etiqueta"
   },
   {
-   "clipe": "C5",
-   "texto": "ABAFA 10 MIN",
-   "em": 5.0,
+   "texto": "TAMPA E ABAFA 10 MIN",
+   "t": 23.4,
    "dur": 2.2,
    "tipo": "etiqueta"
   },
   {
-   "clipe": "C6",
    "texto": "COA E TOMA MORNO",
-   "em": 0.3,
-   "dur": 2.2,
+   "t": 25.9,
+   "dur": 2.7,
    "tipo": "etiqueta"
   },
   {
-   "clipe": "C7",
    "texto": "CURTE ❤ E SEGUE",
-   "em": 1.0,
-   "dur": 4.0,
+   "t": 32.5,
+   "dur": 4.6,
    "tipo": "cta"
   },
   {
-   "clipe": "C7",
    "texto": "Saúde sem sermão.",
-   "em": 4.5,
-   "dur": 2.0,
+   "t": 37.1,
+   "dur": 1.3,
    "tipo": "assinatura"
   }
  ],
- "transicoes": {
-  "C5>C6": {
-   "tipo": "fusao",
-   "dur": 0.4
+ "sfx": [
+  {
+   "nome": "ambiente-cozinha-lenha",
+   "texto": "quiet rustic farm kitchen ambience, wood fire crackling softly in a wood-burning stove, distant birds outside the window",
+   "dur": 22,
+   "em": 0.0,
+   "db": -26,
+   "ate": 25.9
+  },
+  {
+   "nome": "cha-na-caneca",
+   "texto": "hot tea poured from a cast-iron kettle into an enamel mug, gentle liquid pouring",
+   "dur": 3,
+   "em": 0.0,
+   "db": -14
+  },
+  {
+   "nome": "lenha-no-fogo",
+   "texto": "a piece of firewood pushed into a wood stove, crackling and popping sparks",
+   "dur": 1.6,
+   "em": 8.6,
+   "db": -15
+  },
+  {
+   "nome": "agua-na-panela",
+   "texto": "water poured from a clay jug into a small enamel saucepan",
+   "dur": 2,
+   "em": 9.7,
+   "db": -14
+  },
+  {
+   "nome": "canela-na-agua",
+   "texto": "a small wooden stick dropped into hot water in a pot, soft plop and small splash",
+   "dur": 1,
+   "em": 12.7,
+   "db": -15
+  },
+  {
+   "nome": "cravos-na-agua",
+   "texto": "three tiny dry cloves dropped one by one into simmering water, tiny soft plops",
+   "dur": 1.8,
+   "em": 14.3,
+   "db": -16
+  },
+  {
+   "nome": "fervura-leve",
+   "texto": "gentle simmering water bubbling in a small pot on a stove",
+   "dur": 3,
+   "em": 15.6,
+   "db": -20
+  },
+  {
+   "nome": "faca-na-laranja",
+   "texto": "small knife peeling an orange skin, juicy soft cutting sound",
+   "dur": 1.8,
+   "em": 20.7,
+   "db": -16
+  },
+  {
+   "nome": "tampa-esmaltada",
+   "texto": "enamel lid placed on a small enamel saucepan, soft metallic clink",
+   "dur": 1,
+   "em": 23.2,
+   "db": -15
+  },
+  {
+   "nome": "panela-arrasta",
+   "texto": "small enamel saucepan slid across an iron stove top, short scrape",
+   "dur": 1.5,
+   "em": 24.1,
+   "db": -17
+  },
+  {
+   "nome": "ambiente-varanda",
+   "texto": "peaceful countryside farm morning ambience, birds singing, light breeze, distant rooster",
+   "dur": 14,
+   "em": 25.5,
+   "db": -25
+  },
+  {
+   "nome": "cha-no-coador",
+   "texto": "hot tea poured through a cloth coffee strainer into an enamel mug, gentle trickle",
+   "dur": 3,
+   "em": 25.75,
+   "db": -15
+  },
+  {
+   "nome": "gole-de-cha",
+   "texto": "one soft careful sip of hot tea from a mug",
+   "dur": 1,
+   "em": 30.0,
+   "db": -17
+  },
+  {
+   "nome": "chapeu-palha",
+   "texto": "hand brushing the brim of a straw hat, soft dry straw rustle",
+   "dur": 1,
+   "em": 34.6,
+   "db": -15
   }
- },
- "sfx": "definir depois dos clipes: só diegéticos, no quadro medido (fogo de lenha contínuo na cozinha, passarinhos na varanda)",
+ ],
  "trilha": {
   "nome": "trilha-viola",
   "db": -28
  },
- "legenda_post": "O chá que meu avô tomava todo santo dia depois do almoço 🌾\n\n½ litro de água, 1 pau de canela, 3 cravos: ferve 5 minutos. Tira do fogo, põe a casca de 1 laranja, tampa e abafa 10 minutos. Coa e toma morninho.\n\nSalva pra fazer amanhã e segue o Seu Tião, que todo dia tem receita do sítio.\n\nDica de tradição, não substitui orientação médica. Gestante, quem tem gastrite ou toma remédio: pergunta pro seu médico antes.\nPersonagem virtual · conteúdo informativo.\n\n#receitasdositio #chadecanela #receitacaseira",
- "_montagem": "Narrador: a narração corre contínua (f1…f7); os clipes I* são planos de apoio intercalados. Ordem da lista = ordem sugerida de edição; cada plano usa 2–4 s."
+ "legenda_post": "O chá que meu avô tomava todo santo dia depois do almoço 🌾\n\n½ litro de água, 1 pau de canela, 3 cravos: ferve 5 minutos. Tira do fogo, põe a casca de 1 laranja, tampa e abafa 10 minutos. Coa e toma morninho.\n\nSalva pra fazer amanhã e segue o Seu Tião, que todo dia tem receita do sítio.\n\nDica de tradição, não substitui orientação médica. Gestante, quem tem gastrite ou toma remédio: pergunta pro seu médico antes.\n\n#receitasdositio #chadecanela #receitacaseira",
+ "_montagem": "Narrador: a narração corre contínua (f1…f7); os clipes I* são planos de apoio intercalados. Ordem da lista = ordem sugerida de edição; cada plano usa 2–4 s.",
+ "narracao": {
+  "f1": 0.3,
+  "f2": 5.5,
+  "f3": 9.7,
+  "f4": 14.15,
+  "f5": 17.7,
+  "f6": 25.75,
+  "f7": 31.75
+ },
+ "edicao": [
+  [
+   "C1",
+   0.2,
+   2.8
+  ],
+  [
+   "I2",
+   0.5,
+   1.2
+  ],
+  [
+   "I1",
+   0.5,
+   1.5
+  ],
+  [
+   "C2",
+   1.0,
+   2.6
+  ],
+  [
+   "I3",
+   1.5,
+   1.6
+  ],
+  [
+   "C3",
+   0.1,
+   1.9
+  ],
+  [
+   "I4",
+   0.2,
+   2.55
+  ],
+  [
+   "C4",
+   0.2,
+   1.9
+  ],
+  [
+   "I5",
+   4.2,
+   1.65
+  ],
+  [
+   "C5",
+   1.5,
+   3.0
+  ],
+  [
+   "I6",
+   1.0,
+   1.8
+  ],
+  [
+   "C5",
+   4.8,
+   1.5
+  ],
+  [
+   "I7",
+   0.5,
+   1.75
+  ],
+  [
+   "I8",
+   0.5,
+   3.0
+  ],
+  [
+   "I9",
+   1.0,
+   3.0
+  ],
+  [
+   "C7",
+   1.0,
+   5.6
+  ],
+  [
+   "I10",
+   0.0,
+   1.05
+  ]
+ ],
+ "fusoes": [
+  {
+   "antes": "I7",
+   "depois": "I8",
+   "dur": 0.4
+  }
+ ]
 }

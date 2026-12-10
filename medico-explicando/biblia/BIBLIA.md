@@ -148,7 +148,9 @@ Sempre **curtir + seguir** (fala + selo "CURTE ❤ E SEGUE" na tela + legenda do
 - **Etiquetas da receita**: quantidade + ingrediente no momento em que aparece ("½ LITRO DE ÁGUA", "1 PAU DE CANELA",
   "3 CRAVOS", "5 MIN FERVENDO"): fazem o vídeo ser salvo.
 - Selo do CTA: "CURTE ❤ E SEGUE" creme sobre vermelho `#B3262E`, entra uma vez (sem pulsar sem parar).
-- Selo final pequeno: "Saúde sem sermão." Selo "ilustração" só se houver metáfora visual. Rótulo de IA ligado.
+- Selo final pequeno: "Saúde sem sermão."
+- **Nenhum aviso na tela** ("ilustração", "vídeo ilustrativo", "personagem virtual"): o rótulo de IA fica só na
+  configuração da publicação (regra do dono, 12/12). A legenda do post também não leva "personagem virtual".
 
 ## 10. Som
 
@@ -191,6 +193,7 @@ Cortes, ângulos, movimentos e transições: **`biblia/DIRECAO.md`**. Montagem f
 |---|---|
 | 10/12/2026 | 1ª proposta: "Vô Tião" (vô mineiro). |
 | 10/12/2026 | Trocado para coroa jovem de chapéu, perfil em espanhol (Don Chema). |
+| 12/12/2026 | Sem avisos na tela; rótulo de IA só na configuração do Instagram. Montagem narrador: `scripts/montar_narrador.py` (17 planos, voz contínua). Clipes do Muse puxados do Google Drive (pasta Tião). |
 | 12/12/2026 | **Refeito do zero:** Seu Tião vira narrador (voz em off, boca fechada no vídeo); receita completa no vídeo; CTA = curtir e seguir; só efeitos diegéticos; transições mínimas; quadro inicial por clipe; cenários C4/C5 e kit do chá. Post v1 em `posts/_descartados/`. |
 | 11/12/2026 | Rosto 1 aprovado; voz Iapetus; nome "Receitas sem Sermão" + assinatura "Saúde sem sermão"; conferência de áudio obrigatória; montagem em HyperFrames; direção em DIRECAO.md. |
 | 11/12/2026 | **Público volta a ser o Brasil, em pt-BR.** Mantido o visual do coroa jovem de chapéu, agora **Seu Tião \| Receitas do Sítio**. Aguardando aprovação e teste de voz. |
