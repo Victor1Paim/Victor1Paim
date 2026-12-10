@@ -104,6 +104,16 @@ Proibido: cartelas que cobrem a tela, glitch, flash repetido, zoom digital rápi
 - O CTA vai sobre o apresentador em ação (brinde/gole/aponta), nunca sobre plano parado.
 - Trilha a −25 dB (audível nas pausas), sons de preparo diegéticos por baixo da voz.
 
+## 7c. Menos cortes, mais movimento (regra do dono, desde o post 04)
+
+- **6 a 7 planos por vídeo** (não 11–12). Cada clipe do Muse tem até 10 s: usar **3–6 s seguidos** do mesmo clipe,
+  deixando o movimento acontecer inteiro (a mão pega, leva, solta) em vez de picotar.
+- **Maioria POV** (preparo de cima, mãos dele): ~4–5 planos POV + 1 gancho + 1 CTA com o apresentador.
+- Um clipe POV pode cobrir **2 ingredientes** na mesma tomada (ex.: pega a beterraba, solta, pega a cenoura,
+  solta): o corte só acontece quando muda o assunto (preparo → segredo → servir → CTA).
+- O "corte na palavra" continua, mas agora vale para a **entrada do plano**; dentro do plano, a ação é contínua e a
+  palavra cai no gesto.
+
 ## 8. Checklist de direção antes do render
 
 - [ ] Sequência de escalas varia (nenhum par igual seguido)
