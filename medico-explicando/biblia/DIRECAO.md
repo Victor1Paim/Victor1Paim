@@ -95,6 +95,15 @@ Proibido: cartelas que cobrem a tela, glitch, flash repetido, zoom digital rápi
 - **Conferência obrigatória** (`scripts/conferir_audio.py`): toda fala antes da montagem e o vídeo final depois.
   Tique, estalo, corte seco, fala colada no início/fim ou palavra faltando = **regerar antes de produzir**.
 
+## 7b. Estilo apresentador + POV (desde o post 02)
+
+- **Corte na palavra:** no POV, cada clipe de ingrediente começa ~2 quadros antes da palavra do ingrediente na
+  narração (tempo da palavra no Whisper da voz). Os cortes planejados estão em `cortes_planejados` no post.json.
+- Só **cortes secos / de salto** dentro do POV; nenhuma fusão (um cenário só).
+- O segredo sempre **até a lente** e em foco, ≥2 s na tela.
+- O CTA vai sobre o apresentador em ação (brinde/gole/aponta), nunca sobre plano parado.
+- Trilha a −25 dB (audível nas pausas), sons de preparo diegéticos por baixo da voz.
+
 ## 8. Checklist de direção antes do render
 
 - [ ] Sequência de escalas varia (nenhum par igual seguido)

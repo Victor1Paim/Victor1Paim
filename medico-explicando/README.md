@@ -30,3 +30,11 @@ Bíblia de imagens: `python3 scripts/biblia_imagens.py` (OpenAI gpt-image-2, `pe
 - Quadros iniciais: `python3 scripts/quadros.py posts/<post>` (gpt-image-2, anexado em 1º no Muse).
 - Sincronia não é mais necessária (ele não fala no vídeo); `scripts/boca.py` só confere se a boca ficou fechada.
 - 3 PDFs por post: `documentos_apoio.py tudo posts/<post>` → bíblia mestre (referências), bíblia do vídeo e comandos do Muse.
+
+### Estilo apresentador + POV (12/12, post 02 em diante)
+
+- Análise quadro a quadro da referência: `referencias/ref-estilo-01/ANALISE.md`.
+- Clipes em grupos A (apresentador), B (POV preparo, um ingrediente por clipe), C (segredo na lente), D (bater e servir);
+  `grupos`, `cortes_planejados` (corte na palavra) e `doc` (textos da bíblia do vídeo) no post.json.
+- Clipe com "No face" → bloco só de mãos no Muse e âncora só de mãos no quadro inicial.
+- `"legenda_estilo": "condensada"` → legenda Anton itálico, 2 palavras, ativa amarela (`montar_narrador.py`).

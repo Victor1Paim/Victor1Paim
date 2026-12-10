@@ -1,0 +1,407 @@
+{
+ "tema": "Suco vermelho do sítio (beterraba, cenoura, laranja e o segredo: gengibre)",
+ "idioma": "pt",
+ "pilar": "B",
+ "formato": "narrador",
+ "estilo": "apresentador-pov",
+ "palavra": "CURTE E SEGUE",
+ "legenda_estilo": "condensada",
+ "nota_quadro": "Objects identical to the top-down kitchen table reference (blender, beet, carrot, oranges, ginger, iced water jug).",
+ "_montagem": "Estilo ref-estilo-01 (ver referencias/ref-estilo-01/ANALISE.md). Ordem: A1 (gancho, apresentador) -> B1..B4 (POV, cada ingrediente entra NA PALAVRA da narração) -> C1 (segredo na lente) -> C2 -> D1 -> D2 -> D3 -> A4 (CTA). Coringas: A2 (intercalar no gancho), A3 (respiro), B0 (abre o preparo), C3 (segredo alternativo). Cortes secos; nenhuma fusão (um cenário só). Sem título nem etiquetas: só legenda.",
+ "cortes_planejados": [
+  {
+   "clipe": "A1",
+   "fala": "f1",
+   "palavra": "Bebe"
+  },
+  {
+   "clipe": "A2",
+   "fala": "f1",
+   "palavra": "vê"
+  },
+  {
+   "clipe": "B1",
+   "fala": "f2",
+   "palavra": "beterraba"
+  },
+  {
+   "clipe": "B2",
+   "fala": "f2",
+   "palavra": "cenoura"
+  },
+  {
+   "clipe": "B3",
+   "fala": "f2",
+   "palavra": "laranjas"
+  },
+  {
+   "clipe": "B4",
+   "fala": "f2",
+   "palavra": "água"
+  },
+  {
+   "clipe": "C1",
+   "fala": "f3",
+   "palavra": "segredo"
+  },
+  {
+   "clipe": "C2",
+   "fala": "f3",
+   "palavra": "dedinho"
+  },
+  {
+   "clipe": "A3",
+   "fala": "f4",
+   "palavra": "calorzinho"
+  },
+  {
+   "clipe": "D1",
+   "fala": "f5",
+   "palavra": "Bate"
+  },
+  {
+   "clipe": "D2",
+   "fala": "f5",
+   "palavra": "serve"
+  },
+  {
+   "clipe": "D3",
+   "fala": "f5",
+   "palavra": "toma"
+  },
+  {
+   "clipe": "A4",
+   "fala": "f6",
+   "palavra": "Gostou"
+  }
+ ],
+ "clipes": [
+  {
+   "id": "A1",
+   "grupo": "A",
+   "plano": "APR",
+   "dur": 8,
+   "anexos": [
+    "01_rosto_base",
+    "02_corpo_figurino",
+    "14_cenario_cozinha_mesa",
+    "15_cenario_mesa_cima"
+   ],
+   "resumo": "GANCHO: sentado à mesa, olha pra lente; derrama um pouco do suco vermelho num copinho com uma folha de couve murcha — a folha se levanta, fica verde e firme. Ele ergue a sobrancelha pra lente.",
+   "quadro": "Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen, framed from the waist up, face in the upper third, straw hat on. On the table in front of him: a small clear glass with a single wilted, drooping kale leaf (couve) in a little water, and in his right hand (silver ring) a tall glass of deep red juice. He looks into the lens with a knowing half-smile, mouth closed.",
+   "acao": "Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen, framed from the waist up, face in the upper third, straw hat on. He looks into the lens with a knowing half-smile, then tilts his glass and pours a little deep red juice into the small glass with the wilted kale leaf. Over 3 seconds the drooping kale leaf slowly straightens up, becomes firm, glossy and vivid green. He looks back at the lens and raises his eyebrows, impressed, closed-mouth smile. Static camera.",
+   "fala": {
+    "id": "f1",
+    "texto": "Bebe esse suco de manhã e vê o que acontece com você."
+   }
+  },
+  {
+   "id": "A2",
+   "grupo": "A",
+   "plano": "DET",
+   "dur": 6,
+   "anexos": [
+    "04_maos",
+    "14_cenario_cozinha_mesa"
+   ],
+   "resumo": "GANCHO alternativo (close): só o copinho com a couve murcha; a mão dele derrama o suco e a folha revive em close. Usar intercalado com A1.",
+   "quadro": "Extreme close-up at table level, NO FACE: a small clear glass with a single wilted, drooping kale leaf in a little water fills the lower half of the frame on the light wooden table; from the top of the frame his right hand (silver ring, rolled light-blue denim sleeve) holds a tall glass of deep red juice just above it, starting to tilt. Kitchen background very blurred. No face.",
+   "acao": "Close-up, his hand pours a thin stream of deep red juice into the small glass; the water turns pink-red and the wilted kale leaf slowly lifts and straightens, turning firm and vivid green, small droplets on the leaf. His hand leaves the frame. Static camera, shallow depth of field. No face."
+  },
+  {
+   "id": "A3",
+   "grupo": "A",
+   "plano": "APR",
+   "dur": 5,
+   "anexos": [
+    "01_rosto_base",
+    "02_corpo_figurino",
+    "14_cenario_cozinha_mesa",
+    "15_cenario_mesa_cima"
+   ],
+   "resumo": "REAÇÃO / ponte: ele se inclina pra lente segurando o copo de suco, piscadela marota, sorriso de boca fechada. Coringa pra qualquer respiro.",
+   "quadro": "Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen, framed from the waist up, face in the upper third, straw hat on. He leans slightly toward the lens holding the tall glass of deep red juice at chest height, mischievous look, mouth closed.",
+   "acao": "Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen, framed from the waist up, face in the upper third, straw hat on. He leans a little toward the lens, raises the glass of red juice slightly, gives a slow mischievous wink and a closed-mouth smile, then settles back. Static camera."
+  },
+  {
+   "id": "A4",
+   "grupo": "A",
+   "plano": "APR",
+   "dur": 8,
+   "anexos": [
+    "01_rosto_base",
+    "02_corpo_figurino",
+    "14_cenario_cozinha_mesa",
+    "15_cenario_mesa_cima"
+   ],
+   "resumo": "CTA: brinda com o copo pra lente, toma um gole, pousa o copo, aceno satisfeito e aponta pra lente (curte e segue).",
+   "quadro": "Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen, framed from the waist up, face in the upper third, straw hat on. He holds the tall glass of deep red juice raised toward the lens in a toast, warm closed-mouth smile.",
+   "acao": "Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen, framed from the waist up, face in the upper third, straw hat on. He raises the glass toward the lens in a small toast, takes one sip, lowers the glass onto the table, nods satisfied with a closed-mouth smile, then points his index finger at the lens and taps the brim of his straw hat. Static camera.",
+   "fala": {
+    "id": "f6",
+    "texto": "Gostou? Curte e segue o Seu Tião, que amanhã tem mais receita do sítio."
+   }
+  },
+  {
+   "id": "B0",
+   "grupo": "B",
+   "plano": "POV",
+   "dur": 5,
+   "anexos": [
+    "04_maos",
+    "15_cenario_mesa_cima"
+   ],
+   "resumo": "Mesa posta vista de cima (POV). As mãos entram e se apoiam na beira da mesa. Abre a parte do preparo.",
+   "quadro": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. The table exactly as in the top-down reference: empty glass blender jar on the left, cutting board with half a red beet, a carrot and a knife in the center, orange halves, ginger root, iced water jug and empty glass on the right. His two hands rest on the near edge of the table.",
+   "acao": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. His hands slide forward on the table, the right hand moves the empty blender jar slightly toward the center, then both hands rest near the cutting board. Natural handheld micro-sway."
+  },
+  {
+   "id": "B1",
+   "grupo": "B",
+   "plano": "POV",
+   "dur": 5,
+   "anexos": [
+    "04_maos",
+    "15_cenario_mesa_cima"
+   ],
+   "resumo": "BETERRABA: a mão pega a meia beterraba da tábua e solta dentro do copo do liquidificador. Entra na palavra 'beterraba'.",
+   "quadro": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. His left hand holds the half red beet above the open glass blender jar, cut side visible, deep magenta.",
+   "acao": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. His left hand drops the half red beet into the glass blender jar; it lands at the bottom with a soft thud. His hand goes back to the cutting board. Natural handheld micro-sway.",
+   "fala": {
+    "id": "f2",
+    "texto": "Meia beterraba, uma cenoura, o suco de duas laranjas e água bem gelada."
+   }
+  },
+  {
+   "id": "B2",
+   "grupo": "B",
+   "plano": "POV",
+   "dur": 5,
+   "anexos": [
+    "04_maos",
+    "15_cenario_mesa_cima"
+   ],
+   "resumo": "CENOURA: corta a cenoura em três pedaços na tábua e empurra com a faca pra dentro do copo. Entra na palavra 'cenoura'.",
+   "quadro": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. On the cutting board, his left hand holds the peeled carrot and his right hand holds the wooden-handled knife over it; right beside the board, the glass blender jar already holds the half red beet at the bottom (clearly visible inside the jar). No face.",
+   "acao": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. He cuts the carrot into three chunks with quick cuts, then scoops them with the knife blade and his left hand into the glass blender jar on top of the beet. Natural handheld micro-sway."
+  },
+  {
+   "id": "B3",
+   "grupo": "B",
+   "plano": "POV",
+   "dur": 6,
+   "anexos": [
+    "04_maos",
+    "15_cenario_mesa_cima"
+   ],
+   "resumo": "LARANJA: espreme duas metades de laranja com a mão direto no copo; o suco escorre. Entra em 'duas laranjas'.",
+   "quadro": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. His right hand squeezes an orange half above the open glass blender jar (beet and carrot inside); a stream of orange juice is starting to fall.",
+   "acao": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. His right hand squeezes the orange half firmly, juice streams into the blender jar, he drops the peel aside, picks up the second half and squeezes it too. Natural handheld micro-sway."
+  },
+  {
+   "id": "B4",
+   "grupo": "B",
+   "plano": "POV",
+   "dur": 5,
+   "anexos": [
+    "04_maos",
+    "15_cenario_mesa_cima"
+   ],
+   "resumo": "ÁGUA GELADA: despeja água com gelo da jarra de vidro no copo; os cubos batem. Entra em 'água bem gelada'.",
+   "quadro": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. His right hand tilts the glass jug of iced water over the blender jar (beet, carrot and orange juice inside); ice cubes visible in the jug.",
+   "acao": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. He pours iced water from the glass jug into the blender jar until it is about two thirds full, a few ice cubes slide in and clink, then he sets the jug down. Natural handheld micro-sway."
+  },
+  {
+   "id": "C1",
+   "grupo": "C",
+   "plano": "LENTE",
+   "dur": 5,
+   "anexos": [
+    "04_maos",
+    "15_cenario_mesa_cima"
+   ],
+   "resumo": "O SEGREDO NA LENTE: ele levanta a raiz de gengibre em direção à câmera (braço esticado, gengibre perto da lente, mesa desfocada embaixo), gira devagar. Entra em 'aqui tá o segredo'.",
+   "quadro": "Extreme close POV shot, NO FACE: his right hand (silver ring, rolled light-blue denim sleeve) holds a fresh knobby ginger root very close to the lens, filling the center of the frame in sharp focus; below and behind it, very blurred, the light wooden table seen from above with the glass blender jar half full of orange-red liquid and the cutting board. No face, no head, no body.",
+   "acao": "POV, his right hand brings the fresh ginger root even closer to the lens and slowly turns it to show it, sharp focus on the ginger skin, then lowers it back toward the table. Handheld. No face.",
+   "fala": {
+    "id": "f3",
+    "texto": "E aqui tá o segredo: um dedinho de gengibre."
+   }
+  },
+  {
+   "id": "C2",
+   "grupo": "C",
+   "plano": "POV",
+   "dur": 6,
+   "anexos": [
+    "04_maos",
+    "15_cenario_mesa_cima"
+   ],
+   "resumo": "GENGIBRE NO COPO: corta uma rodela grossa (um dedinho) de gengibre na tábua e joga no liquidificador.",
+   "quadro": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. On the cutting board, his left hand holds the ginger root and his right hand holds the knife ready to cut a thumb-sized piece; the blender jar with red-orange liquid beside the board.",
+   "acao": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. He cuts off a thumb-sized piece of ginger, peels the edge quickly with the knife, and drops it into the blender jar; it splashes lightly into the liquid. Natural handheld micro-sway.",
+   "fala": {
+    "id": "f4",
+    "texto": "Pouca gente põe. É ele que dá aquele calorzinho e acorda o corpo."
+   }
+  },
+  {
+   "id": "C3",
+   "grupo": "C",
+   "plano": "POV",
+   "dur": 5,
+   "anexos": [
+    "01_rosto_base",
+    "02_corpo_figurino",
+    "14_cenario_cozinha_mesa"
+   ],
+   "resumo": "SEGREDO alternativo (apresentador): ele mostra o gengibre pra lente com cara de quem conta um segredo, dedo perto da boca fechada.",
+   "quadro": "Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen, framed from the waist up, face in the upper third, straw hat on. He holds a fresh ginger root up beside his face toward the lens, confidential look, index finger of the other hand near his closed lips.",
+   "acao": "Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen, framed from the waist up, face in the upper third, straw hat on. He brings the ginger root a little closer to the lens, gives a conspiratorial look and a small nod with closed lips, then lowers it. Static camera."
+  },
+  {
+   "id": "D1",
+   "grupo": "D",
+   "plano": "POV",
+   "dur": 6,
+   "anexos": [
+    "04_maos",
+    "15_cenario_mesa_cima"
+   ],
+   "resumo": "BATE: põe a tampa, segura e liga o liquidificador; o líquido gira vermelho-escuro. Entra em 'bate bem'.",
+   "quadro": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. His left hand places the black lid on the glass blender jar full of beet, carrot, orange and ginger with water; his right hand is near the switch on the metal base.",
+   "acao": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. He presses the lid on with his left hand and switches the blender on with his right; the ingredients spin and blend into a smooth deep red juice with a little foam on top. Natural handheld micro-sway.",
+   "fala": {
+    "id": "f5",
+    "texto": "Bate bem, serve gelado e toma antes do café."
+   }
+  },
+  {
+   "id": "D2",
+   "grupo": "D",
+   "plano": "POV",
+   "dur": 6,
+   "anexos": [
+    "04_maos",
+    "15_cenario_mesa_cima"
+   ],
+   "resumo": "SERVE: tira o copo do liquidificador e despeja o suco vermelho no copo alto; espuminha em cima.",
+   "quadro": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. His right hand tilts the glass blender jar full of smooth deep red juice over the tall empty glass; the first stream of red juice is falling in.",
+   "acao": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. He pours the deep red juice from the blender jar into the tall glass until it is full with a little pink foam on top, then sets the blender jar down. Natural handheld micro-sway."
+  },
+  {
+   "id": "D3",
+   "grupo": "D",
+   "plano": "POV",
+   "dur": 4,
+   "anexos": [
+    "15_cenario_mesa_cima"
+   ],
+   "resumo": "DETALHE DO COPO: macro do copo cheio, gotinhas de condensação; a mão entra e levanta o copo pra fora do quadro.",
+   "quadro": "Macro close-up from slightly above, NO PEOPLE, no face: a tall glass full of smooth deep red juice with a little pink foam on top, cold condensation droplets on the glass, standing on the light weathered wooden kitchen table next to orange halves and the ginger root, warm morning window light from the left, background softly blurred. No face.",
+   "acao": "Macro close-up, a slow push-in on the glass of red juice, condensation droplets catching the light; at the end his hand (silver ring) enters and lifts the glass out of frame. No face."
+  }
+ ],
+ "tela": [
+  {
+   "texto": "CURTE ❤ E SEGUE",
+   "t": 0,
+   "dur": 0,
+   "tipo": "cta",
+   "_obs": "tempo definido na montagem: na palavra 'Curte' da f6"
+  },
+  {
+   "texto": "Saúde sem sermão.",
+   "t": 0,
+   "dur": 0,
+   "tipo": "assinatura",
+   "_obs": "último 1,3 s"
+  }
+ ],
+ "sfx": [
+  {
+   "nome": "ambiente-cozinha-manha",
+   "texto": "quiet farmhouse kitchen morning ambience, distant birds and a rooster far away through an open window, very soft room tone",
+   "dur": 22,
+   "em": 0.0,
+   "db": -30
+  },
+  {
+   "nome": "beterraba-no-copo",
+   "texto": "a half beet dropped into an empty glass blender jar, soft dull thud on glass",
+   "dur": 1,
+   "db": -14
+  },
+  {
+   "nome": "faca-cenoura",
+   "texto": "three quick knife cuts through a raw carrot on a wooden cutting board",
+   "dur": 1.5,
+   "db": -15
+  },
+  {
+   "nome": "laranja-espremida",
+   "texto": "an orange half squeezed by hand, juice dripping into a glass jar",
+   "dur": 2,
+   "db": -16
+  },
+  {
+   "nome": "agua-gelo-copo",
+   "texto": "iced water poured from a glass jug into a glass blender jar, ice cubes clinking",
+   "dur": 2.5,
+   "db": -14
+  },
+  {
+   "nome": "liquidificador",
+   "texto": "a kitchen blender switched on and blending liquid and vegetables at high speed, then switched off",
+   "dur": 3,
+   "db": -17
+  },
+  {
+   "nome": "suco-no-copo",
+   "texto": "thick juice poured from a blender jar into a tall glass, gentle liquid pouring",
+   "dur": 2.5,
+   "db": -14
+  }
+ ],
+ "trilha": {
+  "nome": "trilha-viola",
+  "db": -25
+ },
+ "legenda_post": "O suco vermelho que eu tomo antes do café 🌾\n\n½ beterraba, 1 cenoura, o suco de 2 laranjas, 1 dedinho de gengibre e 1 copo de água gelada. Bate bem e toma na hora (se quiser, coa).\n\nSalva pra fazer amanhã e segue o Seu Tião, que todo dia tem receita do sítio.\n\nDica de tradição, não substitui orientação médica. Quem tem pedra nos rins, diabetes, gastrite ou toma anticoagulante: pergunta pro seu médico antes.\n\n#receitasdositio #sucodebeterraba #receitacaseira",
+ "grupos": {
+  "A": "Apresentador — ele na mesa da cozinha, de frente pra lente (gancho, reação, CTA)",
+  "B": "POV preparo — de cima, só as mãos; um ingrediente por clipe, entra NA PALAVRA",
+  "C": "O segredo — gengibre mostrado na lente e indo pro copo",
+  "D": "Bater e servir — liquidificador, copo cheio, detalhe final"
+ },
+ "receita": "½ beterraba + 1 cenoura + suco de 2 laranjas + 1 copo de água gelada + o segredo: 1 dedinho de gengibre. Bate bem, serve gelado, toma antes do café.",
+ "doc": {
+  "formato": "<b>Estilo apresentador + POV</b> (referência ref-estilo-01): gancho com Seu Tião de frente pra lente fazendo uma demonstração visual (a couve murcha revive); depois o preparo visto de cima, só as mãos dele, cada ingrediente entrando NA PALAVRA da narração; o segredo (gengibre) vai até a lente; CTA com brinde. Ele não fala no vídeo: a narração entra por cima. Tela limpa: legenda condensada + selo do CTA + assinatura. Nenhum aviso na tela.",
+  "continuidade": [
+   [
+    "A · Apresentador",
+    "Cozinha da mesa (14)",
+    "Sentado à mesa, frontal; liquidificador e fruteira à esquerda; jarra com gelo à direita; copo de suco vermelho na mão direita"
+   ],
+   [
+    "B · POV preparo",
+    "Mesa de cima (15)",
+    "Liquidificador à esquerda, tábua no centro, laranjas/gengibre/jarra à direita, pano xadrez; o que já entrou fica no copo (beterraba → cenoura → laranja → água)"
+   ],
+   [
+    "C · Segredo",
+    "Mesa de cima (15)",
+    "Gengibre na mão direita (anel); copo já com líquido laranja-avermelhado"
+   ],
+   [
+    "D · Bater e servir",
+    "Mesa de cima (15)",
+    "Tampa preta; suco vermelho-escuro liso; copo alto com espuminha rosa"
+   ]
+  ],
+  "som": "<b>Som:</b> narração na frente; trilha de viola a −25 dB por baixo (audível nas pausas, como na referência); ambiente de cozinha de manhã (passarinho, galo longe) bem baixo; sons do preparo no quadro do gesto: beterraba caindo no copo, faca na cenoura, laranja espremida, água com gelo, liquidificador, suco no copo. <b>Sem</b> pop, ding, whoosh.",
+  "transicoes": "<b>Transições:</b> só cortes secos. Gancho → POV com corte seco na pausa depois de \"acontece com você\"; dentro do POV, corte de salto NA PALAVRA de cada ingrediente; segredo na palavra \"segredo\"; volta ao apresentador no \"Gostou?\". Nenhuma fusão (um cenário só).",
+  "ritmo": "<b>Ritmo:</b> ~28 s; planos de 1,2–3 s no POV; gancho ≤3,8 s; CTA nos últimos ~6 s sobre ação (brinde, gole, aponta).",
+  "checklist_objetos": "Objetos da mesa iguais ao quadro inicial (liquidificador de vidro com base metálica e tampa preta, tábua redonda, jarra com gelo, pano xadrez); o que já entrou no copo continua lá."
+ }
+}

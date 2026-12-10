@@ -71,6 +71,18 @@ stay in the same hand. Smooth continuous motion from the first frame, no sudden 
 | **C CTA** | fim | `Medium shot, he raises the mug toward the camera in a small toast, then touches the brim of his straw hat with two fingers and points at the camera with a friendly wink, closed-mouth smile.` |
 | **B brinde** | fecho opcional | `Medium shot, he raises the full glass toward the camera, drinks a sip, satisfied "ahh" face. Mouth closed after.` |
 
+### Planos do estilo apresentador + POV (post 02 em diante)
+
+| Código | Uso | Comando (depois do bloco fixo) |
+|---|---|---|
+| **APR apresentador** | gancho, reação, CTA | `Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen (14_cenario_cozinha_mesa), framed from the waist up… {ação}. Static camera.` |
+| **POV ingrediente** | 1 por ingrediente | `Strict top-down POV from his own eyes looking down at the table (15_cenario_mesa_cima), smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. His hand drops {ingrediente} into the glass blender jar…` |
+| **LENTE segredo** | segredo | `POV, his right hand brings {segredo} very close to the lens and slowly turns it, sharp focus on it, table blurred below. Handheld. No face.` |
+
+Clipe com "No face" na ação recebe, no lugar do bloco fixo, o bloco **ONLY HIS HANDS AND FOREARMS… NO FACE, no head,
+no hat** (`scripts/prompts_muse.py`). O quadro inicial desses clipes usa âncora só de mãos (`scripts/quadros.py`), senão
+o gerador de imagem coloca o rosto dele no POV.
+
 ## 5. Câmera e continuidade
 
 - Câmera parada ou push-in lento. **Nada** de giro, drone, zoom rápido (troca o rosto).

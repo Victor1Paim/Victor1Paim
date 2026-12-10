@@ -13,6 +13,9 @@ from _comum import PROJ  # noqa: E402
 from imagem import gerar  # noqa: E402
 
 REF = PROJ / "persona" / "referencias"
+MAOS = ("Hands of a fit 62-year-old Brazilian countryside man: strong sun-tanned hands with short clean nails, a silver ring on the right hand, "
+        "rolled light-blue faded denim shirt sleeves at the forearms. Photorealistic, natural light, shot on a smartphone. "
+        "NO FACE, no head, no hat in frame.")
 
 
 def main():
@@ -28,9 +31,12 @@ def main():
         saida = post / "quadros" / f"{c['id']}.png"
         if saida.exists() and not a.refazer:
             print("já existe", saida.name); continue
-        prompt = (ancora + "\n\nSTART FRAME of a vertical smartphone video. " + c["quadro"] +
-                  " Keep his face, straw hat, open light-blue denim shirt and silver ring identical to the references. "
-                  "Objects identical to the tea kit reference. No text, no labels, no other people. Photorealistic, vertical 9:16.")
+        sem_rosto = c.get("sem_rosto") or "No face" in c["quadro"] or "no face" in c["quadro"]
+        base = MAOS if sem_rosto else ancora  # só mãos: âncora curta, senão o modelo põe o rosto/corpo dele no quadro
+        prompt = (base + "\n\nSTART FRAME of a vertical smartphone video. " + c["quadro"] +
+                  (" Keep the hands, silver ring and denim sleeves identical to the references. " if sem_rosto else
+                   " Keep his face, straw hat, open light-blue denim shirt and silver ring identical to the references. ")
+                  + p.get("nota_quadro", "Objects identical to the tea kit reference.") + " No text, no labels, no other people. Photorealistic, vertical 9:16.")
         tarefas.append((c["id"], prompt, saida, [str(REF / f"{r}.png") for r in c["anexos"]]))
 
     def fazer(t):

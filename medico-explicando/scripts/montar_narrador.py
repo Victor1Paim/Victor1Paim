@@ -23,6 +23,12 @@ from hyperframes_post import HF, AMARELO, VERMELHO, CREME, palavras_da_fala, gru
 BIB = PROJ / "biblioteca-sons"
 
 
+# Legenda condensada (estilo ref-estilo-01): Anton, itálico, maior, contorno preto grosso, um pouco acima do meio-baixo.
+COND = """  .g{font-family:'Anton','Oswald',sans-serif;font-weight:400;font-style:italic;font-size:112px;line-height:1.0;top:1130px;
+      letter-spacing:1px;-webkit-text-stroke:7px #141217;padding:0 70px;}
+  .g span{display:inline-block;transform:skewX(-8deg);}"""
+
+
 def gerar(post, render=False):
     post = Path(post).resolve()
     p = json.loads((post / "post.json").read_text(encoding="utf-8"))
@@ -106,7 +112,8 @@ def gerar(post, render=False):
                          f'data-track-index="8" data-volume="{10 ** (tr.get("db", -28) / 20):.3f}" data-fade-in="0.5" data-fade-out="1.2"></audio>')
 
     # ---------------------------------------------------------------- legendas
-    gs = grupos(legs)
+    cond = p.get("legenda_estilo") == "condensada"  # estilo ref-estilo-01: condensada itálica, 2–3 palavras, ativa amarela
+    gs = grupos(legs, 2 if cond else 3)
     divs, tl = [], []
     for gi, g in enumerate(gs):
         ini = max(0.12, g[0][1] - 0.05); fim = g[-1][2] + 0.15
@@ -124,6 +131,7 @@ def gerar(post, render=False):
   .g{{position:absolute;left:0;right:0;top:1240px;text-align:center;font-family:'Montserrat',sans-serif;font-weight:900;
       font-size:70px;line-height:1.1;color:#fff;opacity:0;visibility:hidden;padding:0 90px;
       text-shadow:0 0 6px #141217,0 4px 0 #141217,0 0 14px rgba(0,0,0,.55);-webkit-text-stroke:3px #141217;paint-order:stroke fill;}}
+{COND if cond else ""}
 </style>
 <div id="root" data-composition-id="legendas" data-width="1080" data-height="1920">
 {chr(10).join(divs)}

@@ -147,6 +147,12 @@ FICHAS = [
     ("13_cenario_bancada_janela", "Cenário C5: bancada da janela", "Detalhes bonitos com contraluz (caneca, vapor, laranja).",
      ["Bancada de madeira sob a janela aberta", "Fogão a lenha à direita; réstia de alho e ervas penduradas",
       "Raios de sol entrando pela esquerda"]),
+    ("14_cenario_cozinha_mesa", "Cenário C6: cozinha da mesa (apresentador)", "Estilo apresentador + POV: gancho, reação e CTA de frente pra lente.",
+     ["Mesa de madeira clara; armários verdes; filtro de barro na prateleira", "Pia esmaltada, pano xadrez; fogão a lenha com chaleira preta à direita",
+      "Janela à esquerda, luz suave da manhã; liquidificador e fruteira na mesa"]),
+    ("15_cenario_mesa_cima", "Cenário C7: mesa vista de cima (POV)", "Estilo apresentador + POV: preparo com as mãos dele, um ingrediente por clipe.",
+     ["Visto de cima, a borda de baixo é a borda da mesa (ponto de vista dele)", "Liquidificador à esquerda; tábua redonda no centro; jarra com gelo e copo à direita",
+      "Pano xadrez vermelho; piso de lajota no topo; luz da esquerda"]),
     ("10_retrato_perfil", "Foto de perfil", "Foto do Instagram. <b>Não</b> anexar no Muse.",
      ["Recorte redondo: rosto e chapéu centralizados"]),
 ]
@@ -283,7 +289,9 @@ def comandos(post):
               "falasse, gere de novo.",
               "Salve com o nome do clipe (<b>C1.mp4, I1.mp4…</b>) e me mande. Versões extras: <b>C1b.mp4</b>, <b>C1c.mp4</b>."]
     h += [P(f"{i}. {t}") for i, t in enumerate(passos, 1)]
-    h += [Spacer(1, 3 * mm), P("Lista de clipes (ordem de edição)", "h2"),
+    if p.get("grupos"):
+        h += [Spacer(1, 3 * mm), P("Grupos de cenas", "h2")] + [P(f"<b>{g}</b> · {escape(t)}") for g, t in p["grupos"].items()]
+    h += [Spacer(1, 3 * mm), P("Lista de clipes (por grupo)" if p.get("grupos") else "Lista de clipes (ordem de edição)", "h2"),
           tabela([["Clipe", "Dur.", "Plano", "O que acontece", "Narração por cima"]] +
                  [[f"<b>{c['id']}</b>", f"{c['n']} s", escape(str(c["plano_nome"])), escape(c["resumo"]),
                    escape(c["fala"]) if c["fala"] else "<i>(apoio)</i>"] for c in lista],
@@ -304,7 +312,7 @@ def comandos(post):
         "Rosto igual ao 01_rosto_base; chapéu com faixa preta; camisa jeans azul-clara aberta.",
         "Anel de prata na mão direita; mãos com cinco dedos; objeto não troca de mão.",
         "Boca fechada (ou sorriso de boca fechada) o clipe inteiro.",
-        "Objetos do kit do chá iguais (chaleira de ferro, caneca branca de borda azul, panelinha esmaltada).",
+        p.get("doc", {}).get("checklist_objetos", "Objetos do kit do chá iguais (chaleira de ferro, caneca branca de borda azul, panelinha esmaltada)."),
         "Sem texto, rótulo legível ou outra pessoa no quadro. Planos 'sem pessoas' sem ninguém."]]
     montar(SAIDA / f"Seu-Tiao_Comandos-Muse_{post.name}.pdf", f"Comandos do Muse · {post.name}", h)
 
@@ -313,18 +321,20 @@ def biblia_video(post):
     post, p, lista, durs = _clipes(post)
     falas = [(c["id"], c["fala"], durs.get(next(x["fala"]["id"] for x in p["clipes"] if x["id"] == c["id"]))) for c in lista if c["fala"]]
     total_voz = sum(d or 0 for _, _, d in falas)
+    doc = p.get("doc", {})
     h = [P(f"Bíblia do vídeo · {post.name}", "h1"), P(f"<b>{escape(p['tema'])}</b>"),
-         caixa(P("<b>Formato narrador:</b> Seu Tião narra em off; no vídeo ele atua de boca fechada. Receita completa no "
+         caixa(P(doc.get("formato", "<b>Formato narrador:</b> Seu Tião narra em off; no vídeo ele atua de boca fechada. Receita completa no "
                  "vídeo. CTA = curtir e seguir. Só sons do que se vê; transições mínimas (corte no gesto; uma fusão na "
-                 "troca de cenário).")),
+                 "troca de cenário)."))),
          Spacer(1, 3 * mm), P("Roteiro da narração (voz Iapetus, conferida)", "h2"),
          tabela([["#", "Sobre o plano", "Texto", "Duração"]] +
                 [[str(i), cid, escape(t), f"{d:.1f} s" if d else "—"] for i, (cid, t, d) in enumerate(falas, 1)] +
                 [["", "", "<b>Total de voz</b>", f"<b>{total_voz:.1f} s</b>"]],
                 [8 * mm, 22 * mm, LARG - 52 * mm, 22 * mm]),
          Spacer(1, 3 * mm), P("Receita (como aparece na tela)", "h2"),
-         P(" → ".join(escape(x["texto"]) for x in p.get("tela", []) if x["tipo"] == "etiqueta")),
+         P(escape(p["receita"]) if p.get("receita") else " → ".join(escape(x["texto"]) for x in p.get("tela", []) if x["tipo"] == "etiqueta")),
          Spacer(1, 3 * mm), P("Cenários e continuidade", "h2"),
+         tabela([["Bloco", "Cenário", "Continuidade"]] + doc["continuidade"], [26 * mm, 42 * mm, LARG - 68 * mm]) if doc.get("continuidade") else
          tabela([["Bloco", "Cenário", "Continuidade"],
                  ["Gancho", "Bancada da janela (13)", "Caneca branca de borda azul à direita da chaleira; contraluz da janela"],
                  ["Receita", "Fogão a lenha (08)", "Panelinha esmaltada sempre no centro do fogão; fogo aceso; luz da esquerda"],
@@ -344,15 +354,15 @@ def biblia_video(post):
     t.setStyle(TableStyle([("ALIGN", (0, 0), (-1, -1), "CENTER"), ("VALIGN", (0, 0), (-1, -1), "TOP")]))
     h += [t, PageBreak(), P("Tela, som e transições", "h1"),
           tabela([["Plano", "Texto na tela", "Tipo"]] +
-                 [[x["clipe"], escape(x["texto"]), x["tipo"]] for x in p.get("tela", [])], [20 * mm, LARG - 50 * mm, 30 * mm]),
+                 [[x.get("clipe", f"{x['t']:.1f} s" if x.get("t") else "montagem"), escape(x["texto"]), x["tipo"]] for x in p.get("tela", [])], [20 * mm, LARG - 50 * mm, 30 * mm]),
           Spacer(1, 3 * mm),
-          P("<b>Som:</b> só diegético, no quadro do gesto (medido nos clipes): chá caindo na caneca, fogo de lenha (ambiente "
+          P(doc["som"]) if doc.get("som") else P("<b>Som:</b> só diegético, no quadro do gesto (medido nos clipes): chá caindo na caneca, fogo de lenha (ambiente "
             "contínuo na cozinha), lenha entrando, água na panelinha, canela caindo, cravos, fervura, colher de pau, faca na "
             "laranja, tampa, chá no coador, gole, passarinhos (ambiente da varanda). Trilha de viola bem baixa (−28 dB). "
             "<b>Sem</b> pop, ding, whoosh."),
-          P("<b>Transições:</b> corte seco no gesto dentro da cozinha; <b>uma fusão de 0,4 s</b> na troca cozinha → varanda "
+          P(doc["transicoes"]) if doc.get("transicoes") else P("<b>Transições:</b> corte seco no gesto dentro da cozinha; <b>uma fusão de 0,4 s</b> na troca cozinha → varanda "
             "(passagem do tempo do \"abafa dez minutos\"); fim em loop na caneca fumegando (I10 → volta ao C1)."),
-          P("<b>Ritmo:</b> planos de 2–4 s; a narração corre contínua por cima e atravessa os cortes."),
+          P(doc.get("ritmo", "<b>Ritmo:</b> planos de 2–4 s; a narração corre contínua por cima e atravessa os cortes.")),
           Spacer(1, 3 * mm), P("Legenda do post", "h2"), caixa(P(escape("".join(ch for ch in p.get("legenda_post", "") if ord(ch) < 0x2190 or ch == "❤")).replace("\n", "<br/>")))]
     montar(SAIDA / f"Seu-Tiao_Biblia-Video_{post.name}.pdf", f"Bíblia do vídeo · {post.name}", h)
 

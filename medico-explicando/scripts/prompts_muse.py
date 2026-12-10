@@ -65,7 +65,14 @@ def clipes(post):
                    f"same objects. Photorealistic UGC smartphone video, natural light, vertical 9:16. Duration: {n} seconds "
                    "(max 10). NO PEOPLE in frame. No subtitles, no on-screen text, no logos, no readable labels, no music. "
                    "Smooth continuous motion from the first frame, no sudden camera jumps; keep the last 0.5 second nearly still."]
-        lista.append(dict(id=c["id"], n=n, plano=c.get("plano", "?"), anexos=anexos, fala=fala, dur_fala=d,
+        elif "No face" in acao or c.get("sem_rosto"):  # POV / detalhe: só as mãos dele (estilo apresentador + POV)
+            cab = [cab[0], "The video starts EXACTLY on the first attached image (start frame): same framing, same light, "
+                   f"same objects, same hands. Photorealistic UGC smartphone video, natural light, vertical 9:16. Duration: {n} seconds "
+                   "(max 10). ONLY HIS HANDS AND FOREARMS in frame: strong sun-tanned hands, silver ring on the right hand, rolled "
+                   "light-blue denim sleeves. NO FACE, no head, no hat. No subtitles, no on-screen text, no logos, no readable labels, "
+                   "no music. Every object stays where it is in the start frame unless the hands move it. Smooth continuous motion from "
+                   "the first frame, no sudden camera jumps; keep the last 0.5 second nearly still."]
+        lista.append(dict(id=c["id"], grupo=c.get("grupo"), n=n, plano=c.get("plano", "?"), anexos=anexos, fala=fala, dur_fala=d,
                           medida=bool(c.get("fala")) and c["fala"]["id"] in durs, boca=fim, resumo=c.get("resumo", ""),
                           prompt="\n".join(cab) + "\n\n" + acao, quadro=qd if qd.exists() else None,
                           narrador=narrador, plano_nome=c.get("plano", "?")))
@@ -78,7 +85,11 @@ def main(post):
     out = [f"# Muse — {p['tema']} (palavra: {p['palavra']})", "",
            "Cada prompt abaixo já vem completo (bloco fixo + cena): copiar o bloco inteiro. "
            "Entregar como M1.mp4, M2.mp4… em `cenas/`.", "", "## Bloco fixo", "", "```", fixo, "```", ""]
+    grupo = None
     for c in lista:
+        if c.get("grupo") and c["grupo"] != grupo:
+            grupo = c["grupo"]
+            out += [f"# Grupo {grupo} — {p.get('grupos', {}).get(grupo, '')}", ""]
         if c["narrador"]:
             linha_fala = (f"*Narração por cima (não é dublagem):* \"{c['fala']}\"" if c["fala"] else "*Plano de apoio, sem narração própria.*")
         elif c["fala"]:

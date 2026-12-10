@@ -1,105 +1,121 @@
 {
- "_sobre": "Folha de referência do Seu Tião. Gerar na ordem: 01 primeiro (sem anexo); os outros usam 01 (e 02) como referência via images/edits. Rodar: python3 scripts/biblia_imagens.py",
- "ancora": "Seu Tião: Brazilian countryside man, 62 years old but looks younger, very fit and athletic for his age (broad shoulders, defined chest and arms, firm abdomen, upright posture), warm sun-tanned light-brown skin with sun lines, short salt-and-pepper hair, neat short white-and-gray beard and mustache, bright brown eyes with laugh lines, confident playful smile. Signature outfit: worn natural straw hat with a thin black band, light-blue faded denim work shirt worn fully unbuttoned and open (chest and abs visible), sleeves rolled to the elbows, faded blue jeans, brown leather belt with a simple oval buckle. Silver ring on his right hand. Photorealistic, natural light, shot on a smartphone. No text, no logos, no flags, no watermark.",
- "imagens": [
-  {
-   "id": "01_rosto_base",
-   "proporcao": "1:1",
-   "refs": [],
-   "prompt": "Head-and-shoulders portrait, facing the camera straight on, neutral warm light-gray studio background, soft daylight from the left, friendly closed-mouth smile. Master identity reference: sharp detail on face, beard, hat and open shirt."
-  },
-  {
-   "id": "02_corpo_figurino",
-   "proporcao": "16:9",
-   "refs": [
-    "01_rosto_base"
-   ],
-   "prompt": "Character turnaround of the SAME man, full body, four poses side by side on a plain light-gray background: front, three-quarter left, profile right, back. Same straw hat, open denim shirt, jeans, belt and brown leather leather work boots in all four. Even soft light."
-  },
-  {
-   "id": "03_expressoes",
-   "proporcao": "1:1",
-   "refs": [
-    "01_rosto_base"
-   ],
-   "prompt": "Expression sheet of the SAME man, 3x2 grid of head-and-shoulders shots on a plain light-gray background, same hat and shirt in all: (1) warm closed smile, (2) explaining while talking, mouth open, one hand raised, (3) confidential secret, leaning in, finger near lips, (4) mischievous wink with half smile, (5) surprised, eyebrows up, (6) proud big laugh."
-  },
-  {
-   "id": "04_maos",
-   "proporcao": "1:1",
-   "refs": [
-    "01_rosto_base"
-   ],
-   "prompt": "Close-up of the SAME man's hands over a light weathered wooden table: strong hands with short clean nails, silver ring on the right hand, rolled light-blue denim sleeves visible at the wrists. Left image half: right hand pouring water from a clay water jug (moringa) into a tall glass. Right image half: both hands holding a cinnamon stick and a small honey jar. Natural daylight."
-  },
-  {
-   "id": "05_plano_padrao",
-   "proporcao": "9:16",
-   "refs": [
-    "01_rosto_base",
-    "02_corpo_figurino",
-    "06_cenario_varanda"
-   ],
-   "prompt": "Vertical smartphone UGC framing: the SAME man stands behind the rustic light wooden farm table outdoors, framed from the waist up, face in the upper third, looking into the lens with a playful smile. On the table in front of him: a glass blender with metal base on the right, a tall glass, a round wooden cutting board, a clay water jug (moringa). Morning sun from the left."
-  },
-  {
-   "id": "06_cenario_varanda",
-   "proporcao": "9:16",
-   "refs": [],
-   "prompt": "Empty scene, no people. Outdoor scene at a small Brazilian countryside farm (sítio): rustic light weathered wooden table in the foreground, an old wooden storage shed (paiol) and wooden fence behind, wildflowers and green grass, softly blurred background. Morning sunlight from the left. Vertical smartphone photo, eye level at table height."
-  },
-  {
-   "id": "07_cenario_cima",
-   "proporcao": "9:16",
-   "refs": [
-    "06_cenario_varanda"
-   ],
-   "prompt": "STRICT TOP-DOWN FLAT LAY, camera pointing straight down at 90 degrees from directly above the table, no horizon, no sky, no background visible: only the weathered light wooden tabletop filling the whole frame. On it, seen from above: a glass blender with metal base (top of the jar seen as a circle), a tall empty glass, a round wooden cutting board, a wooden-handled knife, a clay water jug, a red plaid cloth. Morning sunlight from the left casting soft shadows to the right. No people. Vertical 9:16."
-  },
-  {
-   "id": "08_cenario_fogao",
-   "proporcao": "9:16",
-   "refs": [],
-   "prompt": "Empty scene, no people. Rustic Brazilian countryside farm (sítio) kitchen with a lit wood-burning stove in the background, clay and cast-iron pots, a braid of garlic hanging, a white enamel kettle, a wooden table in the foreground, late-afternoon warm light from a window on the left and the soft glow of the fire. Vertical smartphone photo."
-  },
-  {
-   "id": "09_cenario_horta",
-   "proporcao": "9:16",
-   "refs": [],
-   "prompt": "Empty scene, no people. Backyard vegetable garden of a Brazilian countryside farm (sítio): raised beds with greens, a lime tree, a banana tree in the background, a few chickens far away, morning sun from the left. Vertical smartphone photo."
-  },
-  {
-   "id": "10_retrato_perfil",
-   "proporcao": "1:1",
-   "refs": [
-    "01_rosto_base",
-    "06_cenario_varanda"
-   ],
-   "prompt": "Instagram profile photo: the SAME man at the farm table, chest-up, holding a tall glass of red beet juice, big warm smile, looking at the camera. Background softly blurred. Center the face for a circular crop."
-  },
-  {
-   "id": "11_cenario_varanda_banco",
-   "proporcao": "9:16",
-   "refs": [
-    "06_cenario_varanda"
-   ],
-   "prompt": "Same farm as the reference image. The covered front porch of a simple whitewashed Brazilian countryside farmhouse with blue wooden window frames: a long rustic wooden bench against the wall, a striped cotton hammock hanging at one end, clay pots with green plants and red geraniums, a small low wooden side table. Beyond the porch railing, a green pasture and soft hills, morning sun from the left. No people. Photorealistic, smartphone photo, vertical 9:16."
-  },
-  {
-   "id": "12_objetos_cha",
-   "proporcao": "9:16",
-   "refs": [
-    "08_cenario_fogao"
-   ],
-   "prompt": "Still life on a weathered wooden kitchen counter, warm morning window light from the left: an old black cast-iron kettle, a white enamel mug with a blue rim, a small white enamel saucepan with lid, a cloth coffee strainer on a wooden stand (coador de pano), three cinnamon sticks, a small wooden bowl with whole cloves, one ripe orange and a long spiral strip of orange peel, a clay water jug. Everything clearly visible, no labels, no text. Photorealistic, vertical 9:16."
-  },
-  {
-   "id": "13_cenario_bancada_janela",
-   "proporcao": "9:16",
-   "refs": [
-    "08_cenario_fogao"
-   ],
-   "prompt": "Same farm kitchen as the reference image, another angle: a rustic wooden work counter under an open wooden window, the lit wood-burning stove visible on the right side of the frame, garlic braid and hanging herbs, morning sun entering from the window on the left making visible light rays in a little smoke. No people. Photorealistic, smartphone photo, vertical 9:16."
-  }
- ]
+  "_sobre": "Folha de referência do Seu Tião. Gerar na ordem: 01 primeiro (sem anexo); os outros usam 01 (e 02) como referência via images/edits. Rodar: python3 scripts/biblia_imagens.py",
+  "ancora": "Seu Tião: Brazilian countryside man, 62 years old but looks younger, very fit and athletic for his age (broad shoulders, defined chest and arms, firm abdomen, upright posture), warm sun-tanned light-brown skin with sun lines, short salt-and-pepper hair, neat short white-and-gray beard and mustache, bright brown eyes with laugh lines, confident playful smile. Signature outfit: worn natural straw hat with a thin black band, light-blue faded denim work shirt worn fully unbuttoned and open (chest and abs visible), sleeves rolled to the elbows, faded blue jeans, brown leather belt with a simple oval buckle. Silver ring on his right hand. Photorealistic, natural light, shot on a smartphone. No text, no logos, no flags, no watermark.",
+  "imagens": [
+    {
+      "id": "01_rosto_base",
+      "proporcao": "1:1",
+      "refs": [],
+      "prompt": "Head-and-shoulders portrait, facing the camera straight on, neutral warm light-gray studio background, soft daylight from the left, friendly closed-mouth smile. Master identity reference: sharp detail on face, beard, hat and open shirt."
+    },
+    {
+      "id": "02_corpo_figurino",
+      "proporcao": "16:9",
+      "refs": [
+        "01_rosto_base"
+      ],
+      "prompt": "Character turnaround of the SAME man, full body, four poses side by side on a plain light-gray background: front, three-quarter left, profile right, back. Same straw hat, open denim shirt, jeans, belt and brown leather leather work boots in all four. Even soft light."
+    },
+    {
+      "id": "03_expressoes",
+      "proporcao": "1:1",
+      "refs": [
+        "01_rosto_base"
+      ],
+      "prompt": "Expression sheet of the SAME man, 3x2 grid of head-and-shoulders shots on a plain light-gray background, same hat and shirt in all: (1) warm closed smile, (2) explaining while talking, mouth open, one hand raised, (3) confidential secret, leaning in, finger near lips, (4) mischievous wink with half smile, (5) surprised, eyebrows up, (6) proud big laugh."
+    },
+    {
+      "id": "04_maos",
+      "proporcao": "1:1",
+      "refs": [
+        "01_rosto_base"
+      ],
+      "prompt": "Close-up of the SAME man's hands over a light weathered wooden table: strong hands with short clean nails, silver ring on the right hand, rolled light-blue denim sleeves visible at the wrists. Left image half: right hand pouring water from a clay water jug (moringa) into a tall glass. Right image half: both hands holding a cinnamon stick and a small honey jar. Natural daylight."
+    },
+    {
+      "id": "05_plano_padrao",
+      "proporcao": "9:16",
+      "refs": [
+        "01_rosto_base",
+        "02_corpo_figurino",
+        "06_cenario_varanda"
+      ],
+      "prompt": "Vertical smartphone UGC framing: the SAME man stands behind the rustic light wooden farm table outdoors, framed from the waist up, face in the upper third, looking into the lens with a playful smile. On the table in front of him: a glass blender with metal base on the right, a tall glass, a round wooden cutting board, a clay water jug (moringa). Morning sun from the left."
+    },
+    {
+      "id": "06_cenario_varanda",
+      "proporcao": "9:16",
+      "refs": [],
+      "prompt": "Empty scene, no people. Outdoor scene at a small Brazilian countryside farm (sítio): rustic light weathered wooden table in the foreground, an old wooden storage shed (paiol) and wooden fence behind, wildflowers and green grass, softly blurred background. Morning sunlight from the left. Vertical smartphone photo, eye level at table height."
+    },
+    {
+      "id": "07_cenario_cima",
+      "proporcao": "9:16",
+      "refs": [
+        "06_cenario_varanda"
+      ],
+      "prompt": "STRICT TOP-DOWN FLAT LAY, camera pointing straight down at 90 degrees from directly above the table, no horizon, no sky, no background visible: only the weathered light wooden tabletop filling the whole frame. On it, seen from above: a glass blender with metal base (top of the jar seen as a circle), a tall empty glass, a round wooden cutting board, a wooden-handled knife, a clay water jug, a red plaid cloth. Morning sunlight from the left casting soft shadows to the right. No people. Vertical 9:16."
+    },
+    {
+      "id": "08_cenario_fogao",
+      "proporcao": "9:16",
+      "refs": [],
+      "prompt": "Empty scene, no people. Rustic Brazilian countryside farm (sítio) kitchen with a lit wood-burning stove in the background, clay and cast-iron pots, a braid of garlic hanging, a white enamel kettle, a wooden table in the foreground, late-afternoon warm light from a window on the left and the soft glow of the fire. Vertical smartphone photo."
+    },
+    {
+      "id": "09_cenario_horta",
+      "proporcao": "9:16",
+      "refs": [],
+      "prompt": "Empty scene, no people. Backyard vegetable garden of a Brazilian countryside farm (sítio): raised beds with greens, a lime tree, a banana tree in the background, a few chickens far away, morning sun from the left. Vertical smartphone photo."
+    },
+    {
+      "id": "10_retrato_perfil",
+      "proporcao": "1:1",
+      "refs": [
+        "01_rosto_base",
+        "06_cenario_varanda"
+      ],
+      "prompt": "Instagram profile photo: the SAME man at the farm table, chest-up, holding a tall glass of red beet juice, big warm smile, looking at the camera. Background softly blurred. Center the face for a circular crop."
+    },
+    {
+      "id": "11_cenario_varanda_banco",
+      "proporcao": "9:16",
+      "refs": [
+        "06_cenario_varanda"
+      ],
+      "prompt": "Same farm as the reference image. The covered front porch of a simple whitewashed Brazilian countryside farmhouse with blue wooden window frames: a long rustic wooden bench against the wall, a striped cotton hammock hanging at one end, clay pots with green plants and red geraniums, a small low wooden side table. Beyond the porch railing, a green pasture and soft hills, morning sun from the left. No people. Photorealistic, smartphone photo, vertical 9:16."
+    },
+    {
+      "id": "12_objetos_cha",
+      "proporcao": "9:16",
+      "refs": [
+        "08_cenario_fogao"
+      ],
+      "prompt": "Still life on a weathered wooden kitchen counter, warm morning window light from the left: an old black cast-iron kettle, a white enamel mug with a blue rim, a small white enamel saucepan with lid, a cloth coffee strainer on a wooden stand (coador de pano), three cinnamon sticks, a small wooden bowl with whole cloves, one ripe orange and a long spiral strip of orange peel, a clay water jug. Everything clearly visible, no labels, no text. Photorealistic, vertical 9:16."
+    },
+    {
+      "id": "13_cenario_bancada_janela",
+      "proporcao": "9:16",
+      "refs": [
+        "08_cenario_fogao"
+      ],
+      "prompt": "Same farm kitchen as the reference image, another angle: a rustic wooden work counter under an open wooden window, the lit wood-burning stove visible on the right side of the frame, garlic braid and hanging herbs, morning sun entering from the window on the left making visible light rays in a little smoke. No people. Photorealistic, smartphone photo, vertical 9:16."
+    },
+    {
+      "id": "14_cenario_cozinha_mesa",
+      "proporcao": "9:16",
+      "refs": [
+        "08_cenario_fogao"
+      ],
+      "prompt": "Empty scene, no people. Simple Brazilian farmhouse kitchen seen straight from the front at seated eye level, like a smartphone propped on the table: a sturdy light wooden table in the foreground, behind it a whitewashed wall with light-green wooden cabinets, a clay water filter (filtro de barro) on a wooden shelf, an enamel sink with a checkered cloth, the wood-burning stove with a black kettle at the right edge, a small window with soft morning light from the left. On the left side of the table: a glass blender with metal base, a red beet, carrots and oranges in a wooden bowl. Clean, lived-in, cozy. Vertical smartphone photo."
+    },
+    {
+      "id": "15_cenario_mesa_cima",
+      "proporcao": "9:16",
+      "refs": [
+        "07_cenario_cima"
+      ],
+      "prompt": "STRICT TOP-DOWN view, camera pointing straight down from a person's eye height above the light weathered wooden kitchen table, the bottom edge of the frame is the table edge closest to the viewer (POV of someone standing at the table). On the table, seen from above: on the left a glass blender jar with metal base (empty, lid beside it), in the center a round wooden cutting board with half a red beet (cut side up), one peeled carrot and a wooden-handled knife, on the right two oranges cut in halves, a fresh ginger root, a glass jug of iced water with ice cubes, a tall empty glass, a folded red plaid cloth. A strip of terracotta floor tiles visible at the top edge. Morning sunlight from the left casting soft shadows to the right. No people. Vertical 9:16."
+    }
+  ]
 }
