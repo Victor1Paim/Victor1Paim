@@ -46,6 +46,14 @@ stay in the same hand. Start with 1 second almost still and keep the last 0.5 se
 - Clipe sem fala: `mouth closed` (evita boca mexendo sem voz).
 - Tolerância de encaixe ±0,2 s. Se a boca parar antes da voz: cortar para o plano das mãos (M3) e deixar a voz seguir em off.
 
+### Aprendido no post 01 (clipes reais)
+
+- O Muse **abre o clipe no quadro do 05_plano_padrao** e a câmera "entra" na cena no 1º segundo (às vezes 1,5 s):
+  o corte de entrada é por clipe (`corte` no post.json), conferido nos quadros.
+- A boca **não segue** o tempo pedido no prompt (ex.: M5 pedia 1,0–6,2 s e falou ~3,0–5,0 s). Depois de receber os
+  clipes: `python3 scripts/boca.py posts/<post>` (MediaPipe, grátis) + quadros a 4 fps, e ajustar `atraso` da voz.
+- Clipe pedido com 6–7 s pode voltar com 10 s: sem problema, o `usar` limita.
+
 ## 4. Planos-modelo
 
 | Código | Uso | Comando (depois do bloco fixo) |

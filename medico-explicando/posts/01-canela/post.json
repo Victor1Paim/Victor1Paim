@@ -9,17 +9,18 @@
    "plano": "G1",
    "cena": "06_cenario_varanda",
    "dur": 6,
-   "usar": 3.2,
+   "usar": 3.4,
    "acao": "Medium shot at the rustic light wooden farm table. On the table stands a small human-shaped figure about 30 cm tall entirely covered in white sugar crystals. He slowly sprinkles cinnamon powder from a spoon over the figure; where the cinnamon lands, the sugar crystals visibly melt and slide off in a soft cascade. He watches with a raised eyebrow and a half smile. Static camera.",
    "tela": [
     {
      "texto": "ilustração",
      "em": 0,
-     "dur": 3.2,
+     "dur": 3.4,
      "tipo": "selo"
     }
    ],
-   "resumo": "Gancho sem fala: boneco de açúcar na mesa; ele polvilha canela e o açúcar derrete e escorre. Sobrancelha erguida."
+   "resumo": "Gancho sem fala: boneco de açúcar na mesa; ele polvilha canela e o açúcar derrete e escorre. Sobrancelha erguida.",
+   "corte": 1.2
   },
   {
    "id": "M2",
@@ -32,12 +33,15 @@
    "tela": [
     {
      "texto": "AÇÚCAR",
-     "em": 0.6,
+     "em": 0.9,
      "dur": 1.6,
      "tipo": "gigante"
     }
    ],
-   "resumo": "Promessa: olha na lente e fala; boneco meio limpo ao lado; termina com sorriso orgulhoso."
+   "resumo": "Promessa: olha na lente e fala; boneco meio limpo ao lado; termina com sorriso orgulhoso.",
+   "corte": 1.5,
+   "atraso": 0.05,
+   "usar": 5.3
   },
   {
    "id": "M3",
@@ -47,7 +51,10 @@
     "texto": "Um pau de canela, que é conhecida por ajudar."
    },
    "acao": "Medium shot, he picks up one cinnamon stick, shows it to the camera and {fala}, then drops it into a tall glass of warm water on the right side of the table.",
-   "resumo": "Receita (rosto): pega um pau de canela, mostra para a câmera falando e solta no copo de água morna à direita."
+   "resumo": "Receita (rosto): pega um pau de canela, mostra para a câmera falando e solta no copo de água morna à direita.",
+   "corte": 1.0,
+   "atraso": 0.2,
+   "usar": 4.2
   },
   {
    "id": "M3b",
@@ -63,7 +70,10 @@
     "texto": "Três cravinhos, pro sabor. E água morna."
    },
    "acao": "Top-down shot of the rustic farm table (07_cenario_cima): his hands drop three cloves into the tall glass, then pour warm water from a clay water jug. Steady, unhurried. No face. His voice is heard off-screen, mouth not visible; the action lasts about {fala_dur} seconds.",
-   "resumo": "Receita (de cima): só as mãos põem três cravos no copo e despejam água da moringa. Voz em off, sem rosto."
+   "resumo": "Receita (de cima): só as mãos põem três cravos no copo e despejam água da moringa. Voz em off, sem rosto.",
+   "corte": 1.0,
+   "atraso": 0.1,
+   "usar": 5.0
   },
   {
    "id": "M4",
@@ -73,7 +83,10 @@
     "texto": "E isso aqui... ninguém te conta. Uma colherzinha de mel, só uma."
    },
    "acao": "Medium close-up, he looks left and right as if someone could hear, leans in holding a small honey jar and {fala}; then he drips one small spoon of honey into the glass and winks.",
-   "resumo": "Segredo: olha para os lados, inclina para a câmera com o pote de mel, fala baixo, pinga uma colher e pisca."
+   "resumo": "Segredo: olha para os lados, inclina para a câmera com o pote de mel, fala baixo, pinga uma colher e pisca.",
+   "corte": 1.2,
+   "atraso": 0.5,
+   "usar": 8.2
   },
   {
    "id": "M5",
@@ -86,12 +99,15 @@
    "tela": [
     {
      "texto": "CANELA",
-     "em": 0.2,
-     "dur": 4.0,
+     "em": 2.3,
+     "dur": 5.0,
      "tipo": "cta"
     }
    ],
-   "resumo": "CTA: ajeita a aba do chapéu com dois dedos, sorri e fala com gesto de \"vem cá\"."
+   "resumo": "CTA: ajeita a aba do chapéu com dois dedos, sorri e fala com gesto de \"vem cá\".",
+   "corte": 0.5,
+   "atraso": 2.1,
+   "usar": 7.5
   }
  ],
  "sfx": [
@@ -108,7 +124,7 @@
    "texto": "sugar crystals sliding and crackling softly, sparkly glassy trickle",
    "dur": 2.0,
    "clipe": "M1",
-   "em": 1.2,
+   "em": 1.0,
    "db": -12
   },
   {
@@ -116,7 +132,7 @@
    "texto": "short soft cartoon pop",
    "dur": 0.5,
    "clipe": "M2",
-   "em": 0.6,
+   "em": 0.9,
    "db": -14
   },
   {
@@ -124,7 +140,7 @@
    "texto": "small wooden stick dropped into a glass of water, light plop",
    "dur": 1.0,
    "clipe": "M3",
-   "em": 1.2,
+   "em": 3.5,
    "db": -12
   },
   {
@@ -140,16 +156,32 @@
    "texto": "hand brushing the brim of a straw hat, soft dry straw rustle",
    "dur": 1.0,
    "clipe": "M5",
-   "em": 0.0,
+   "em": 0.1,
    "db": -9
   },
   {
    "nome": "agua-despejada",
    "texto": "warm water poured from a clay jug into a glass, gentle splash",
-   "dur": 2.0,
+   "dur": 3.0,
    "clipe": "M3b",
-   "em": 1.0,
+   "em": 2.4,
    "db": -12
+  },
+  {
+   "nome": "cravos-no-copo",
+   "texto": "three small dry cloves dropped into an empty glass, tiny light clinks",
+   "dur": 1.0,
+   "clipe": "M3b",
+   "em": 0.4,
+   "db": -12
+  },
+  {
+   "nome": "mel-escorrendo",
+   "texto": "thick honey dripping slowly from a clay jar into a glass of water, soft sticky drip",
+   "dur": 1.5,
+   "clipe": "M4",
+   "em": 5.3,
+   "db": -13
   }
  ],
  "trilha": {
@@ -158,5 +190,6 @@
   "dur": 30,
   "db": -27
  },
- "legenda_post": "A água que meu avô tomava cedinho no sítio 🌾 Canela, cravo e um segredo no fim. Salva pra não esquecer e manda pra quem cuida do açúcar.\n\nDica de tradição, não substitui orientação médica. Quem tem diabetes ou toma remédio, segue o seu médico.\nPersonagem virtual · conteúdo informativo.\n\n#receitasdositio #receitacaseira #canela #saudenatural #seutiao"
+ "legenda_post": "A água que meu avô tomava cedinho no sítio 🌾 Canela, cravo e um segredo no fim. Salva pra não esquecer e manda pra quem cuida do açúcar.\n\nDica de tradição, não substitui orientação médica. Quem tem diabetes ou toma remédio, segue o seu médico.\nPersonagem virtual · conteúdo informativo.\n\n#receitasdositio #receitacaseira #canela #saudenatural #seutiao",
+ "_ajuste_muse": "Cortes e atrasos medidos nos clipes reais (scripts/boca.py + quadros): a boca do Muse não segue o tempo pedido."
 }

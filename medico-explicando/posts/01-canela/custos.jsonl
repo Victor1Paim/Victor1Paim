@@ -7,3 +7,13 @@
 {"quando": "2026-12-10T02:46:29", "etapa": "voz", "modelo": "gemini-3.8-flash-tts", "tokens": {"entrada_texto": 22, "saida_audio": 115}, "usd": 0.001046}
 {"quando": "2026-12-10T02:47:25", "etapa": "voz", "modelo": "gemini-3.8-flash-tts", "tokens": {"entrada_texto": 12, "saida_audio": 73}, "usd": 0.000663}
 {"quando": "2026-12-10T02:47:39", "etapa": "voz", "modelo": "gemini-3.8-flash-tts", "tokens": {"entrada_texto": 14, "saida_audio": 93}, "usd": 0.000844}
+{"quando": "2026-12-10T03:10:21", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 1.5}, "usd": 0.0135}
+{"quando": "2026-12-10T03:10:23", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 2.0}, "usd": 0.018}
+{"quando": "2026-12-10T03:10:24", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 0.5}, "usd": 0.0045}
+{"quando": "2026-12-10T03:10:26", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 1.0}, "usd": 0.009}
+{"quando": "2026-12-10T03:10:28", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 1.0}, "usd": 0.009}
+{"quando": "2026-12-10T03:10:30", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 1.0}, "usd": 0.009}
+{"quando": "2026-12-10T03:10:31", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 3.0}, "usd": 0.027}
+{"quando": "2026-12-10T03:10:33", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 1.0}, "usd": 0.009}
+{"quando": "2026-12-10T03:10:35", "etapa": "sfx", "modelo": "elevenlabs-sound", "tokens": {"segundos": 1.5}, "usd": 0.0135}
+{"quando": "2026-12-10T03:10:40", "etapa": "sfx", "modelo": "elevenlabs-music", "tokens": {"segundos": 30.0}, "usd": 0.39999}

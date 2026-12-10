@@ -5,3 +5,4 @@ persona/teste-voz/
 .env
 .cache-npm/
 posts/*/video/
+.cache/
