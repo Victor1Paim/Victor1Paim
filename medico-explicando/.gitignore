@@ -3,3 +3,5 @@ posts/*/audio/*.wav
 posts/*/final*.mp4
 persona/teste-voz/
 .env
+.cache-npm/
+posts/*/video/

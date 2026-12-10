@@ -43,6 +43,16 @@ def main(post):
     post = Path(post).resolve()
     p = json.loads((post / "post.json").read_text(encoding="utf-8"))
     durs = json.loads((post / "audio" / "duracoes.json").read_text()) if (post / "audio" / "duracoes.json").exists() else {}
+    # conferência obrigatória ANTES de montar: toda fala sem tique/corte e com as palavras certas
+    import conferir_audio as ca
+    ruins = []
+    for c in p["clipes"]:
+        if c.get("fala"):
+            ok, probs, pct, _ = ca.conferir(post / "audio" / f"{c['fala']['id']}.wav", c["fala"]["texto"], p.get("idioma", "pt"))
+            if not ok:
+                ruins.append(f"{c['fala']['id']}: " + "; ".join(probs))
+    if ruins and "--forcar" not in sys.argv:
+        sys.exit("Falas reprovadas (regere com voz.py gerar --so <id>):\n  " + "\n  ".join(ruins))
     tmp = Path(tempfile.mkdtemp())
     partes, inicio, t = [], {}, 0.0
     vozes, telas = [], []
@@ -129,14 +139,16 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         fl.append(f"[{n}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.3f},volume={tr.get('db', -27)}dB,"
                   f"afade=t=in:d=0.4,afade=t=out:st={max(0, total - 0.8):.3f}:d=0.8[tr]"); labs.append("[tr]")
     fontes = PROJ / "assets" / "fontes"
-    filt = ";".join(fl + [f"{''.join(labs)}amix=inputs={len(labs)}:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000[a]",
+    filt = ";".join(fl + [f"{''.join(labs)}amix=inputs={len(labs)}:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000,alimiter=limit=0.84:level=false[a]",
                           f"[0:v]subtitles={tmp / 'leg.ass'}:fontsdir={fontes}[vo]"])
     final = post / "final.mp4"
     run(*ins, "-filter_complex", filt, "-map", "[vo]", "-map", "[a]", "-c:v", "libx264", "-crf", "17", "-preset", "slow",
         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", "-t", f"{total:.3f}", str(final))
     run("-ss", str(min(1.0, total / 3)), "-i", str(final), "-frames:v", "1", "-q:v", "2", str(post / "capa.jpg"))
+    ok, probs, _, _ = ca.conferir(final, final=True)
     print(f"ok {final} {total:.1f}s, {len(pal)} palavras")
+    print("Conferência do vídeo final:", "APROVADO (sem tique/corte)" if ok else "REPROVADO: " + "; ".join(probs))
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1])  # --forcar monta mesmo com fala reprovada (só para teste)

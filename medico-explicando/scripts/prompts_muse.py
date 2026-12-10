@@ -6,6 +6,7 @@ calculados pela duração real da fala (rodar depois do voz.py gerar).
 
 No post.json, a "acao" do clipe usa {fala} onde entra o trecho de fala, ex.:
   "Medium shot behind the counter, he looks into the lens and {fala}; then a proud smile."
+Voz em off (plano sem rosto, ex.: de cima): use {fala_dur} em vez de {fala} — vira a duração da fala, sem boca.
 O {fala} vira: "talks to the camera from 1.0s to X.Xs (clear natural mouth movement, small nods, hand gestures),
 then stops talking, mouth closed". Clipe sem fala recebe "Mouth closed." no fim."""
 import json, math, re, sys
@@ -41,7 +42,7 @@ def main(post):
                 print(f"AVISO {c['id']}: fala de {d}s não cabe em {MAX}s; divida o clipe")
             trecho = (f"talks to the camera from 1.0s to {fim:.1f}s (clear natural mouth movement, small nods, hand "
                       f"gestures), then stops talking, mouth closed")
-            acao = acao.replace("{fala}", trecho)
+            acao = acao.replace("{fala}", trecho).replace("{fala_dur}", f"{d:.1f}")  # {fala_dur}: voz em off, sem boca
             origem = "medida" if fid in durs else "ESTIMADA (gere a voz antes)"
             linha_fala = f"*Fala ({d:.2f}s, {origem}):* \"{c['fala']['texto']}\""
         else:

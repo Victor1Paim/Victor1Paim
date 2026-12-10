@@ -1,0 +1,33 @@
+{
+ "vozes": {
+  "pt": "Iapetus"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "f1",
+   "lingua": "pt",
+   "texto": "Escuta aqui: no sítio, essa água é tradição pra quem cuida do açúcar."
+  },
+  {
+   "id": "f2",
+   "lingua": "pt",
+   "texto": "Um pau de canela, que é conhecida por ajudar."
+  },
+  {
+   "id": "f2b",
+   "lingua": "pt",
+   "texto": "Três cravinhos, pro sabor. E água morna."
+  },
+  {
+   "id": "f3",
+   "lingua": "pt",
+   "texto": "E isso aqui... ninguém te conta. Uma colherzinha de mel, só uma."
+  },
+  {
+   "id": "f4",
+   "lingua": "pt",
+   "texto": "Comenta CANELA que eu te mando a receita completa. E segue, que amanhã tem mais."
+  }
+ ]
+}

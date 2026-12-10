@@ -42,9 +42,24 @@
    "plano": "R1",
    "fala": {
     "id": "f2",
-    "texto": "Um pau de canela, que é conhecida por ajudar. Três cravinhos, pro sabor. E água morna."
+    "texto": "Um pau de canela, que é conhecida por ajudar."
    },
-   "acao": "Medium shot, he drops one cinnamon stick into a tall glass of warm water, then three cloves, showing each one to the camera first, while he {fala}."
+   "acao": "Medium shot, he picks up one cinnamon stick, shows it to the camera and {fala}, then drops it into a tall glass of warm water on the right side of the table."
+  },
+  {
+   "id": "M3b",
+   "plano": "R2",
+   "cena": "07_cenario_cima",
+   "anexos": [
+    "01_rosto_base",
+    "04_maos",
+    "07_cenario_cima"
+   ],
+   "fala": {
+    "id": "f2b",
+    "texto": "Três cravinhos, pro sabor. E água morna."
+   },
+   "acao": "Top-down shot of the rustic farm table (07_cenario_cima): his hands drop three cloves into the tall glass, then pour warm water from a clay water jug. Steady, unhurried. No face. His voice is heard off-screen, mouth not visible; the action lasts about {fala_dur} seconds."
   },
   {
    "id": "M4",
@@ -103,7 +118,7 @@
    "texto": "small wooden stick dropped into a glass of water, light plop",
    "dur": 1.0,
    "clipe": "M3",
-   "em": 0.2,
+   "em": 1.2,
    "db": -12
   },
   {
@@ -121,6 +136,14 @@
    "clipe": "M5",
    "em": 0.0,
    "db": -9
+  },
+  {
+   "nome": "agua-despejada",
+   "texto": "warm water poured from a clay jug into a glass, gentle splash",
+   "dur": 2.0,
+   "clipe": "M3b",
+   "em": 1.0,
+   "db": -12
   }
  ],
  "trilha": {

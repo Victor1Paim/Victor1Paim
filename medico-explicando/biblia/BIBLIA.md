@@ -1,4 +1,4 @@
-# Bíblia — Seu Tião | Receitas do Sítio (perfil Brasil, pt-BR)
+# Bíblia — Seu Tião | Receitas sem Sermão (perfil Brasil, pt-BR)
 
 > Projeto interno: **Médico Explicando** (formato em `../INICIALIZACAO_PROJETO.md`).
 > Público: **Brasil, 40+**. Tudo em português do Brasil.
@@ -20,8 +20,9 @@
 | Prova | O corpo: 62 anos, ombros largos, braços fortes, abdômen firme, postura reta, energia |
 | Personalidade | Confiante, brincalhão, maroto, carinhoso. Fala com o público como fala com o sobrinho |
 | O que nunca é | Médico, curandeiro, vendedor ansioso. Nunca dá bronca, nunca dá medo |
-| Nome de exibição | **Seu Tião \| Receitas do Sítio** (arrobas a checar: `@seutiao.receitas`, `@receitasdoseutiao`, `@seutiaodositio`) |
-| Bio (proposta) | `Seu Tião, 62 anos, criado no sítio 🌾` · `Receita simples que meu avô já fazia` · `Personagem virtual · conteúdo informativo` · `↓ Guia de receitas do sítio` |
+| Nome de exibição | **Seu Tião \| Receitas sem Sermão** — junta "Receitas do Sítio" com a marca **Saúde sem Sermão** (arrobas a checar: `@seutiao.semsermao`, `@seutiao.receitas`, `@receitasdoseutiao`) |
+| Assinatura | **"Saúde sem sermão."** — vem do canal Saúde sem Sermão: dica sem bronca, sem culpa, sem milagre. Aparece na bio, na capa e como bordão de fecho |
+| Bio (proposta) | `Seu Tião, 62 anos, criado no sítio 🌾` · `Receita do sítio, saúde sem sermão` · `Personagem virtual · conteúdo informativo` · `↓ Guia de receitas do sítio` |
 
 ## 2. Aparência (âncora para TODA geração)
 
@@ -38,6 +39,7 @@ brown leather belt with a simple oval buckle. Silver ring on his right hand. Pho
 a smartphone, vertical 9:16.
 ```
 
+- **Rosto aprovado:** `persona/referencias/01_rosto_base.png` (opção 1, 11/12/2026). Toda geração usa essa imagem como referência.
 - **Marca visual:** chapéu de palha + camisa jeans azul-clara aberta. Nunca trocar.
 - Alternativa se o alcance cair por "conteúdo sugestivo": camisa abotoada até a metade (registrar na seção 13).
 - Mãos grossas, unhas curtas e limpas, **anel de prata na mão direita** (detalhe de continuidade).
@@ -57,7 +59,7 @@ esmaltada, colher de pau, tábua redonda, faca de cabo de madeira, pano de prato
 
 - **Uma voz para a série inteira**, Gemini TTS em `pt-BR`. Candidatas para o teste:
   `Algenib` (rouca, madura), `Gacrux` (madura), `Charon` (calma), `Orus` (firme), `Iapetus` (clara).
-  Escolhida: **VOZ = ______** (gravar em `biblia/voz.json` depois do teste).
+  Escolhida: **VOZ = Iapetus** (`biblia/voz.json`, 11/12/2026).
 - Português do interior, simples, sem caricatura: "ó", "sô", "trem bom", "uai" (no máximo 1 por vídeo).
 - Frases curtas (4–9 palavras), 2,6–3 palavras/s. Fala que não cabe no clipe: **encurtar**, nunca acelerar.
 - Sem instrução de tom dentro do texto (o TTS lê em voz alta).
@@ -69,6 +71,7 @@ esmaltada, colher de pau, tábua redonda, faca de cabo de madeira, pano de prato
 | **"Escuta aqui..."** | Promessa (3–6 s) |
 | **"E isso aqui... ninguém te conta."** | Ingrediente secreto (20–25 s) |
 | **"Comenta ____ que eu te mando a receita completa."** | CTA (+ "E segue, que amanhã tem mais.") |
+| **"Saúde sem sermão."** | Fecho opcional, com a piscadela (só se couber no clipe do CTA; senão vai no selo final da tela) |
 
 Gesto-assinatura: **ajeita a aba do chapéu com dois dedos** antes do CTA.
 
@@ -122,9 +125,16 @@ na legenda do post e na automação da DM (ManyChat ou respostas automáticas do
 
 ## 10. Som
 
+- **Conferência obrigatória em TODA geração** (`scripts/conferir_audio.py`, regra do dono): Whisper palavra a palavra + detector de tique/estalo/corte seco/fala colada. Reprovou = regerar antes de produzir. O `voz.py` regera sozinho (até 3 tentativas); `montar.py` e `hyperframes_post.py` recusam fala reprovada e conferem o vídeo final.
+- Texto da fala com palavra em CAIXA ALTA: o TTS recebe em minúsculas ("CANELA" saía "cá nela"); a caixa alta fica só na tela.
+
 - Voz −14 LUFS. Trilha de viola caipira/violão bem baixa (−26 a −28 dB), alegre.
 - Efeitos ElevenLabs no instante do gesto (líquido, liquidificador, colher no copo, canela caindo, "pop" na palavra,
   "ding" no segredo). Todo efeito aprovado vai para `biblioteca-sons/`.
+
+## 10b. Direção e montagem
+
+Cortes, ângulos, movimentos e transições: **`biblia/DIRECAO.md`**. Montagem final e legendas: **HyperFrames** (`scripts/hyperframes_post.py`; skills `/hyperframes`, `/hyperframes-cli`, `/captions-overlay`, `/hyperframes-registry`). O `montar.py` (ffmpeg) fica como corte rápido de conferência.
 
 ## 11. Limites (não negociáveis)
 
@@ -152,4 +162,5 @@ na legenda do post e na automação da DM (ManyChat ou respostas automáticas do
 |---|---|
 | 10/12/2026 | 1ª proposta: "Vô Tião" (vô mineiro). |
 | 10/12/2026 | Trocado para coroa jovem de chapéu, perfil em espanhol (Don Chema). |
+| 11/12/2026 | Rosto 1 aprovado; voz Iapetus; nome "Receitas sem Sermão" + assinatura "Saúde sem sermão"; conferência de áudio obrigatória; montagem em HyperFrames; direção em DIRECAO.md. |
 | 11/12/2026 | **Público volta a ser o Brasil, em pt-BR.** Mantido o visual do coroa jovem de chapéu, agora **Seu Tião \| Receitas do Sítio**. Aguardando aprovação e teste de voz. |

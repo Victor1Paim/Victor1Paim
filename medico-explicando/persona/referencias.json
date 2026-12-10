@@ -54,7 +54,7 @@
    "refs": [
     "06_cenario_varanda"
    ],
-   "prompt": "Empty top-down view of the same rustic light wooden table, no people: glass blender with metal base, a tall glass, a round wooden cutting board, a wooden-handled knife, a clay water jug (moringa), a red plaid cloth. Morning sunlight from the left casting soft shadows. Vertical."
+   "prompt": "STRICT TOP-DOWN FLAT LAY, camera pointing straight down at 90 degrees from directly above the table, no horizon, no sky, no background visible: only the weathered light wooden tabletop filling the whole frame. On it, seen from above: a glass blender with metal base (top of the jar seen as a circle), a tall empty glass, a round wooden cutting board, a wooden-handled knife, a clay water jug, a red plaid cloth. Morning sunlight from the left casting soft shadows to the right. No people. Vertical 9:16."
   },
   {
    "id": "08_cenario_fogao",
