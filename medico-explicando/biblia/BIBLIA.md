@@ -145,6 +145,20 @@ Regras de ouro: 1 receita, 1 copo, 1 benefício; ingredientes de mercado (beterr
 gengibre, canela, aveia, mel, couve, melancia); ritual "de manhã, em jejum"; áudio original; palavra do benefício
 em caixa alta; funciona sem som.
 
+## 6c. Fluxo de criação de cada vídeo (a partir do post 03b)
+
+| # | Etapa | Quem | Ferramenta | Sai |
+|---|---|---|---|---|
+| 1 | Pauta + roteiro: gancho de transformação, 6–7 planos, falas | Claude (você aprova) | — | `post.json`, `falas.json` |
+| 2 | Narração de TODAS as falas | Claude | Gemini TTS (Iapetus) + conferência Whisper | `audio/fN.wav` + durações |
+| 3 | Quadros iniciais de todos os planos (+ quadro final do efeito) | Claude | gpt-image-2, 1080×1920 | `quadros/` |
+| 4 | Planos FALADOS (gancho/apresentação/CTA): foto do quadro + áudio da fala | Claude | HeyGen (conector, créditos do plano) | `cenas/A*.mp4` |
+| 5 | Planos SEM fala (efeito + POV) | **Você** | Muse, com o zip `entregas/…Anexos-Muse…zip` | clipes no Drive (<10 MB cada) |
+| 6 | Montagem: corte na palavra, legenda condensada, SFX, trilha, capa | Claude | HyperFrames + ffmpeg | `final.mp4`, `capa.jpg` |
+| 7 | Legenda curta + comentário fixado + custo do post | Claude | — | `post.json`, tabela US$/R$ |
+
+A voz é sempre a mesma (Iapetus): o HeyGen só sincroniza a boca no áudio que já geramos; nos planos do Muse a mesma voz entra por cima.
+
 ## 7. Pilares e proporção semanal
 
 | Pilar | Motor | Por semana |
