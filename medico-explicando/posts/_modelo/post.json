@@ -1,0 +1,133 @@
+{
+ "tema": "Agua de canela, clavo y miel (pilar B: azúcar)",
+ "idioma": "es",
+ "pilar": "B",
+ "palavra": "CANELA",
+ "clipes": [
+  {
+   "id": "M1",
+   "plano": "G1",
+   "cena": "06_cenario_varanda",
+   "dur": 6,
+   "usar": 3.2,
+   "acao": "Medium shot at the rustic light wooden ranch table. On the table stands a small human-shaped figure about 30 cm tall entirely covered in white sugar crystals. He slowly sprinkles cinnamon powder from a spoon over the figure; where the cinnamon lands, the sugar crystals visibly melt and slide off in a soft cascade. He watches with a raised eyebrow and a half smile. Static camera.",
+   "tela": [
+    {
+     "texto": "ilustración",
+     "em": 0,
+     "dur": 3.2,
+     "tipo": "selo"
+    }
+   ]
+  },
+  {
+   "id": "M2",
+   "plano": "P",
+   "fala": {
+    "id": "f1",
+    "texto": "Escúchame bien: en el rancho, esta agua es tradición para cuidar el azúcar."
+   },
+   "acao": "Medium shot behind the table, the sugar figure now half clean beside him. He looks straight into the lens and {fala}; then a proud smile.",
+   "tela": [
+    {
+     "texto": "AZÚCAR",
+     "em": 0.6,
+     "dur": 1.6,
+     "tipo": "gigante"
+    }
+   ]
+  },
+  {
+   "id": "M3",
+   "plano": "R1",
+   "fala": {
+    "id": "f2",
+    "texto": "Una rama de canela, que se conoce por ayudar. Tres clavitos, por el sabor. Y agua tibia."
+   },
+   "acao": "Medium shot, he drops one cinnamon stick into a tall glass of warm water, then three cloves, showing each one to the camera first, while he {fala}."
+  },
+  {
+   "id": "M4",
+   "plano": "S",
+   "fala": {
+    "id": "f3",
+    "texto": "Y esto... nadie te lo cuenta. Una cucharadita de miel, nada más."
+   },
+   "acao": "Medium close-up, he looks left and right as if someone could hear, leans in holding a small honey jar and {fala}; then he drips one small spoon of honey into the glass and winks."
+  },
+  {
+   "id": "M5",
+   "plano": "C",
+   "fala": {
+    "id": "f4",
+    "texto": "Comenta CANELA y te mando la receta completa. Y sígueme, que mañana hay más."
+   },
+   "acao": "Medium shot, he adjusts the brim of his straw hat with two fingers, smiles widely and {fala}, with a come-here hand gesture toward the camera.",
+   "tela": [
+    {
+     "texto": "CANELA",
+     "em": 0.2,
+     "dur": 4.0,
+     "tipo": "cta"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "nome": "canela-cai",
+   "texto": "fine spice powder sprinkled softly from a spoon, gentle sandy hiss",
+   "dur": 1.5,
+   "clipe": "M1",
+   "em": 0.3,
+   "db": -10
+  },
+  {
+   "nome": "cristais-deslizam",
+   "texto": "sugar crystals sliding and crackling softly, sparkly glassy trickle",
+   "dur": 2.0,
+   "clipe": "M1",
+   "em": 1.2,
+   "db": -12
+  },
+  {
+   "nome": "pop",
+   "texto": "short soft cartoon pop",
+   "dur": 0.5,
+   "clipe": "M2",
+   "em": 0.6,
+   "db": -14
+  },
+  {
+   "nome": "pau-canela-agua",
+   "texto": "small wooden stick dropped into a glass of water, light plop",
+   "dur": 1.0,
+   "clipe": "M3",
+   "em": 0.2,
+   "db": -12
+  },
+  {
+   "nome": "ding-segredo",
+   "texto": "single soft bright magical ding",
+   "dur": 1.0,
+   "clipe": "M4",
+   "em": 0.9,
+   "db": -14
+  },
+  {
+   "nome": "chapeu-palha",
+   "texto": "hand brushing the brim of a straw hat, soft dry straw rustle",
+   "dur": 1.0,
+   "clipe": "M5",
+   "em": 0.0,
+   "db": -9
+  }
+ ],
+ "trilha": {
+  "nome": "trilha-rancho",
+  "texto": "cheerful light Latin American ranch acoustic guitar, warm, simple, sunny morning, instrumental, no vocals",
+  "dur": 30,
+  "db": -27
+ },
+ "legenda_post": "El agua que mi abuelo tomaba temprano en el rancho 🌾 Canela, clavo y un secreto al final. Guárdala para no olvidarla y mándasela a quien cuida su azúcar.\n\nTip de tradición, no reemplaza la indicación médica. Si tienes diabetes o tomas medicamentos, sigue a tu médico.\nPersonaje virtual · contenido informativo.\n\n#recetasdelrancho #recetascaseras #canela #saludnatural #donchema"
+}

@@ -1,0 +1,81 @@
+{
+ "_sobre": "Folha de referência do Don Chema. Gerar na ordem: 01 primeiro (sem anexo); os outros usam 01 (e 02) como referência via images/edits. Rodar: python3 scripts/biblia_imagens.py",
+ "ancora": "Don Chema: Latin American ranch man, 62 years old but looks younger, very fit and athletic for his age (broad shoulders, defined chest and arms, firm abdomen, upright posture), warm olive-tan skin with sun lines, short salt-and-pepper hair, neat short white-and-gray beard and mustache, bright brown eyes with laugh lines, confident playful smile. Signature outfit: worn natural straw cowboy-style hat with a thin black band, light-blue faded chambray work shirt worn fully unbuttoned and open (chest and abs visible), sleeves rolled to the elbows, faded blue jeans, brown leather belt with a simple oval buckle. Silver ring on his right hand. Photorealistic, natural light, shot on a smartphone. No text, no logos, no flags, no watermark.",
+ "imagens": [
+  {
+   "id": "01_rosto_base",
+   "proporcao": "1:1",
+   "refs": [],
+   "prompt": "Head-and-shoulders portrait, facing the camera straight on, neutral warm light-gray studio background, soft daylight from the left, friendly closed-mouth smile. Master identity reference: sharp detail on face, beard, hat and open shirt."
+  },
+  {
+   "id": "02_corpo_figurino",
+   "proporcao": "16:9",
+   "refs": [
+    "01_rosto_base"
+   ],
+   "prompt": "Character turnaround of the SAME man, full body, four poses side by side on a plain light-gray background: front, three-quarter left, profile right, back. Same straw hat, open chambray shirt, jeans, belt and brown leather cowboy boots in all four. Even soft light."
+  },
+  {
+   "id": "03_expressoes",
+   "proporcao": "1:1",
+   "refs": [
+    "01_rosto_base"
+   ],
+   "prompt": "Expression sheet of the SAME man, 3x2 grid of head-and-shoulders shots on a plain light-gray background, same hat and shirt in all: (1) warm closed smile, (2) explaining while talking, mouth open, one hand raised, (3) confidential secret, leaning in, finger near lips, (4) mischievous wink with half smile, (5) surprised, eyebrows up, (6) proud big laugh."
+  },
+  {
+   "id": "04_maos",
+   "proporcao": "1:1",
+   "refs": [
+    "01_rosto_base"
+   ],
+   "prompt": "Close-up of the SAME man's hands over a light weathered wooden table: strong hands with short clean nails, silver ring on the right hand, rolled light-blue chambray sleeves visible at the wrists. Left image half: right hand pouring water from a clay pitcher into a tall glass. Right image half: both hands holding a cinnamon stick and a small honey jar. Natural daylight."
+  },
+  {
+   "id": "05_plano_padrao",
+   "proporcao": "9:16",
+   "refs": [
+    "01_rosto_base",
+    "02_corpo_figurino",
+    "06_cenario_varanda"
+   ],
+   "prompt": "Vertical smartphone UGC framing: the SAME man stands behind the rustic light wooden ranch table outdoors, framed from the waist up, face in the upper third, looking into the lens with a playful smile. On the table in front of him: a glass blender with metal base on the right, a tall glass, a round wooden cutting board, a clay pitcher. Morning sun from the left."
+  },
+  {
+   "id": "06_cenario_varanda",
+   "proporcao": "9:16",
+   "refs": [],
+   "prompt": "Empty scene, no people. Outdoor ranch scene in rural Latin America: rustic light weathered wooden table in the foreground, an old wooden barn and wooden fence behind, wildflowers and green grass, softly blurred background. Morning sunlight from the left. Vertical smartphone photo, eye level at table height."
+  },
+  {
+   "id": "07_cenario_cima",
+   "proporcao": "9:16",
+   "refs": [
+    "06_cenario_varanda"
+   ],
+   "prompt": "Empty top-down view of the same rustic light wooden table, no people: glass blender with metal base, a tall glass, a round wooden cutting board, a wooden-handled knife, a clay pitcher, a red plaid cloth. Morning sunlight from the left casting soft shadows. Vertical."
+  },
+  {
+   "id": "08_cenario_fogao",
+   "proporcao": "9:16",
+   "refs": [],
+   "prompt": "Empty scene, no people. Rustic Latin American ranch kitchen with a lit wood-burning stove in the background, clay and cast-iron pots, a string of dried red chiles hanging, a wooden table in the foreground, late-afternoon warm light from a window on the left and the soft glow of the fire. Vertical smartphone photo."
+  },
+  {
+   "id": "09_cenario_horta",
+   "proporcao": "9:16",
+   "refs": [],
+   "prompt": "Empty scene, no people. Backyard vegetable garden of a Latin American ranch: raised beds with greens, a lime tree, agaves and nopal cactus in the background, a few chickens far away, morning sun from the left. Vertical smartphone photo."
+  },
+  {
+   "id": "10_retrato_perfil",
+   "proporcao": "1:1",
+   "refs": [
+    "01_rosto_base",
+    "06_cenario_varanda"
+   ],
+   "prompt": "Instagram profile photo: the SAME man at the ranch table, chest-up, holding a tall glass of red beet juice, big warm smile, looking at the camera. Background softly blurred. Center the face for a circular crop."
+  }
+ ]
+}

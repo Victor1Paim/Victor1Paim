@@ -1,0 +1,5 @@
+posts/*/cenas/
+posts/*/audio/*.wav
+posts/*/final*.mp4
+persona/teste-voz/
+.env
