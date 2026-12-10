@@ -148,18 +148,63 @@
  "tela": [
   {
    "texto": "CURTE ❤ E SEGUE",
-   "t": 0,
+   "t": 25.9,
    "dur": 2.9,
    "tipo": "cta"
   },
   {
    "texto": "Saúde sem sermão.",
-   "t": 0,
-   "dur": 1.25,
+   "t": 28.85,
+   "dur": 1.4,
    "tipo": "assinatura"
   }
  ],
- "sfx": [],
+ "sfx": [
+  {
+   "nome": "ambiente-cozinha-manha",
+   "dur": 22,
+   "em": 0.0,
+   "db": -30,
+   "ate": 30.25
+  },
+  {
+   "nome": "bexiga-murchando",
+   "dur": 3,
+   "em": 1.4,
+   "db": -19
+  },
+  {
+   "nome": "mamao-no-copo",
+   "dur": 1.5,
+   "em": 7.9,
+   "db": -15
+  },
+  {
+   "nome": "mamao-no-copo",
+   "dur": 1.5,
+   "em": 9.8,
+   "db": -19
+  },
+  {
+   "nome": "aveia-no-copo",
+   "dur": 1.5,
+   "em": 12.1,
+   "db": -17
+  },
+  {
+   "nome": "agua-no-copo",
+   "dur": 2,
+   "em": 13.3,
+   "db": -15
+  },
+  {
+   "nome": "liquidificador",
+   "dur": 3,
+   "em": 20.55,
+   "db": -17,
+   "ate": 22.5
+  }
+ ],
  "trilha": {
   "nome": "trilha-viola",
   "db": -25
@@ -173,5 +218,58 @@
    "*OLHA O QUE ISSO FAZ"
   ],
   "base": "quadros/E1.png"
- }
+ },
+ "narracao": {
+  "f1": 0.3,
+  "f2": 4.6,
+  "f3": 7.6,
+  "f4": 11.0,
+  "f5": 14.9,
+  "f6": 21.0,
+  "f7": 24.88
+ },
+ "edicao": [
+  [
+   "E1",
+   0.0,
+   4.6
+  ],
+  [
+   "A2",
+   0.0,
+   2.88
+  ],
+  [
+   "B1",
+   0.0,
+   1.6
+  ],
+  [
+   "B1",
+   4.4,
+   1.7
+  ],
+  [
+   "B2",
+   0.3,
+   3.9
+  ],
+  [
+   "C1",
+   1.0,
+   5.8
+  ],
+  [
+   "D1",
+   0.0,
+   4.4
+  ],
+  [
+   "A3",
+   0.0,
+   5.376
+  ]
+ ],
+ "fusoes": [],
+ "_edicao_obs": "A2/A3 (HeyGen) entram com in=0 e a fala começa junto do plano: o áudio do HeyGen é a nossa wav com offset 0 (medido por correlação). E1 cortado em 4,6 s (depois vem um push-in). B1 em dois pedaços: mamão caindo (0–1,6) e ameixas caindo (4,4–6,1) na palavra 'ameixas'. C1: linhaça na lente no 'segredo', no copo no 'linhaça'. D1: liquidificador no 'Bate'."
 }
