@@ -77,11 +77,16 @@ Cores alternadas amarelo/vermelho: é a paleta da marca (`#F2C230` e `#B3262E`, 
 
 **Capa:** `posts/02-suco-vermelho/capa.jpg` (1080×1920). Prévia do recorte do feed: `capa-feed.jpg`. No app: "Editar capa" → "Adicionar da galeria".
 
-**Legenda (copiar inteira):**
+**Legenda (curta, copiar inteira):**
 ```
-Meia beterraba, uma cenoura e o segredo que pouca gente põe no suco 🌾
+O suco que eu tomo antes do café 🌾 A receita tá no comentário fixado 👇
 
-RECEITA (1 copo grande)
+#receitasdositio #sucodebeterraba #receitacaseira
+```
+
+**Comentário fixado** (comentar logo depois de publicar e fixar: segurar o comentário → Fixar):
+```
+RECEITA DO SUCO VERMELHO (1 copo grande)
 • ½ beterraba
 • 1 cenoura
 • suco de 2 laranjas
@@ -93,10 +98,8 @@ Bate tudo bem, coa se quiser e toma antes do café.
 Salva pra fazer amanhã cedo e segue o Seu Tião: todo dia tem receita do sítio.
 
 Dica de tradição, não substitui orientação médica. Quem tem pedra nos rins, diabetes, gastrite ou toma anticoagulante: pergunta pro seu médico antes.
-
-#receitasdositio #sucodebeterraba #receitacaseira
 ```
-A 1ª linha (69 caracteres) aparece inteira antes do "mais". Um pedido só (salvar + seguir, que é o mesmo do vídeo). 3 hashtags.
+A legenda fica curta e chama para o comentário; a receita completa e o aviso de saúde ficam no comentário fixado, que aparece no topo dos comentários.
 
 **Configuração da publicação:** rótulo de IA ligado · compartilhar no Facebook opcional · áudio original (não trocar a trilha) · horário: 6h30–7h30 ou 19h–20h (quem faz receita de manhã salva à noite).
 

@@ -366,7 +366,7 @@
   "nome": "trilha-viola",
   "db": -25
  },
- "legenda_post": "Meia beterraba, uma cenoura e o segredo que pouca gente põe no suco 🌾\n\nRECEITA (1 copo grande)\n• ½ beterraba\n• 1 cenoura\n• suco de 2 laranjas\n• 1 copo de água gelada\n• o segredo: 1 dedinho de gengibre\n\nBate tudo bem, coa se quiser e toma antes do café.\n\nSalva pra fazer amanhã cedo e segue o Seu Tião: todo dia tem receita do sítio.\n\nDica de tradição, não substitui orientação médica. Quem tem pedra nos rins, diabetes, gastrite ou toma anticoagulante: pergunta pro seu médico antes.\n\n#receitasdositio #sucodebeterraba #receitacaseira",
+ "legenda_post": "O suco que eu tomo antes do café 🌾 A receita tá no comentário fixado 👇\n\n#receitasdositio #sucodebeterraba #receitacaseira",
  "grupos": {
   "A": "Apresentador — ele na mesa da cozinha, de frente pra lente (gancho, reação, CTA)",
   "B": "POV preparo — de cima, só as mãos; um ingrediente por clipe, entra NA PALAVRA",
@@ -482,5 +482,6 @@
    "*ACORDA O CORPO"
   ],
   "base": "perfil/imagens/capa-02-base.png"
- }
+ },
+ "comentario_fixado": "RECEITA DO SUCO VERMELHO (1 copo grande)\n• ½ beterraba\n• 1 cenoura\n• suco de 2 laranjas\n• 1 copo de água gelada\n• o segredo: 1 dedinho de gengibre\n\nBate tudo bem, coa se quiser e toma antes do café.\n\nSalva pra fazer amanhã cedo e segue o Seu Tião: todo dia tem receita do sítio.\n\nDica de tradição, não substitui orientação médica. Quem tem pedra nos rins, diabetes, gastrite ou toma anticoagulante: pergunta pro seu médico antes."
 }
