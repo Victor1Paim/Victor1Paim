@@ -25,7 +25,7 @@
 | O que nunca é | Médico, curandeiro, vendedor ansioso. Nunca dá bronca, nunca dá medo |
 | Nome de exibição | **Seu Tião \| Receitas sem Sermão** — junta "Receitas do Sítio" com a marca **Saúde sem Sermão** (arrobas a checar: `@seutiao.semsermao`, `@seutiao.receitas`, `@receitasdoseutiao`) |
 | Assinatura | **"Saúde sem sermão."** — vem do canal Saúde sem Sermão: dica sem bronca, sem culpa, sem milagre. Aparece na bio, na capa e como bordão de fecho |
-| Bio (proposta) | `Seu Tião, 62 anos, criado no sítio 🌾` · `Receita do sítio, saúde sem sermão` · `Personagem virtual · conteúdo informativo` · `↓ Guia de receitas do sítio` |
+| Bio (vigente 12/12) | `62 anos, criado no sítio 🌾` · `Sucos, chás e receitas da roça, sem bronca e sem milagre` · `Saúde sem sermão.` · `Personagem virtual · conteúdo informativo`. Kit completo (foto, destaques, fixados, capa): `perfil/KIT_PERFIL.md` |
 
 ## 2. Aparência (âncora para TODA geração)
 
@@ -217,6 +217,7 @@ Cortes, ângulos, movimentos e transições: **`biblia/DIRECAO.md`**. Montagem f
 |---|---|
 | 10/12/2026 | 1ª proposta: "Vô Tião" (vô mineiro). |
 | 10/12/2026 | Trocado para coroa jovem de chapéu, perfil em espanhol (Don Chema). |
+| 12/12/2026 | Perfil Saúde sem Sermão vira Seu Tião: foto amarela (perfil-a), bio nova, destaques SEU TIÃO/RECEITAS/SUCOS/CHÁS, capa padrão (`scripts/capa.py`). Kit em `perfil/KIT_PERFIL.md`. |
 | 12/12/2026 | **Estilo apresentador + POV** (referência `referencias/ref-estilo-01`): gancho com demonstração visual, preparo em POV de cima com o ingrediente entrando na palavra, segredo na lente, legenda condensada, trilha a −25 dB. Cenários C6/C7. Clipes divididos em grupos A/B/C/D. Primeiro post: `posts/02-suco-vermelho`. |
 | 12/12/2026 | Sem avisos na tela; rótulo de IA só na configuração do Instagram. Montagem narrador: `scripts/montar_narrador.py` (17 planos, voz contínua). Clipes do Muse puxados do Google Drive (pasta Tião). |
 | 12/12/2026 | **Refeito do zero:** Seu Tião vira narrador (voz em off, boca fechada no vídeo); receita completa no vídeo; CTA = curtir e seguir; só efeitos diegéticos; transições mínimas; quadro inicial por clipe; cenários C4/C5 e kit do chá. Post v1 em `posts/_descartados/`. |

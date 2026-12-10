@@ -1,0 +1,4 @@
+{"quando": "2026-12-10T14:50:46", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 336, "entrada_imagem": 4096, "saida_imagem": 1372}, "usd": 0.075608}
+{"quando": "2026-12-10T14:50:49", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 270, "entrada_imagem": 1024, "saida_imagem": 1756}, "usd": 0.062222}
+{"quando": "2026-12-10T14:50:51", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 260, "entrada_imagem": 1024, "saida_imagem": 1756}, "usd": 0.062172}
+{"quando": "2026-12-10T14:50:51", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 244, "entrada_imagem": 2560, "saida_imagem": 1756}, "usd": 0.07438}
