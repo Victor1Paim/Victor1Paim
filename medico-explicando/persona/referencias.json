@@ -116,6 +116,14 @@
         "07_cenario_cima"
       ],
       "prompt": "STRICT TOP-DOWN view, camera pointing straight down from a person's eye height above the light weathered wooden kitchen table, the bottom edge of the frame is the table edge closest to the viewer (POV of someone standing at the table). On the table, seen from above: on the left a glass blender jar with metal base (empty, lid beside it), in the center a round wooden cutting board with half a red beet (cut side up), one peeled carrot and a wooden-handled knife, on the right two oranges cut in halves, a fresh ginger root, a glass jug of iced water with ice cubes, a tall empty glass, a folded red plaid cloth. A strip of terracotta floor tiles visible at the top edge. Morning sunlight from the left casting soft shadows to the right. No people. Vertical 9:16."
+    },
+    {
+      "id": "16_cenario_mesa_cima_mamao",
+      "proporcao": "9:16",
+      "refs": [
+        "15_cenario_mesa_cima"
+      ],
+      "prompt": "STRICT TOP-DOWN view, camera pointing straight down from a person's eye height above the same light weathered wooden kitchen table, the bottom edge of the frame is the table edge closest to the viewer (POV of someone standing at the table). On the table, seen from above: on the left the same glass blender jar with metal base (empty, black lid beside it), in the center a round wooden cutting board with half a ripe papaya cut open (orange flesh, black seeds) and two thick peeled papaya slices, a wooden-handled knife; on the right a small white ceramic bowl with dark dried prunes, a small wooden bowl of rolled oats with a spoon, a small glass jar of brown flaxseeds with a wooden spoon, a glass jug of water, a tall empty glass, the folded red plaid cloth. A strip of terracotta floor tiles visible at the top edge. Morning sunlight from the left casting soft shadows to the right. No people. Vertical 9:16."
     }
   ]
 }

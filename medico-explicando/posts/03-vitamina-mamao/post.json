@@ -1,0 +1,402 @@
+{
+ "tema": "Vitamina de mamão com ameixa (barriga estufada / intestino preso; segredo: linhaça)",
+ "idioma": "pt",
+ "pilar": "B",
+ "formato": "narrador",
+ "estilo": "apresentador-pov",
+ "palavra": "CURTE E SEGUE",
+ "legenda_estilo": "condensada",
+ "nota_quadro": "Objects identical to the top-down papaya table reference (blender, papaya, prunes, oats, flaxseeds, water jug).",
+ "grupos": {
+  "A": "Apresentador — ele na mesa da cozinha, de frente pra lente (gancho da bexiga, reação, CTA)",
+  "B": "POV preparo — de cima, só as mãos; um ingrediente por clipe, entra NA PALAVRA",
+  "C": "O segredo — linhaça mostrada na lente e indo pro copo",
+  "D": "Bater e servir — liquidificador, copo cheio, detalhe final"
+ },
+ "_montagem": "Igual ao post 02: A1/A2 (gancho da bexiga) -> B1..B4 na palavra -> C1 (segredo na lente) -> C2 -> C3 ou A3 -> D1 -> D2 -> D3 -> A4 (CTA). Cortes secos, sem fusão.",
+ "cortes_planejados": [
+  {
+   "clipe": "A1",
+   "fala": "f1",
+   "palavra": "Se"
+  },
+  {
+   "clipe": "A2",
+   "fala": "f1",
+   "palavra": "presta"
+  },
+  {
+   "clipe": "B1",
+   "fala": "f2",
+   "palavra": "mamão"
+  },
+  {
+   "clipe": "B2",
+   "fala": "f2",
+   "palavra": "ameixas"
+  },
+  {
+   "clipe": "B3",
+   "fala": "f2",
+   "palavra": "aveia"
+  },
+  {
+   "clipe": "B4",
+   "fala": "f2",
+   "palavra": "água"
+  },
+  {
+   "clipe": "C1",
+   "fala": "f3",
+   "palavra": "segredo"
+  },
+  {
+   "clipe": "C2",
+   "fala": "f3",
+   "palavra": "linhaça"
+  },
+  {
+   "clipe": "A3",
+   "fala": "f4",
+   "palavra": "intestino"
+  },
+  {
+   "clipe": "D1",
+   "fala": "f5",
+   "palavra": "Bate"
+  },
+  {
+   "clipe": "D2",
+   "fala": "f5",
+   "palavra": "toma"
+  },
+  {
+   "clipe": "A4",
+   "fala": "f6",
+   "palavra": "Gostou"
+  }
+ ],
+ "receita": "2 fatias de mamão + 2 ameixas secas sem caroço + 1 colher de aveia + 1 copo de água + o segredo: 1 colher de linhaça. Bate bem e toma de manhã, antes do café.",
+ "clipes": [
+  {
+   "id": "A1",
+   "grupo": "A",
+   "plano": "APR",
+   "dur": 8,
+   "anexos": [
+    "01_rosto_base",
+    "02_corpo_figurino",
+    "14_cenario_cozinha_mesa",
+    "16_cenario_mesa_cima_mamao"
+   ],
+   "resumo": "GANCHO: sentado à mesa, ao lado uma bexiga vermelha bem cheia (a 'barriga estufada'). Ele serve a vitamina de mamão no copo; a bexiga vai murchando devagar até ficar pequena. Ele olha pra lente e ergue a sobrancelha.",
+   "quadro": "Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen, framed from the waist up, face in the upper third, straw hat on. On the table in front of him, to his left, a fully inflated plain red party balloon tied with a string, standing on the table (no text, no print). In his right hand (silver ring) he holds the glass blender jar full of creamy pale-orange papaya smoothie, about to pour into an empty tall glass. He looks into the lens with a knowing half-smile, mouth closed.",
+   "acao": "Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen, framed from the waist up, face in the upper third, straw hat on. He pours the creamy pale-orange papaya smoothie from the blender jar into the tall glass. While the glass fills, the inflated red balloon beside it slowly and steadily deflates, shrinking to a small soft wrinkled balloon. He sets the jar down, looks at the balloon, then back at the lens and raises his eyebrows, amused, closed-mouth smile. Static camera.",
+   "fala": {
+    "id": "f1",
+    "texto": "Se a sua barriga vive estufada, presta atenção nisso aqui."
+   }
+  },
+  {
+   "id": "A2",
+   "grupo": "A",
+   "plano": "DET",
+   "dur": 6,
+   "anexos": [
+    "04_maos",
+    "14_cenario_cozinha_mesa"
+   ],
+   "resumo": "GANCHO alternativo (close): a bexiga cheia ao lado do copo; a mão dele enche o copo de vitamina e a bexiga murcha em close.",
+   "quadro": "Close-up at table level, NO FACE: on the light wooden kitchen table, a fully inflated plain red party balloon (no text) standing next to an empty tall glass; from the top of the frame his right hand (silver ring, rolled light-blue denim sleeve) tilts a glass blender jar of creamy pale-orange papaya smoothie toward the glass. Kitchen background very blurred. No face.",
+   "acao": "Close-up, his hand pours the creamy papaya smoothie into the tall glass; as the glass fills, the red balloon next to it slowly deflates and shrinks into a small wrinkled balloon. His hand leaves the frame. Static camera, shallow depth of field. No face."
+  },
+  {
+   "id": "A3",
+   "grupo": "A",
+   "plano": "APR",
+   "dur": 5,
+   "anexos": [
+    "01_rosto_base",
+    "02_corpo_figurino",
+    "14_cenario_cozinha_mesa",
+    "16_cenario_mesa_cima_mamao"
+   ],
+   "resumo": "REAÇÃO: ele dá dois tapinhas satisfeitos na barriga (lisa), sorriso de boca fechada pra lente. Coringa pra frase do benefício.",
+   "quadro": "Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen, framed from the waist up, face in the upper third, straw hat on. He sits relaxed holding a tall glass of creamy pale-orange papaya smoothie in his left hand, his right hand resting on his flat stomach, mouth closed, content look.",
+   "acao": "Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen, framed from the waist up, face in the upper third, straw hat on. He pats his flat stomach twice with his right hand, gives a satisfied nod and a warm closed-mouth smile to the lens, then settles back. Static camera."
+  },
+  {
+   "id": "A4",
+   "grupo": "A",
+   "plano": "APR",
+   "dur": 8,
+   "anexos": [
+    "01_rosto_base",
+    "02_corpo_figurino",
+    "14_cenario_cozinha_mesa",
+    "16_cenario_mesa_cima_mamao"
+   ],
+   "resumo": "CTA: brinda com o copo de vitamina pra lente, toma um gole, pousa o copo, toca na aba do chapéu e aponta pra lente.",
+   "quadro": "Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen, framed from the waist up, face in the upper third, straw hat on. He holds a tall glass of creamy pale-orange papaya smoothie raised toward the lens in a toast, warm closed-mouth smile.",
+   "acao": "Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen, framed from the waist up, face in the upper third, straw hat on. He raises the glass toward the lens in a small toast, takes one sip, lowers the glass onto the table, nods satisfied with a closed-mouth smile, taps the brim of his straw hat, then points his index finger at the lens. Static camera.",
+   "fala": {
+    "id": "f6",
+    "texto": "Gostou? Curte e segue o Seu Tião, que amanhã tem mais receita do sítio."
+   }
+  },
+  {
+   "id": "B0",
+   "grupo": "B",
+   "plano": "POV",
+   "dur": 5,
+   "anexos": [
+    "04_maos",
+    "16_cenario_mesa_cima_mamao"
+   ],
+   "resumo": "Mesa posta vista de cima (POV). As mãos entram e se apoiam na beira da mesa.",
+   "quadro": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. The table exactly as in the top-down papaya reference: empty glass blender jar on the left, cutting board with half a papaya and two papaya slices and a knife, bowl of prunes, bowl of oats, small jar of flaxseeds, water jug, empty glass, red plaid cloth. His two hands rest on the near edge of the table.",
+   "acao": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. His hands slide forward on the table, the right hand moves the empty blender jar slightly toward the cutting board, then both hands rest near the board. Natural handheld micro-sway."
+  },
+  {
+   "id": "B1",
+   "grupo": "B",
+   "plano": "POV",
+   "dur": 5,
+   "anexos": [
+    "04_maos",
+    "16_cenario_mesa_cima_mamao"
+   ],
+   "resumo": "MAMÃO: pega as duas fatias de mamão da tábua e coloca no copo do liquidificador. Entra em 'mamão'.",
+   "quadro": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. His right hand holds a thick peeled papaya slice above the open glass blender jar; the second slice is still on the cutting board.",
+   "acao": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. He drops the papaya slice into the blender jar, picks up the second slice from the board and drops it in too. Natural handheld micro-sway.",
+   "fala": {
+    "id": "f2",
+    "texto": "Duas fatias de mamão, duas ameixas secas, uma colher de aveia e um copo de água."
+   }
+  },
+  {
+   "id": "B2",
+   "grupo": "B",
+   "plano": "POV",
+   "dur": 5,
+   "anexos": [
+    "04_maos",
+    "16_cenario_mesa_cima_mamao"
+   ],
+   "resumo": "AMEIXAS: os dedos pegam duas ameixas secas da tigelinha e soltam no copo, uma de cada vez. Entra em 'ameixas'.",
+   "quadro": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. His fingers hold one dark dried prune above the open blender jar (papaya slices visible inside); the small white bowl of prunes beside it.",
+   "acao": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. He drops the prune into the jar, takes a second prune from the bowl and drops it in as well. Natural handheld micro-sway."
+  },
+  {
+   "id": "B3",
+   "grupo": "B",
+   "plano": "POV",
+   "dur": 5,
+   "anexos": [
+    "04_maos",
+    "16_cenario_mesa_cima_mamao"
+   ],
+   "resumo": "AVEIA: uma colher de pau cheia de aveia vai pro copo. Entra em 'aveia'.",
+   "quadro": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. His right hand holds the wooden spoon heaped with rolled oats above the open blender jar (papaya and prunes inside); the wooden bowl of oats beside it.",
+   "acao": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. He tips the spoon of oats into the blender jar, the flakes fall on the papaya, he taps the spoon once on the rim and puts it back in the bowl. Natural handheld micro-sway."
+  },
+  {
+   "id": "B4",
+   "grupo": "B",
+   "plano": "POV",
+   "dur": 5,
+   "anexos": [
+    "04_maos",
+    "16_cenario_mesa_cima_mamao"
+   ],
+   "resumo": "ÁGUA: despeja água da jarra de vidro no copo do liquidificador. Entra em 'copo de água'.",
+   "quadro": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. His right hand tilts the glass water jug over the blender jar (papaya, prunes and oats inside).",
+   "acao": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. He pours water from the jug into the blender jar until it is about half full, then sets the jug down. Natural handheld micro-sway."
+  },
+  {
+   "id": "C1",
+   "grupo": "C",
+   "plano": "LENTE",
+   "dur": 5,
+   "anexos": [
+    "04_maos",
+    "16_cenario_mesa_cima_mamao"
+   ],
+   "resumo": "O SEGREDO NA LENTE: a colherinha de pau cheia de linhaça chega perto da câmera, em foco, girando devagar. Entra em 'segredo'.",
+   "quadro": "Extreme close POV shot, NO FACE: his right hand (silver ring, rolled light-blue denim sleeve) holds a small wooden spoon heaped with shiny brown flaxseeds very close to the lens, in sharp focus; below and behind it, very blurred, the wooden table seen from above with the blender jar and the papaya. No face, no head, no body.",
+   "acao": "POV, his hand brings the spoon of flaxseeds even closer to the lens and slowly tilts it to show the shiny seeds, sharp focus on them, then lowers it back toward the table. Handheld. No face.",
+   "fala": {
+    "id": "f3",
+    "texto": "E aqui tá o segredo: uma colher de linhaça."
+   }
+  },
+  {
+   "id": "C2",
+   "grupo": "C",
+   "plano": "POV",
+   "dur": 5,
+   "anexos": [
+    "04_maos",
+    "16_cenario_mesa_cima_mamao"
+   ],
+   "resumo": "LINHAÇA NO COPO: a colher de linhaça vai pro liquidificador; as sementes caem sobre o mamão.",
+   "quadro": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. His right hand holds the small wooden spoon of brown flaxseeds above the open blender jar with papaya, prunes, oats and water inside; the small glass jar of flaxseeds beside it.",
+   "acao": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. He tips the flaxseeds into the blender jar, the seeds scatter over the papaya and sink, he taps the spoon on the rim. Natural handheld micro-sway.",
+   "fala": {
+    "id": "f4",
+    "texto": "Pouca gente põe. É ela que ajuda o intestino a funcionar direitinho."
+   }
+  },
+  {
+   "id": "C3",
+   "grupo": "C",
+   "plano": "POV",
+   "dur": 5,
+   "anexos": [
+    "01_rosto_base",
+    "02_corpo_figurino",
+    "14_cenario_cozinha_mesa"
+   ],
+   "resumo": "SEGREDO alternativo (apresentador): mostra o potinho de linhaça pra lente, cara de segredo, dedo perto da boca fechada.",
+   "quadro": "Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen, framed from the waist up, face in the upper third, straw hat on. He holds a small glass jar of brown flaxseeds up beside his face toward the lens, confidential look, index finger of the other hand near his closed lips.",
+   "acao": "Frontal medium shot, smartphone propped on the kitchen table at his chest height (presenter framing): he sits at the light wooden table in the simple farmhouse kitchen, framed from the waist up, face in the upper third, straw hat on. He brings the jar of flaxseeds a little closer to the lens, gives a conspiratorial look and a small nod with closed lips, then lowers it. Static camera."
+  },
+  {
+   "id": "D1",
+   "grupo": "D",
+   "plano": "POV",
+   "dur": 5,
+   "anexos": [
+    "04_maos",
+    "16_cenario_mesa_cima_mamao"
+   ],
+   "resumo": "BATE: tampa, liga o liquidificador; vira uma vitamina cremosa laranja-clara. Entra em 'bate bem'.",
+   "quadro": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. His left hand places the black lid on the glass blender jar with papaya, prunes, oats, flaxseeds and water; his right hand is near the switch on the metal base.",
+   "acao": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. He presses the lid on and switches the blender on; everything spins and turns into a smooth creamy pale-orange smoothie. Natural handheld micro-sway."
+  },
+  {
+   "id": "D2",
+   "grupo": "D",
+   "plano": "POV",
+   "dur": 5,
+   "anexos": [
+    "04_maos",
+    "16_cenario_mesa_cima_mamao"
+   ],
+   "resumo": "SERVE: despeja a vitamina cremosa no copo alto.",
+   "quadro": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. His right hand tilts the glass blender jar full of creamy pale-orange papaya smoothie over the tall empty glass; the first thick stream is falling in.",
+   "acao": "Strict top-down POV from his own eyes looking down at the table, smartphone held at chest height with a slight natural handheld sway; only his hands and forearms enter the frame (silver ring on the right hand, rolled light-blue denim sleeves). No face. He pours the thick creamy smoothie into the tall glass until it is full, then sets the blender jar down. Natural handheld micro-sway.",
+   "fala": {
+    "id": "f5",
+    "texto": "Bate bem e toma de manhã, antes do café."
+   }
+  },
+  {
+   "id": "D3",
+   "grupo": "D",
+   "plano": "POV",
+   "dur": 4,
+   "anexos": [
+    "16_cenario_mesa_cima_mamao"
+   ],
+   "resumo": "DETALHE DO COPO: macro do copo cheio de vitamina cremosa; a mão entra e levanta o copo.",
+   "quadro": "Macro close-up from slightly above, NO PEOPLE, no face: a tall glass full of thick creamy pale-orange papaya smoothie with a few flaxseeds on top, standing on the light weathered wooden kitchen table next to the half papaya and the bowl of prunes, warm morning window light from the left, background softly blurred. No face.",
+   "acao": "Macro close-up, a slow push-in on the creamy smoothie glass catching the light; at the end his hand (silver ring) enters and lifts the glass out of frame. No face."
+  }
+ ],
+ "tela": [
+  {
+   "texto": "CURTE ❤ E SEGUE",
+   "t": 0,
+   "dur": 0,
+   "tipo": "cta",
+   "_obs": "na palavra 'Curte' da f6"
+  },
+  {
+   "texto": "Saúde sem sermão.",
+   "t": 0,
+   "dur": 0,
+   "tipo": "assinatura"
+  }
+ ],
+ "sfx": [
+  {
+   "nome": "ambiente-cozinha-manha",
+   "texto": "quiet farmhouse kitchen morning ambience, distant birds and a rooster far away through an open window, very soft room tone",
+   "dur": 22,
+   "em": 0.0,
+   "db": -30
+  },
+  {
+   "nome": "bexiga-murchando",
+   "texto": "a party balloon slowly deflating, soft long air hiss, gentle and funny",
+   "dur": 3,
+   "db": -17
+  },
+  {
+   "nome": "mamao-no-copo",
+   "texto": "soft fruit slices dropped into a glass blender jar, two soft wet thuds",
+   "dur": 1.5,
+   "db": -15
+  },
+  {
+   "nome": "aveia-no-copo",
+   "texto": "a spoonful of rolled oats poured into a glass jar, light dry rustle, spoon tapping the rim",
+   "dur": 1.5,
+   "db": -17
+  },
+  {
+   "nome": "agua-no-copo",
+   "texto": "water poured from a glass jug into a glass blender jar",
+   "dur": 2,
+   "db": -15
+  },
+  {
+   "nome": "liquidificador",
+   "texto": "a kitchen blender switched on and blending liquid and vegetables at high speed, then switched off",
+   "dur": 3,
+   "db": -17
+  },
+  {
+   "nome": "vitamina-no-copo",
+   "texto": "thick creamy smoothie poured from a blender jar into a tall glass, slow thick pouring",
+   "dur": 2.5,
+   "db": -14
+  }
+ ],
+ "trilha": {
+  "nome": "trilha-viola",
+  "db": -25
+ },
+ "legenda_post": "Barriga estufada de manhã? Essa vitamina é do sítio 🌾 A receita tá no comentário fixado 👇\n\n#receitasdositio #intestinopreso #vitaminacaseira",
+ "comentario_fixado": "VITAMINA DE MAMÃO COM AMEIXA (1 copo grande)\n• 2 fatias de mamão\n• 2 ameixas secas sem caroço\n• 1 colher de aveia\n• 1 copo de água\n• o segredo: 1 colher de linhaça\n\nBate bem e toma de manhã, antes do café. Bebe água ao longo do dia, que a fibra precisa dela.\n\nSalva pra fazer amanhã cedo e segue o Seu Tião: todo dia tem receita do sítio.\n\nDica de tradição, não substitui orientação médica. Intestino preso há muito tempo, dor, sangue ou se toma remédio: pergunta pro seu médico antes.",
+ "doc": {
+  "formato": "<b>Estilo apresentador + POV</b> (igual ao post 02): gancho com a bexiga cheia que murcha enquanto ele serve a vitamina (metáfora da barriga estufada); preparo de cima com cada ingrediente NA PALAVRA; linhaça na lente; CTA com brinde. Ele não fala no vídeo. Tela limpa: legenda condensada + selo do CTA + assinatura. Nenhum aviso na tela.",
+  "continuidade": [
+   [
+    "A · Apresentador",
+    "Cozinha da mesa (14)",
+    "Bexiga vermelha lisa (sem estampa) à esquerda dele; copo alto de vitamina laranja-clara cremosa"
+   ],
+   [
+    "B · POV preparo",
+    "Mesa de cima (16)",
+    "Liquidificador à esquerda, tábua com mamão no centro, ameixas/aveia/linhaça/jarra à direita, pano xadrez; o que entrou fica no copo (mamão → ameixa → aveia → água)"
+   ],
+   [
+    "C · Segredo",
+    "Mesa de cima (16)",
+    "Colherinha de pau com linhaça na mão direita (anel)"
+   ],
+   [
+    "D · Bater e servir",
+    "Mesa de cima (16)",
+    "Tampa preta; vitamina cremosa laranja-clara; copo alto com sementinhas por cima"
+   ]
+  ],
+  "som": "<b>Som:</b> narração na frente; trilha de viola a −25 dB; ambiente de cozinha de manhã bem baixo; bexiga murchando no gancho (único som com graça); mamão caindo no copo, aveia, água, liquidificador, vitamina no copo. <b>Sem</b> pop, ding, whoosh.",
+  "transicoes": "<b>Transições:</b> só cortes secos, na palavra de cada ingrediente; segredo na palavra \"segredo\"; volta ao apresentador no \"Gostou?\". Nenhuma fusão.",
+  "ritmo": "<b>Ritmo:</b> ~28–30 s; POV de 1,2–3 s por plano; CTA nos últimos ~6 s sobre ação.",
+  "checklist_objetos": "Bexiga lisa sem estampa; objetos da mesa iguais ao quadro inicial (liquidificador com tampa preta, tábua com mamão, tigelinhas de ameixa e aveia, potinho de linhaça, jarra, pano xadrez)."
+ }
+}

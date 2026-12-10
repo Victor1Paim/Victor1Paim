@@ -1,0 +1,38 @@
+{
+ "vozes": {
+  "pt": "Iapetus"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "f1",
+   "lingua": "pt",
+   "texto": "Se a sua barriga vive estufada, presta atenção nisso aqui."
+  },
+  {
+   "id": "f6",
+   "lingua": "pt",
+   "texto": "Gostou? Curte e segue o Seu Tião, que amanhã tem mais receita do sítio."
+  },
+  {
+   "id": "f2",
+   "lingua": "pt",
+   "texto": "Duas fatias de mamão, duas ameixas secas, uma colher de aveia e um copo de água."
+  },
+  {
+   "id": "f3",
+   "lingua": "pt",
+   "texto": "E aqui tá o segredo: uma colher de linhaça."
+  },
+  {
+   "id": "f4",
+   "lingua": "pt",
+   "texto": "Pouca gente põe. É ela que ajuda o intestino a funcionar direitinho."
+  },
+  {
+   "id": "f5",
+   "lingua": "pt",
+   "texto": "Bate bem e toma de manhã, antes do café."
+  }
+ ]
+}

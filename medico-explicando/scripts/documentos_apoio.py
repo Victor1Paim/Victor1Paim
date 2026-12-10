@@ -153,6 +153,9 @@ FICHAS = [
     ("15_cenario_mesa_cima", "Cenário C7: mesa vista de cima (POV)", "Estilo apresentador + POV: preparo com as mãos dele, um ingrediente por clipe.",
      ["Visto de cima, a borda de baixo é a borda da mesa (ponto de vista dele)", "Liquidificador à esquerda; tábua redonda no centro; jarra com gelo e copo à direita",
       "Pano xadrez vermelho; piso de lajota no topo; luz da esquerda"]),
+    ("16_cenario_mesa_cima_mamao", "Cenário C7b: mesa de cima, kit da vitamina", "POV do post 03: mamão, ameixa, aveia, linhaça.",
+     ["Mesma mesa e mesmo liquidificador do C7", "Tábua com meio mamão e duas fatias; tigelinhas de aveia e ameixa; potinho de linhaça",
+      "Jarra de água, copo alto, pano xadrez; luz da esquerda"]),
     ("10_retrato_perfil", "Foto de perfil", "Foto do Instagram. <b>Não</b> anexar no Muse.",
      ["Recorte redondo: rosto e chapéu centralizados"]),
 ]
