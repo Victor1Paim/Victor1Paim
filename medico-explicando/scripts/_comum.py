@@ -1,4 +1,4 @@
-"""Caminhos e chaves comuns do projeto Médico Explicando (Don Chema)."""
+"""Caminhos e chaves comuns do projeto Médico Explicando (Seu Tião)."""
 import os, sys
 from pathlib import Path
 

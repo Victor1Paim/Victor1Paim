@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Dublagem do Don Chema com o Gemini TTS, em espanhol latino (es-US), uma voz para a série inteira.
+"""Dublagem do Seu Tião com o Gemini TTS em pt-BR (idioma do post.json; es/en também funcionam), uma voz para a série inteira.
 
   python3 scripts/voz.py testar [--vozes Algenib Gacrux Charon Iapetus Orus]   # mesma frase em várias vozes -> persona/teste-voz/
   python3 scripts/voz.py gerar posts/<post> [--so f1 f2] [--sem-conferir]       # uma fala por clipe -> posts/<post>/audio/
@@ -19,19 +19,19 @@ import vozes as motor  # noqa: E402
 motor.PROJ = PROJ                                   # .env deste projeto
 motor.VOZ_11 = PROJ / "_sem_elevenlabs_na_voz"      # voz sempre no Gemini aqui
 VOZ_CFG = PROJ / "biblia" / "voz.json"
-FRASE_TESTE = ("Escúchame bien... esto ya lo hacía mi abuelo en el rancho, y mírame, con sesenta y dos años. "
-               "Comenta CANELA y te mando la receta completa.")
+FRASE_TESTE = ("Escuta aqui... isso aqui meu avô já fazia no sítio, e olha eu, com sessenta e dois anos. "
+               "Comenta CANELA que eu te mando a receita completa.")
 IDIOMA = {"es": "es-US", "pt": "pt-BR", "en": "en-US"}
 
 
-def tts_gemini(texto, voz, modelo, saida, post, lingua="es", instrucoes=None):
-    """Igual ao motor do Eagle, mas com languageCode es-US (o motor só conhece pt-BR/en-US)."""
+def tts_gemini(texto, voz, modelo, saida, post, lingua="pt", instrucoes=None):
+    """Igual ao motor do Eagle, mas com languageCode es-US (es-US também)."""
     import base64, urllib.request
     if "2.5" in modelo:
-        texto = "Say in Latin American Spanish: " + texto
+        texto = {"pt": "Say in Brazilian Portuguese: ", "es": "Say in Latin American Spanish: "}.get(lingua, "Say: ") + texto
     body = {"contents": [{"parts": [{"text": texto}]}],
             "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
-                "languageCode": IDIOMA.get(lingua, "es-US"),
+                "languageCode": IDIOMA.get(lingua, "pt-BR"),
                 "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voz}}}}}
     req = urllib.request.Request(
         f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
@@ -57,15 +57,15 @@ def testar(vozes):
     cfg = voz_padrao()
     for v in vozes:
         saida = pasta / f"{v}.wav"
-        tts_gemini(FRASE_TESTE, v, cfg["modelo"], saida, PROJ / "persona", "es")
+        tts_gemini(FRASE_TESTE, v, cfg["modelo"], saida, PROJ / "persona", "pt")
         print(f"{v}: {duracao(saida):.1f}s -> {saida.relative_to(PROJ)}")
 
 
 def gerar(post, so, sem_conferir):
     p = json.loads((post / "post.json").read_text(encoding="utf-8"))
     cfg = voz_padrao()
-    falas = [{"id": c["fala"]["id"], "lingua": p.get("idioma", "es"), "texto": c["fala"]["texto"]} for c in p["clipes"] if c.get("fala")]
-    (post / "falas.json").write_text(json.dumps({"vozes": {p.get("idioma", "es"): cfg["voz"]}, "modelo": cfg["modelo"], "falas": falas},
+    falas = [{"id": c["fala"]["id"], "lingua": p.get("idioma", "pt"), "texto": c["fala"]["texto"]} for c in p["clipes"] if c.get("fala")]
+    (post / "falas.json").write_text(json.dumps({"vozes": {p.get("idioma", "pt"): cfg["voz"]}, "modelo": cfg["modelo"], "falas": falas},
                                                 ensure_ascii=False, indent=1), encoding="utf-8")
     r = motor.gerar(post, so, sem_conferir, 95.0, 3)
     dur = {f["id"]: round(duracao(post / "audio" / f"{f['id']}.wav"), 2) for f in falas if (post / "audio" / f"{f['id']}.wav").exists()}

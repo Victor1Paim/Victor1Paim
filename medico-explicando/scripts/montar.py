@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Monta o Reel do Don Chema: clipes do Muse (sem áudio) + falas do Gemini no tempo da boca + legenda palavra a palavra
+"""Monta o Reel do Seu Tião: clipes do Muse (sem áudio) + falas do Gemini no tempo da boca + legenda palavra a palavra
 + palavra gigante + selo da palavra-chave + efeitos + trilha, -14 LUFS, 1080x1920.
 
   python3 scripts/montar.py posts/<post>          -> posts/<post>/final.mp4 (+ final-palavras.json, capa.jpg)
@@ -24,7 +24,7 @@ def run(*a):
     subprocess.run(["ffmpeg", "-v", "error", "-y", *a], check=True)
 
 
-def palavras(wav, idioma="es"):
+def palavras(wav, idioma="pt"):
     try:
         from faster_whisper import WhisperModel
         segs = WhisperModel("small", device="cpu", compute_type="int8").transcribe(str(wav), language=idioma, word_timestamps=True)[0]
@@ -74,7 +74,7 @@ def main(post):
         fl.append(f"[{k}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={d}|{d}[v{k}]")
     run(*ins, "-filter_complex", ";".join(fl) + ";" + "".join(f"[v{k}]" for k in range(len(vozes))) +
         f"amix=inputs={len(vozes)}:normalize=0,apad,atrim=0:{total:.3f}[a]", "-map", "[a]", str(tmp / "voz.wav"))
-    pal = palavras(tmp / "voz.wav", p.get("idioma", "es"))
+    pal = palavras(tmp / "voz.wav", p.get("idioma", "pt"))
     (post / "final-palavras.json").write_text(json.dumps(pal, ensure_ascii=False))
     # legenda ASS
     blocos, cur = [], []

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gera a folha de referência do Don Chema a partir de persona/referencias.json (OpenAI gpt-image-2).
+"""Gera a folha de referência do Seu Tião a partir de persona/referencias.json (OpenAI gpt-image-2).
 
   python3 scripts/biblia_imagens.py                 # gera o que falta, na ordem das dependências
   python3 scripts/biblia_imagens.py --so 01_rosto_base --refazer

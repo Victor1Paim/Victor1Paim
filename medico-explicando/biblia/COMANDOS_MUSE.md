@@ -1,7 +1,7 @@
 # Comandos do Muse — cenas de até 10 s (UGC)
 
 Adaptado do fluxo da Ana (Eagle English, `eagle-english/posts/personagem-3d/BIBLIA_COMANDOS.md`), que já funciona.
-Complementa `BIBLIA.md` (quem é o Don Chema, figurino, cenários).
+Complementa `BIBLIA.md` (quem é o Seu Tião, figurino, cenários).
 
 ## 0. Ordem obrigatória de um post
 
@@ -26,11 +26,11 @@ Fala maior que 7 s → dividir em 2 clipes (troca de plano no meio: rosto → m�
 ## 2. Bloco fixo (colar no início de TODO prompt)
 
 ```
-Attachments: 01_rosto_base.png + 02_corpo_figurino.png + 05_plano_padrao.png + the scene (06 mesa do rancho / 07 de cima / 08 cozinha de lenha / 09 horta) [+ 04_maos.png on hand close-ups].
-Same man as the reference images: Don Chema, Latin American ranch man, 62 but looks younger, very fit
-(broad shoulders, defined chest and abs), olive-tan skin, short salt-and-pepper hair, neat short white-and-gray beard
-and mustache, brown eyes, playful smile. Worn natural straw cowboy-style hat with thin black band, light-blue faded
-chambray shirt fully unbuttoned and open, sleeves rolled to the elbows, faded blue jeans, brown leather belt. Silver
+Attachments: 01_rosto_base.png + 02_corpo_figurino.png + 05_plano_padrao.png + the scene (06 mesa do sítio / 07 de cima / 08 fogão a lenha / 09 horta) [+ 04_maos.png on hand close-ups].
+Same man as the reference images: Seu Tião, Brazilian countryside man, 62 but looks younger, very fit
+(broad shoulders, defined chest and abs), sun-tanned light-brown skin, short salt-and-pepper hair, neat short white-and-gray beard
+and mustache, brown eyes, playful smile. Worn natural straw hat with thin black band, light-blue faded
+denim shirt fully unbuttoned and open, sleeves rolled to the elbows, faded blue jeans, brown leather belt. Silver
 ring on his right hand. Photorealistic UGC smartphone video, natural light, vertical 9:16. Keep face, hat, shirt and
 proportions identical to the references. Duration: {N} seconds (max 10). No subtitles, no on-screen text, no logos,
 no flags, no readable labels, no music. Only him in frame (no other people). Natural hands with five fingers; objects
@@ -50,12 +50,12 @@ stay in the same hand. Start with 1 second almost still and keep the last 0.5 se
 
 | Código | Uso | Comando (depois do bloco fixo) |
 |---|---|---|
-| **G1 gancho-metáfora** | 0–3 s, sem fala | `Medium shot at the rustic ranch table (06_cenario_varanda). He slowly pours {ingrediente} over {objeto-metáfora}; the {objeto} visibly {transformação} as it touches it. He watches it with a raised eyebrow. Mouth closed. Static camera.` |
+| **G1 gancho-metáfora** | 0–3 s, sem fala | `Medium shot at the rustic farm table (06_cenario_varanda). He slowly pours {ingrediente} over {objeto-metáfora}; the {objeto} visibly {transformação} as it touches it. He watches it with a raised eyebrow. Mouth closed. Static camera.` |
 | **G2 gancho-copo** | 0–3 s, pilar A | `Close-up of the counter: his hand pours a vivid {cor} juice into a tall glass, whole {ingredientes} beside it. Slow push-in. No face needed.` |
 | **G3 gancho-segredo** | 0–3 s | `Medium close-up, he leans toward the camera holding {ingrediente secreto} up next to his face, mischievous half smile, one eyebrow up. Mouth closed.` |
 | **P promessa** | 3–6 s | `Medium shot behind the table, he looks straight into the lens and talks from 1.0s to {t}s, confident, small nod; then a proud smile.` |
 | **R1 receita-rosto** | ingredientes | `Medium shot, he picks up {ingrediente} and shows it to the camera while talking from 1.0s to {t}s, then drops it into the blender.` |
-| **R2 receita-cima** | ingredientes | `Top-down shot of the ranch table (07_cenario_cima): his hands add {ingrediente 1}, then {ingrediente 2}, into the glass blender, steady and unhurried. No face. ` |
+| **R2 receita-cima** | ingredientes | `Top-down shot of the farm table (07_cenario_cima): his hands add {ingrediente 1}, then {ingrediente 2}, into the glass blender, steady and unhurried. No face. ` |
 | **S segredo** | 20–25 s | `Medium close-up, he looks left and right as if someone could hear, leans in and talks from 1.0s to {t}s in a low confidential way, holding {ingrediente secreto}; then winks.` |
 | **C CTA** | 25–30 s | `Medium shot, he adjusts the brim of his straw hat with two fingers, smiles widely and talks from 1.0s to {t}s with a "come here" hand gesture toward the camera.` |
 | **B brinde** | fecho opcional | `Medium shot, he raises the full glass toward the camera, drinks a sip, satisfied "ahh" face. Mouth closed after.` |
@@ -78,4 +78,4 @@ stay in the same hand. Start with 1 second almost still and keep the last 0.5 se
 
 ## 7. Idioma
 
-Prompts do Muse em inglês (o gerador entende melhor). A fala é dublada depois em **espanhol latino** (Gemini, `es-US`); o Muse só mexe a boca.
+Prompts do Muse em inglês (o gerador entende melhor). A fala é dublada depois em **português do Brasil** (Gemini, `pt-BR`); o Muse só mexe a boca.

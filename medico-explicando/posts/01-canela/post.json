@@ -1,6 +1,6 @@
 {
- "tema": "Agua de canela, clavo y miel (pilar B: azúcar)",
- "idioma": "es",
+ "tema": "Água de canela, cravo e mel (pilar B: açúcar)",
+ "idioma": "pt",
  "pilar": "B",
  "palavra": "CANELA",
  "clipes": [
@@ -10,10 +10,10 @@
    "cena": "06_cenario_varanda",
    "dur": 6,
    "usar": 3.2,
-   "acao": "Medium shot at the rustic light wooden ranch table. On the table stands a small human-shaped figure about 30 cm tall entirely covered in white sugar crystals. He slowly sprinkles cinnamon powder from a spoon over the figure; where the cinnamon lands, the sugar crystals visibly melt and slide off in a soft cascade. He watches with a raised eyebrow and a half smile. Static camera.",
+   "acao": "Medium shot at the rustic light wooden farm table. On the table stands a small human-shaped figure about 30 cm tall entirely covered in white sugar crystals. He slowly sprinkles cinnamon powder from a spoon over the figure; where the cinnamon lands, the sugar crystals visibly melt and slide off in a soft cascade. He watches with a raised eyebrow and a half smile. Static camera.",
    "tela": [
     {
-     "texto": "ilustración",
+     "texto": "ilustração",
      "em": 0,
      "dur": 3.2,
      "tipo": "selo"
@@ -25,12 +25,12 @@
    "plano": "P",
    "fala": {
     "id": "f1",
-    "texto": "Escúchame bien: en el rancho, esta agua es tradición para cuidar el azúcar."
+    "texto": "Escuta aqui: no sítio, essa água é tradição pra quem cuida do açúcar."
    },
    "acao": "Medium shot behind the table, the sugar figure now half clean beside him. He looks straight into the lens and {fala}; then a proud smile.",
    "tela": [
     {
-     "texto": "AZÚCAR",
+     "texto": "AÇÚCAR",
      "em": 0.6,
      "dur": 1.6,
      "tipo": "gigante"
@@ -42,7 +42,7 @@
    "plano": "R1",
    "fala": {
     "id": "f2",
-    "texto": "Una rama de canela, que se conoce por ayudar. Tres clavitos, por el sabor. Y agua tibia."
+    "texto": "Um pau de canela, que é conhecida por ajudar. Três cravinhos, pro sabor. E água morna."
    },
    "acao": "Medium shot, he drops one cinnamon stick into a tall glass of warm water, then three cloves, showing each one to the camera first, while he {fala}."
   },
@@ -51,7 +51,7 @@
    "plano": "S",
    "fala": {
     "id": "f3",
-    "texto": "Y esto... nadie te lo cuenta. Una cucharadita de miel, nada más."
+    "texto": "E isso aqui... ninguém te conta. Uma colherzinha de mel, só uma."
    },
    "acao": "Medium close-up, he looks left and right as if someone could hear, leans in holding a small honey jar and {fala}; then he drips one small spoon of honey into the glass and winks."
   },
@@ -60,7 +60,7 @@
    "plano": "C",
    "fala": {
     "id": "f4",
-    "texto": "Comenta CANELA y te mando la receta completa. Y sígueme, que mañana hay más."
+    "texto": "Comenta CANELA que eu te mando a receita completa. E segue, que amanhã tem mais."
    },
    "acao": "Medium shot, he adjusts the brim of his straw hat with two fingers, smiles widely and {fala}, with a come-here hand gesture toward the camera.",
    "tela": [
@@ -124,10 +124,10 @@
   }
  ],
  "trilha": {
-  "nome": "trilha-rancho",
-  "texto": "cheerful light Latin American ranch acoustic guitar, warm, simple, sunny morning, instrumental, no vocals",
+  "nome": "trilha-viola",
+  "texto": "cheerful light Brazilian viola caipira and acoustic guitar, warm, simple, sunny countryside morning, instrumental, no vocals",
   "dur": 30,
   "db": -27
  },
- "legenda_post": "El agua que mi abuelo tomaba temprano en el rancho 🌾 Canela, clavo y un secreto al final. Guárdala para no olvidarla y mándasela a quien cuida su azúcar.\n\nTip de tradición, no reemplaza la indicación médica. Si tienes diabetes o tomas medicamentos, sigue a tu médico.\nPersonaje virtual · contenido informativo.\n\n#recetasdelrancho #recetascaseras #canela #saludnatural #donchema"
+ "legenda_post": "A água que meu avô tomava cedinho no sítio 🌾 Canela, cravo e um segredo no fim. Salva pra não esquecer e manda pra quem cuida do açúcar.\n\nDica de tradição, não substitui orientação médica. Quem tem diabetes ou toma remédio, segue o seu médico.\nPersonagem virtual · conteúdo informativo.\n\n#receitasdositio #receitacaseira #canela #saudenatural #seutiao"
 }
