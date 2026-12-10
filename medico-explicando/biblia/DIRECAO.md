@@ -84,7 +84,7 @@ Proibido: cartelas que cobrem a tela, glitch, flash repetido, zoom digital rápi
 ## 6. Energia de quadro (meta)
 
 - Algo novo a cada 2–3 s (gesto, corte, texto, som); nada de 3 s parados sem novidade.
-- Texto na tela só onde informa: palavra gigante na promessa, selo do CTA, selo "ilustração" no gancho. Nunca
+- Texto na tela só onde informa: título do gancho, etiquetas da receita, selo do CTA (nunca selo de aviso). Nunca
   empilhar figurinha + seta + texto.
 - Legenda nunca sobre o rosto, as mãos ou o copo (faixa de 1180–1400 px de altura em 1080×1920).
 
