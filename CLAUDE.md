@@ -10,4 +10,5 @@ Canal de séries em capítulos (@halftone.tv1). Série atual: **Ano Zero · T1 A
 - Sessão nova: rodar `scripts/preparar-sessao.sh` (submódulo + npm ci + pip).
 - Antes de entregar um episódio: `cd halftone && npm run checar -- series/ano-zero/t1/epNN/ep.json`.
 - Segundo canal: **Desvendando Ideias** (@desvendandoideias.ofc) — curiosidades/ciência/mistérios, curtos e longos. Pasta `desvendando-ideias/` — leia `desvendando-ideias/plano-do-canal.md`. Independente do Halftone.
+- Terceiro projeto: **Saúde Exterior** — infoproduto de saúde (rotinas de exercício) para anunciar nos EUA/RU/Europa. Pasta `saude-exterior/` — leia `saude-exterior/README.md`; decisões em `saude-exterior/decisoes.md`, perguntadas uma de cada vez, nunca presumidas. Independente dos canais.
 - Idioma de trabalho com o usuário: português do Brasil.

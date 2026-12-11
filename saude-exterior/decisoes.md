@@ -1,0 +1,24 @@
+# Decisões do projeto — Saúde Exterior
+
+Registro das ⬜ DECIDIR do `projeto-completo.md`. Uma pergunta de cada vez; nada é presumido. Quando decidir, trocar ⬜ por ✅ e anotar a escolha e a data.
+
+## Etapa 1 — Fundação (atual)
+
+| # | Decisão | Ref. | Sugestão do arquivo | Escolha |
+|---|---|---|---|---|
+| 1 | Nicho de entrada | §2 | Dor articular / mobilidade 50+ | ⬜ |
+| 2 | Mercado e idioma de entrada | §1 | Começar por UM só (EUA/inglês, RU ou espanhol) | ⬜ |
+| 3 | Nome e posicionamento do produto | §2 | Nome pelo resultado de rotina + público, nunca pela doença | ⬜ |
+
+Saída da etapa: ficha do projeto aprovada (`ficha-do-projeto.md`).
+
+## Etapas seguintes
+
+| # | Decisão | Ref. | Sugestão do arquivo | Escolha |
+|---|---|---|---|---|
+| 4 | Quiz, advertorial ou direto à página | §3 | Depende do nicho | ⬜ |
+| 5 | Plataforma de checkout/venda | §3 | Pesquisar taxas, bump/upsell 1-clique, venda em USD | ⬜ |
+| 6 | Ofertas da v1 (bumps, upsell, downsell) | §4 | 2 bumps + upsell 1 + downsell 1; clube só na v2 | ⬜ |
+| 7 | Paleta da página | §5 | A (verde-musgo + terracota) ou B (petróleo + coral) | ⬜ |
+| 8 | Ferramenta de tracking | §6 | Pixel + CAPI desde o dia 1; planilha ou dashboard | ⬜ |
+| 9 | Orçamento inicial de teste e país de largada | §8 | Decidir com o Muse, na etapa de mídia | ⬜ |
