@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Pilares de Conteúdo — Seu Tião</title>
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+      * { box-sizing: border-box; }
+      :root{
+        --bg:#f7f5ef; --surface:#ffffff; --surface2:#eef3ea; --ink:#22301f; --muted:#5c6a58;
+        --line:#d9dfd2; --green:#2e5d33; --green-soft:#dcead9; --terra:#b4502a; --terra-soft:#f6e3d8;
+        --gold:#a97b12; --gold-soft:#f3ead0; --red:#9c2b2b; --red-soft:#f5dede;
+        --radius:14px;
+      }
+      @media (prefers-color-scheme: dark){
+        :root{
+          --bg:#161a15; --surface:#20261f; --surface2:#262e24; --ink:#e9eee4; --muted:#a9b6a2;
+          --line:#39443a; --green:#8fc493; --green-soft:#2c4230; --terra:#e08a5f; --terra-soft:#453026;
+          --gold:#d9b45c; --gold-soft:#423a22; --red:#e08a8a; --red-soft:#452b2b;
+        }
+      }
+      body{ margin:0; background:var(--bg); color:var(--ink);
+        font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-size:16px; line-height:1.55; }
+      h1,h2,h3{ font-family: Georgia, "Times New Roman", serif; line-height:1.2; margin:0; }
+      .wrap{ max-width:1120px; margin:0 auto; padding:0 18px 56px; }
+      a{ color:var(--green); }
+      /* Hero */
+      .hero{ padding:34px 0 8px; }
+      .hero .tag{ display:inline-block; font-size:.8rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase;
+        color:var(--terra); border:1.5px solid var(--terra); border-radius:999px; padding:4px 12px; margin-bottom:14px; }
+      .hero h1{ font-size:clamp(1.9rem,5.5vw,3rem); }
+      .hero h1 em{ color:var(--green); font-style:normal; }
+      .hero p.lead{ font-size:1.08rem; color:var(--muted); max-width:46rem; margin:12px 0 0; }
+      .hero-grid{ display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:22px; }
+      @media (max-width:640px){ .hero-grid{ grid-template-columns:1fr; } }
+      .box{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:16px 18px; }
+      .box h3{ font-size:1rem; margin-bottom:8px; }
+      .box ul{ margin:0; padding-left:1.15rem; }
+      .box li{ margin:3px 0; }
+      .box.limites{ border-color:var(--terra); }
+      .box.limites h3{ color:var(--terra); }
+      /* Nav */
+      nav.toc{ position:sticky; top:0; z-index:20; background:var(--bg); padding:10px 0; margin-top:18px;
+        display:flex; gap:8px; flex-wrap:wrap; border-bottom:1px solid var(--line); }
+      nav.toc a{ text-decoration:none; font-weight:600; font-size:.92rem; color:var(--ink);
+        background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:8px 14px; min-height:36px; display:inline-flex; align-items:center; }
+      nav.toc a:hover{ border-color:var(--green); color:var(--green); }
+      section{ margin-top:44px; scroll-margin-top:76px; }
+      section > h2{ font-size:clamp(1.45rem,3.5vw,2rem); }
+      section > .sub{ color:var(--muted); margin:8px 0 0; max-width:48rem; }
+      .fontes{ font-size:.86rem; color:var(--muted); margin-top:16px; }
+      .fontes a{ word-break:break-word; }
+      /* Evidence strip */
+      .evid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:12px; margin-top:18px; }
+      .evid .n{ background:var(--surface2); border-radius:var(--radius); padding:14px 16px; }
+      .evid .n b{ display:block; font-size:1.55rem; font-family:Georgia,serif; color:var(--green); }
+      .evid .n span{ font-size:.88rem; color:var(--muted); }
+      /* Pilares */
+      .pilares{ display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:14px; margin-top:20px; }
+      .pilar{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:18px; display:flex; flex-direction:column; gap:10px; }
+      .pilar header{ display:flex; align-items:flex-start; justify-content:space-between; gap:10px; }
+      .pilar h3{ font-size:1.22rem; }
+      .pilar h3 .cod{ color:var(--terra); }
+      .badge{ flex:none; font-size:.74rem; font-weight:700; padding:4px 10px; border-radius:999px; background:var(--green-soft); color:var(--green); }
+      .badge.salvos{ background:var(--gold-soft); color:var(--gold); }
+      .badge.coment{ background:var(--terra-soft); color:var(--terra); }
+      .pilar .freq{ font-size:.88rem; font-weight:700; }
+      .pilar p{ margin:0; font-size:.94rem; }
+      .pilar p.why{ color:var(--muted); }
+      .pilar .ganchos{ border-top:1px dashed var(--line); padding-top:10px; }
+      .pilar .ganchos b{ font-size:.82rem; text-transform:uppercase; letter-spacing:.05em; color:var(--terra); }
+      .pilar .ganchos ul{ margin:6px 0 0; padding-left:1.15rem; font-size:.92rem; }
+      /* Tables generic */
+      .tblwrap{ margin-top:18px; border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; background:var(--surface); }
+      table{ border-collapse:collapse; width:100%; font-size:.9rem; }
+      th,td{ text-align:left; padding:10px 12px; vertical-align:top; border-bottom:1px solid var(--line); }
+      th{ background:var(--surface2); font-size:.8rem; text-transform:uppercase; letter-spacing:.04em; }
+      tr:last-child td{ border-bottom:none; }
+      /* Banco filters */
+      .filters{ display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; }
+      .filters label{ font-size:.85rem; font-weight:600; display:flex; flex-direction:column; gap:4px; flex:1 1 160px; }
+      .filters input,.filters select{ font:inherit; font-size:.95rem; padding:8px 10px; border:1px solid var(--line);
+        border-radius:10px; background:var(--surface); color:var(--ink); width:100%; }
+      .count{ margin-top:10px; font-size:.88rem; color:var(--muted); }
+      .risco{ font-size:.74rem; font-weight:700; padding:3px 9px; border-radius:999px; white-space:nowrap; }
+      .risco.baixo{ background:var(--green-soft); color:var(--green); }
+      .risco.medio{ background:var(--gold-soft); color:var(--gold); }
+      .risco.alto{ background:var(--red-soft); color:var(--red); }
+      td.titulo{ font-weight:600; }
+      @media (max-width:760px){
+        #bancoTbl thead{ display:none; }
+        #bancoTbl, #bancoTbl tbody, #bancoTbl tr, #bancoTbl td{ display:block; width:100%; }
+        #bancoTbl tr{ border-bottom:2px solid var(--line); padding:8px 0; }
+        #bancoTbl td{ border-bottom:none; padding:4px 14px; }
+        #bancoTbl td::before{ content:attr(data-l); display:block; font-size:.72rem; font-weight:700;
+          text-transform:uppercase; letter-spacing:.05em; color:var(--muted); }
+        #bancoTbl td.titulo{ font-size:1.02rem; padding-top:10px; }
+        #bancoTbl td.titulo::before{ content:"Pauta"; }
+      }
+      @media (max-width:760px){
+        #metricas table, #metricas tbody, #metricas tr, #metricas td{ display:block; width:100%; }
+        #metricas thead{ display:none; }
+        #metricas tr{ border-bottom:2px solid var(--line); padding:6px 0; }
+        #metricas td{ border-bottom:none; }
+      }
+      /* Rodízio */
+      .semana{ margin-top:22px; }
+      .semana h3{ font-size:1.15rem; margin-bottom:4px; }
+      .semana .tema{ color:var(--muted); font-size:.92rem; margin:0 0 10px; }
+      .dias{ display:grid; grid-template-columns:repeat(7,1fr); gap:8px; }
+      @media (max-width:900px){ .dias{ grid-template-columns:repeat(2,1fr); } }
+      @media (max-width:480px){ .dias{ grid-template-columns:1fr; } }
+      .dia{ background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:10px 12px; }
+      .dia .d{ font-size:.74rem; font-weight:700; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); }
+      .dia .p{ display:inline-block; margin:5px 0; font-size:.74rem; font-weight:700; padding:2px 8px; border-radius:999px; background:var(--green-soft); color:var(--green); }
+      .dia .t{ font-size:.88rem; line-height:1.4; }
+      /* Séries */
+      .series{ display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:12px; margin-top:18px; }
+      .serie{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:15px 17px; }
+      .serie h3{ font-size:1.05rem; margin-bottom:5px; }
+      .serie h3 .n{ color:var(--terra); }
+      .serie p{ margin:0; font-size:.92rem; color:var(--muted); }
+      .serie .quando{ display:inline-block; margin-top:8px; font-size:.78rem; font-weight:700; color:var(--green); }
+      /* Evitar */
+      .evitar-grid{ display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:18px; }
+      @media (max-width:700px){ .evitar-grid{ grid-template-columns:1fr; } }
+      .frases{ background:var(--red-soft); border-radius:var(--radius); padding:16px 18px; margin-top:14px; }
+      .frases h3{ color:var(--red); font-size:1.05rem; margin-bottom:8px; }
+      .frases ul{ columns:2; margin:0; padding-left:1.15rem; }
+      @media (max-width:640px){ .frases ul{ columns:1; } }
+      .segura{ background:var(--green-soft); border-radius:var(--radius); padding:16px 18px; margin-top:12px; }
+      .segura h3{ color:var(--green); font-size:1.05rem; margin-bottom:6px; }
+      .segura p{ margin:0; }
+      footer{ margin-top:52px; border-top:1px solid var(--line); padding-top:18px; color:var(--muted); font-size:.88rem; }
+    </style>
+  </head>
+  <body>
+  <div class="wrap">
+
+    <header class="hero">
+      <span class="tag">Estratégia de conteúdo · Reels 25–35 s</span>
+      <h1>Pilares de conteúdo do <em>Seu Tião</em> — Receitas sem Sermão</h1>
+      <p class="lead">Seis pilares para variar sem perder a identidade: homem do interior, 62 anos, chapéu de palha e camisa jeans aberta, cozinha de sítio, preparo em POV de cima e gancho de transformação <strong>com objetos</strong> — nunca com corpo. CTA de sempre: curtir e seguir, com a receita completa no comentário fixado.</p>
+      <div class="hero-grid">
+        <div class="box">
+          <h3>O formato que a pesquisa validou</h3>
+          <ul>
+            <li>Vídeo “como fazer” é o formato curto de maior engajamento: <strong>82% em vídeos com menos de 1 min</strong> (Panorama das Redes Sociais, 2026).</li>
+            <li>Abrir com o copo/xícara <strong>pronto no 1º segundo</strong>, no máximo 3 ingredientes visíveis, preparo em 3 cortes.</li>
+            <li>Instagram entrega mais comentários e compartilhamentos por vídeo que o TikTok (178,5 vs. 92,9 compartilhamentos em média — Metricool 2026); TikTok entrega mais alcance bruto. Publicar o mesmo vídeo nas duas, sem marca d’água da outra.</li>
+            <li>Noite é o horário preferido para Reels (49%) — é a janela do Chá da Noite.</li>
+          </ul>
+        </div>
+        <div class="box limites">
+          <h3>Limites que valem para todas as pautas</h3>
+          <ul>
+            <li>Nada de promessa de cura, emagrecimento milagroso ou “substitui remédio”. Benefício só como <strong>“ajuda”, “pode ajudar” ou “tradição”</strong>, com base razoável.</li>
+            <li>Nada de antes/depois com corpo real — só metáfora com objeto.</li>
+            <li>Humor de duplo sentido só leve, nunca explícito.</li>
+            <li>Sem suplementos e sem produto à venda.</li>
+            <li>Quem toma remédio, está grávida ou tem condição diagnosticada: a fala é sempre “fale com seu médico antes de fazer disso um hábito”.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="evid" aria-label="Dores com evidência no Brasil">
+        <div class="n"><b>29,7%</b><span>dos adultos das capitais têm diagnóstico de pressão alta (Vigitel 2025)</span></div>
+        <div class="n"><b>12,9%</b><span>têm diagnóstico de diabetes — era 5,5% em 2006 (Vigitel 2025)</span></div>
+        <div class="n"><b>31,7%</b><span>relatam ao menos um sintoma de insônia; 20,2% dormem menos de 6 h (Vigitel 2025)</span></div>
+        <div class="n"><b>≈31%</b><span>dos adultos têm sintomas articulares crônicos (análise da PNS)</span></div>
+        <div class="n"><b>100 pts</b><span>pico de interesse por “chá para emagrecer” no Google Trends BR na 1ª semana de janeiro/2026 — porta de entrada que o perfil ressignifica, sem prometer peso</span></div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Seções">
+      <a href="#pilares">A · Pilares</a>
+      <a href="#banco">B · Banco de 40 pautas</a>
+      <a href="#rodizio">C · Rodízio de 4 semanas</a>
+      <a href="#series">D · Séries recorrentes</a>
+      <a href="#metricas">Formatos por métrica</a>
+      <a href="#evitar">E · O que evitar</a>
+    </nav>
+
+    <!-- A. PILARES -->
+    <section id="pilares">
+      <h2>A · Os 6 pilares</h2>
+      <p class="sub">Cada pilar tem um objetivo principal, uma frequência e três ganchos de transformação com objeto, prontos para virar o primeiro segundo do vídeo. As frequências são as do rodízio da seção C: somam sempre 7 posts por semana — P1, P2 e P3 alternam a vaga extra conforme a estação, e o P6, mensal, ocupa a vaga de outro pilar na semana em que entra. A dor manda no pilar; a estação manda na roupa dele (o mesmo chá vira chá frio no verão, quente no inverno e quentão sem álcool em junho).</p>
+      <div class="pilares">
+
+        <article class="pilar">
+          <header><h3><span class="cod">P1</span> · Chá da Noite</h3><span class="badge">Seguidores</span></header>
+          <p class="freq">1–2× por semana no rodízio · postar no fim da tarde/noite</p>
+          <p>Chá simples para o ritual de desligar: sono e digestão leve depois do jantar. É o pilar da série fixa — quem gosta, volta toda noite.</p>
+          <p class="why"><strong>Por que funciona:</strong> 31,7% dos brasileiros têm sintoma de insônia e 20,2% dormem &lt;6 h (Vigitel 2025); a noite é o horário preferido dos Reels (49%). O vídeo da @rose.dicachas com chá de louro + orégano + limão “antes de dormir” (29/11/2025) fez 14 mil likes e 600 comentários, quase todos dúvidas de preparo — intenção de fazer.</p>
+          <div class="ganchos"><b>Ganchos com objeto</b>
+            <ul>
+              <li>Busto de costureira com “barriga” de espuma que murcha devagar enquanto a xícara ferve.</li>
+              <li>Lampião de querosene que vai apagando até a chama virar um fio — “hora de desligar”.</li>
+              <li>Rede de dormir balançando forte que vai parando até ficar quieta.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="pilar">
+          <header><h3><span class="cod">P2</span> · Copo da Manhã</h3><span class="badge salvos">Salvamentos</span></header>
+          <p class="freq">1–2× por semana no rodízio · postar de manhã cedo</p>
+          <p>Vitamina ou suco da fruta da estação para abrir o dia: café da manhã de verdade, como antigamente — rotina e disposição, sem “energético milagroso”.</p>
+          <p class="why"><strong>Por que funciona:</strong> salvamento vem de conteúdo de referência (medida, tempo, passo a passo) — e vitamina é ficha pura. A safra barateia a receita para classes B/C e renova o visual: manga (set.–jan.), acerola (dez.–mar.), melancia (jan.), laranja-pera (mai.–set.), jabuticaba (set.–out.) — CEAGESP 2023–2025.</p>
+          <div class="ganchos"><b>Ganchos com objeto</b>
+            <ul>
+              <li>Planta murcha no vaso que levanta as folhas depois de regada com o suco ao lado.</li>
+              <li>Fogão a lenha apagado que acende e pega fogo bonito em 2 segundos.</li>
+              <li>Ampulheta travada com areia empelotada que volta a correr lisinha.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="pilar">
+          <header><h3><span class="cod">P3</span> · Depois do Almoço Pesado</h3><span class="badge coment">Comentários</span></header>
+          <p class="freq">1–2× por semana no rodízio · postar logo após o almoço e no fim de semana</p>
+          <p>Conforto digestivo do dia a dia: estufamento, gases, peso depois da feijoada, do churrasco e da ceia. Formulado sempre como alívio pontual e tradição — nunca como tratamento.</p>
+          <p class="why"><strong>Por que funciona:</strong> é a dor nº 1 em comentários do nicho — os dois vídeos-exemplo mais comentados da pesquisa (600 e 220 comentários) são sobre estufamento/gases, com o público contando quando estufa e perguntando a dose. Dor cotidiana, percebida na mesma refeição, comentário fácil: “estufa depois do almoço ou do jantar?”.</p>
+          <div class="ganchos"><b>Ganchos com objeto</b>
+            <ul>
+              <li>Balão bem cheio que esvazia devagarinho até ficar molinho.</li>
+              <li>Botão de calça jeans que não fecha — e fecha depois de afrouxar o “cinto de espuma”.</li>
+              <li>Panela de pressão chiando que perde a pressão e fica silenciosa.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="pilar">
+          <header><h3><span class="cod">P4</span> · Da Feira, da Roça</h3><span class="badge">Alcance</span></header>
+          <p class="freq">1× por semana no rodízio · sábado de manhã combina com a feira</p>
+          <p>Fruta da época direto do pé, receita da avó e regionalismo: o cenário de sítio como personagem. É o pilar feito para mandar no DM para a mãe, a tia e o vizinho.</p>
+          <p class="why"><strong>Por que funciona:</strong> envios por alcance são o sinal que o Instagram mais pesa para não-seguidores (Mosseri, jan./2025), e 58% do público sente falta de criadores que falem da sua região. Persona idosa de roça é formato provado: D. Elma, 101 anos, fez ~6 milhões de views num único vídeo de receita; perfis de rotina no interior passam de 1 milhão de seguidores somando as plataformas.</p>
+          <div class="ganchos"><b>Ganchos com objeto</b>
+            <ul>
+              <li>Jabuticabeira carregada que “explode” em fruta e vira um copo de suco roxo.</li>
+              <li>Regador amassado que desamassa e volta a regar a horta inteira.</li>
+              <li>Bacia vazia na mesa que se enche de fruta da estação num corte seco.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="pilar">
+          <header><h3><span class="cod">P5</span> · Tião Responde</h3><span class="badge coment">Comentários</span></header>
+          <p class="freq">1× por semana · a partir de pergunta real dos comentários</p>
+          <p>A dúvida do seguidor vira a chamada do vídeo, e o Tião responde fazendo a receita. Cada resposta gera a próxima pergunta — é a fábrica de pauta do perfil.</p>
+          <p class="why"><strong>Por que funciona:</strong> caixinha de perguntas/resposta à dúvida está entre os formatos de criativo de saúde mais fortes de 2026, e a pergunta do público já é a palavra-chave de busca (“pode tomar todo dia?”, “põe o limão com o chá quente?”). Vídeo-resposta alimenta série, busca interna e o motivo para seguir.</p>
+          <div class="ganchos"><b>Ganchos com objeto</b>
+            <ul>
+              <li>Caderneta de feira amassada que se abre sozinha na página da pergunta do dia.</li>
+              <li>Xícara vazia de cabeça para baixo que vira e já aparece cheia da resposta.</li>
+              <li>Sino de fazenda que toca uma vez — “pergunta que chegou lá do sítio vizinho”.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="pilar">
+          <header><h3><span class="cod">P6</span> · Sem Milagre</h3><span class="badge">Seguidores</span></header>
+          <p class="freq">1× por mês · ocupa a vaga de outro pilar na semana em que entra; e nas datas de pico de golpe (janeiro, pré-verão, novembro)</p>
+          <p>O pilar da confiança: o Tião diz, com humor, o que a receita <strong>não</strong> faz. “Isso aqui é um chá gostoso. Remédio é outra conversa.” Nenhum concorrente do nicho sustenta esse pilar — é o diferencial do nome “sem sermão”.</p>
+          <p class="why"><strong>Por que funciona:</strong> o nicho está saturado de promessa — emagrecimento (17%), articulações (22%), diabetes (16%) e “saúde masculina” (13%) lideram os anúncios enganosos de saúde mapeados pelo Aos Fatos. Dizer o limite em voz alta desarma o cético, protege o alcance (ver seção E) e vira conteúdo compartilhável de alerta.</p>
+          <div class="ganchos"><b>Ganchos com objeto</b>
+            <ul>
+              <li>Placa de papelão escrito “MILAGRE” que o Tião rasga e joga no fogão a lenha.</li>
+              <li>Balança de feira com peso falso de chumbo que ele tira e joga fora.</li>
+              <li>Letreiro de “cura tudo” pintado numa tábua que ele vira do avesso: atrás está escrito “chá”.</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+      <p class="fontes">Fontes desta seção: Metricool, Estudo de Vídeos Curtos 2026 — <a href="https://mundodomarketing.com.br/tiktok-lidera-em-alcance-enquanto-instagram-se-destaca-por-engajamento-em-videos-curtos">mundodomarketing.com.br</a> · Panorama das Redes Sociais 2026 — <a href="https://gustavotrisciuzzi.page/perspectivas/biblioteca/report-tendencias-e-conexoes-panorama-das-redes-sociais/">gustavotrisciuzzi.page</a> · Vigitel 2025/Ministério da Saúde via SBEM — <a href="https://www.endocrino.org.br/noticias/dados-do-vigitel-apontam-avanco-da-obesidade-e-do-diabetes-na-populacao-brasileira/">endocrino.org.br</a> · CEAGESP, Sazonalidade 2023–2025 — <a href="https://ceagesp.gov.br/wp-content/uploads/2026/02/sazonalidade_quantidade-2023-2025.pdf">ceagesp.gov.br</a> · TudoGostoso (D. Elma, 101 anos) — <a href="https://www.tudogostoso.com.br/noticias/vovo-de-101-anos-viraliza-na-internet-com-suas-receitas-mineira-aprendeu-a-cozinhar-ainda-crianca-e-sabe-todas-as-medidas-de-cabeca-a22068.htm">tudogostoso.com.br</a> · Aos Fatos — <a href="https://www.aosfatos.org/noticias/anuncios-sites-jornalisticos-desinformacao-saude-curas-falsas/">aosfatos.org</a> · Exemplo P1: @rose.dicachas — <a href="https://www.instagram.com/reel/DRqBh5Nke4f/">instagram.com/reel/DRqBh5Nke4f</a> (views: não disponível na fonte).</p>
+    </section>
+
+    <!-- B. BANCO DE 40 PAUTAS -->
+    <section id="banco">
+      <h2>B · Banco de 40 pautas</h2>
+      <p class="sub">Distribuição: P1 Chá da Noite ×8 · P2 Copo da Manhã ×8 · P3 Depois do Almoço ×7 · P4 Da Feira, da Roça ×7 · P5 Tião Responde ×6 · P6 Sem Milagre ×4. Filtre por pilar ou risco e use a busca para achar por ingrediente ou dor.</p>
+      <div class="filters">
+        <label>Buscar
+          <input type="search" id="fBusca" placeholder="Ex.: mamão, sono, gases…" />
+        </label>
+        <label>Pilar
+          <select id="fPilar">
+            <option value="">Todos os pilares</option>
+            <option value="P1">P1 · Chá da Noite</option>
+            <option value="P2">P2 · Copo da Manhã</option>
+            <option value="P3">P3 · Depois do Almoço Pesado</option>
+            <option value="P4">P4 · Da Feira, da Roça</option>
+            <option value="P5">P5 · Tião Responde</option>
+            <option value="P6">P6 · Sem Milagre</option>
+          </select>
+        </label>
+        <label>Risco de alegação
+          <select id="fRisco">
+            <option value="">Todos</option>
+            <option value="baixo">Baixo</option>
+            <option value="medio">Médio</option>
+            <option value="alto">Alto</option>
+          </select>
+        </label>
+      </div>
+      <p class="count" id="contagem"></p>
+      <div class="tblwrap">
+        <table id="bancoTbl">
+          <thead><tr>
+            <th>#</th><th>Título do vídeo</th><th>Pilar</th><th>Ingrediente</th><th>Dor / desejo</th>
+            <th>Gancho visual (objeto)</th><th>Frase-segredo</th><th>Época ideal</th><th>Risco</th><th>Cuidado</th>
+          </tr></thead>
+          <tbody>
+            <tr data-pilar="P1" data-risco="baixo"><td data-l="#">1</td><td class="titulo" data-l="Título">Chá de camomila com erva-cidreira pra desligar a cabeça</td><td data-l="Pilar">P1</td><td data-l="Ingrediente">Camomila</td><td data-l="Dor / desejo">Sono ruim</td><td data-l="Gancho">Lampião que apaga devagar</td><td data-l="Segredo">“O segredo é tomar morno, uma hora antes de deitar.”</td><td data-l="Época">Ano todo</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Falar em ritual e conforto; nunca “trata insônia”.</td></tr>
+            <tr data-pilar="P1" data-risco="medio"><td data-l="#">2</td><td class="titulo" data-l="Título">Chá de louro com orégano depois do jantar</td><td data-l="Pilar">P1</td><td data-l="Ingrediente">Folha de louro</td><td data-l="Dor / desejo">Estufamento noturno</td><td data-l="Gancho">Busto com barriga de espuma que murcha</td><td data-l="Segredo">“O segredo é o limão só depois que o chá amornar.”</td><td data-l="Época">Ano todo</td><td data-l="Risco"><span class="risco medio">Médio</span></td><td data-l="Cuidado">Dor é o tema do vídeo-exemplo mais comentado do nicho; manter “ajuda no conforto”, sem prometer desinchar medida.</td></tr>
+            <tr data-pilar="P1" data-risco="baixo"><td data-l="#">3</td><td class="titulo" data-l="Título">Chá da casca do maracujá, o que o povo joga fora</td><td data-l="Pilar">P1</td><td data-l="Ingrediente">Maracujá (casca)</td><td data-l="Dor / desejo">Agitação à noite</td><td data-l="Gancho">Rede balançando que vai parando</td><td data-l="Segredo">“O segredo é lavar bem a casca e ferver só 5 minutinhos.”</td><td data-l="Época">Jun.–out. (safra)</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Tradição de calmante leve; não usar a palavra “ansiedade” como diagnóstico.</td></tr>
+            <tr data-pilar="P1" data-risco="baixo"><td data-l="#">4</td><td class="titulo" data-l="Título">Chá de erva-doce com hortelã pro fim do dia</td><td data-l="Pilar">P1</td><td data-l="Ingrediente">Erva-doce</td><td data-l="Dor / desejo">Gases</td><td data-l="Gancho">Balão que esvazia devagarinho</td><td data-l="Segredo">“O segredo é abafar a xícara com o pires por 10 minutos.”</td><td data-l="Época">Ano todo</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Erva-doce e hortelã são o clássico dos guias de conforto digestivo; hortelã pede cautela para quem tem refluxo — dizer isso no vídeo.</td></tr>
+            <tr data-pilar="P1" data-risco="baixo"><td data-l="#">5</td><td class="titulo" data-l="Título">Chá frio de hibisco pra noite quente de verão</td><td data-l="Pilar">P1</td><td data-l="Ingrediente">Hibisco</td><td data-l="Dor / desejo">Calor, noite abafada</td><td data-l="Gancho">Garrafa suada de gelada que vira copo vermelho vivo</td><td data-l="Segredo">“O segredo é gelar sem açúcar e servir bem frio.”</td><td data-l="Época">Dez.–mar.</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Hibisco é campeão de promessa falsa (“seca”, “baixa pressão”): aqui é só bebida da festa, sem alegação nenhuma.</td></tr>
+            <tr data-pilar="P1" data-risco="baixo"><td data-l="#">6</td><td class="titulo" data-l="Título">Quentão sem álcool do Tião: gengibre, canela e cravo</td><td data-l="Pilar">P1</td><td data-l="Ingrediente">Gengibre</td><td data-l="Dor / desejo">Frio, festa junina</td><td data-l="Gancho">Caneca esmaltada fumegante que esquenta a mão gelada de espuma</td><td data-l="Segredo">“O segredo é a maçã picada no lugar do açúcar queimado.”</td><td data-l="Época">Junho (festas juninas)</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Versão sem álcool pensada para quem não bebe ou toma remédio — dizer isso é o charme da pauta, não alegação.</td></tr>
+            <tr data-pilar="P1" data-risco="baixo"><td data-l="#">7</td><td class="titulo" data-l="Título">Chá de casca de laranja com camomila</td><td data-l="Pilar">P1</td><td data-l="Ingrediente">Casca de laranja</td><td data-l="Dor / desejo">Sono, fim de tarde</td><td data-l="Gancho">Casca em espiral que se desenrola na água quente</td><td data-l="Segredo">“O segredo é tirar a parte branca pra não amargar.”</td><td data-l="Época">Mai.–set. (laranja-pera)</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Aproveitamento de casca = economia, tema forte para classes B/C; sem promessa além do ritual.</td></tr>
+            <tr data-pilar="P1" data-risco="baixo"><td data-l="#">8</td><td class="titulo" data-l="Título">Chá de capim-santo colhido no quintal</td><td data-l="Pilar">P1</td><td data-l="Ingrediente">Capim-santo</td><td data-l="Dor / desejo">Digestão leve à noite</td><td data-l="Gancho">Feixe de capim amarrado que se abre na panela</td><td data-l="Segredo">“O segredo é colher na hora, que o cheiro é outro.”</td><td data-l="Época">Ano todo</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Mostrar a planta e nomear em voz alta — público confunde capim-santo com erva-cidreira; a correção vira comentário.</td></tr>
+
+            <tr data-pilar="P2" data-risco="baixo"><td data-l="#">9</td><td class="titulo" data-l="Título">Vitamina de mamão com ameixa — e o segredo no fim</td><td data-l="Pilar">P2</td><td data-l="Ingrediente">Mamão papaia</td><td data-l="Dor / desejo">Intestino preso</td><td data-l="Gancho">Ampulheta travada que volta a correr</td><td data-l="Segredo">“O segredo é a linhaça, uma colherzinha só.”</td><td data-l="Época">Out.–dez. (papaia)</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Tratar intestino por hábito e fibra (mamão, ameixa, água, horário) — nunca por laxante; nada de chá de sene como rotina.</td></tr>
+            <tr data-pilar="P2" data-risco="baixo"><td data-l="#">10</td><td class="titulo" data-l="Título">Suco de melancia com gengibre pra manhã de calor</td><td data-l="Pilar">P2</td><td data-l="Ingrediente">Melancia</td><td data-l="Dor / desejo">Hidratação, calor</td><td data-l="Gancho">Planta murcha que levanta depois de regada</td><td data-l="Segredo">“O segredo é bater com a semente e coar só se quiser.”</td><td data-l="Época">Jan.; jun.–nov.</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Falar de água e refrescância; proibido transformar em “diurético que tira quilo de líquido”.</td></tr>
+            <tr data-pilar="P2" data-risco="baixo"><td data-l="#">11</td><td class="titulo" data-l="Título">Suco de laranja com cenoura, o clássico da feira</td><td data-l="Pilar">P2</td><td data-l="Ingrediente">Laranja-pera</td><td data-l="Dor / desejo">Rotina da manhã</td><td data-l="Gancho">Laranja inteira que vira copo laranja vivo num corte</td><td data-l="Segredo">“O segredo é não coar: a fibra é o almoço da barriga.”</td><td data-l="Época">Mai.–set.</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Sem alegação cosmética de pele/visão; é alimentação variada, e pronto.</td></tr>
+            <tr data-pilar="P2" data-risco="baixo"><td data-l="#">12</td><td class="titulo" data-l="Título">Vitamina de banana com aveia, café da manhã de verdade</td><td data-l="Pilar">P2</td><td data-l="Ingrediente">Banana</td><td data-l="Dor / desejo">Disposição de manhã</td><td data-l="Gancho">Fogão a lenha apagado que acende bonito</td><td data-l="Segredo">“O segredo é a banana bem madura — dispensa açúcar.”</td><td data-l="Época">Ano todo</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">“Acordar melhor” é alegação proibida na prática: o enquadramento é comida de verdade, não energético.</td></tr>
+            <tr data-pilar="P2" data-risco="baixo"><td data-l="#">13</td><td class="titulo" data-l="Título">Suco de abacaxi com hortelã pra começar leve</td><td data-l="Pilar">P2</td><td data-l="Ingrediente">Abacaxi-pérola</td><td data-l="Dor / desejo">Digestão, manhã pesada</td><td data-l="Gancho">Coroa do abacaxi que vira “chapéu” do copo pronto</td><td data-l="Segredo">“O segredo é usar o miolo junto — é ele que tem o serviço.”</td><td data-l="Época">Out.–dez. (pico)</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Não prometer que “queima” nada; é suco de fruta da época, sem açúcar.</td></tr>
+            <tr data-pilar="P2" data-risco="baixo"><td data-l="#">14</td><td class="titulo" data-l="Título">Suco de manga com acerola, sem uma grama de açúcar</td><td data-l="Pilar">P2</td><td data-l="Ingrediente">Manga + acerola</td><td data-l="Dor / desejo">Verão, vontade de doce</td><td data-l="Gancho">Açucareiro que o Tião empurra pra fora da mesa</td><td data-l="Segredo">“O segredo é a manga Palmer bem madura, ela adoça sozinha.”</td><td data-l="Época">Dez.–mar.</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Acerola entra em safra em dez.; não transformar vitamina C em promessa de imunidade.</td></tr>
+            <tr data-pilar="P2" data-risco="baixo"><td data-l="#">15</td><td class="titulo" data-l="Título">Suco de caju do pé, o gosto da primavera</td><td data-l="Pilar">P2</td><td data-l="Ingrediente">Caju</td><td data-l="Dor / desejo">Safra, novidade</td><td data-l="Gancho">Caju com castanha que cai do pé direto na bacia</td><td data-l="Segredo">“O segredo é um dedinho de limão pra tirar a trava.”</td><td data-l="Época">Ago.–out.</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Fruta que o Sudeste urbano mal encontra: o apelo é a estação, não o benefício.</td></tr>
+            <tr data-pilar="P2" data-risco="medio"><td data-l="#">16</td><td class="titulo" data-l="Título">Vitamina de abacate com limão, a do café reforçado</td><td data-l="Pilar">P2</td><td data-l="Ingrediente">Abacate</td><td data-l="Dor / desejo">Saciedade de manhã</td><td data-l="Gancho">Colher em pé na vitamina, de tão cremosa</td><td data-l="Segredo">“O segredo é o limão: não escurece e acorda o gosto.”</td><td data-l="Época">Fev.–jun.</td><td data-l="Risco"><span class="risco medio">Médio</span></td><td data-l="Cuidado">Abacate atrai alegação de colesterol; ficar na saciedade e no café da manhã, sem falar de exame.</td></tr>
+
+            <tr data-pilar="P3" data-risco="baixo"><td data-l="#">17</td><td class="titulo" data-l="Título">Chá de hortelã depois do almoço pesado</td><td data-l="Pilar">P3</td><td data-l="Ingrediente">Hortelã</td><td data-l="Dor / desejo">Digestão pesada</td><td data-l="Gancho">Pedra de papel de espuma que fica leve e flutua no copo</td><td data-l="Segredo">“O segredo é amassar a folha na mão antes de pôr na água.”</td><td data-l="Época">Ano todo</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Avisar que hortelã pode piorar refluxo em algumas pessoas — a honestidade é parte do roteiro.</td></tr>
+            <tr data-pilar="P3" data-risco="baixo"><td data-l="#">18</td><td class="titulo" data-l="Título">Suco de abacaxi do sábado, depois da feijoada</td><td data-l="Pilar">P3</td><td data-l="Ingrediente">Abacaxi</td><td data-l="Dor / desejo">Peso depois de refeição farta</td><td data-l="Gancho">Prato enorme de espuma que encolhe pro tamanho normal</td><td data-l="Segredo">“O segredo é tomar na hora, sem guardar pra depois.”</td><td data-l="Época">Ano todo (sábado)</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Tradição pós-feijoada; não dizer que “digere a gordura”.</td></tr>
+            <tr data-pilar="P3" data-risco="baixo"><td data-l="#">19</td><td class="titulo" data-l="Título">Chá de erva-doce com camomila pra noite da ceia</td><td data-l="Pilar">P3</td><td data-l="Ingrediente">Erva-doce</td><td data-l="Dor / desejo">Excesso da ceia</td><td data-l="Gancho">Mesa de ceia gigante que vira uma xicrinha no fim</td><td data-l="Segredo">“O segredo é tomar andando pela casa, não deitado.”</td><td data-l="Época">Dezembro</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Dezembro é mês de conteúdo leve (busca por saúde cai ~26% nas festas): entretenimento e ritual, não “projeto”.</td></tr>
+            <tr data-pilar="P3" data-risco="baixo"><td data-l="#">20</td><td class="titulo" data-l="Título">Chá de gengibre ralado depois do churrasco</td><td data-l="Pilar">P3</td><td data-l="Ingrediente">Gengibre</td><td data-l="Dor / desejo">Estufamento</td><td data-l="Gancho">Panela de pressão que para de chiar</td><td data-l="Segredo">“O segredo é ralar na hora, no ralador de vó.”</td><td data-l="Época">Ano todo (domingo)</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Gengibre é tempero tradicional de digestão; dose pequena, sem prometer efeito em quem toma anticoagulante — remeter ao médico.</td></tr>
+            <tr data-pilar="P3" data-risco="medio"><td data-l="#">21</td><td class="titulo" data-l="Título">Suco de salsinha com limão, 3 ingredientes só</td><td data-l="Pilar">P3</td><td data-l="Ingrediente">Salsinha</td><td data-l="Dor / desejo">Inchaço percebido</td><td data-l="Gancho">Esponja encharcada que o Tião torce até sair toda a água</td><td data-l="Segredo">“O segredo é tomar de manhã, junto com água ao longo do dia.”</td><td data-l="Época">Janeiro (recomeço)</td><td data-l="Risco"><span class="risco medio">Médio</span></td><td data-l="Cuidado">Formato provado (Hoje Tem Receita: 5,8 mil likes, 220 comentários). Falar de hábito — água, menos sal — nunca de “tirar X kg de líquido”.</td></tr>
+            <tr data-pilar="P3" data-risco="baixo"><td data-l="#">22</td><td class="titulo" data-l="Título">Chá de louro do jantar de domingo</td><td data-l="Pilar">P3</td><td data-l="Ingrediente">Folha de louro</td><td data-l="Dor / desejo">Digestão do jantar farto</td><td data-l="Gancho">Botão da calça que volta a fechar</td><td data-l="Segredo">“O segredo são 3 folhas, nem uma a mais.”</td><td data-l="Época">Ano todo (domingo)</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Medida explícita é o que gera salvamento; não associar louro a glicose/pressão.</td></tr>
+            <tr data-pilar="P3" data-risco="medio"><td data-l="#">23</td><td class="titulo" data-l="Título">O dia seguinte do Tião: caldo leve, suco e água</td><td data-l="Pilar">P3</td><td data-l="Ingrediente">Laranja + caldo leve</td><td data-l="Dor / desejo">Dia seguinte de festa</td><td data-l="Gancho">Confete de papel que some da mesa com um sopro</td><td data-l="Segredo">“O segredo não é o suco: é a água antes, durante e depois.”</td><td data-l="Época">Quarta de Cinzas (18/2/2026)</td><td data-l="Risco"><span class="risco medio">Médio</span></td><td data-l="Cuidado">Jamais “cura ressaca”: é hidratação, comida leve e sono — e só.</td></tr>
+
+            <tr data-pilar="P4" data-risco="baixo"><td data-l="#">24</td><td class="titulo" data-l="Título">Jabuticaba direto do pé, igual criança</td><td data-l="Pilar">P4</td><td data-l="Ingrediente">Jabuticaba</td><td data-l="Dor / desejo">Safra, nostalgia</td><td data-l="Gancho">Tronco escuro que “acende” de fruta preta</td><td data-l="Segredo">“O segredo é comer no pé: jabuticaba não gosta de viagem.”</td><td data-l="Época">Set.–out. (pico)</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">A janela mais “instagramável” do ano; conteúdo de estação e memória, sem alegação.</td></tr>
+            <tr data-pilar="P4" data-risco="baixo"><td data-l="#">25</td><td class="titulo" data-l="Título">Suco de jabuticaba com limão pra guardar a safra</td><td data-l="Pilar">P4</td><td data-l="Ingrediente">Jabuticaba</td><td data-l="Dor / desejo">Aproveitar a fruta da época</td><td data-l="Gancho">Bacia cheia que vira garrafa roxa escura</td><td data-l="Segredo">“O segredo é estourar a casca na mão, sem liquidificador.”</td><td data-l="Época">Set.–nov.</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Safra varia por região — conferir a feira local antes de gravar.</td></tr>
+            <tr data-pilar="P4" data-risco="baixo"><td data-l="#">26</td><td class="titulo" data-l="Título">Bebida de milho verde da festa junina</td><td data-l="Pilar">P4</td><td data-l="Ingrediente">Milho verde</td><td data-l="Dor / desejo">Festa junina</td><td data-l="Gancho">Espiga que se desmonta em grãos dourados num corte</td><td data-l="Segredo">“O segredo é o milho da colheita de junho, o mais doce.”</td><td data-l="Época">Junho</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Juninas movimentaram ~R$ 7,4 bi e 24 milhões de pessoas em 2025: tema de festa, não de saúde.</td></tr>
+            <tr data-pilar="P4" data-risco="medio"><td data-l="#">27</td><td class="titulo" data-l="Título">O chá estranho da vó: alface com casca de banana na panela</td><td data-l="Pilar">P4</td><td data-l="Ingrediente">Casca de banana + alface</td><td data-l="Dor / desejo">Curiosidade, tradição</td><td data-l="Gancho">Panela tampada que, ao abrir, virou chá dourado</td><td data-l="Segredo">“O segredo é a camomila e o louro que entram no fim.”</td><td data-l="Época">Ano todo</td><td data-l="Risco"><span class="risco medio">Médio</span></td><td data-l="Cuidado">Combinação inusitada é formato provado (Receitas do Pai: 8,6 mil likes), mas sem o “porquê” e o limite ela atrai deboche: explicar que é tradição e gosto, não tratamento.</td></tr>
+            <tr data-pilar="P4" data-risco="baixo"><td data-l="#">28</td><td class="titulo" data-l="Título">Suco de maracujá azedo da safra, sem adoçar</td><td data-l="Pilar">P4</td><td data-l="Ingrediente">Maracujá azedo</td><td data-l="Dor / desejo">Calor, fim de tarde</td><td data-l="Gancho">Maracujá enrugado que se abre cheio de polpa</td><td data-l="Segredo">“O segredo é bater 5 segundos só, pra não quebrar a semente.”</td><td data-l="Época">Set.–out. (pico)</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Não repetir a fama de “calmante” como efeito garantido; é suco da estação.</td></tr>
+            <tr data-pilar="P4" data-risco="baixo"><td data-l="#">29</td><td class="titulo" data-l="Título">Manga Tommy da estação: o suco que não precisa de açúcar</td><td data-l="Pilar">P4</td><td data-l="Ingrediente">Manga Tommy</td><td data-l="Dor / desejo">Fruta barata da época</td><td data-l="Gancho">Regador amassado que desamassa regando a mangueira</td><td data-l="Segredo">“O segredo é comprar na safra: manga fora de época é cara e aguada.”</td><td data-l="Época">Set.–jan.; dez. em cheio</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Preço e época são o conteúdo — régua CEAGESP; manga Palmer rende a versão dez.–mar.</td></tr>
+            <tr data-pilar="P4" data-risco="baixo"><td data-l="#">30</td><td class="titulo" data-l="Título">Volta da feira: água de coco e melancia no copo</td><td data-l="Pilar">P4</td><td data-l="Ingrediente">Água de coco</td><td data-l="Dor / desejo">Calor, pós-feira</td><td data-l="Gancho">Sacola de feira vazia que aparece cheia num corte</td><td data-l="Segredo">“O segredo é beber na hora que chega, ainda suado da feira.”</td><td data-l="Época">Verão; Carnaval</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Hidratação é hábito, não “reposição milagrosa”; coco tem presença o ano todo nas feiras.</td></tr>
+
+            <tr data-pilar="P5" data-risco="medio"><td data-l="#">31</td><td class="titulo" data-l="Título">Tião Responde: “Pode tomar esse chá todo dia?”</td><td data-l="Pilar">P5</td><td data-l="Ingrediente">Chá da noite (o da semana)</td><td data-l="Dor / desejo">Dúvida de rotina</td><td data-l="Gancho">Caderneta de feira que se abre na pergunta</td><td data-l="Segredo">“O segredo é variar o chá e não fazer de nenhum deles um remédio.”</td><td data-l="Época">Ano todo</td><td data-l="Risco"><span class="risco medio">Médio</span></td><td data-l="Cuidado">Pergunta real e recorrente nos comentários do nicho; responder com limite claro e “todo dia, só com aval de quem te acompanha”.</td></tr>
+            <tr data-pilar="P5" data-risco="baixo"><td data-l="#">32</td><td class="titulo" data-l="Título">Tião Responde: “O limão vai no chá quente ou espera amornar?”</td><td data-l="Pilar">P5</td><td data-l="Ingrediente">Limão</td><td data-l="Dor / desejo">Dúvida de preparo</td><td data-l="Gancho">Termômetro de cozinha de brinquedo que “esfria” na tela</td><td data-l="Segredo">“O segredo é esperar amornar: no fervendo, o limão amarga.”</td><td data-l="Época">Ano todo</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Dúvida literal dos comentários do vídeo-exemplo P1; resposta de cozinha, não de nutrição clínica.</td></tr>
+            <tr data-pilar="P5" data-risco="baixo"><td data-l="#">33</td><td class="titulo" data-l="Título">Tião Responde: “Toma os 500 ml de uma vez ou divide?”</td><td data-l="Pilar">P5</td><td data-l="Ingrediente">Suco da semana</td><td data-l="Dor / desejo">Dúvida de dose</td><td data-l="Gancho">Garrafa de 500 ml que se reparte em dois copos iguais</td><td data-l="Segredo">“O segredo é dividir: metade de manhã, metade à tarde.”</td><td data-l="Época">Ano todo</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Medida clara = salvamento; não transformar dose de suco em posologia de remédio.</td></tr>
+            <tr data-pilar="P5" data-risco="alto"><td data-l="#">34</td><td class="titulo" data-l="Título">Tião Responde: “Quem toma remédio pode? E grávida?”</td><td data-l="Pilar">P5</td><td data-l="Ingrediente">— (vídeo de limite)</td><td data-l="Dor / desejo">Segurança</td><td data-l="Gancho">Sino da fazenda que toca: “pergunta séria, resposta séria”</td><td data-l="Segredo">“O segredo é perguntar pro seu médico antes — chá também é coisa séria.”</td><td data-l="Época">Ano todo</td><td data-l="Risco"><span class="risco alto">Alto</span></td><td data-l="Cuidado">Nunca responder “pode”. A resposta é o limite: gestante e quem usa remédio de pressão/glicose só com orientação médica. É o vídeo que constrói a confiança do perfil.</td></tr>
+            <tr data-pilar="P5" data-risco="baixo"><td data-l="#">35</td><td class="titulo" data-l="Título">Tião Responde: “Na sua terra é canjica ou munguzá?”</td><td data-l="Pilar">P5</td><td data-l="Ingrediente">Milho (canjica)</td><td data-l="Dor / desejo">Regionalismo, pertencimento</td><td data-l="Gancho">Mapa do Brasil de papel que se enche de alfinetes</td><td data-l="Segredo">“O segredo é o leite de coco — mas tem terra que briga comigo por isso.”</td><td data-l="Época">Junho</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Pergunta de identidade, não de saúde: é o motor de comentários mais barato do calendário.</td></tr>
+            <tr data-pilar="P5" data-risco="medio"><td data-l="#">36</td><td class="titulo" data-l="Título">Tião Responde: “Posso adoçar com mel?”</td><td data-l="Pilar">P5</td><td data-l="Ingrediente">Mel</td><td data-l="Dor / desejo">Vontade de doce, açúcar</td><td data-l="Gancho">Pote de mel que o Tião mede com uma colherinha só</td><td data-l="Segredo">“O segredo é uma colher de café — mel também é açúcar, uai.”</td><td data-l="Época">Ano todo</td><td data-l="Risco"><span class="risco medio">Médio</span></td><td data-l="Cuidado">Diabetes atinge 12,9% dos adultos: falar de açúcar com franqueza, sem “controla a glicose” e sem demonizar.</td></tr>
+
+            <tr data-pilar="P6" data-risco="baixo"><td data-l="#">37</td><td class="titulo" data-l="Título">O que esse chá NÃO faz — o Tião conta</td><td data-l="Pilar">P6</td><td data-l="Ingrediente">Chá da noite (o da semana)</td><td data-l="Dor / desejo">Confiança</td><td data-l="Gancho">Tábua “cura tudo” virada do avesso: atrás, “chá”</td><td data-l="Segredo">“O segredo é que não tem segredo: é chá gostoso, não é remédio.”</td><td data-l="Época">Janeiro</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Postar no pico das promessas de ano novo; o contraste é o conteúdo.</td></tr>
+            <tr data-pilar="P6" data-risco="medio"><td data-l="#">38</td><td class="titulo" data-l="Título">“Detox” não limpa fígado: quem limpa é o fígado</td><td data-l="Pilar">P6</td><td data-l="Ingrediente">Suco verde (couve, limão, gengibre)</td><td data-l="Dor / desejo">Mito do detox</td><td data-l="Gancho">Coador que o Tião mostra vazio: “não saiu sujeira nenhuma”</td><td data-l="Segredo">“O segredo é tomar porque é gostoso e hidrata — o resto é conversa.”</td><td data-l="Época">Janeiro; novembro</td><td data-l="Risco"><span class="risco medio">Médio</span></td><td data-l="Cuidado">Usar “detox” só como nome popular da busca, nunca como promessa. A Anvisa já suspendeu publicidade de 21 produtos “detox” por alegação não comprovada.</td></tr>
+            <tr data-pilar="P6" data-risco="alto"><td data-l="#">39</td><td class="titulo" data-l="Título">Chá não substitui remédio de pressão — e o Tião explica por quê</td><td data-l="Pilar">P6</td><td data-l="Ingrediente">Chá sem açúcar do fim da tarde</td><td data-l="Dor / desejo">Pressão alta (29,7% dos adultos)</td><td data-l="Gancho">Placa “MILAGRE” rasgada e jogada no fogão</td><td data-l="Segredo">“O segredo é o chá entrar na rotina — o remédio, quem mexe é o médico.”</td><td data-l="Época">Ano todo (1× no trimestre)</td><td data-l="Risco"><span class="risco alto">Alto</span></td><td data-l="Cuidado">Tema sensível: falar só de rotina e hábito, jamais sugerir efeito sobre a pressão. Revisar o roteiro palavra por palavra antes de gravar.</td></tr>
+            <tr data-pilar="P6" data-risco="baixo"><td data-l="#">40</td><td class="titulo" data-l="Título">Novembro sem golpe: o que o Tião NÃO vende</td><td data-l="Pilar">P6</td><td data-l="Ingrediente">Abacaxi-pérola (safra)</td><td data-l="Dor / desejo">Proteção contra promessa falsa</td><td data-l="Gancho">Balança de feira com peso falso de chumbo jogado fora</td><td data-l="Segredo">“O segredo é desconfiar de quem promete quilo e prazo.”</td><td data-l="Época">Novembro (pré-verão/Black Friday)</td><td data-l="Risco"><span class="risco baixo">Baixo</span></td><td data-l="Cuidado">Não citar marca nem produto de ninguém; o alvo é a promessa, não o concorrente.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fontes">Fontes desta seção: exemplos e números do nicho citados nas pautas — @rose.dicachas (<a href="https://www.instagram.com/reel/DRqBh5Nke4f/">instagram.com/reel/DRqBh5Nke4f</a>), Hoje Tem Receita, suco de salsinha com limão (<a href="https://www.instagram.com/reel/DSlKh_IDNtd/">instagram.com/reel/DSlKh_IDNtd</a>); views dos Reels-exemplo: não disponível nas fontes. Safras: CEAGESP 2023–2025 (<a href="https://ceagesp.gov.br/wp-content/uploads/2026/02/sazonalidade_quantidade-2023-2025.pdf">ceagesp.gov.br</a>). Vigitel 2025 via SBEM (<a href="https://www.endocrino.org.br/noticias/dados-do-vigitel-apontam-avanco-da-obesidade-e-do-diabetes-na-populacao-brasileira/">endocrino.org.br</a>). Festas juninas: Ministério do Turismo via iFood (<a href="https://institucional.ifood.com.br/institucional/comida-de-festa-junina/">institucional.ifood.com.br</a>). Detox: Boletim Consumo e Saúde, Anvisa/Senacon (<a href="https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/boletins-para-o-consumo/boletim-consumo-e-saude/anexos/consumo-e-saude-no-40-dieta-detox.pdf">gov.br/mj</a>).</p>
+    </section>
+
+    <!-- C. RODÍZIO -->
+    <section id="rodizio">
+      <h2>C · Rodízio de 4 semanas — dezembro a março</h2>
+      <p class="sub">7 posts por semana, nenhum pilar repetido em dias seguidos (nem na virada de semana). A sazonalidade comanda o tema: dezembro = ceia, manga e acerola; janeiro = recomeço sem promessa; fevereiro = Carnaval e dia seguinte; março = Quaresma e volta à rotina. Os números remetem ao banco de pautas.</p>
+
+      <div class="semana">
+        <h3>Semana 1 · Dezembro — ceia, manga e acerola</h3>
+        <p class="tema">Busca por saúde cai nas festas: semana leve, de ritual e entretenimento. Manga Tommy e acerola em safra cheia.</p>
+        <div class="dias">
+          <div class="dia"><span class="d">Seg</span><br><span class="p">P3</span><div class="t">#19 Chá de erva-doce com camomila pra noite da ceia</div></div>
+          <div class="dia"><span class="d">Ter</span><br><span class="p">P2</span><div class="t">#14 Suco de manga com acerola, sem açúcar</div></div>
+          <div class="dia"><span class="d">Qua</span><br><span class="p">P1</span><div class="t">#5 Chá frio de hibisco pra noite quente</div></div>
+          <div class="dia"><span class="d">Qui</span><br><span class="p">P4</span><div class="t">#29 Manga Tommy da estação, direto da feira</div></div>
+          <div class="dia"><span class="d">Sex</span><br><span class="p">P5</span><div class="t">#32 Tião Responde: o limão vai no chá quente?</div></div>
+          <div class="dia"><span class="d">Sáb</span><br><span class="p">P3</span><div class="t">#18 Suco de abacaxi do sábado, depois da feijoada</div></div>
+          <div class="dia"><span class="d">Dom</span><br><span class="p">P1</span><div class="t">#2 Chá de louro com orégano depois do jantar</div></div>
+        </div>
+      </div>
+
+      <div class="semana">
+        <h3>Semana 2 · Janeiro — recomeço sem sermão</h3>
+        <p class="tema">Pico do ano de intenção: “chá para emagrecer” bate 100 no Trends na 1ª semana. O Tião entra na conversa ressignificando: copo gostoso, sem açúcar, no lugar do refrigerante — sem prometer peso.</p>
+        <div class="dias">
+          <div class="dia"><span class="d">Seg</span><br><span class="p">P2</span><div class="t">#10 Suco de melancia com gengibre pra manhã de calor</div></div>
+          <div class="dia"><span class="d">Ter</span><br><span class="p">P6</span><div class="t">#37 O que esse chá NÃO faz — o Tião conta</div></div>
+          <div class="dia"><span class="d">Qua</span><br><span class="p">P1</span><div class="t">#1 Chá de camomila com erva-cidreira pra desligar</div></div>
+          <div class="dia"><span class="d">Qui</span><br><span class="p">P3</span><div class="t">#21 Suco de salsinha com limão, 3 ingredientes</div></div>
+          <div class="dia"><span class="d">Sex</span><br><span class="p">P4</span><div class="t">#30 Volta da feira: água de coco e melancia</div></div>
+          <div class="dia"><span class="d">Sáb</span><br><span class="p">P2</span><div class="t">#12 Vitamina de banana com aveia, café de verdade</div></div>
+          <div class="dia"><span class="d">Dom</span><br><span class="p">P5</span><div class="t">#31 Tião Responde: pode tomar chá todo dia?</div></div>
+        </div>
+      </div>
+
+      <div class="semana">
+        <h3>Semana 3 · Fevereiro — Carnaval e o dia seguinte</h3>
+        <p class="tema">Carnaval 2026: folia de 13 a 17/2, Quarta-feira de Cinzas em 18/2. Hidratação antes, durante e depois — e o vídeo tático do dia seguinte na Quarta de Cinzas.</p>
+        <div class="dias">
+          <div class="dia"><span class="d">Seg</span><br><span class="p">P2</span><div class="t">#10 Suco de melancia com gengibre (versão Carnaval)</div></div>
+          <div class="dia"><span class="d">Ter</span><br><span class="p">P1</span><div class="t">#5 Chá frio de hibisco, bebida da festa</div></div>
+          <div class="dia"><span class="d">Qua</span><br><span class="p">P3</span><div class="t">#23 O dia seguinte do Tião: caldo leve, suco e água</div></div>
+          <div class="dia"><span class="d">Qui</span><br><span class="p">P5</span><div class="t">#33 Tião Responde: toma 500 ml de uma vez ou divide?</div></div>
+          <div class="dia"><span class="d">Sex</span><br><span class="p">P4</span><div class="t">#30 Água de coco da feira, pós-folia</div></div>
+          <div class="dia"><span class="d">Sáb</span><br><span class="p">P2</span><div class="t">#11 Suco de laranja com cenoura, volta à rotina</div></div>
+          <div class="dia"><span class="d">Dom</span><br><span class="p">P1</span><div class="t">#1 Chá de camomila pra dormir depois da folia</div></div>
+        </div>
+      </div>
+
+      <div class="semana">
+        <h3>Semana 4 · Março — Quaresma e simplicidade</h3>
+        <p class="tema">Quaresma (18/2 a início de abril/2026): moderação e refeição leve combinam com “receita sem sermão” — sem transformar fé em alegação de saúde. Abacate e caqui entrando em cena.</p>
+        <div class="dias">
+          <div class="dia"><span class="d">Seg</span><br><span class="p">P3</span><div class="t">#17 Chá de hortelã depois do almoço pesado</div></div>
+          <div class="dia"><span class="d">Ter</span><br><span class="p">P1</span><div class="t">#8 Chá de capim-santo do quintal, o simples da Quaresma</div></div>
+          <div class="dia"><span class="d">Qua</span><br><span class="p">P2</span><div class="t">#16 Vitamina de abacate com limão, café reforçado</div></div>
+          <div class="dia"><span class="d">Qui</span><br><span class="p">P6</span><div class="t">#39 Chá não substitui remédio de pressão</div></div>
+          <div class="dia"><span class="d">Sex</span><br><span class="p">P1</span><div class="t">#7 Chá de casca de laranja com camomila</div></div>
+          <div class="dia"><span class="d">Sáb</span><br><span class="p">P5</span><div class="t">#36 Tião Responde: posso adoçar com mel?</div></div>
+          <div class="dia"><span class="d">Dom</span><br><span class="p">P3</span><div class="t">#22 Chá de louro do jantar de domingo</div></div>
+        </div>
+      </div>
+      <p class="fontes">Fontes desta seção: CEAGESP, Sazonalidade 2023–2025 (<a href="https://ceagesp.gov.br/wp-content/uploads/2026/02/sazonalidade_quantidade-2023-2025.pdf">ceagesp.gov.br</a>) · Carnaval 2026, CVC (<a href="https://www.cvc.com.br/dicas-de-viagem/feriados/carnaval-no-brasil-2026/">cvc.com.br</a>) · Buscas de fim de ano por setor, Ciclicko (<a href="https://ciclicko.com.br/blog/buscas-no-fim-de-ano-por-setor/">ciclicko.com.br</a>) · Google Trends BR (“chá para emagrecer”, pico de 100 na semana de 4/1/2026) via Perda de Peso Express (<a href="https://perdadepesoexpress.com.br/cha-para-emagrecer-dos-nossos-avos/">perdadepesoexpress.com.br</a>).</p>
+    </section>
+
+    <!-- FORMATOS POR MÉTRICA -->
+    <section id="metricas">
+      <h2>Formatos por métrica — o que desenhar para cada objetivo</h2>
+      <p class="sub">Resumo do Bloco 4 da pesquisa: a métrica manda no desenho do vídeo, não o contrário.</p>
+      <div class="tblwrap">
+        <table>
+          <thead><tr><th>Métrica</th><th>O que a evidência diz</th><th>Como o Tião aplica</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Alcance e compartilhamentos</strong></td><td>Os 3 sinais do Instagram são tempo de exibição, curtidas por alcance e <strong>envios por alcance</strong> — envio pesa mais para não-seguidores (Mosseri, jan./2025). Instagram tem média de 178,5 compartilhamentos por vídeo curto vs. 92,9 do TikTok (Metricool 2026).</td><td>Receita “para mandar para alguém”: dor nomeada de outra pessoa (“manda pra sua mãe que vive estufada”), receita da avó, alerta anti-golpe. Gancho em &lt;3 s e final em loop. CTA é convite, nunca truque de envio.</td></tr>
+            <tr><td><strong>Salvamentos</strong></td><td>Salva-se conteúdo de referência: medida, tempo, lista. Carrosséis recebem 9× mais salvamentos que imagem única no Instagram (Metricool 2026).</td><td>Reel com a ficha na tela por ≥3 s (ingredientes, medidas, tempo de infusão, “pode/não pode todo dia”) + carrossel-companheiro com a ficha escrita. No TikTok, comentário fixado com a receita completa.</td></tr>
+            <tr><td><strong>Comentários</strong></td><td>Instagram lidera comentários por vídeo (21,75 vs. 16,96 — Metricool 2026). Nos exemplos do nicho, comentário é dúvida de preparo, correção de ingrediente e relato pessoal.</td><td>Pergunta concreta no fim (“na sua terra é canjica ou munguzá?”, “toma antes ou depois do jantar?”) e dúvida genuína do Tião. Toda pergunta boa vira um Tião Responde.</td></tr>
+            <tr><td><strong>Novos seguidores</strong></td><td>Descoberta é do TikTok (16,47% das contas sobem de faixa vs. 8,93% no Instagram); no Instagram, crescimento vem de envios a não-seguidores + consistência temática.</td><td>Série numerada com nome fixo, persona e cenário idênticos (reconhecimento em 1 s no feed) e a palavra buscada falada e escrita na tela (“chá para depois do almoço pesado”).</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fontes">Fontes desta seção: mLabs, sinais oficiais da Meta/Mosseri (<a href="https://www.mlabs.com.br/blog/algoritmo-do-reels/">mlabs.com.br</a>) · Metricool, tendências do Instagram (<a href="https://metricool.com/pt/tendencias-instagram/">metricool.com</a>) · Zeeng, envios por alcance (<a href="https://zeeng.com.br/envios-por-dm-a-metrica-que-decide-o-alcance/">zeeng.com.br</a>).</p>
+    </section>
+
+    <!-- D. SÉRIES -->
+    <section id="series">
+      <h2>D · 10 séries recorrentes</h2>
+      <p class="sub">Série numerada é o motor de seguidor novo: cria o motivo para voltar e a coleção para salvar. Cada série mora num pilar e tem dia fixo.</p>
+      <div class="series">
+        <div class="serie"><h3><span class="n">1.</span> Segunda do Intestino</h3><p>Vitamina de fibra do café da manhã para começar a semana “funcionando”: mamão com ameixa, banana com aveia. Sempre hábito e fibra — nunca laxante.</p><span class="quando">Segunda · P2/P3</span></div>
+        <div class="serie"><h3><span class="n">2.</span> Xícara das Nove</h3><p>O chá da noite com número de episódio: “Xícara das Nove nº 12”. Ritual fixo no horário nobre dos Reels, para o seguidor criar o hábito junto.</p><span class="quando">Seg., qua. e sex. à noite · P1</span></div>
+        <div class="serie"><h3><span class="n">3.</span> Depois do Almoço Pesado</h3><p>A dor nº 1 do nicho em dia fixo: o que o Tião faz quando o almoço “pesa” — feijoada de sábado, churrasco de domingo, ceia de dezembro.</p><span class="quando">Sábado e domingo · P3</span></div>
+        <div class="serie"><h3><span class="n">4.</span> Sábado de Feira</h3><p>Tião volta da feira com a fruta da estação e faz o copo na hora. É a vitrine da sazonalidade CEAGESP e do preço baixo para classes B/C.</p><span class="quando">Sábado de manhã · P4</span></div>
+        <div class="serie"><h3><span class="n">5.</span> Receita que a Vó Fazia</h3><p>A receita de família contada de cabeça, com a origem (“isso lá em Minas…”, “aprendi com minha mãe”). Nostalgia e autoridade vivida no lugar de diploma — o formato da D. Elma, de 101 anos.</p><span class="quando">Quinzenal · P4</span></div>
+        <div class="serie"><h3><span class="n">6.</span> Fruta do Pé</h3><p>Uma fruta colhida na hora por episódio: jabuticaba em set.–out., caju, manga, maracujá. A safra manda na pauta; o pé manda no cenário.</p><span class="quando">Na safra · P4/P2</span></div>
+        <div class="serie"><h3><span class="n">7.</span> Tião Responde</h3><p>A pergunta real da semana, lida da caderneta de feira, respondida fazendo a receita. A série que se alimenta sozinha: cada episódio planta os comentários do próximo.</p><span class="quando">Sexta · P5</span></div>
+        <div class="serie"><h3><span class="n">8.</span> Segredo da Colher</h3><p>Episódios curtos em torno da frase “o segredo é…”: um detalhe de preparo por vez (o limão depois que amornar, abafar com o pires, ralar na hora). Formato feito para salvar.</p><span class="quando">Quinzenal · P1/P2/P3</span></div>
+        <div class="serie"><h3><span class="n">9.</span> Sem Milagre</h3><p>Uma vez por mês, o Tião desmonta uma promessa do nicho com humor e objeto rasgado/virado. Em janeiro e novembro, vira edição especial anti-golpe.</p><span class="quando">Mensal · P6</span></div>
+        <div class="serie"><h3><span class="n">10.</span> O Dia Seguinte</h3><p>Série tática de data marcada: Quarta de Cinzas, 26 de dezembro, 1º de janeiro. Água, caldo leve, suco e sono — o pós-festa sem “cura” nenhuma.</p><span class="quando">Datas de festa · P3</span></div>
+      </div>
+    </section>
+
+    <!-- E. EVITAR -->
+    <section id="evitar">
+      <h2>E · O que evitar</h2>
+      <p class="sub">Temas saturados, alegações que derrubam alcance ou viram problema com Anvisa/CFM, e os erros que a pesquisa viu se repetir nos perfis do nicho.</p>
+      <div class="evitar-grid">
+        <div class="box">
+          <h3>Temas saturados</h3>
+          <ul>
+            <li><strong>“Suco detox que limpa fígado/rins em 3 dias”</strong> — falso e saturado: quem desintoxica é fígado e rim, 24 h por dia. “Detox” só como nome popular da busca, nunca como promessa.</li>
+            <li><strong>“Chá seca-barriga / perde 5–10 kg em X dias”</strong> — o molde que atrai deboche nos comentários e lidera os anúncios enganosos (emagrecimento = 17% deles, Aos Fatos).</li>
+            <li><strong>Combinação inusitada sem explicação</strong> — “misture X com Y e veja o que acontece” sem o porquê e sem limite queima a persona na seção de comentários.</li>
+            <li><strong>Garrafada/xarope “para tudo”</strong> — uma receita para pressão, glicose, sono e dor ao mesmo tempo é o padrão clássico de publicidade irregular.</li>
+            <li><strong>Antes/depois corporal, depoimento de cura e “médico não quer que você saiba”</strong> — padrão documentado de desinformação em saúde, não formato legítimo.</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Erros comuns desses perfis</h3>
+          <ul>
+            <li>Prometer multi-cura numa receita só: cada alegação extra multiplica denúncia, selo e inelegibilidade no “Para Você”.</li>
+            <li>Não dar medida, tempo e modo de preparo completos: perde o salvamento e gera comentário de frustração.</li>
+            <li>Ignorar contraindicação óbvia (gestante, remédio de pressão/glicose, refluxo com hortelã, sene como rotina).</li>
+            <li>Repostar do TikTok para o Reels com marca d’água; letra pequena demais para o público 50+ (letra grande, alto contraste, ingrediente falado em voz alta).</li>
+            <li>Falar como vendedor de suplemento (“link na bio”, escassez, depoimento) num perfil sem produto: destrói o diferencial “sem sermão, sem venda”.</li>
+            <li>Postar fora da estação e fora da dor do mês: receita cara fora de safra e “projeto janeiro” em 20 de dezembro desperdiçam o calendário.</li>
+            <li>Não transformar comentário-pergunta em vídeo-resposta — é a pauta gratuita e o motor de comentários do nicho.</li>
+            <li>Apagar comentário cético em vez de responder com o limite honesto: “é só um chá gostoso, não é remédio” desarma e vira prova de confiança.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="frases">
+        <h3>Lista negra de roteiro — nunca falar nem escrever na tela</h3>
+        <ul>
+          <li>“cura diabetes / cura pressão”</li>
+          <li>“substitui o remédio”</li>
+          <li>“limpa o fígado / os rins”</li>
+          <li>“desintoxica o sangue”</li>
+          <li>“baixa a glicose na hora”</li>
+          <li>“seca a barriga”</li>
+          <li>“perde X kg”</li>
+          <li>“trata insônia / artrose”</li>
+          <li>“aumenta a imunidade e você não gripa”</li>
+          <li>“sem contraindicação / pode para todo mundo”</li>
+        </ul>
+      </div>
+      <div class="segura">
+        <h3>Formulação segura</h3>
+        <p>“Ajuda no conforto” · “é tradição lá de casa” · “cabe na rotina” · “sem açúcar” · “se você toma remédio ou tem alguma condição, fale com seu médico antes de fazer disso um hábito”. No TikTok, desinformação de saúde de dano moderado torna o vídeo inelegível para o “Para Você” — mesmo sem remoção, o alcance morre. Na Anvisa, atribuir a alimento “controlar açúcar no sangue” ou “efeito antiobesidade” já gerou multa de R$ 32 mil (caso FitoGlico, 2026); alimentos e suplementos não tratam, previnem ou curam doenças. A Resolução CFM 2.336/2023 veda prometer ou insinuar resultado — o Tião não é médico, mas essa é a régua que público e plataformas usam para julgar promessa de cura.</p>
+      </div>
+      <p class="fontes">Fontes desta seção: TikTok, Diretrizes da Comunidade (<a href="https://www.tiktok.com/community-guidelines/pt/integrity-authenticity/">tiktok.com</a>) · Anvisa, voto 132/2026, caso FitoGlico (<a href="https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/votos-dos-circuitos-deliberativos-1/2026-1/cd-0557-2026-voto.pdf/@@display-file/file">gov.br/anvisa</a>) · Agência Lupa, comércio irregular de suplementos (<a href="https://www.agencialupa.org/jornalismo/2025/08/13/fraude-disfarcada-de-cura-comercio-irregular-de-suplementos-no-facebook/">agencialupa.org</a>) · CFM, Resolução 2.336/2023 comentada (<a href="https://publicidademedica.cfm.org.br/manual/resolucao-comentada/capitulo-6">publicidademedica.cfm.org.br</a>) · Aos Fatos (<a href="https://www.aosfatos.org/noticias/anuncios-sites-jornalisticos-desinformacao-saude-curas-falsas/">aosfatos.org</a>) · Butantan, sazonalidade da gripe (<a href="https://butantan.gov.br/noticias/tire-suas-duvidas-sobre-a-inclusao-da-vacina-da-gripe-no-calendario-nacional-de-vacinacao">butantan.gov.br</a>).</p>
+    </section>
+
+    <footer>
+      <p><strong>Lacunas honestas da pesquisa:</strong> volume absoluto de buscas por dor no TikTok/YouTube Brasil para 35–65 anos não está disponível publicamente (o painel exige conta na plataforma); as fontes dos Reels-exemplo trazem likes, comentários e seguidores, não views; prevalência populacional específica de estufamento/gases e de retenção/inchaço não foi encontrada nas fontes consultadas — onde o dado não existe, esta página escreve “não disponível” em vez de estimar. Números de seguidores citados são fotografia da data de cada matéria e mudam diariamente. Pesquisa de dezembro de 2026, fontes dos últimos 6–12 meses, citadas ao fim de cada seção.</p>
+    </footer>
+
+  </div>
+  <script>
+    (function(){
+      var busca = document.getElementById('fBusca');
+      var pilar = document.getElementById('fPilar');
+      var risco = document.getElementById('fRisco');
+      var linhas = Array.prototype.slice.call(document.querySelectorAll('#bancoTbl tbody tr'));
+      var contagem = document.getElementById('contagem');
+      function norm(s){ return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''); }
+      function filtrar(){
+        var q = norm(busca.value), p = pilar.value, r = risco.value, vis = 0;
+        linhas.forEach(function(tr){
+          var ok = (!p || tr.getAttribute('data-pilar') === p)
+                && (!r || tr.getAttribute('data-risco') === r)
+                && (!q || norm(tr.textContent).indexOf(q) !== -1);
+          tr.style.display = ok ? '' : 'none';
+          if (ok) vis++;
+        });
+        contagem.textContent = vis + (vis === 1 ? ' pauta visível' : ' pautas visíveis') + ' de 40.';
+      }
+      busca.addEventListener('input', filtrar);
+      pilar.addEventListener('change', filtrar);
+      risco.addEventListener('change', filtrar);
+      filtrar();
+    })();
+  </script>
+  </body>
+</html>

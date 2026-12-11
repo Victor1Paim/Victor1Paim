@@ -178,6 +178,8 @@ A voz é sempre a mesma (Iapetus): o HeyGen só sincroniza a boca no áudio que 
 
 ## 7. Pilares e proporção semanal
 
+> **Desde 11/12/2026 valem os 6 pilares de `biblia/PILARES.md`** (P1 Chá da Noite, P2 Copo da Manhã, P3 Depois do Almoço Pesado, P4 Da Feira, P5 Tião Responde, P6 Sem Milagre), com banco de 40 pautas e rodízio. A tabela abaixo fica como histórico.
+
 | Pilar | Motor | Por semana |
 |---|---|---|
 | A — Receitas (sucos e misturas coloridas) | Alcance | 3 |
