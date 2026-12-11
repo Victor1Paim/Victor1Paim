@@ -93,3 +93,34 @@ Marcar como conteúdo de IA quando usar em anúncio.
 - [ ] 6 capas de destaques
 - [ ] Conta profissional: categoria "Health & Wellness Website" (ou "Education"), idioma inglês
 - [ ] Os 3 posts fixados: Start here, fórmula de 10 minutos, joelho falante
+
+## 6. Prompts "premium" para o ChatGPT (gpt-image), 11/dez/2026
+
+Usar no ChatGPT, um prompt por vez. Pedir 1:1 e fundo liso. Se o texto vier errado, pedir só o símbolo e montar o nome depois em Fraunces.
+
+**P1 — Símbolo premium (figura em M, direção B refinada):**
+```
+Design a premium, minimalist logo symbol for "Move Again", a high-end gentle mobility program for adults over 50.
+Concept: an elegant abstract human figure mid-stretch, arms rising, whose silhouette forms a graceful letter "M" in one continuous, fluid line, with a small circle as the head (like a rising sun).
+Style: refined monoline with subtle stroke contrast, like a luxury wellness or boutique spa brand (Aesop, Calm, Equinox level). Balanced negative space, perfect geometry, timeless, calm, confident.
+Colors: deep moss green #3E5C48 for the figure, muted antique gold #B98A2F for the head circle, on a warm ivory background #FAF7F2.
+Flat vector, centered, generous padding, no text, no gradients, no shadows, no 3D, no mockup. Must remain clear and recognizable at very small sizes (app icon, 40 px).
+```
+
+**P2 — Logo completo (símbolo + nome):**
+```
+Create a premium horizontal logo lockup: on the left, the minimalist symbol of an abstract stretching figure forming a letter "M" (moss green #3E5C48, small antique gold #B98A2F circle as the head); on the right, the wordmark "Move Again" in an elegant high-contrast modern serif (similar to Fraunces or Canela), dark warm graphite #2B2622, with a small tagline below in widely spaced uppercase sans-serif: "GENTLE MOBILITY · 50+" in terracotta #C96F2E.
+Ivory background #FAF7F2, flat vector, perfect kerning and alignment, luxury wellness brand feel, no gradients, no shadows, no mockup. Spell the text exactly as written.
+```
+
+**P3 — Selo/emblema (para garantia, capa e embalagem digital):**
+```
+Design a premium circular emblem for "Move Again 50+": the minimalist stretching-figure "M" symbol in the center (moss green #3E5C48 with an antique gold #B98A2F head), surrounded by a thin circular border with the text "MOVE AGAIN · GENTLE MOBILITY · 50+" set around the circle in small elegant uppercase serif letters. Ivory background #FAF7F2, flat vector, refined and timeless like a heritage wellness brand seal, no gradients, no shadows. Spell the text exactly as written.
+```
+
+**P4 — Avatar do perfil (a partir do símbolo escolhido; anexar a imagem):**
+```
+Using the attached logo symbol exactly as it is, create a square 1080x1080 profile picture: the symbol centered with about 22% padding on all sides, on a soft sand background #E8DFD2 with a very subtle ivory inner circle. Flat, no text, no gradients, no shadows. It will be cropped into a circle, so keep everything inside the central circle.
+```
+
+Ajustes para pedir depois: "make the line slightly thicker so it reads at 40 px" · "make the figure feel more fluid and less like a mountain" · "give me the same symbol in one color, moss green on transparent background" · "white version on moss green background".
