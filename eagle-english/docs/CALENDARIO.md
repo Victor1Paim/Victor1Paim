@@ -114,3 +114,12 @@ Comparar os resultados POR ESTRUTURA depois de 2 semanas.
 ## Métricas (anotar em 24 h, 72 h e 7 dias)
 Alcance, retenção aos 3 s, % até o fim, comentários, envios, salvamentos, visitas ao perfil e cliques no link,
 separados por plataforma. Depois de 2 semanas, comparar formatos pela mediana e ajustar a mistura.
+
+## Agenda aprovada 12–15/12 (usuário aprovou tudo em 11/12; publicação automática agendada)
+| dia | 9h | 18h30 |
+|---|---|---|
+| sáb 12/12 | Aula 23 DRINK (posts/2026-12-12_verbo-aula23-drink) | Natal 1 (posts/2026-12-12_natal-1-merry-christmas) |
+| dom 13/12 | — | Cena 01 Plataforma |
+| seg 14/12 | — | Cena 02 Up (movida de 17/12 → posts/2026-12-14_cena-02-up) |
+| ter 15/12 | — | Meme 07 Fala rápido |
+Depois de 15/12: grade nova depende da avaliação da semana de teste.
