@@ -34,3 +34,5 @@ Saída da etapa: ficha do projeto aprovada (`ficha-do-projeto.md`).
 | 7 | Paleta da página | §5 | A (verde-musgo + terracota) ou B (petróleo + coral) | ⬜ |
 | 8 | Ferramenta de tracking | §6 | Pixel + CAPI desde o dia 1; planilha ou dashboard | ⬜ |
 | 9 | Orçamento inicial de teste e país de largada | §8 | Decidir com o Muse, na etapa de mídia | ⬜ |
+| 10 | E-mail de suporte | perfil §2 | support@ no domínio próprio | ✅ supportmoveagain50@gmail.com (11/dez/2026) |
+| 11 | @ do perfil | perfil §1 | @moveagain50 | ⬜ (usuário criando as páginas) |

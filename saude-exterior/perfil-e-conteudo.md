@@ -15,6 +15,9 @@ O nome exibido conta na busca do Instagram: incluir **"50+"** e **"Mobility"** a
 
 ## 2. E-mail de suporte
 
+**Decidido (11/dez/2026): `supportmoveagain50@gmail.com`.** Os itens abaixo ficam como referência para quando houver domínio próprio (a verificação de domínio na Meta e o SPF/DKIM dos e-mails de onboarding vão precisar dele).
+
+
 - **Recomendado: `support@moveagain50.com`**, no domínio próprio (o mesmo da página de vendas).
   - Para o público americano, Gmail em suporte de produto pago passa amadorismo e derruba confiança no checkout.
   - O domínio próprio é necessário de qualquer jeito: verificação de domínio na Meta, pixel + CAPI (§8) e entregabilidade dos e-mails de onboarding (§3), com SPF/DKIM/DMARC configurados.
