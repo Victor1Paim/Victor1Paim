@@ -35,3 +35,10 @@ npx vercel deploy --prod --yes
 ```
 O login é por link de autorização (device code) e se perde quando a sessão na nuvem acaba.
 `.vercelignore` impede que `.env*` e `.vercel` sejam publicados.
+
+## Pausar / reativar
+- Pausar: publicar `../barra-deck-pausa` (página "Encomendas pausadas") no mesmo projeto Vercel.
+- Reativar: publicar de novo esta pasta. Com o token em Network secrets (api.vercel.com):
+```bash
+npx vercel@65.16.0 deploy --prod --yes --token proxyinjected
+```

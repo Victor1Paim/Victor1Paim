@@ -1,5 +1,4 @@
 {
-  "cleanUrls": true,
-  "rewrites": [{ "source": "/((?!assets/|favicon.png|apple-touch-icon.png|og.jpg).*)", "destination": "/index.html" }],
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
   "headers": [{ "source": "/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }] }]
 }

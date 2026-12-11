@@ -2,6 +2,7 @@
 
 | Data | Decisão | Motivo |
 |---|---|---|
+| 2026-12-11 | Barra Deck: site desativado; página de encomendas pausadas publicada no mesmo projeto Vercel (links e QR codes continuam abrindo algo útil). Deploy via token Vercel salvo em Network secrets (api.vercel.com), pois o login por link da CLI falhou com invalid_client | Pedido do usuário |
 | 2026-11-19 | Barra Deck: GSAP 3.15 (local em assets/vendor, sem CDN) para 1) item voando ao carrinho 2) total animado 3) abertura do topo 5) cascata do cardápio. Lenis descartado (pouco ganho no celular, conflito com âncoras/gaveta) | Pedido do usuário |
 | 2026-11-17 | Barra Deck: nº do pedido `BD-DDMM-HHMM-XX – Ocasião` (dia/mês e hora do envio + 2 dígitos aleatórios). Sem numeração sequencial (site sem banco de dados) | Pedido do usuário (opção 1) |
 | 2026-11-17 | Barra Deck: pedidos de Natal (retirada 24/12, prazo 10/12) e Réveillon (retirada 31/12, prazo 20/12); mesmo cardápio e horário 10h–15h. Ocasião obrigatória no pedido; nº do pedido leva "– Natal"/"– Réveillon"; data some do pedido após o prazo | Pedido do usuário |
