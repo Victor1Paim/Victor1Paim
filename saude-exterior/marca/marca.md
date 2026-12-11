@@ -124,3 +124,34 @@ Using the attached logo symbol exactly as it is, create a square 1080x1080 profi
 ```
 
 Ajustes para pedir depois: "make the line slightly thicker so it reads at 40 px" · "make the figure feel more fluid and less like a mountain" · "give me the same symbol in one color, moss green on transparent background" · "white version on moss green background".
+
+## 7. Sistema de logo (11/dez/2026)
+
+Símbolo: figura alongando em "M" verde-musgo `#3E5C48` com o sol/cabeça em dourado fosco `#B98A2F` (gerado no ChatGPT, `simbolo.png`). Versões:
+- **Avatar** (`avatar-perfil.png`): só o símbolo sobre areia `#E8DFD2`. Foto de perfil do Instagram, do Facebook e ícone em geral.
+- **Logo horizontal** (a fazer): símbolo + "Move Again" em serifada + "GENTLE MOBILITY · 50+". Página de vendas, e-mails, cabeçalho dos PDFs.
+- **Selo** (`selo-premium.png`): garantia de 60 dias, capas dos guias, página de vendas. Não usar em tamanho pequeno.
+- Pendente: redesenhar o símbolo em vetor (SVG) antes de usar em peças grandes.
+
+## 8. Prompts para o ChatGPT: capa do Facebook, destaques e "Start here"
+
+Anexar `avatar-perfil.png` em todos.
+
+**Capa do Facebook (1640×624):**
+```
+Create a premium Facebook cover image, wide 1640x624. Warm, natural lifestyle photo: a smiling woman around 60, short silver-brown hair, cream knit sweater, gently stretching her arms overhead while sitting on the edge of her bed in a bright, cozy American home, soft early-morning sunlight through the window, plants, ivory, sand and moss-green tones. Realistic and authentic, not a model, no gym clothes.
+Keep the left 45% of the image calm and softly blurred (ivory #FAF7F2 light) for text. On that left side place, in an elegant serif (like Cormorant Garamond), dark graphite #2B2622: "Gentle 10-minute routines for stiff mornings" and below it, small widely spaced uppercase in moss green #3E5C48: "MOVE AGAIN · GENTLE MOBILITY · 50+". Add the attached logo symbol small above the headline.
+Keep all text and the logo inside the central safe area (it gets cropped on mobile). Spell the text exactly as written.
+```
+Versão com homem: "a friendly man around 62, short grey beard, flannel shirt, stretching beside the kitchen table with a coffee mug".
+
+**Destaques (1080×1920), um por vez, "in the exact same style":**
+```
+Create an Instagram Story highlight cover, vertical 1080x1920. Solid soft sand background #E8DFD2. In the exact center, a perfect ivory circle #FAF7F2 about 620 px wide with a thin antique gold #B98A2F ring. Inside the circle, a single minimalist line icon in moss green #3E5C48, uniform rounded strokes, elegant and simple, with one small accent in antique gold #B98A2F: [ICON]. No text, no shadows, no gradients. Luxury wellness brand style, matching the attached logo.
+```
+[ICON]: Start Here "a simple arrow pointing right" · Morning "a half sun rising over a horizon line, the sun in gold" · Knees "a side view of a bent leg showing the knee as a small gold circle" · Hips & Back "a gently curved spine made of stacked rounded segments" · Kitchen "a steaming bowl, the steam lines in gold" · FAQ "a question mark inside a speech bubble".
+
+**Capa do carrossel "Start here" (1080×1350):**
+```
+Create the cover slide of an Instagram carousel, 1080x1350. Ivory background #FAF7F2, the attached logo symbol small at the top center. Large elegant serif headline (like Cormorant Garamond), graphite #2B2622: "Start here." Below it, in smaller moss-green #3E5C48 text: "Gentle 10-minute routines for stiff mornings — made for 50+." At the bottom, a thin antique gold #B98A2F line and the words "Swipe →" in small uppercase. Lots of white space, premium wellness brand feel, no photos, no shadows. Spell the text exactly as written.
+```
