@@ -7,7 +7,7 @@ Registro das ⬜ DECIDIR do `projeto-completo.md`. Uma pergunta de cada vez; nad
 | # | Decisão | Ref. | Sugestão do arquivo | Escolha |
 |---|---|---|---|---|
 | 1 | Nicho de entrada | §2 | Dor articular / mobilidade 50+ | ✅ Dor articular / mobilidade 50+ (11/dez/2026) |
-| 2 | Mercado e idioma de entrada | §1 | Começar por UM só (EUA/inglês, RU ou espanhol) | ⬜ |
+| 2 | Mercado e idioma de entrada | §1 | Começar por UM só (EUA/inglês, RU ou espanhol) | ✅ EUA, em inglês (11/dez/2026) |
 | 3 | Nome e posicionamento do produto | §2 | Nome pelo resultado de rotina + público, nunca pela doença | ⬜ |
 
 Saída da etapa: ficha do projeto aprovada (`ficha-do-projeto.md`).
