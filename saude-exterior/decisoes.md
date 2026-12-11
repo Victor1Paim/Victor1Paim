@@ -12,6 +12,18 @@ Registro das ⬜ DECIDIR do `projeto-completo.md`. Uma pergunta de cada vez; nad
 
 Saída da etapa: ficha do projeto aprovada (`ficha-do-projeto.md`).
 
+## Direções do usuário
+
+- **11/dez/2026 — formato guia.** O produto e as ofertas extras seguem o estilo **guia prático** ("como melhorar…"), com receitas e materiais parecidos. Ideias de order bump nesse estilo, para validar na decisão 6:
+  - Livro de receitas para o dia a dia das articulações (pratos simples, sem promessa de efeito anti-inflamatório)
+  - Guia "Manhã sem rigidez": o que fazer nos primeiros 15 minutos do dia
+  - Guia de calçado, colchão e postura em casa (ajustes simples do ambiente)
+  - Guia de caminhada segura 50+: como voltar a caminhar sem forçar
+  - Guia de sono para quem acorda com dor
+  - Lista de compras e planejador de refeições de 30 dias
+  - Regra do §9: receita é "refeição para incluir na rotina", nunca "alimento que trata/desinflama".
+- Em aberto (Etapa 3): se o produto principal é só guia (PDF/e-book) ou guia + vídeos curtos de demonstração dos exercícios. A demonstração em vídeo ajuda na segurança e na prova visual (§7).
+
 ## Etapas seguintes
 
 | # | Decisão | Ref. | Sugestão do arquivo | Escolha |
