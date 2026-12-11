@@ -80,3 +80,12 @@ Fixar no topo: #1 (Start here), #3 (fórmula) e #4 (joelho falante).
 **Reels Move of the Day (15–30 s):** nome do movimento → 3 repetições demonstradas → versão mais fácil (cadeira) → *"Stop if you feel sharp pain."* Personagem fixo 3D (Muse) ou pessoa real de 55–65 anos.
 
 **Legenda:** 1ª linha com a situação (≤ 90 caracteres) → passo a passo curto → "save + send" → *"Educational content, not medical advice."* → 3–5 hashtags (#over50fitness #mobility #jointhealth #stiffjoints #healthyaging).
+
+## 7. Operar do Brasil para o público dos EUA (11/dez/2026)
+
+- **E-mail e conta:** tanto faz serem criados no Brasil. Gmail não tem país; vale o `supportmoveagain50@gmail.com`.
+- **O que direciona o orgânico para os EUA** é o comportamento da conta: tudo em inglês (idioma da conta, bio, legendas), postar no horário dos EUA (manhã e noite de Eastern/Central), hashtags e interações com contas americanas do nicho. Não chamar amigos e família do Brasil para seguir no começo, porque os primeiros seguidores ensinam ao algoritmo para quem mostrar.
+- **Não usar VPN** para "parecer" dos EUA: login vindo de países diferentes dispara verificação e pode restringir a conta. Logar sempre do mesmo celular e da mesma rede.
+- **Transparência:** a página do Facebook mostra o país de quem administra (Brasil). Isso não bloqueia nada e é normal para marca digital.
+- **Anúncios:** BM e conta de anúncios criados daqui funcionam com público nos EUA. Na criação da conta de anúncios, escolher **moeda USD** e **fuso horário dos EUA** (os dois não mudam depois sem criar outra conta). Cartão brasileiro funciona; entra o IOF de compra internacional.
+- **TikTok:** o orgânico é distribuído pela região onde a conta é usada, então a conta operada do Brasil tende a aparecer para brasileiros. Para os EUA no TikTok, contar com os **anúncios** (TikTok Ads Manager, segmentação EUA), não com o alcance orgânico.
