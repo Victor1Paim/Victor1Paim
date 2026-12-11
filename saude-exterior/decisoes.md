@@ -2,13 +2,13 @@
 
 Registro das ⬜ DECIDIR do `projeto-completo.md`. Uma pergunta de cada vez; nada é presumido. Quando decidir, trocar ⬜ por ✅ e anotar a escolha e a data.
 
-## Etapa 1 — Fundação (atual)
+## Etapa 1 — Fundação (concluída)
 
 | # | Decisão | Ref. | Sugestão do arquivo | Escolha |
 |---|---|---|---|---|
 | 1 | Nicho de entrada | §2 | Dor articular / mobilidade 50+ | ✅ Dor articular / mobilidade 50+ (11/dez/2026) |
 | 2 | Mercado e idioma de entrada | §1 | Começar por UM só (EUA/inglês, RU ou espanhol) | ✅ EUA, em inglês (11/dez/2026) |
-| 3 | Nome e posicionamento do produto | §2 | Nome pelo resultado de rotina + público, nunca pela doença | ⬜ |
+| 3 | Nome e posicionamento do produto | §2 | Nome pelo resultado de rotina + público, nunca pela doença | ✅ Move Again 50+ (11/dez/2026; falta checar domínio e marca) |
 
 Saída da etapa: ficha do projeto aprovada (`ficha-do-projeto.md`).
 
