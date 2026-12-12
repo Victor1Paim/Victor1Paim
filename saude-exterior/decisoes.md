@@ -29,7 +29,7 @@ Saída da etapa: ficha do projeto aprovada (`ficha-do-projeto.md`).
 | # | Decisão | Ref. | Sugestão do arquivo | Escolha |
 |---|---|---|---|---|
 | 4 | Quiz, advertorial ou direto à página | §3 | Depende do nicho | ⬜ |
-| 5 | Plataforma de checkout/venda | §3 | Pesquisar taxas, bump/upsell 1-clique, venda em USD | ⬜ |
+| 5 | Plataforma de checkout/venda | §3 | **Hotmart** (checkout USD/inglês, bump + upsell). Landing pages, quiz e advertorial na **Vercel** com domínio próprio; Cakto descartada (foco Brasil) | ✅ |
 | 6 | Ofertas da v1 (bumps, upsell, downsell) | §4 | 2 bumps + upsell 1 + downsell 1; clube só na v2 | ⬜ |
 | 7 | Paleta da página | §5 | A (verde-musgo + terracota) ou B (petróleo + coral) | ⬜ |
 | 8 | Ferramenta de tracking | §6 | Pixel + CAPI desde o dia 1; planilha ou dashboard | ⬜ |
