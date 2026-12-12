@@ -12,7 +12,7 @@ Slow and easy. Stop if anything feels sharp.
 
 Save this for tomorrow morning 🔖
 
-AI presenter. Educational content, not medical advice. Check with your doctor before starting a new routine.
+Educational content, not medical advice. Check with your doctor before starting a new routine.
 
 #over50 #kneestiffness #morningroutine #mobility #gentlemovement #healthyaging #chairexercises #moveagain50
 

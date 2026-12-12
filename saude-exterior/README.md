@@ -28,3 +28,4 @@ Pendente: o usuário vai adicionar skills de produção.
 - **Chaves:** ElevenLabs ✅ (já salva e testada). Gemini ⬜. HeyGen ✅ chave conectada, mas carteira da API com saldo US$ 0 (precisa recarregar). Skills de motion graphics e edição de vídeo a adicionar.
 - **Custo de imagem:** padrão = ChatGPT/Muse (assinatura, R$ 0) ou API em qualidade **média**; nunca "high" sem pedir.
 - **Pendente quando a chave Gemini entrar:** teste A/B das mesmas 2 cenas — gpt-image-2 médio vs Gemini (imagem) — comparar qualidade e custo. Gemini também será testado para voz (TTS) vs ElevenLabs.
+- **Aviso de IA:** nunca dentro do vídeo/imagem. O usuário coloca no título do post.

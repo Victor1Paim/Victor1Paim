@@ -31,7 +31,7 @@ Give your knees those 8 hours back.
 | 17–24 s | B-roll: sentada na beira da cama, extensão de joelho | "Knee extension · 10 each" |
 | 24–27 s | B-roll: círculos de tornozelo | "Ankle circles · 10" |
 | 27–32 s | Apresentadora + logo | "SAVE for tomorrow 🌿" |
-Rodapé fixo: "AI presenter · Educational, not medical advice"
+Sem aviso de IA no vídeo (o usuário coloca no título).
 
 ## Produção
 1. HeyGen: escolher avatar de apresentadora ~50–55 anos (estoque) → vídeo falando o roteiro, 9:16.
