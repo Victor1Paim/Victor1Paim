@@ -8,13 +8,16 @@ Organize them in two subfolders: "01 - Meet Linda (carousel)" for slide-01…06.
 ```
 
 ## 2. Brand kit (colar antes de qualquer pedido de carrossel)
+
+Anexar junto: `logo-simbolo.png`, `logo-horizontal.png`, `logo-selo.png`, `avatar-perfil.png` e as referências da Linda (`02-frente-v2`, `03-retrato`, `04-tres-quartos`, `05-perfil`).
 ```
 BRAND: Move Again 50+ (Instagram @moveagain50). Gentle 10-minute mobility routines for adults 50+ in the USA. Language: American English.
+LOGO FILES (attached, use exactly as provided, never redraw): logo-simbolo.png = symbol only (green "M" figure with gold sun) for small spots and the last slide; logo-horizontal.png = symbol + "Move Again" wordmark for headers and covers; logo-selo.png = circular seal, only large (guarantee, guide covers), never small.
 HOST: Linda Hayes, 55 — the brand's host (not a customer, not a doctor). Use the attached reference images for her face, hair and outfit (cream knit sweater, sage-green joggers, white socks). Her home: bright, cozy, ivory walls, plants, moss-green and terracotta pillows, morning light from the left.
 FORMAT: Instagram carousel, 1080x1350 (4:5), 6–8 slides.
 COLORS: ivory #FAF7F2 background, graphite #2B2622 text, moss green #3E5C48, terracotta #C96F2E, sand #E8DFD2, antique gold #B98A2F (thin lines and numbers only).
 FONTS: headlines in Cormorant Garamond (semibold, large), body in Inter. Small uppercase labels with wide letter spacing in moss green.
-LAYOUT: lots of white space, one idea per slide, big readable text (body ≥ 40 px), slide counter "2/6" bottom right. Cover: photo of Linda with a calm area at the top for the headline + "Swipe →" pill. Second-to-last slide: summary to save. Last slide: moss-green background, logo, "Follow along 🌿 @moveagain50", "Save this · Send it to someone who wakes up stiff", and small text "Educational content, not medical advice."
+LAYOUT: lots of white space, one idea per slide, big readable text (body ≥ 40 px), slide counter "2/6" bottom right. Cover: photo of Linda with a calm area at the top for the headline + "Swipe →" pill. Second-to-last slide: summary to save. Last slide: moss-green background, logo-simbolo inside an ivory circle, "Follow along 🌿 @moveagain50", "Save this · Send it to someone who wakes up stiff", and small text "Educational content, not medical advice."
 RULES (mandatory): never say cure, fix, treat, heal, eliminate, pain-free or "relief guaranteed"; use "may help", "a routine for", "gentle". Never tell people to stop or change medication. Every exercise slide includes "Stop if you feel sharp pain" and an easier chair version. Movements must be small, slow and anatomically correct. No gym clothes, no sweat, no grimacing, no before/after body photos, no fake testimonials or numbers. Linda never claims personal results.
 ```
 

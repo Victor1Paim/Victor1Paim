@@ -155,3 +155,10 @@ Create an Instagram Story highlight cover, vertical 1080x1920. Solid soft sand b
 ```
 Create the cover slide of an Instagram carousel, 1080x1350. Ivory background #FAF7F2, the attached logo symbol small at the top center. Large elegant serif headline (like Cormorant Garamond), graphite #2B2622: "Start here." Below it, in smaller moss-green #3E5C48 text: "Gentle 10-minute routines for stiff mornings — made for 50+." At the bottom, a thin antique gold #B98A2F line and the words "Swipe →" in small uppercase. Lots of white space, premium wellness brand feel, no photos, no shadows. Spell the text exactly as written.
 ```
+
+
+## 9. Logos oficiais (12/dez/2026, gerados no ChatGPT)
+- `logo-simbolo.png`: símbolo isolado (avatar, ícone, último slide)
+- `logo-horizontal.png`: símbolo + "Move Again" + "GENTLE MOBILITY · 50+" (página de vendas, e-mails, PDFs, capas)
+- `logo-selo.png`: selo circular (garantia, capas dos guias; nunca pequeno)
+- `avatar-perfil.png`: refeito com o símbolo oficial, num círculo creme sobre areia
