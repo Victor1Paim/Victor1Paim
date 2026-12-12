@@ -20,3 +20,9 @@ Regras fixas de copy: §9 do `projeto-completo.md` (nunca "cura/trata/elimina"; 
 | Muse | Clipes de vídeo da Linda (bíblia em `persona-linda/BIBLIA_MUSE.md`) | fora da sessão |
 
 Pendente: o usuário vai adicionar skills de produção.
+
+## Regras de produção (pedidas pelo usuário)
+- **Toda produção** termina com custo estimado por ferramenta, em US$ e R$ (câmbio de referência ~R$ 5,50/US$, ajustar quando mudar).
+- **Horário de postagem:** público EUA. Brasil (BRT, UTC-3) fica 2h à frente do Leste (ET) no inverno americano e 1h no verão americano. Janela-alvo do público 50+: 8h–10h ET e 18h–20h ET (no inverno = 10h–12h e 20h–22h em Brasília). A organizar depois.
+- Post 02 publicado em 12/12/2026 às 23h43 BRT = 21h43 ET / 18h43 PT.
+- **Chaves:** ElevenLabs ✅ (já salva e testada). Gemini ⬜. HeyGen ⬜ (falas/conversas/avatares). Skills de motion graphics e edição de vídeo a adicionar.
