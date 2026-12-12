@@ -16,3 +16,9 @@ Deixadas de fora: skills internas de desenvolvimento de cada repositório, as qu
 de nuvem (Caveman Cloud, Browser Use Cloud, x402) e `remotion-saas`/`remotion-maps`.
 O repositório `higgsfield-ai/higgsfield` não tem skills (é um framework de treino de LLM em GPU) e
 o projeto não usa Higgsfield.
+
+## Importadas em 12/12/2026 (projeto Saúde Exterior)
+- De `estudio-ofertas`: site-e-app, pagina-de-vendas, criar-oferta, deploy-web, design, design-system, brand, banner-design, ui-ux-pro-max, ui-styling, impeccable, humanizer, slides, prompt-de-pesquisa.
+- De `claude/friendly-faraday-axanna` (canal 3D): motion-graphics, oversized-cursor, slideshow, visual-style, style-sampling, video-edit, video-understand, reverse-any-video, character-animation-qa, svg-character-animation, cartoon-3d-short, ig-* (audit, caption, carousel, comment, dm, human, plan, profile, reel, reply, repurpose, story, viral).
+- De `saude-sem-sermao/modelagem-conteudo-ofertas` e `claude/eagle-english`: bang-motion, whisper-legendas.
+- De `claude/epic-bardeen-p0g669`: gemini-midia.
