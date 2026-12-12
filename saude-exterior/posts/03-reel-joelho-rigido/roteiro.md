@@ -46,3 +46,11 @@ Rodapé fixo: "AI presenter · Educational, not medical advice"
 | Gemini imagem | 3 b-rolls | ~0,12 | ~0,66 |
 | Montagem HyperFrames local | — | 0 | 0 |
 | **Total** | | **~0,62–1,12** | **~3,40–6,20** |
+
+## Custo real
+| Ferramenta | Uso | US$ | R$ (~5,50) |
+|---|---|---|---|
+| HeyGen | photo avatar Linda + 33 s de vídeo = 15 créditos (597→582) | ~0,75 | ~4,10 |
+| Gemini 2.5 Flash Image | 4 b-rolls | ~0,16 | ~0,88 |
+| Montagem ffmpeg local | — | 0 | 0 |
+| **Total** | | **~0,91** | **~5,00** |
