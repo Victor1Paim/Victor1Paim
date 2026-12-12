@@ -161,7 +161,7 @@ OUTPUT
 
 ## 6. Banco de 30 ganchos (referência do usuário, post com 611 curtidas · 133 comentários · 1.267 envios)
 
-Prints em `referencias/banco-30-ganchos/`. O post tem 10× mais envios que curtidas×2: um "banco para salvar/mandar" é o formato
+Prints em `referencias/banco-30-ganchos/`. O post tem o dobro de envios em relação às curtidas (1.267 × 611): um "banco para salvar/mandar" é o formato
 que mais gera envio, e serve para a gente copiar o FORMATO também (carrossel-ferramenta).
 
 Adaptação para o Move Again 50+ (inglês). ✅ = pode usar · ⚠️ = só orgânico/com ajuste · ❌ = não usar (regra de conformidade).
