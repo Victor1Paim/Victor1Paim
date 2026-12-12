@@ -156,3 +156,57 @@ OUTPUT
 | Transcrição dos 2 vídeos (ElevenLabs Scribe, ~1 min) | ~0,01 | ~0,06 |
 | Folhas de contato, análise, guia (ffmpeg local) | 0 | 0 |
 | **Total** | **~0,01** | **~0,06** |
+
+---
+
+## 6. Banco de 30 ganchos (referência do usuário, post com 611 curtidas · 133 comentários · 1.267 envios)
+
+Prints em `referencias/banco-30-ganchos/`. O post tem 10× mais envios que curtidas×2: um "banco para salvar/mandar" é o formato
+que mais gera envio, e serve para a gente copiar o FORMATO também (carrossel-ferramenta).
+
+Adaptação para o Move Again 50+ (inglês). ✅ = pode usar · ⚠️ = só orgânico/com ajuste · ❌ = não usar (regra de conformidade).
+
+### 01–10 · Problema, curiosidade, atenção
+| # | Modelo | Versão Move Again 50+ | |
+|---|---|---|---|
+| 01 | Ainda sofrendo com ___ depois de tentar de tudo? | "Tried everything for stiff mornings? Try this order instead." | ⚠️ em anúncio não perguntar sobre a condição da pessoa |
+| 02 | O motivo real de você não ter ___ não é o que pensa | "The real reason mornings feel stiff isn't your age." | ✅ |
+| 03 | Antes de gastar mais um real com ___, leia isto | "Before you buy another knee gadget, read this." | ✅ (sem citar marca) |
+| 04 | O que ninguém te conta antes de ___ | "What nobody tells you about sitting all day after 50." | ✅ |
+| 05 | Você provavelmente está cometendo este erro com ___ | "The mistake most people make the minute they get out of bed." | ✅ |
+| 06 | Se ___ não está funcionando, você precisa ver isto | "If stretching alone isn't helping, watch this." | ✅ |
+| 07 | O custo escondido de ignorar ___ | "The hidden cost of sitting still for 8 hours." | ✅ |
+| 08 | Por que algumas pessoas conseguem ___ e outras não? | "Why some people move easily at 70 and others don't." | ✅ (sem prometer) |
+| 09 | Pare de perder tempo com ___ até entender isto | "Stop resting your knees until you understand this." | ✅ |
+| 10 | O que quase todo mundo erra sobre ___ | "What almost everyone gets wrong about knee cracking." | ✅ (Post 04 já usa essa lógica) |
+
+### 11–20 · Desejo, prova, transformação
+| # | Modelo | Versão | |
+|---|---|---|---|
+| 11 | Imagine conseguir ___ sem precisar ___ | "Imagine getting up from the floor without grabbing the couch." | ✅ desejo, sem garantia |
+| 12 | Como eu ajudei ___ a sair de ___ | — | ❌ caso/depoimento: a Linda é IA, não pode ter "clientes" |
+| 13 | O que mudou quando parei de ___ e comecei a ___ | "What changes when you stop resting and start moving gently." | ⚠️ sem "eu" em 1ª pessoa como história real |
+| 14 | Exatamente como ___ conseguiu ___ em ___ dias | — | ❌ resultado com prazo = proibido em saúde |
+| 15 | Você não precisa de mais ___. Precisa de um ___ melhor | "You don't need longer workouts. You need a better 10 minutes." | ✅ |
+| 16 | A diferença entre quem ___ e quem não ___ | "The difference between people who stay mobile and those who don't: 10 minutes a day." | ✅ |
+| 17 | Queria ter sabido disso antes de ___ | "I wish more people knew this before they turned 50." | ✅ (sem história pessoal falsa) |
+| 18 | E se a solução para ___ fosse mais simples? | "What if easier mornings started before you even stand up?" | ✅ |
+| 19 | Essa pequena mudança fez uma grande diferença em ___ | "One small change before standing up." | ⚠️ não afirmar resultado |
+| 20 | Por que eu escolho ___ em vez de ___ | "Why gentle daily beats hard once a week." | ✅ |
+
+### 21–30 · Objeção, posicionamento, venda (para VSL, quiz e anúncios)
+| # | Modelo | Versão | |
+|---|---|---|---|
+| 21 | Acha ___ caro? Vamos ver quanto custa de verdade | "Less than a coffee a week for your mornings." (só com conta real do preço) | ✅ |
+| 22 | ___ vale o investimento? Veja como decidir | "Is a mobility program worth it? 3 questions to ask." | ✅ |
+| 23 | Antes de escolher um ___, faça estas 3 perguntas | idem 22 · combina com o quiz de 3 perguntas | ✅ |
+| 24 | Diferença entre gastar com ___ e investir em ___ | "Spending on quick fixes vs. building a daily habit." | ✅ |
+| 25 | Se eu tivesse que começar ___ do zero, faria isto | "Starting from zero at 60? Do this first." | ✅ |
+| 26 | Por que ___ pode ser a peça que falta | "Why mobility might be the missing piece in your walks." | ✅ |
+| 27 | Na dúvida se ___ é pra você? Leia isto | "Not sure this is for you? Take the 3-question quiz." | ✅ CTA do funil |
+| 28 | O que acontece quando você finalmente para de ___? | "What happens when you stop waiting for 'a better day' to move." | ✅ |
+| 29 | Se você leva ___ a sério, hora de repensar ___ | — | ⚠️ tom de cobrança, evitar com 50+ |
+| 30 | Procurando um jeito melhor de ___? Eu começaria por aqui | "Looking for an easier way to start your mornings? Start here." | ✅ CTA suave |
+
+**Ideia de post derivado:** carrossel-ferramenta "10 gentle moves you can do from a chair (save this)": mesmo princípio do banco:
+lista densa, útil, para salvar e mandar a um amigo.
