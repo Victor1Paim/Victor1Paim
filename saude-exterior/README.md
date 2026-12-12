@@ -26,3 +26,5 @@ Pendente: o usuário vai adicionar skills de produção.
 - **Horário de postagem:** público EUA. Brasil (BRT, UTC-3) fica 2h à frente do Leste (ET) no inverno americano e 1h no verão americano. Janela-alvo do público 50+: 8h–10h ET e 18h–20h ET (no inverno = 10h–12h e 20h–22h em Brasília). A organizar depois.
 - Post 02 publicado em 12/12/2026 às 23h43 BRT = 21h43 ET / 18h43 PT.
 - **Chaves:** ElevenLabs ✅ (já salva e testada). Gemini ⬜. HeyGen ⬜ (falas/conversas/avatares). Skills de motion graphics e edição de vídeo a adicionar.
+- **Custo de imagem:** padrão = ChatGPT/Muse (assinatura, R$ 0) ou API em qualidade **média**; nunca "high" sem pedir.
+- **Pendente quando a chave Gemini entrar:** teste A/B das mesmas 2 cenas — gpt-image-2 médio vs Gemini (imagem) — comparar qualidade e custo. Gemini também será testado para voz (TTS) vs ElevenLabs.
