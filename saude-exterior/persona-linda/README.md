@@ -2,7 +2,7 @@
 
 Apresentadora da marca (não é cliente: nunca conta "resultado" na 1ª pessoa, regra da FTC). 55 anos (v2, 12/dez: mais jovem e cabelo novo), avó de dois netos, gentil e um pouco engraçada. Bordão: *"Ten minutes. That's all I ask."*
 
-Referência v1 (reprovada pelo cabelo e pela idade): `01-frente.png`. Aguardando a v2.
+Referência v1 (reprovada pelo cabelo e pela idade): `01-frente.png`. Referência APROVADA v2: `02-frente-v2.png` (12/dez/2026) — anexar em todo prompt.
 
 Bloco fixo para todo prompt (Muse/ChatGPT):
 ```
