@@ -1,0 +1,52 @@
+{
+ "template": "anuncio.html",
+ "cenas": [
+  {
+   "img": "img/mae3.png",
+   "fala": "m1",
+   "texto": "Um presente que fica\n*pra vida toda* 🎁",
+   "mov": "in"
+  },
+  {
+   "img": "img/mae1.png",
+   "fala": "m2",
+   "texto": "Sem cursinho caro e\n*mensalidade todo mês* 💸",
+   "mov": "out"
+  },
+  {
+   "img": "img/mae2.png",
+   "fala": "m3",
+   "texto": "O problema não é ele.\nÉ o *método*.",
+   "mov": "esq"
+  },
+  {
+   "img": "img/mae5.png",
+   "fala": "m4",
+   "texto": "Aula curtinha,\n*frase de verdade* 🗣️",
+   "mov": "dir"
+  },
+  {
+   "img": "img/quiz.png",
+   "fala": "m5",
+   "texto": "Teste rápido: descubra\n*onde ele trava* ⏱️",
+   "mov": "in",
+   "ia": false
+  },
+  {
+   "img": "img/fim_quiz.png",
+   "fala": "m6",
+   "texto": "",
+   "mov": "in",
+   "ia": false
+  }
+ ],
+ "sfx": {
+  "troca": "sfx/whoosh.mp3",
+  "fim": "sfx/ding.mp3",
+  "vol": 0.45
+ },
+ "musica": {
+  "arq": "sfx/musica.mp3",
+  "vol": 0.1
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "template": "anuncio.html",
+ "cenas": [
+  {
+   "img": "img/dd1.png",
+   "fala": "d1",
+   "texto": "Levanta um dedo ☝️ se já\nsentiu que inglês *não é pra você*",
+   "mov": "in"
+  },
+  {
+   "img": "img/jt1.png",
+   "fala": "d2",
+   "texto": "…já fez curso e sentiu\nque *só gastou dinheiro*",
+   "mov": "esq"
+  },
+  {
+   "img": "img/mae1.png",
+   "fala": "d3",
+   "texto": "…quer dar pro seu filho o\ninglês que *você não teve*",
+   "mov": "out"
+  },
+  {
+   "img": "img/vg1.png",
+   "fala": "d4",
+   "texto": "…ou tem medo de\n*travar na viagem*",
+   "mov": "dir"
+  },
+  {
+   "img": "img/q3.png",
+   "fala": "d5",
+   "texto": "O problema não é o inglês.\nÉ o *método*.",
+   "mov": "in"
+  },
+  {
+   "img": "img/quiz.png",
+   "fala": "d6",
+   "texto": "Teste rápido: descubra\n*onde você trava* ⏱️",
+   "mov": "in",
+   "ia": false
+  },
+  {
+   "img": "img/fim_quiz.png",
+   "fala": "d7",
+   "texto": "",
+   "mov": "in",
+   "ia": false
+  }
+ ],
+ "sfx": {
+  "troca": "sfx/whoosh.mp3",
+  "fim": "sfx/ding.mp3",
+  "vol": 0.45
+ },
+ "musica": {
+  "arq": "sfx/musica.mp3",
+  "vol": 0.1
+ }
+}

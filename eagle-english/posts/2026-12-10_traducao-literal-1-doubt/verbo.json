@@ -1,0 +1,20 @@
+{
+ "aula": 0,
+ "selo": "TRADUÇÃO LITERAL ❌",
+ "verbo": "QUESTION",
+ "significado": "",
+ "fundo_inicio": 41,
+ "capa": [["I have a doubt ❌", "am", "min"], ["I have a question ✅", "vm"]],
+ "passos": [
+  {"pt": "gancho", "caixas": [["O gringo ficou confuso? 😳", "vm"]], "bloco": 1},
+  {"en": "e1", "vezes": 1, "caixas": [["I have a doubt. ❌", "am", "min"], ["ái rév a dáut", "pr"], ["soa como: \"tenho desconfiança\"", "br"]], "pausa": 0.4},
+  {"pt": "p2", "caixas": [["doubt = desconfiança 🤨", "vm"]]},
+  {"en": "e2", "vezes": 2, "caixas": [["I have a question. ✅", "am", "min"], ["ái rév a kuéstchân", "pr"], ["Tenho uma pergunta.", "br"]], "pausa": 0.4},
+  {"pt": "p3", "caixas": [["AINDA MELHOR 👇", "vm"]]},
+  {"en": "e3", "vezes": 2, "caixas": [["Can I ask a question? ✅", "am", "min"], ["kén ái ésk a kuéstchân", "pr"], ["Posso fazer uma pergunta?", "br"]], "pausa": 0.4},
+  {"pt": "p4", "caixas": [["REPETE COMIGO 🔁", "vm"]], "bloco": 1},
+  {"en": "e2", "caixas": [["I have a question.", "am", "min"], ["ái rév a kuéstchân", "pr"]], "pausa": 0.3},
+  {"en": "e3", "caixas": [["Can I ask a question?", "am", "min"], ["kén ái ésk a kuéstchân", "pr"]], "pausa": 0.5},
+  {"pt": "p5", "fim": "COMENTA\n“QUESTION” 👇", "bloco": 1}
+ ]
+}

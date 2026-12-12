@@ -1,0 +1,47 @@
+{
+ "vozes": {
+  "pt": "Achird",
+  "en": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "q1",
+   "lingua": "pt",
+   "texto": "Na farmácia, lá fora. Em inglês, como se diz: tô com dor de cabeça?"
+  },
+  {
+   "id": "r1",
+   "lingua": "en",
+   "texto": "I have a headache.",
+   "modelo": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "id": "q2",
+   "lingua": "pt",
+   "texto": "Como se diz: tô resfriado?"
+  },
+  {
+   "id": "r2",
+   "lingua": "en",
+   "texto": "I have a cold.",
+   "modelo": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "id": "q3",
+   "lingua": "pt",
+   "texto": "E como se diz: melhoras?"
+  },
+  {
+   "id": "r3",
+   "lingua": "en",
+   "texto": "Get well soon!",
+   "modelo": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Quantas você acertou? Comenta aí! E segue o perfil pra mais desafios como esse."
+  }
+ ]
+}

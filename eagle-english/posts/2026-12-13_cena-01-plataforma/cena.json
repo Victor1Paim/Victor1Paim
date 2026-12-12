@@ -1,0 +1,36 @@
+{
+ "clipe": "brutos/serie03.mp4",
+ "crop": "720:464:0:192",
+ "lento": 0.65,
+ "titulo": [
+  "Inglês com filmes 🎬",
+  "(pedir informação)"
+ ],
+ "falas": [
+  {
+   "ini": 0.0,
+   "fim": 1.15,
+   "en": "Excuse me, sir.",
+   "pron": "ekskiúz mi, sâr",
+   "pt": "Com licença, senhor.",
+   "foco": 0.15
+  },
+  {
+   "ini": 1.35,
+   "fim": 4.15,
+   "en": "Can you tell me where I might find platform 9 ¾?",
+   "pron": "kéniu télmi uér ái máit fáind plétform náin én thrí kuórters?",
+   "pt": "Onde fica a plataforma 9 ¾?",
+   "foco": 0.85
+  },
+  {
+   "ini": 10.05,
+   "fim": 13.1,
+   "en": "Come on. This way.",
+   "pron": "kâm ón... dhís uêi",
+   "pt": "Vamos. Por aqui.",
+   "foco": 0.3
+  }
+ ],
+ "cta": "Vai viajar? Aprenda a pedir ajuda sem travar."
+}

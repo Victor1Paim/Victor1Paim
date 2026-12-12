@@ -1,0 +1,107 @@
+{
+ "pagina": "img/pagina.png",
+ "titulo": "Inglês em casa",
+ "fala_titulo": "titulo",
+ "cta": "cta",
+ "respiro": 0.3,
+ "itens": [
+  {
+   "pt": "Liga a luz",
+   "en": "Turn on the light",
+   "pron": "târn ón dhe láit",
+   "a_pt": "p1",
+   "a_en": "e1"
+  },
+  {
+   "pt": "Desliga a TV",
+   "en": "Turn off the TV",
+   "pron": "târn óf dhe tíví",
+   "a_pt": "p2",
+   "a_en": "e2"
+  },
+  {
+   "pt": "Cadê o controle?",
+   "en": "Where's the remote?",
+   "pron": "uérz dhe rimôut?",
+   "a_pt": "p3",
+   "a_en": "e3"
+  },
+  {
+   "pt": "Fecha a porta",
+   "en": "Close the door",
+   "pron": "klôuz dhe dór",
+   "a_pt": "p4",
+   "a_en": "e4"
+  },
+  {
+   "pt": "Abre a janela",
+   "en": "Open the window",
+   "pron": "ôupen dhe uíndôu",
+   "a_pt": "p5",
+   "a_en": "e5"
+  },
+  {
+   "pt": "Tá frio aqui",
+   "en": "It's cold in here",
+   "pron": "its kôuld in rír",
+   "a_pt": "p6",
+   "a_en": "e6"
+  },
+  {
+   "pt": "Tô no banho",
+   "en": "I'm in the shower",
+   "pron": "áim in dhe xáuer",
+   "a_pt": "p7",
+   "a_en": "e7"
+  },
+  {
+   "pt": "Acorda!",
+   "en": "Wake up!",
+   "pron": "uêik âp!",
+   "a_pt": "p8",
+   "a_en": "e8"
+  },
+  {
+   "pt": "Arruma a cama",
+   "en": "Make your bed",
+   "pron": "mêik iór béd",
+   "a_pt": "p9",
+   "a_en": "e9"
+  },
+  {
+   "pt": "Tira o sapato",
+   "en": "Take off your shoes",
+   "pron": "têik óf iór xúz",
+   "a_pt": "p10",
+   "a_en": "e10"
+  },
+  {
+   "pt": "Lava a louça",
+   "en": "Do the dishes",
+   "pron": "du dhe díshiz",
+   "a_pt": "p11",
+   "a_en": "e11"
+  },
+  {
+   "pt": "A janta tá pronta!",
+   "en": "Dinner's ready!",
+   "pron": "dínerz rédi!",
+   "a_pt": "p12",
+   "a_en": "e12"
+  },
+  {
+   "pt": "Vem comer!",
+   "en": "Come and eat!",
+   "pron": "kâm end ít!",
+   "a_pt": "p13",
+   "a_en": "e13"
+  },
+  {
+   "pt": "Boa noite, gente!",
+   "en": "Good night, everyone!",
+   "pron": "gud náit, évriuân!",
+   "a_pt": "p14",
+   "a_en": "e14"
+  }
+ ]
+}

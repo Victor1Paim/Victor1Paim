@@ -1,0 +1,53 @@
+{
+ "template": "anuncio.html",
+ "cenas": [
+  {
+   "img": "img/vg1.png",
+   "fala": "v1",
+   "texto": "E se eu *travar*\nno aeroporto? 😰",
+   "mov": "in"
+  },
+  {
+   "img": "img/vg2.png",
+   "fala": "v2",
+   "texto": "Só apontando e sorrindo,\ncom *vergonha de falar*",
+   "mov": "out"
+  },
+  {
+   "img": "img/vg3.png",
+   "fala": "v3",
+   "texto": "Não é você.\nFalta o *treino certo*",
+   "mov": "esq"
+  },
+  {
+   "img": "img/quiz.png",
+   "fala": "v4",
+   "texto": "Descubra onde você trava\n*antes de embarcar* ✈️",
+   "mov": "in",
+   "ia": false
+  },
+  {
+   "img": "img/vg3.png",
+   "fala": "v5",
+   "texto": "E fale com\n*confiança* lá fora 😄",
+   "mov": "in",
+   "_obs": "trocar por vg5 (gpt) quando houver crédito na OpenAI"
+  },
+  {
+   "img": "img/fim_quiz.png",
+   "fala": "v6",
+   "texto": "",
+   "mov": "in",
+   "ia": false
+  }
+ ],
+ "sfx": {
+  "troca": "sfx/whoosh.mp3",
+  "fim": "sfx/ding.mp3",
+  "vol": 0.45
+ },
+ "musica": {
+  "arq": "sfx/musica.mp3",
+  "vol": 0.1
+ }
+}

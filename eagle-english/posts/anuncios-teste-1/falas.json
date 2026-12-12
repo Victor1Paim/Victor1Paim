@@ -1,0 +1,134 @@
+{
+ "vozes": {
+  "pt": "locutor ElevenLabs",
+  "en": "-"
+ },
+ "modelo": "elevenlabs",
+ "falas": [
+  {
+   "id": "m1",
+   "lingua": "pt",
+   "texto": "Sabe aquele presente que não quebra, não sai de moda, e fica com o seu filho pra vida toda?"
+  },
+  {
+   "id": "m2",
+   "lingua": "pt",
+   "texto": "Inglês. Mas sem aquele cursinho caro, com mensalidade todo mês, que ele faz… e não aprende."
+  },
+  {
+   "id": "m3",
+   "lingua": "pt",
+   "texto": "Se o seu filho estuda e não sai do lugar, o problema não é ele. É o método."
+  },
+  {
+   "id": "m4",
+   "lingua": "pt",
+   "texto": "Com frase de verdade, aula curtinha e pronúncia escrita, ele aprende sem pressão, no ritmo dele."
+  },
+  {
+   "id": "m5",
+   "lingua": "pt",
+   "texto": "Faz o teste rápido, de um minuto, e descobre onde ele trava e o jeito mais fácil pra ele aprender."
+  },
+  {
+   "id": "m6",
+   "lingua": "pt",
+   "texto": "Toca no botão e faz o teste."
+  },
+  {
+   "id": "j1",
+   "lingua": "pt",
+   "texto": "Sabe aquela sensação de ter pago cursinho, comprado apostila… e sentir que só jogou dinheiro fora?"
+  },
+  {
+   "id": "j2",
+   "lingua": "pt",
+   "texto": "E aí vem aquele pensamento: eu não nasci pra aprender inglês."
+  },
+  {
+   "id": "j3",
+   "lingua": "pt",
+   "texto": "Não é verdade. O problema nunca foi você, nem o inglês. Foi o método: decorar regra não faz ninguém falar."
+  },
+  {
+   "id": "j4",
+   "lingua": "pt",
+   "texto": "Faz o teste rápido, de um minuto, e descobre exatamente onde você trava."
+  },
+  {
+   "id": "j5",
+   "lingua": "pt",
+   "texto": "E qual é o jeito mais fácil pra você destravar, sem decoreba e sem mensalidade."
+  },
+  {
+   "id": "j6",
+   "lingua": "pt",
+   "texto": "Toca no botão e faz o teste agora."
+  },
+  {
+   "id": "v1",
+   "lingua": "pt",
+   "texto": "Sabe aquele frio na barriga de pensar: e se eu travar no aeroporto?"
+  },
+  {
+   "id": "v2",
+   "lingua": "pt",
+   "texto": "Chegar no hotel, no restaurante, e ficar só apontando e sorrindo, com vergonha de falar."
+  },
+  {
+   "id": "v3",
+   "lingua": "pt",
+   "texto": "Não precisa ser assim. Você não tem problema com inglês: só nunca treinou as frases certas, do jeito certo."
+  },
+  {
+   "id": "v4",
+   "lingua": "pt",
+   "texto": "Faz o teste rápido, de um minuto, e descobre onde você trava antes de embarcar."
+  },
+  {
+   "id": "v5",
+   "lingua": "pt",
+   "texto": "Pra chegar lá fora e falar com confiança."
+  },
+  {
+   "id": "v6",
+   "lingua": "pt",
+   "texto": "Toca no botão e faz o teste."
+  },
+  {
+   "id": "d1",
+   "lingua": "pt",
+   "texto": "Levanta um dedo se você já sentiu que inglês não é pra você."
+  },
+  {
+   "id": "d2",
+   "lingua": "pt",
+   "texto": "Se já fez curso e sentiu que só gastou dinheiro…"
+  },
+  {
+   "id": "d3",
+   "lingua": "pt",
+   "texto": "se quer dar pro seu filho o inglês que você não teve, sem pagar cursinho caro…"
+  },
+  {
+   "id": "d4",
+   "lingua": "pt",
+   "texto": "ou se tem medo de travar na viagem."
+  },
+  {
+   "id": "d5",
+   "lingua": "pt",
+   "texto": "Presta atenção: o problema nunca foi o inglês. Foi o método."
+  },
+  {
+   "id": "d6",
+   "lingua": "pt",
+   "texto": "Faz o teste rápido, de um minuto, e descobre onde você trava."
+  },
+  {
+   "id": "d7",
+   "lingua": "pt",
+   "texto": "Toca no botão e faz o teste."
+  }
+ ]
+}
