@@ -31,3 +31,5 @@ Pendente: o usuário vai adicionar skills de produção.
 - **Aviso de IA:** nunca dentro do vídeo/imagem. O usuário coloca no título do post.
 - **Legendas de post:** sempre curtas e simples (1–2 linhas) + hashtags + comentário fixado. Nunca mencionar IA na legenda.
 - **Legenda queimada no vídeo:** tamanho grande (84 px em 1080×1920) para o público 50+, sem exagero visual.
+
+- **Linda falando (vídeos explicativos), a partir do Post 05:** plano médio da cintura para cima, tronco centralizado, com espaço acima da cabeça (topo da cabeça ~20% abaixo da borda), para nada ser cortado pela interface do Reels. Nada de corpo inteiro. Look novo gerado no HeyGen (remix de identidade, geração 3be3b903a6f04d448c54b007089c378c); quando aprovado, vira avatar novo.
