@@ -1,0 +1,932 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Move Again 50+ — 10 Myths, Scenes &amp; Hooks</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+
+      :root {
+        --bg: #f4f7f2;
+        --surface: #ffffff;
+        --surface-2: #eaf0e6;
+        --ink: #22301f;
+        --ink-soft: #4c5a48;
+        --line: #d3ddcb;
+        --moss: #46643c;
+        --moss-deep: #2f4a29;
+        --moss-ink: #ffffff;
+        --terra: #b9552f;
+        --terra-soft: #fbe9df;
+        --amber-bg: #fdf3d8;
+        --amber-ink: #6d5410;
+        --blue-bg: #e3edf7;
+        --blue-ink: #2c4d73;
+        --shadow: 0 1px 3px rgba(34, 48, 31, .08), 0 8px 24px rgba(34, 48, 31, .06);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #141a12;
+          --surface: #1e271c;
+          --surface-2: #27331f;
+          --ink: #e8efe3;
+          --ink-soft: #b3c2ab;
+          --line: #3a4a34;
+          --moss: #8fb87e;
+          --moss-deep: #a8cc97;
+          --moss-ink: #16210f;
+          --terra: #e08a5f;
+          --terra-soft: #3d2718;
+          --amber-bg: #3a3010;
+          --amber-ink: #ecd27e;
+          --blue-bg: #1d2c3d;
+          --blue-ink: #a9c6e4;
+          --shadow: 0 1px 3px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 17px;
+        line-height: 1.55;
+      }
+      .wrap { max-width: 920px; margin: 0 auto; padding: 0 18px 48px; }
+      h1, h2, h3 { font-family: "Source Serif 4", Georgia, serif; line-height: 1.2; margin: 0; }
+      h1 { font-size: clamp(1.7rem, 4.5vw, 2.5rem); font-weight: 700; }
+      h2 { font-size: clamp(1.35rem, 3.4vw, 1.8rem); font-weight: 700; }
+      h3 { font-size: 1.12rem; font-weight: 700; }
+      p { margin: 0; }
+      a { color: var(--moss); text-underline-offset: 2px; }
+      @media (prefers-color-scheme: dark) { a { color: var(--moss); } }
+
+      /* ---------- header ---------- */
+      header.intro { padding: 34px 0 8px; }
+      .brandline { display: flex; align-items: center; gap: 10px; color: var(--moss); font-weight: 700; letter-spacing: .02em; font-size: .95rem; }
+      .brandline .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--terra); flex: none; }
+      header.intro h1 { margin-top: 10px; }
+      .lede { margin-top: 12px; color: var(--ink-soft); max-width: 68ch; font-size: 1.05rem; }
+      .lede strong { color: var(--ink); }
+
+      nav.jumps { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 4px; }
+      nav.jumps a {
+        display: inline-flex; align-items: center; min-height: 36px; padding: 6px 14px;
+        border: 1px solid var(--line); border-radius: 999px; background: var(--surface);
+        color: var(--ink); text-decoration: none; font-size: .92rem; font-weight: 700;
+      }
+      nav.jumps a:hover { border-color: var(--moss); }
+
+      /* ---------- legend / honesty ---------- */
+      .legend {
+        margin-top: 22px; background: var(--surface); border: 1px solid var(--line);
+        border-radius: 14px; padding: 16px 18px; box-shadow: var(--shadow);
+      }
+      .legend h2 { font-size: 1.05rem; margin-bottom: 8px; }
+      .legend p { color: var(--ink-soft); font-size: .96rem; }
+      .legend p + p { margin-top: 8px; }
+      .badge {
+        display: inline-flex; align-items: center; gap: 5px; padding: 2px 9px; border-radius: 999px;
+        font-size: .74rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+        vertical-align: middle; white-space: nowrap;
+      }
+      .badge.measured { background: var(--blue-bg); color: var(--blue-ink); }
+      .badge.opinion { background: var(--amber-bg); color: var(--amber-ink); }
+      .badge.anchor { background: var(--surface-2); color: var(--moss-deep); border: 1px solid var(--line); }
+
+      /* ---------- sections ---------- */
+      section { margin-top: 44px; }
+      .sec-head { margin-bottom: 6px; }
+      .sec-sub { color: var(--ink-soft); max-width: 70ch; }
+      .sec-sub + .sec-sub { margin-top: 6px; }
+
+      /* ---------- ranking overview ---------- */
+      .rank-list { margin-top: 18px; display: flex; flex-direction: column; gap: 8px; }
+      .rank-row {
+        display: grid; grid-template-columns: 44px 1fr auto; gap: 12px; align-items: center;
+        background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+        padding: 10px 14px; text-decoration: none; color: var(--ink); box-shadow: var(--shadow);
+      }
+      .rank-row:hover { border-color: var(--moss); }
+      .rank-num {
+        font-family: "Source Serif 4", Georgia, serif; font-weight: 700; font-size: 1.35rem;
+        color: var(--terra); text-align: center;
+      }
+      .rank-myth { font-weight: 700; line-height: 1.3; }
+      .rank-why { display: block; font-weight: 400; color: var(--ink-soft); font-size: .88rem; margin-top: 2px; }
+      .rank-meta { display: flex; flex-direction: column; gap: 5px; align-items: flex-end; }
+      .fmt {
+        display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: .74rem; font-weight: 700;
+        letter-spacing: .03em; background: var(--terra-soft); color: var(--terra); white-space: nowrap;
+      }
+      @media (max-width: 560px) {
+        .rank-row { grid-template-columns: 34px 1fr; }
+        .rank-meta { grid-column: 2; flex-direction: row; align-items: center; }
+      }
+
+      /* ---------- filters ---------- */
+      .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 4px; align-items: center; }
+      .filters span { font-size: .9rem; color: var(--ink-soft); font-weight: 700; margin-right: 2px; }
+      .filters button {
+        min-height: 36px; padding: 6px 14px; border-radius: 999px; cursor: pointer;
+        border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+        font: inherit; font-size: .9rem; font-weight: 700;
+      }
+      .filters button[aria-pressed="true"] { background: var(--moss); border-color: var(--moss); color: var(--moss-ink); }
+
+      /* ---------- myth cards ---------- */
+      .myth-card {
+        margin-top: 20px; background: var(--surface); border: 1px solid var(--line);
+        border-radius: 16px; box-shadow: var(--shadow); overflow: hidden;
+      }
+      .myth-top { padding: 20px 22px 0; display: flex; gap: 14px; align-items: flex-start; }
+      .myth-rank {
+        flex: none; width: 46px; height: 46px; border-radius: 12px; background: var(--moss);
+        color: var(--moss-ink); display: flex; align-items: center; justify-content: center;
+        font-family: "Source Serif 4", Georgia, serif; font-weight: 700; font-size: 1.3rem;
+      }
+      .myth-title h3 { font-size: 1.28rem; }
+      .as-said { color: var(--ink-soft); font-style: italic; margin-top: 4px; font-size: .97rem; }
+      .myth-badges { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; }
+      .myth-body { padding: 14px 22px 22px; }
+      .correction {
+        background: var(--surface-2); border-radius: 12px; padding: 13px 16px;
+        font-size: 1.04rem;
+      }
+      .correction .lbl { display: block; font-size: .74rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--moss); margin-bottom: 3px; }
+      .evidence { margin-top: 14px; }
+      .evidence .lbl, .block-lbl { display: block; font-size: .74rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 4px; }
+      .evidence p { font-size: .98rem; }
+      .evidence .boundary { margin-top: 8px; font-size: .92rem; color: var(--ink-soft); border-top: 1px dashed var(--line); padding-top: 8px; }
+      .src { margin-top: 10px; font-size: .9rem; }
+      .verdict { margin-top: 16px; display: flex; gap: 10px; align-items: flex-start; }
+      .verdict .fmt { margin-top: 2px; font-size: .8rem; padding: 4px 11px; }
+      .verdict p { font-size: .95rem; }
+      .verdict p strong { display: block; font-size: .74rem; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 2px; }
+
+      /* hooks */
+      .hooks { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 16px; }
+      .hooks-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 8px; }
+      @media (max-width: 620px) { .hooks-grid { grid-template-columns: 1fr; } }
+      .hook-col h4 { margin: 0 0 8px; font-size: .82rem; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-soft); }
+      .hook-item { display: flex; gap: 8px; align-items: flex-start; padding: 7px 0; border-bottom: 1px dashed var(--line); }
+      .hook-item:last-child { border-bottom: 0; }
+      .hook-item p { flex: 1; font-size: .97rem; }
+      .hook-item .wc { color: var(--ink-soft); font-size: .78rem; white-space: nowrap; padding-top: 3px; }
+      .copy-btn {
+        flex: none; min-height: 36px; min-width: 36px; padding: 5px 10px; border-radius: 8px; cursor: pointer;
+        border: 1px solid var(--line); background: var(--surface); color: var(--moss);
+        font: inherit; font-size: .8rem; font-weight: 700;
+      }
+      .copy-btn:hover { border-color: var(--moss); }
+      .copy-btn.copied { background: var(--moss); color: var(--moss-ink); border-color: var(--moss); }
+
+      /* scene block */
+      .scene { margin-top: 18px; border: 1.5px solid var(--moss); border-radius: 14px; padding: 16px 18px; }
+      .scene-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
+      .scene-head h4 { margin: 0; font-family: "Source Serif 4", Georgia, serif; font-size: 1.05rem; }
+      .scene-spec { font-size: .78rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--terra); }
+      .scene dl { margin: 12px 0 0; display: grid; grid-template-columns: 118px 1fr; gap: 6px 14px; font-size: .95rem; }
+      .scene dt { font-weight: 700; color: var(--moss-deep); }
+      @media (prefers-color-scheme: dark) { .scene dt { color: var(--moss); } }
+      .scene dd { margin: 0; }
+      @media (max-width: 520px) { .scene dl { grid-template-columns: 1fr; gap: 2px; } .scene dd { margin-bottom: 8px; } }
+      .not-appear { margin-top: 12px; background: var(--terra-soft); border-radius: 10px; padding: 10px 13px; font-size: .92rem; }
+      .not-appear strong { color: var(--terra); }
+
+      /* character card */
+      .character {
+        margin-top: 20px; background: var(--moss-deep); color: #eef4e8; border-radius: 16px; padding: 20px 22px;
+      }
+      @media (prefers-color-scheme: dark) { .character { background: var(--surface-2); color: var(--ink); } }
+      .character h3 { font-size: 1.15rem; margin-bottom: 8px; }
+      .character p { font-size: .98rem; }
+      .character ul { margin: 10px 0 0; padding-left: 20px; }
+      .character li { margin: 4px 0; font-size: .95rem; }
+
+      /* ---------- data ---------- */
+      .data-card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); padding: 20px 22px; margin-top: 18px; }
+      .data-card h3 { margin-bottom: 6px; }
+      .data-card .note { color: var(--ink-soft); font-size: .93rem; }
+      .chart { margin-top: 14px; }
+      .bar-row { display: grid; grid-template-columns: 168px 1fr 122px; gap: 10px; align-items: center; padding: 5px 0; font-size: .92rem; }
+      .bar-track { background: var(--surface-2); border-radius: 6px; height: 18px; overflow: hidden; }
+      .bar-fill { height: 100%; background: var(--moss); border-radius: 6px; }
+      .bar-fill.terra { background: var(--terra); }
+      .bar-val { font-weight: 700; white-space: nowrap; }
+      @media (max-width: 560px) { .bar-row { grid-template-columns: 96px 1fr 98px; font-size: .82rem; } .bar-val { font-size: .8rem; } }
+      table.examples { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: .93rem; }
+      table.examples th, table.examples td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+      table.examples th { font-size: .76rem; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-soft); }
+      @media (max-width: 640px) {
+        table.examples thead { display: none; }
+        table.examples tr { display: block; padding: 8px 0; border-bottom: 1px solid var(--line); }
+        table.examples td { display: block; border: 0; padding: 3px 10px; }
+        table.examples td::before { content: attr(data-lbl); display: block; font-size: .72rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-soft); }
+      }
+      .na { color: var(--ink-soft); font-style: italic; }
+
+      /* ---------- compliance ---------- */
+      .guard-list { margin-top: 16px; display: flex; flex-direction: column; gap: 10px; }
+      .guard {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; box-shadow: var(--shadow);
+      }
+      .guard h3 { font-size: 1rem; margin-bottom: 4px; }
+      .guard p { font-size: .94rem; color: var(--ink-soft); }
+      .guard p strong { color: var(--ink); }
+      .guard .src { margin-top: 6px; }
+
+      .callout {
+        margin-top: 18px; border: 1.5px dashed var(--terra); border-radius: 14px; padding: 16px 18px; background: var(--surface);
+      }
+      .callout h3 { color: var(--terra); margin-bottom: 6px; }
+      .callout p { font-size: .96rem; }
+      .callout p + p { margin-top: 8px; }
+
+      footer { margin-top: 48px; border-top: 1px solid var(--line); padding-top: 18px; color: var(--ink-soft); font-size: .9rem; }
+      footer p + p { margin-top: 8px; }
+      footer ol { padding-left: 20px; margin: 8px 0 0; }
+      footer li { margin: 3px 0; overflow-wrap: anywhere; }
+      .hidden { display: none !important; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+
+      <header class="intro">
+        <p class="brandline"><span class="dot"></span> MOVE AGAIN 50+ · CONTENT PLAN</p>
+        <h1>10 knee &amp; joint myths after 50 — ranked, evidenced, ready to film</h1>
+        <p class="lede">The beliefs people repeat in comments about stiff knees, hips and backs — what current guidelines and studies actually say, a plain-English correction for each, <strong>UGC scene briefs for the top 5</strong>, and <strong>compliant hooks</strong> (3 spoken + 3 on-screen per myth). Researched 12 December 2026 for a US/UK audience on Instagram and TikTok.</p>
+        <nav class="jumps" aria-label="Page sections">
+          <a href="#ranking">The ranking</a>
+          <a href="#myths">Myths, scenes &amp; hooks</a>
+          <a href="#data">What the data says</a>
+          <a href="#compliance">Compliance guardrails</a>
+          <a href="#sources">Sources</a>
+        </nav>
+        <div class="legend">
+          <h2>How to read the labels — measured vs opinion</h2>
+          <p><span class="badge measured">Measured data</span> A number or finding a named source actually published, with the source and date shown. <span class="badge opinion">Analyst opinion</span> Judgment — including the ranking itself. <span class="badge anchor">Measured anchor</span> A real single-post metric that informs an opinion, without proving it niche-wide.</p>
+          <p><strong>The honest headline:</strong> no report found in this research ranks these 10 myths by comments/saves across the 50+ mobility niche for the last 60–90 days — that ranking is <em>not available</em>. The order below is analyst opinion, anchored to the documented single-post examples in the data section. Where a source gives no views or saves, this page says “not available” rather than estimating.</p>
+        </div>
+      </header>
+
+      <section id="ranking">
+        <div class="sec-head"><h2>The ranking at a glance</h2></div>
+        <p class="sec-sub">Ranked by expected engagement (comments + saves) in this niche. Tap any row to jump to the full myth card with evidence, hooks and — for the top 5 — the UGC scene.</p>
+        <div class="rank-list" id="rankList"></div>
+
+        <div class="callout">
+          <h3>Two famous candidates were deliberately left out</h3>
+          <p><strong>“Stairs ruin your knees”</strong> and <strong>“Avoid all squatting / kneeling”</strong> are <em>not</em> clean myths — the evidence is mixed, so a simple “busted” post would be inaccurate. A UK Biobank prospective cohort (398,939 participants) found climbing more than 150 steps/day associated with higher knee osteoarthritis risk (HR 1.13, 95% CI 1.06–1.20), significant only in middle/high genetic-risk groups (Wei et al., <em>J Gerontol A</em> 2024). Occupational squatting/kneeling — prolonged, job-level exposure — was associated with knee OA in a 2020 systematic review (OR 1.69, 95% CI 1.15–2.49, Canetti et al.).</p>
+          <p>That is prolonged occupational exposure, not a short, supported sit-to-stand or shallow squat in a mobility routine. Don’t conflate the two on camera. <a href="https://pubmed.ncbi.nlm.nih.gov/39271150/" target="_blank" rel="noopener">Stair study (PubMed)</a> · <a href="https://pure.bond.edu.au/ws/portalfiles/portal/35864480/Canetti_2020_Risk_factors_for_development_of_lower_limb_osteoarthritis_in_physically_demanding_occupations_a_systematic_review_and_meta_analysis.pdf" target="_blank" rel="noopener">Occupational review (PDF)</a></p>
+        </div>
+      </section>
+
+      <section id="myths">
+        <div class="sec-head"><h2>Myths, scenes &amp; hooks</h2></div>
+        <p class="sec-sub">Every hook is written to the compliance rules in this plan: spoken hooks ≤ 12 words, on-screen text ≤ 8 words, no cure claims, no “pain-free”, and no personal-attribute questions (“Do you have arthritis?”-style). Use the copy buttons to lift them straight into scripts and captions.</p>
+
+        <div class="character">
+          <h3>The character — identical in all five scenes</h3>
+          <p>One woman carries every scene, so the series reads as one person’s week at home:</p>
+          <ul>
+            <li><strong>Woman, early 60s</strong>, shoulder-length light-brown hair, natural look — no glam makeup, no filters.</li>
+            <li><strong>Wardrobe anchor:</strong> a warm cardigan in every scene, over a plain top with dark trousers.</li>
+            <li><strong>Setting anchor:</strong> a real, lived-in home — kitchen, hallway, living room, staircase. Nothing staged like a clinic or a studio.</li>
+            <li><strong>Format:</strong> vertical 9:16, 3–5 seconds, phone-shot feel. The myth must be readable in the <em>first frame</em>, before any movement.</li>
+          </ul>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter myths by format verdict">
+          <span>Show:</span>
+          <button type="button" data-filter="all" aria-pressed="true">All 10 myths</button>
+          <button type="button" data-filter="carousel" aria-pressed="false">Carousel-first</button>
+          <button type="button" data-filter="reel" aria-pressed="false">Reel-first</button>
+          <button type="button" data-filter="scene" aria-pressed="false">With UGC scene (top 5)</button>
+        </div>
+
+        <div id="mythCards"></div>
+      </section>
+
+      <section id="data">
+        <div class="sec-head"><h2>What the data says — and what it doesn’t</h2></div>
+        <p class="sec-sub">Everything in this section is <span class="badge measured">Measured data</span> from a named source. Note the scope on each card: the hook and format numbers are <em>general-platform</em> data, not 50+ health data — a niche-specific trend report for the last 60–90 days was not found, and health-niche carousel-vs-Reel splits are <span class="na">not available</span>.</p>
+
+        <div class="data-card">
+          <h3>Documented examples inside this niche</h3>
+          <p class="note">Real myth-busting posts by physios and mobility creators, with the public metrics the sources actually state. Views and saves were not stated by any of these sources.</p>
+          <table class="examples">
+            <thead><tr><th>Example</th><th>Format &amp; hook</th><th>Metrics stated</th><th>Views / saves</th></tr></thead>
+            <tbody>
+              <tr>
+                <td data-lbl="Example"><strong>Dr Leada, PT (@drmalekpt)</strong>, Instagram — posted 9 Sep 2026 per search index (just outside the 60–90-day window)<br /><a href="https://www.instagram.com/p/DdEivsxG3Pf/" target="_blank" rel="noopener">instagram.com/p/DdEivsxG3Pf</a></td>
+                <td data-lbl="Format &amp; hook">10-slide carousel, “7 things people get (so) wrong about knee OA” — incl. bone-on-bone, imaging = pain, nothing can be done. Final slide: comment ‘TIMES’ for a link.</td>
+                <td data-lbl="Metrics stated">410 likes · 81 comments · 170K followers. Commenters repeatedly called out “bone-on-bone” language and shared stories of being told to stop running — the anchor for ranking Myth #1 first.</td>
+                <td data-lbl="Views / saves"><span class="na">not available</span></td>
+              </tr>
+              <tr>
+                <td data-lbl="Example"><strong>Dr Yatri Parikh (@dr.yatriparikh)</strong>, Instagram<br /><a href="https://www.instagram.com/reel/DXJ-FyYkZfC/" target="_blank" rel="noopener">instagram.com/reel/DXJ-FyYkZfC</a></td>
+                <td data-lbl="Format &amp; hook">43-second talking-head + demonstration Reel. First frame on-screen: “Myth: OA = surgery only ❌ Fact: Physiotherapy is first-line treatment ✅”, then quad/bridge demos with reps on screen.</td>
+                <td data-lbl="Metrics stated">110 likes · 850 followers</td>
+                <td data-lbl="Views / saves"><span class="na">not available</span></td>
+              </tr>
+              <tr>
+                <td data-lbl="Example"><strong>Dr Navdeep Kaur</strong>, Instagram — same “surgery only” myth<br /><a href="https://www.instagram.com/reel/DQPR2dZCU32/" target="_blank" rel="noopener">instagram.com/reel/DQPR2dZCU32</a></td>
+                <td data-lbl="Format &amp; hook">Reel busting the surgery-only myth (Myth #6).</td>
+                <td data-lbl="Metrics stated">31 likes · 7 comments · 40K followers</td>
+                <td data-lbl="Views / saves"><span class="na">not available</span></td>
+              </tr>
+              <tr>
+                <td data-lbl="Example"><strong>Dan Petchey</strong>, Instagram — running myth<br /><a href="https://www.instagram.com/reel/DVwEMVCicgd/" target="_blank" rel="noopener">instagram.com/reel/DVwEMVCicgd</a></td>
+                <td data-lbl="Format &amp; hook">Reel, “Running causes knee osteoarthritis” (Myth #7). Its low absolute engagement is a caution against assuming this myth is automatically viral.</td>
+                <td data-lbl="Metrics stated">12 likes · 2K followers</td>
+                <td data-lbl="Views / saves"><span class="na">not available</span></td>
+              </tr>
+              <tr>
+                <td data-lbl="Example"><strong>Justin Agustin (@justinagustin)</strong>, Instagram — posted 21 Jul 2026 (outside window; format evidence only)<br /><a href="https://www.instagram.com/reel/DbDW80ZAcNZ/" target="_blank" rel="noopener">instagram.com/reel/DbDW80ZAcNZ</a></td>
+                <td data-lbl="Format &amp; hook">Seated demonstration Reel, “5 Important Longevity Exercises for Seniors” — numbered exercises, sit-to-stand without hands framed as independence.</td>
+                <td data-lbl="Metrics stated">2.9K likes · 26 comments · 2.1M followers</td>
+                <td data-lbl="Views / saves"><span class="na">not available</span></td>
+              </tr>
+              <tr>
+                <td data-lbl="Example"><strong>Dr Kaitie Rossler, PT (@movestrongseniors)</strong>, TikTok<br /><a href="https://www.tiktok.com/@movestrongseniors/video/7627291445921139999" target="_blank" rel="noopener">tiktok.com/@movestrongseniors</a></td>
+                <td data-lbl="Format &amp; hook">List demonstration, “6 Exercises Every Older Adult Needs to Stay Independent” — functional framing (chairs, toilets, stairs, fall risk), regressions/progressions, educational disclaimer in caption.</td>
+                <td data-lbl="Metrics stated">3,062 likes · 54 comments in one indexed version (counts vary across indexed copies)</td>
+                <td data-lbl="Views / saves"><span class="na">not available</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="data-card">
+          <h3>Hook patterns, first 2 seconds — general TikTok</h3>
+          <p class="note">Virlo, “TikTok &amp; Instagram Trends: Week of Oct 26, 2026” — snapshot 2 Nov 2026, 1,026,122 TikToks analysed. Hit rate = share reaching Virality Score 18+. <strong>All-niche figures, not 50+ health figures.</strong> <a href="https://virlo.ai/trending-on-tiktok-this-week/2026-10-26" target="_blank" rel="noopener">virlo.ai</a></p>
+          <div class="chart" id="virloChart"></div>
+          <p class="note" style="margin-top:12px;"><span class="badge opinion">Analyst opinion</span> Translating this to the niche: lead with the myth verbatim in large on-screen text in frame 1 (a shock / relatable-scenario opener) and have the demonstration already moving — question hooks scored lowest here, and “Do you have…?” questions also create the ad-compliance problem below. The hooks on the myth cards follow that pattern.</p>
+          <p class="note" style="margin-top:8px;">Also moving that week (general content, The Concepts Report, week of 26 Oct 2026): the <strong>“Things I Stopped Doing” listicle</strong> — 15–22s, hook in 0–3s (“3 things I stopped doing to…”), 3 rapid points cut every 2.5–3s with bold centre text. A natural fit for “Things I stopped believing about my knees” storytime — opinion, test it, don’t promise it. <a href="https://conceptsstudio.app/report/general/2026-10-26" target="_blank" rel="noopener">conceptsstudio.app</a></p>
+        </div>
+
+        <div class="data-card">
+          <h3>Carousel vs Reel — general Instagram</h3>
+          <p class="note">Socialinsider Instagram Engagement Report — 21.3 million posts from 405,000 brand accounts, Oct 2025–Mar 2026. Medians per post. Report headline: “Reels drive comments and shares. Carousels drive saves.” <a href="https://www.socialinsider.io/social-media-benchmarks/instagram-engagement-report" target="_blank" rel="noopener">socialinsider.io</a></p>
+          <div class="chart" id="socialChart"></div>
+          <p class="note" style="margin-top:12px;">Comment rate: Reels 0.06% of followers vs carousels 0.04%. Share rate: Reels 0.10% vs carousels 0.08%. A cross-study synthesis (Socialinsider, Buffer, Metricool) points the same direction — carousel = saves/depth, Reel = reach/comments/shares — though methods differ, so the <em>direction</em> is more reliable than any single number. Health/mobility-specific splits: <span class="na">not available</span>. The one niche counterexample: the Dr Leada carousel above drew 81 story comments, so a myth list with a keyword CTA can comment well too.</p>
+          <p class="note" style="margin-top:8px;"><span class="badge opinion">Analyst opinion</span> Publish both from one script — Reel first for reach and comments, the carousel version 2–4 days later for saves — then compare Move Again’s own saves-per-reach and comments-per-reach over 4 weeks. That internal test is the only niche-valid evidence the brand can get.</p>
+        </div>
+      </section>
+
+      <section id="compliance">
+        <div class="sec-head"><h2>Compliance guardrails</h2></div>
+        <p class="sec-sub">General information, not legal advice. Ad rules bite hardest on paid/boosted content; FTC/ASA substantiation rules bite on organic brand content too. Every hook and correction on this page was written inside these lines.</p>
+        <div class="guard-list">
+          <div class="guard">
+            <h3>No cure, treat or prevent claims</h3>
+            <p>TikTok’s health guidance for sellers &amp; creators (updated 31 Jul 2026): products must not claim to cure, prevent or treat diseases or serious conditions; don’t diagnose in videos, don’t discourage professional medical advice, don’t promise guaranteed results. In the UK, ASA/CAP treats “cure / restore / prevent / heal” as medicinal claims, and “arthritis” is among the ailments that can’t usually be referred to in ads to the public without medical supervision. In the US, FTC guidance requires health claims to rest on competent, reliable scientific evidence — and a disclaimer won’t rescue a deceptive claim.</p>
+            <p class="src"><a href="https://seller-th.tiktok.com/university/essay?knowledge_id=7907894943336193" target="_blank" rel="noopener">TikTok Seller University — Health &amp; Beauty policy tips</a> · <a href="https://www.asa.org.uk/topic/Health_conditions.html" target="_blank" rel="noopener">ASA/CAP — Health conditions</a> · <a href="https://ovotalent.com/learn/influencer-marketing-for-supplement-brands/" target="_blank" rel="noopener">FTC guidance summary (OVO Talent)</a></p>
+          </div>
+          <div class="guard">
+            <h3>No personal-attribute questions in ads</h3>
+            <p>Meta Advertising Standards: ads must not assert or imply personal attributes — including health conditions and age. Meta’s own failing pattern is “Do you have diabetes?”; for this brand, “Do you have arthritis?”, “Over 50 with stiff knees?” or “Your knee pain…” in paid/boosted copy is risky. “You/your” alone isn’t banned — it’s “you/your” <strong>attached to an attribute</strong> that fails. Focus copy on the routine, not the viewer’s presumed condition.</p>
+            <p class="src">Summarised at <a href="https://primores.org/blog/meta-personal-attributes-policy/" target="_blank" rel="noopener">Primores, 17 Nov 2026</a> — a secondary summary; verify wording on Meta’s live Advertising Standards page before any paid launch (the live page was not opened in this research).</p>
+          </div>
+          <div class="guard">
+            <h3>No before/after implications or guaranteed outcomes</h3>
+            <p>TikTok ad policy bans before-and-after shots of a product effect and exaggerated results; TikTok Shop guidance bans using AI, filters or editing to fake results. For mobility that means: no “Day 1 can’t climb stairs → Day 30 running up stairs”, no time-bound promises (“pain-free in 10 days” — “pain-free” is banned in this plan outright), no edited range-of-motion comparisons presented as typical.</p>
+            <p class="src"><a href="https://tikadtools.com/blog/tiktok-ads-policies/" target="_blank" rel="noopener">TikTok ads policy summary (TikAdTools)</a> · <a href="https://seller-th.tiktok.com/university/essay?knowledge_id=7907894943336193" target="_blank" rel="noopener">TikTok Seller University</a></p>
+          </div>
+          <div class="guard">
+            <h3>Education, not diagnosis — and signpost the red flags</h3>
+            <p>General education is not individual diagnosis or treatment. Follow the in-niche good practice documented in Dr Rossler’s caption: “This content is for educational purposes only and is not medical advice…” plus “Stop if you feel pain, dizziness, or unsteady.” Signpost pain <strong>with</strong> swelling, locking or giving way, inability to bear weight, or post-injury pain to a clinician/GP/physio. Never diagnose a commenter in replies, and never tell anyone to stop medication or a surgery plan.</p>
+            <p class="src"><a href="https://www.tiktok.com/@movestrongseniors/video/7627291445921139999" target="_blank" rel="noopener">Dr Kaitie Rossler, TikTok</a></p>
+          </div>
+          <div class="guard">
+            <h3>Label AI content; never fake a professional or a result</h3>
+            <p>TikTok: turn on the AI-generated content label and make clear when people or effects are AI-generated. Do <strong>not</strong> use AI-generated doctors, medical experts or officials — or AI characters resembling professionals — to promote a product, and don’t use AI to fake results. The scenes in this plan use an AI neighbour-style character in a home, never a clinician. Meta’s AI-labelling rules for this brand’s organic content were not directly verified in this research — status: <span class="na">not available</span>; check Meta’s live policy before using AI presenters.</p>
+            <p class="src"><a href="https://seller-th.tiktok.com/university/essay?knowledge_id=7907894943336193" target="_blank" rel="noopener">TikTok Seller University (updated 31 Jul 2026)</a></p>
+          </div>
+          <div class="guard">
+            <h3>Safer default phrasing <span class="badge opinion">Analyst opinion</span></h3>
+            <p>Describe the product and audience — “A 10-minute daily routine designed to support knee, hip and back mobility for adults over 50” — instead of implying the viewer’s condition plus a cure: “Over 50 and your knees hurt? This will fix them.” Myth-busting is lower risk when the myth is quoted as a quote (“People say: ‘…’”) and the correction is guideline-sourced, with no individual promise. Paid/gifted creator posts also need clear disclosure, and a creator’s words count as the brand’s advertising under FTC rules.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer id="sources">
+        <p><strong>Educational content, not medical advice.</strong> This plan summarises published guidelines and studies for content planning. It does not diagnose or treat any individual condition.</p>
+        <p><strong>Research basis:</strong> deep-research report dated 12 December 2026. Ranking, hooks, scenes and format verdicts are analyst work built on the sources below; measured figures are reproduced exactly as the sources state them, with “not available” where a source gives no number. Two requested source types (Versus Arthritis, Mayo Clinic myth pages) were not retrieved in the research — no claim here is attributed to them.</p>
+        <p><strong>Key sources</strong></p>
+        <ol>
+          <li>Bricca et al., <em>J Orthop Sports Phys Ther</em> 2025, “Exercise Therapy ‘Wears Down’ My Knee Joint: Myth or Reality?” — <a href="https://pubmed.ncbi.nlm.nih.gov/40536442/" target="_blank" rel="noopener">pubmed.ncbi.nlm.nih.gov/40536442</a></li>
+          <li>NICE NG226 summary, BMJ Best Practice — <a href="https://bestpractice.bmj.com/topics/en-gb/192/nice-summary" target="_blank" rel="noopener">bestpractice.bmj.com/topics/en-gb/192/nice-summary</a></li>
+          <li>ManualCPD, NG226 therapeutic-exercise review — <a href="https://manualcpd.com/blog/knee-osteoarthritis-therapeutic-exercise-comes-first" target="_blank" rel="noopener">manualcpd.com</a></li>
+          <li>Voinier &amp; White 2024, walking/running for knee OA, PMC — <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11664837/" target="_blank" rel="noopener">pmc.ncbi.nlm.nih.gov/articles/PMC11664837</a></li>
+          <li>Houston Methodist summary of Dhillon et al. running review — <a href="https://www.houstonmethodist.org/leading-medicine-blog/articles/2023/sep/knee-osteoarthritis-and-running-is-there-a-connection-or-does-the-sport-get-a-bad-rap/" target="_blank" rel="noopener">houstonmethodist.org</a></li>
+          <li>Arthritis Foundation, “Debunking Arthritis Myths” — <a href="https://www.arthritis.org/health-wellness/about-arthritis/understanding-arthritis/debunking-arthritis-myths" target="_blank" rel="noopener">arthritis.org</a></li>
+          <li>Leicester Partnership NHS Trust, Knee OA leaflet (Aug 2026) — <a href="https://www.leicspart.nhs.uk/wp-content/uploads/2026/09/LPT-CHSMSK25-OA-Knee.pdf" target="_blank" rel="noopener">leicspart.nhs.uk (PDF)</a></li>
+          <li>Wei et al. 2024, stair climbing &amp; OA, UK Biobank, PubMed — <a href="https://pubmed.ncbi.nlm.nih.gov/39271150/" target="_blank" rel="noopener">pubmed.ncbi.nlm.nih.gov/39271150</a></li>
+          <li>Meteorological factors &amp; OA narrative review 2026, PMC — <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13479651/" target="_blank" rel="noopener">pmc.ncbi.nlm.nih.gov/articles/PMC13479651</a></li>
+          <li>ArthritisMap, “10 Arthritis Myths Debunked” (21 Nov 2026, citing ACR/Kolasinski 2020) — <a href="https://arthritismap.com/blog/arthritis-myths/" target="_blank" rel="noopener">arthritismap.com</a></li>
+          <li>Virlo, TikTok &amp; Instagram Trends, week of 26 Oct 2026 — <a href="https://virlo.ai/trending-on-tiktok-this-week/2026-10-26" target="_blank" rel="noopener">virlo.ai</a></li>
+          <li>Socialinsider, Instagram Engagement Report — <a href="https://www.socialinsider.io/social-media-benchmarks/instagram-engagement-report" target="_blank" rel="noopener">socialinsider.io</a></li>
+          <li>The Concepts Report, general trends, week of 26 Oct 2026 — <a href="https://conceptsstudio.app/report/general/2026-10-26" target="_blank" rel="noopener">conceptsstudio.app</a></li>
+          <li>TikTok Seller University, Health &amp; Beauty policy tips (updated 31 Jul 2026) — <a href="https://seller-th.tiktok.com/university/essay?knowledge_id=7907894943336193" target="_blank" rel="noopener">seller-th.tiktok.com</a></li>
+          <li>ASA/CAP, Health conditions — <a href="https://www.asa.org.uk/topic/Health_conditions.html" target="_blank" rel="noopener">asa.org.uk</a></li>
+        </ol>
+      </footer>
+
+    </div>
+
+    <script>
+      "use strict";
+
+      var NOT_APPEAR = "No medical devices (no knee brace, cane, walker or wheelchair), no logos or brand marks, no on-screen text, captions or subtitles, no readable documents or screens, no clinical setting, no other people.";
+
+      var MYTHS = [
+        {
+          rank: 1,
+          title: "\u201CBone-on-bone means exercise is impossible\u201D",
+          short: "Bone-on-bone = nothing can be done",
+          why: "Diagnosis language people repeat verbatim from clinics; prompts story-sharing",
+          basis: "anchor",
+          basisNote: "Analyst opinion, anchored to measured data: a 10-slide knee-OA myth carousel by Dr Leada, PT drew 410 likes and 81 comments, with commenters repeatedly calling out \u201Cbone-on-bone\u201D language and sharing stories of being told to stop running or that a knee was \u201Cruined\u201D.",
+          said: "As people phrase it: \u201CMy X-ray says bone-on-bone, so there\u2019s nothing left to protect \u2014 exercise is pointless / impossible.\u201D",
+          correction: "Bone-on-bone describes an X-ray picture \u2014 it doesn\u2019t decide what gentle, graded movement your knee can do today.",
+          evidence: "Imaging severity and pain/function do not match reliably, and guidelines recommend therapeutic exercise for <em>all</em> people with osteoarthritis, tailored to need: NICE NG226\u2019s core treatments are therapeutic exercise, weight management where appropriate, and information/support. A 2025 <em>JOSPT</em> clinical commentary notes systematic reviews show exercise therapy does not seem to harm cartilage structure or quality.",
+          boundary: "",
+          sourceName: "NICE NG226 summary \u2014 BMJ Best Practice",
+          sourceUrl: "https://bestpractice.bmj.com/topics/en-gb/192/nice-summary",
+          source2Name: "Bricca et al., JOSPT 2025 \u2014 PubMed",
+          source2Url: "https://pubmed.ncbi.nlm.nih.gov/40536442/",
+          format: "carousel",
+          verdictWhy: "The one documented niche example on this exact myth is a carousel \u2014 and it pulled personal-story comments, not just saves. Diagnosis language makes people want the full list to re-read and share with family. Film the Reel demo version second, from the same script.",
+          spoken: [
+            "Bone-on-bone describes an X-ray, not a life sentence.",
+            "That X-ray phrase stops more movement than knees do.",
+            "Gentle, graded movement still belongs in this picture."
+          ],
+          onscreen: [
+            "Bone-on-bone \u2260 exercise is over",
+            "An X-ray picture, not a verdict",
+            "Movement still has a place here"
+          ],
+          scene: {
+            setting: "Living room of a real home, late morning. Sofa, side table, a plain unmarked envelope resting face-down beside her \u2014 never readable.",
+            firstFrame: "She sits on the edge of the sofa, both hands resting on one knee, looking down at it \u2014 the \u201Cnothing left to protect\u201D hesitation, readable before anything moves.",
+            action: "She stays seated, gently presses her palm over the knee, glances toward the armrest as if deciding whether standing is even worth trying \u2014 then doesn\u2019t stand. The stillness is the myth.",
+            camera: "Phone on a small tripod at seated eye level, medium shot, vertical 9:16. Static \u2014 no pans or zooms.",
+            lighting: "Soft morning window light from camera-left; warm, natural, slightly flat like a real selfie video.",
+            wardrobe: "Warm beige cardigan over a plain cream top, dark trousers, socks. No jewellery with logos, no visible branding.",
+            emotion: "Resigned and doubtful \u2014 a quiet sigh, not dramatic pain."
+          }
+        },
+        {
+          rank: 2,
+          title: "\u201CExercise makes arthritis worse / wears it out\u201D",
+          short: "Exercise wears the joint out",
+          why: "The core fear behind almost every other myth; the guideline answer is counter-intuitive",
+          basis: "opinion",
+          basisNote: "Analyst opinion \u2014 this myth recurs across Arthritis Foundation, NHS and JOSPT 2025 myth coverage, and the guideline correction contradicts what most viewers assume, which is what makes it comment-worthy.",
+          said: "As people phrase it: \u201CEvery step grinds it down further, so moving will wear my knee out faster.\u201D",
+          correction: "Movement isn\u2019t grinding your knee down \u2014 appropriately dosed exercise is a core treatment guidelines recommend for OA.",
+          evidence: "Exercise is a first-line, core treatment \u2014 not a cause. NICE NG226 says to offer tailored therapeutic exercise to all people with OA, to advise that joint pain may increase initially, and that regular, consistent exercise benefits joints long-term. <em>JOSPT</em> 2025: \u201CSystematic reviews demonstrate that exercise therapy does not seem to harm cartilage structure or quality.\u201D",
+          boundary: "",
+          sourceName: "NICE NG226 summary \u2014 BMJ Best Practice",
+          sourceUrl: "https://bestpractice.bmj.com/topics/en-gb/192/nice-summary",
+          source2Name: "Bricca et al., JOSPT 2025 \u2014 PubMed",
+          source2Url: "https://pubmed.ncbi.nlm.nih.gov/40536442/",
+          format: "reel",
+          verdictWhy: "The claim is about movement, so the rebuttal has to move: a Reel can show a slow, supported knee bend dosed gently, which a static slide can\u2019t prove. Reels also lead on comments and shares in the general Instagram data.",
+          spoken: [
+            "Guidelines put exercise first for knee osteoarthritis care.",
+            "Movement isn\u2019t grinding joints down \u2014 dosing matters more.",
+            "The treatment plan starts with moving, not avoiding movement."
+          ],
+          onscreen: [
+            "Exercise is first-line, not the problem",
+            "Dosed movement beats total avoidance",
+            "Guidelines start with exercise"
+          ],
+          scene: {
+            setting: "Home hallway by the front door. A pair of plain walking shoes sits untouched by the door mat; a sturdy dining chair stands nearby.",
+            firstFrame: "She stands in the hallway looking down at the untouched shoes, one hand hovering over her knee \u2014 avoidance, visible instantly.",
+            action: "She takes two slow, careful steps, stops, and bends slightly to rub her knee as if checking it for wear \u2014 then shakes her head at the shoes and steps back.",
+            camera: "Phone propped at waist height on a hallway shelf, full-body vertical 9:16. Static frame; she moves inside it.",
+            lighting: "Warm indoor afternoon light from an open doorway; no ring light, no studio look.",
+            wardrobe: "Warm cardigan over a plain top, dark trousers, indoor socks \u2014 the shoes stay on the floor, unworn, on purpose.",
+            emotion: "Cautious and worried \u2014 protecting the knee from movement itself."
+          }
+        },
+        {
+          rank: 3,
+          title: "\u201CIf it hurts, you\u2019re damaging the joint\u201D",
+          short: "Hurt means harm",
+          why: "Highly commentable \u2014 people test their own daily experience against it",
+          basis: "opinion",
+          basisNote: "Analyst opinion \u2014 no niche-specific measured ranking was found for this myth (niche ranking data: not available). Ranked on how directly it invites \u201Cbut mine hurts when\u2026\u201D comments.",
+          said: "As people phrase it: \u201CIf exercise hurts, I must be doing damage \u2014 so I stop.\u201D",
+          correction: "Some ache when you start moving doesn\u2019t automatically mean damage \u2014 dose, recovery and pattern matter more than one sore day.",
+          evidence: "NICE NG226 advises people that pain may increase initially when starting therapeutic exercise, while long-term adherence improves pain, function and quality of life. An NHS knee OA leaflet (Aug 2026) says the same: increased pain or soreness when starting is expected, but regular, consistent exercise \u201Cis safe and will be beneficial for the joints in the long term\u201D.",
+          boundary: "Boundary to keep in the content: this does not mean ignoring sharp, worsening, locking, swelling or post-injury pain \u2014 that needs clinical assessment.",
+          sourceName: "NHS knee OA leaflet \u2014 Leicester Partnership NHS Trust (PDF)",
+          sourceUrl: "https://www.leicspart.nhs.uk/wp-content/uploads/2026/09/LPT-CHSMSK25-OA-Knee.pdf",
+          source2Name: "ManualCPD \u2014 NG226 therapeutic exercise review",
+          source2Url: "https://manualcpd.com/blog/knee-osteoarthritis-therapeutic-exercise-comes-first",
+          format: "reel",
+          verdictWhy: "This myth lives in a facial reaction \u2014 the wince, the freeze, the decision. Only video shows the full arc: first step, small wince, then continuing gently instead of stopping. That arc is the correction, performed.",
+          spoken: [
+            "Some ache at the start doesn\u2019t automatically mean damage.",
+            "One sore day tells less than the pattern does.",
+            "Dose and recovery matter more than one sore day."
+          ],
+          onscreen: [
+            "Ache at first \u2260 damage happening",
+            "Watch the pattern, not one day",
+            "Sore today doesn\u2019t automatically mean damaged"
+          ],
+          scene: {
+            setting: "Home kitchen, early morning. Kettle and a plain mug on the counter; she has just stood up from a kitchen chair.",
+            firstFrame: "Mid-first-step: one foot forward, hand flying to her knee, a small wince \u2014 the freeze moment everyone recognises, caught in frame one.",
+            action: "She freezes for a beat, hand on knee, listening to the sensation \u2014 then stays frozen, deciding it must mean damage. Hold the uncertainty; don\u2019t resolve it in the scene.",
+            camera: "Phone resting on the kitchen counter at hip height, medium shot, vertical 9:16. Slightly low, candid angle \u2014 like a family member filmed it.",
+            lighting: "Pale morning light through the kitchen window; soft shadows, no fill light.",
+            wardrobe: "Warm cardigan over a plain top, dark trousers, slippers. Hair loose, no makeup look.",
+            emotion: "Startled alarm \u2014 eyes wide for a second, then anxious stillness."
+          }
+        },
+        {
+          rank: 4,
+          title: "\u201CRest is best when it hurts\u201D",
+          short: "Rest is best",
+          why: "A behaviour people are actively doing \u2014 \u201CI rested for months\u201D confessions drive comments",
+          basis: "opinion",
+          basisNote: "Analyst opinion \u2014 ranked on confession-style comment potential; the NHS correction below is short, quotable and contradicts a habit, which is what earns saves.",
+          said: "As people phrase it: \u201CWhen it flares, rest it completely until it stops hurting.\u201D",
+          correction: "In a flare, turn the dial down \u2014 shorter and gentler \u2014 rather than switching movement off for weeks.",
+          evidence: "The NHS knee OA leaflet states it directly: \u201CSome people worry it will make things worse, but too much rest can increase pain and stiffness. Regular movement helps joints stay healthy.\u201D Guidelines position exercise \u2014 not prolonged rest \u2014 as core treatment (NICE NG226).",
+          boundary: "Keep the distinction on camera: short-term relative rest and load modification during a flare is different from prolonged, complete rest.",
+          sourceName: "NHS knee OA leaflet \u2014 Leicester Partnership NHS Trust (PDF)",
+          sourceUrl: "https://www.leicspart.nhs.uk/wp-content/uploads/2026/09/LPT-CHSMSK25-OA-Knee.pdf",
+          source2Name: "NICE NG226 summary \u2014 BMJ Best Practice",
+          source2Url: "https://bestpractice.bmj.com/topics/en-gb/192/nice-summary",
+          format: "reel",
+          verdictWhy: "The proof is a contrast only video can show: the stiff, effortful rise after hours on the sofa versus moving gently. A carousel can quote the NHS line, but the Reel makes people feel their own sofa in it.",
+          spoken: [
+            "Turn the dial down; don\u2019t switch movement off completely.",
+            "Weeks of full rest can stiffen joints even further.",
+            "Flare day? Shorter and gentler movement still counts."
+          ],
+          onscreen: [
+            "Dial it down, don\u2019t stop completely",
+            "Full rest can stiffen joints further",
+            "Gentler counts on flare days"
+          ],
+          scene: {
+            setting: "Living room, late afternoon. She has clearly been on the sofa a long time: a knitted blanket over her legs, remote in hand, daylight fading outside the window.",
+            firstFrame: "Slumped deep in the sofa, legs under the blanket, remote loose in one hand \u2014 \u201Cresting it\u201D as a whole afternoon, readable at a glance.",
+            action: "She pushes the blanket aside and tries to straighten one leg, moving slowly, then reaches for the armrest and shifts stiffly \u2014 the stiffness that rest itself produced.",
+            camera: "Phone on the side table at seated eye level, medium-wide vertical 9:16. Static.",
+            lighting: "Dim indoor light against the brighter window \u2014 time has passed in this room and it shows.",
+            wardrobe: "Warm cardigan over a plain top, dark trousers, socks; blanket is a plain knit, no patterns with text or logos.",
+            emotion: "Frustrated and stiff \u2014 annoyed at her own body, not in acute pain."
+          }
+        },
+        {
+          rank: 5,
+          title: "\u201CIt\u2019s just age \u2014 nothing to do\u201D",
+          short: "Just age, nothing to do",
+          why: "Identity and fatalism hook for the 50+ audience; strong save/share to peers",
+          basis: "opinion",
+          basisNote: "Analyst opinion \u2014 fatalism is the phrase peers repeat to each other, which makes this the most share-to-a-friend candidate of the ten.",
+          said: "As people phrase it: \u201CIt\u2019s just wear and tear / just my age \u2014 nothing can be done.\u201D",
+          correction: "Age raises the risk \u2014 it doesn\u2019t remove your options for strength, mobility and daily function.",
+          evidence: "The Arthritis Foundation debunks \u201Carthritis is just another part of aging\u201D: osteoarthritis becomes more likely with age but is not inevitable or untreatable, and arthritis occurs at younger ages too. NICE NG226 offers its core treatments to people with OA regardless of stage.",
+          boundary: "",
+          sourceName: "Arthritis Foundation \u2014 Debunking Arthritis Myths",
+          sourceUrl: "https://www.arthritis.org/health-wellness/about-arthritis/understanding-arthritis/debunking-arthritis-myths",
+          source2Name: "NICE NG226 summary \u2014 BMJ Best Practice",
+          source2Url: "https://bestpractice.bmj.com/topics/en-gb/192/nice-summary",
+          format: "carousel",
+          verdictWhy: "The correction is a list of options age doesn\u2019t remove \u2014 exactly the save-and-send-to-a-peer format. Carousels lead on saves in the general Instagram data, and this is the myth most likely to be forwarded to a friend who says it.",
+          spoken: [
+            "Age raises the risk; it doesn\u2019t remove the options.",
+            "\u201CJust age\u201D leaves strength and mobility on the table.",
+            "Risk climbs with age; choices stay on the table."
+          ],
+          onscreen: [
+            "Age raises risk, not the end",
+            "\u201CJust age\u201D isn\u2019t the whole story",
+            "Options don\u2019t expire at sixty"
+          ],
+          scene: {
+            setting: "Bottom of the staircase in her home, early evening. A handrail, family-home plain walls, a chair nearby in the hall.",
+            firstFrame: "She stands at the bottom step looking up the stairs, then gives a small palms-up shrug \u2014 \u201Cwhat can you do?\u201D \u2014 the fatalism gesture, frozen in frame one.",
+            action: "She sighs, shrugs once more, and turns away from the stairs toward the chair \u2014 choosing not to try. Keep it quiet and ordinary, not theatrical.",
+            camera: "Phone on a hall table at the bottom of the stairs, slight upward angle, full-body vertical 9:16. Static.",
+            lighting: "Soft warm evening light from a doorway behind camera; gentle, domestic.",
+            wardrobe: "Warm cardigan over a plain top, dark trousers, indoor shoes. Same cardigan as every scene \u2014 continuity is the point.",
+            emotion: "Resigned acceptance \u2014 a wry, tired half-smile, not despair."
+          }
+        },
+        {
+          rank: 6,
+          title: "\u201COnly surgery or medication can help\u201D",
+          short: "Only surgery / medication helps",
+          why: "A high-stakes decision; documented Reels exist on exactly this myth",
+          basis: "anchor",
+          basisNote: "Analyst opinion, anchored to measured single-post data: Dr Yatri Parikh\u2019s Reel on this myth drew 110 likes (850 followers); Dr Navdeep Kaur\u2019s drew 31 likes and 7 comments (40K followers). Views and saves: not available. Single posts, not a niche-wide ranking.",
+          said: "As people phrase it: \u201CNothing helps except a replacement / strong painkillers in the end.\u201D",
+          correction: "Surgery is one option for some people \u2014 it\u2019s not the first or only step guidelines recommend.",
+          evidence: "NICE NG226 places therapeutic exercise and weight management as core for everyone, drugs as adjuncts to support activity, and referral for joint replacement only when symptoms substantially impact quality of life despite non-surgical care.",
+          boundary: "Surgery remains appropriate for some people \u2014 content must never claim exercise replaces surgery for everyone.",
+          sourceName: "NICE NG226 summary \u2014 BMJ Best Practice",
+          sourceUrl: "https://bestpractice.bmj.com/topics/en-gb/192/nice-summary",
+          source2Name: "OrthoInterview \u2014 OA hip & knee, NG226 ladder",
+          source2Url: "https://www.orthointerview.com/knowledge/osteoarthritis-hip-and-knee",
+          format: "carousel",
+          verdictWhy: "The correction is a ladder \u2014 core treatments first, adjuncts next, referral last \u2014 and a ladder is a save-worthy reference people return to before appointments. The documented Reels prove the topic works on video too; publish the carousel as the reference version.",
+          spoken: [
+            "Surgery is one option, not the first step recommended.",
+            "Guidelines start with exercise long before surgical referral.",
+            "Medication supports activity; it isn\u2019t the whole plan."
+          ],
+          onscreen: [
+            "Surgery: one option, not step one",
+            "Exercise comes before referral",
+            "Not the first or only step"
+          ],
+          scene: null
+        },
+        {
+          rank: 7,
+          title: "\u201CRunning wears out your knees\u201D",
+          short: "Running wears out knees",
+          why: "Provocative and polarising; very shareable between runners and non-runners",
+          basis: "anchor",
+          basisNote: "Analyst opinion, anchored to a measured single post that counsels caution: Dan Petchey\u2019s Reel on this myth drew 12 likes (2K followers), views/saves/comments not available \u2014 low absolute engagement, so don\u2019t assume virality.",
+          said: "As people phrase it: \u201CRunning ruins knees \u2014 runners will all need replacements.\u201D",
+          correction: "Recreational running hasn\u2019t been shown to wear out knees the way people fear \u2014 load, history and gradual progression matter.",
+          evidence: "A 2024 overview of reviews found consistent evidence that common forms of physical activity \u2014 walking, running and certain recreational sports \u2014 are not related to structural progression of knee OA and can be safely recommended. A systematic review of 17 studies (7,194 runners, 6,947 non-runners) found no significant difference in radiographic knee OA, and higher knee-pain prevalence in non-runners.",
+          boundary: "For this audience: the evidence covers recreational running in studied populations \u2014 it is not a prescription for a stiff, painful knee to start running. Walking and strength are the brand-relevant translation (analyst opinion).",
+          sourceName: "Voinier & White 2024 \u2014 PMC",
+          sourceUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11664837/",
+          source2Name: "Houston Methodist \u2014 Dhillon et al. review summary",
+          source2Url: "https://www.houstonmethodist.org/leading-medicine-blog/articles/2023/sep/knee-osteoarthritis-and-running-is-there-a-connection-or-does-the-sport-get-a-bad-rap/",
+          format: "reel",
+          verdictWhy: "Motion is the subject, and the share dynamic (\u201Csend this to the runner in your life\u201D) is a Reel behaviour \u2014 Reels lead on shares in the general data. Show walking and gentle strength, not running, for this audience.",
+          spoken: [
+            "Recreational running hasn\u2019t worn out knees in studies.",
+            "Non-runners showed more knee pain in one review.",
+            "Load and history matter more than the sport\u2019s label."
+          ],
+          onscreen: [
+            "Running didn\u2019t wear knees out",
+            "Runners vs non-runners: studies compared",
+            "The sport gets a bad rap"
+          ],
+          scene: null
+        },
+        {
+          rank: 8,
+          title: "\u201CCracking / popping means damage\u201D",
+          short: "Cracking means damage",
+          why: "A near-universal sensory experience; an easy demonstration Reel with a low fear barrier to comment \u201Cmine does this\u201D",
+          basis: "opinion",
+          basisNote: "Analyst opinion \u2014 ranked on universality: almost every viewer can test this one against their own knees within a minute of watching.",
+          said: "As people phrase it: \u201CMy knee cracks and pops \u2014 it must be grinding itself to bits.\u201D",
+          correction: "A noisy knee isn\u2019t automatically a damaged knee \u2014 pain, swelling or locking are the signs worth getting checked.",
+          evidence: "The Arthritis Foundation: cracking joints does not lead to arthritis; the noise is thought to be nitrogen coming in and out of solution in the joint \u2014 \u201Cnot damaging\u201D. The NHS knee OA leaflet: \u201CClicking or cracking (crepitus)\u2026 does not usually mean damage is happening.\u201D",
+          boundary: "Red-flag caveat to keep in the caption: noise with pain, swelling, locking or giving way should be checked.",
+          sourceName: "Arthritis Foundation \u2014 Debunking Arthritis Myths",
+          sourceUrl: "https://www.arthritis.org/health-wellness/about-arthritis/understanding-arthritis/debunking-arthritis-myths",
+          source2Name: "NHS knee OA leaflet \u2014 Leicester Partnership NHS Trust (PDF)",
+          source2Url: "https://www.leicspart.nhs.uk/wp-content/uploads/2026/09/LPT-CHSMSK25-OA-Knee.pdf",
+          format: "reel",
+          verdictWhy: "The myth is a sound. A Reel can play the crack, pause, and bend again calmly \u2014 the demonstration is the entire argument, and it invites \u201Cmine does this\u201D comments. A carousel can\u2019t make a noise.",
+          spoken: [
+            "A noisy knee isn\u2019t automatically a damaged knee.",
+            "Clicks alone rarely mean damage is actually happening.",
+            "Pain, swelling or locking are worth getting checked."
+          ],
+          onscreen: [
+            "Noisy knee \u2260 damaged knee",
+            "Clicks alone rarely mean damage",
+            "Swelling or locking? Get checked"
+          ],
+          scene: null
+        },
+        {
+          rank: 9,
+          title: "\u201CSupplements / glucosamine rebuild cartilage\u201D",
+          short: "Supplements rebuild cartilage",
+          why: "Money spent plus hope equals saves \u2014 and heated comments; also the highest compliance risk if handled loosely",
+          basis: "opinion",
+          basisNote: "Analyst opinion \u2014 ranked on save intent (\u201Cbefore I buy another tub\u201D) and comment heat. Handle precisely: bust the rebuild claim, never rubbish a viewer\u2019s choices.",
+          said: "As people phrase it: \u201CGlucosamine / this supplement will rebuild my cartilage and regrow the joint.\u201D",
+          correction: "No supplement has guideline backing as a cartilage-rebuilder \u2014 put the budget and effort first into movement you can sustain.",
+          evidence: "NICE NG226 is blunt: \u201CDo not offer glucosamine\u201D \u2014 listed under interventions with no strong evidence of benefit. The ACR/Arthritis Foundation guideline is likewise cited as strongly recommending against glucosamine for knee, hip and hand OA. No guideline found in this research supports a \u201Crebuilds cartilage\u201D claim.",
+          boundary: "",
+          sourceName: "NICE NG226 summary \u2014 BMJ Best Practice",
+          sourceUrl: "https://bestpractice.bmj.com/topics/en-gb/192/nice-summary",
+          source2Name: "ArthritisMap \u2014 10 Arthritis Myths (citing ACR)",
+          source2Url: "https://arthritismap.com/blog/arthritis-myths/",
+          format: "carousel",
+          verdictWhy: "This one is a reference people save before spending money: the guideline wording, slide by slide, kept precise. The list format also keeps the claim-busting exact \u2014 important, because supplement content carries the highest compliance risk of the ten.",
+          spoken: [
+            "Guidelines say: do not offer glucosamine for osteoarthritis.",
+            "No supplement has backing as a cartilage rebuilder.",
+            "Spend first on movement that can be sustained daily."
+          ],
+          onscreen: [
+            "Glucosamine: guidelines say don\u2019t offer",
+            "No supplement rebuilds cartilage",
+            "Budget first: sustainable daily movement"
+          ],
+          scene: null
+        },
+        {
+          rank: 10,
+          title: "\u201CCold weather causes arthritis\u201D",
+          short: "Cold weather causes arthritis",
+          why: "Seasonal and relatable in December \u2014 people comment on weather sensitivity, but stakes are lower, so saves are weaker",
+          basis: "opinion",
+          basisNote: "Analyst opinion \u2014 seasonal timing (December) lifts comment potential; the lower personal stakes are why it closes the ranking rather than opening it.",
+          said: "As people phrase it: \u201CCold / damp weather caused my arthritis and makes the joint worse / damaged.\u201D",
+          correction: "Cold weather doesn\u2019t cause arthritis \u2014 some people notice symptoms more on cold, damp days, and the joint isn\u2019t being damaged by the forecast.",
+          evidence: "The Arthritis Foundation: \u201CWeather certainly affects how we feel, but it doesn\u2019t change the nature of arthritis or cause flare-ups\u201D as a disease process \u2014 and people in warm, dry climates still feel arthritis pain. A 2026 narrative review (studies 2010\u20132024) concluded weather is \u201Ca contextual modifier rather than a primary determinant\u201D of OA symptoms, with colder, variable conditions linked modestly to pain and stiffness.",
+          boundary: "Keep both halves: \u201Ccauses\u201D is the myth; \u201Csome people feel a modest symptom change with weather\u201D is real and shouldn\u2019t be dismissed.",
+          sourceName: "Arthritis Foundation \u2014 Debunking Arthritis Myths",
+          sourceUrl: "https://www.arthritis.org/health-wellness/about-arthritis/understanding-arthritis/debunking-arthritis-myths",
+          source2Name: "Weather & OA narrative review 2026 \u2014 PMC",
+          source2Url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13479651/",
+          format: "reel",
+          verdictWhy: "A seasonal, visual moment \u2014 frost on the window, a stiff first bend of the day \u2014 built for relatable comments rather than saves. Post it on a genuinely cold week; the format verdict follows the comment behaviour, not the save behaviour.",
+          spoken: [
+            "Cold weather doesn\u2019t cause arthritis \u2014 research is clear.",
+            "Some people notice symptoms more on damp days.",
+            "The forecast isn\u2019t damaging the joint itself."
+          ],
+          onscreen: [
+            "Cold doesn\u2019t cause arthritis",
+            "Weather modifies symptoms, only modestly",
+            "The forecast isn\u2019t damaging joints"
+          ],
+          scene: null
+        }
+      ];
+
+      function esc(s) {
+        return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+      }
+      function wordCount(s) {
+        return s.trim().split(/\s+/).filter(Boolean).length;
+      }
+      function badgeFor(basis) {
+        if (basis === "anchor") return '<span class="badge anchor">Measured anchor</span> <span class="badge opinion">Analyst opinion</span>';
+        return '<span class="badge opinion">Analyst opinion</span>';
+      }
+      function fmtLabel(f) { return f === "carousel" ? "Carousel-first" : "Reel-first"; }
+
+      /* ---------- ranking overview ---------- */
+      var rankList = document.getElementById("rankList");
+      rankList.innerHTML = MYTHS.map(function (m) {
+        return '<a class="rank-row" href="#myth-' + m.rank + '">' +
+          '<span class="rank-num">' + m.rank + '</span>' +
+          '<span class="rank-myth">' + esc(m.short) +
+          '<span class="rank-why">' + esc(m.why) + '</span></span>' +
+          '<span class="rank-meta"><span class="fmt">' + fmtLabel(m.format) + '</span>' +
+          (m.basis === "anchor" ? '<span class="badge anchor">Measured anchor</span>' : '<span class="badge opinion">Opinion</span>') +
+          '</span></a>';
+      }).join("");
+
+      /* ---------- myth cards ---------- */
+      function hookItem(text) {
+        return '<div class="hook-item"><p>' + esc(text) + '</p>' +
+          '<span class="wc">' + wordCount(text) + ' words</span>' +
+          '<button type="button" class="copy-btn" data-copy="' + esc(text).replace(/"/g, "&quot;") + '" aria-label="Copy hook: ' + esc(text).replace(/"/g, "&quot;") + '">Copy</button></div>';
+      }
+      function sceneBlock(s) {
+        return '<div class="scene">' +
+          '<div class="scene-head"><h4>UGC scene \u2014 generate this with Muse</h4><span class="scene-spec">Vertical 9:16 \u00B7 3\u20135 sec \u00B7 1080p</span></div>' +
+          '<dl>' +
+          '<dt>Setting</dt><dd>' + esc(s.setting) + '</dd>' +
+          '<dt>First frame</dt><dd>' + esc(s.firstFrame) + '</dd>' +
+          '<dt>Action</dt><dd>' + esc(s.action) + '</dd>' +
+          '<dt>Camera</dt><dd>' + esc(s.camera) + '</dd>' +
+          '<dt>Lighting</dt><dd>' + esc(s.lighting) + '</dd>' +
+          '<dt>Wardrobe</dt><dd>' + esc(s.wardrobe) + '</dd>' +
+          '<dt>Emotion</dt><dd>' + esc(s.emotion) + '</dd>' +
+          '</dl>' +
+          '<p class="not-appear"><strong>Must NOT appear:</strong> ' + esc(NOT_APPEAR) + '</p>' +
+          '</div>';
+      }
+
+      var cardsEl = document.getElementById("mythCards");
+      cardsEl.innerHTML = MYTHS.map(function (m) {
+        var html = '<article class="myth-card" id="myth-' + m.rank + '" data-format="' + m.format + '" data-scene="' + (m.scene ? "1" : "0") + '">' +
+          '<div class="myth-top"><div class="myth-rank">' + m.rank + '</div>' +
+          '<div class="myth-title"><h3>' + esc(m.title) + '</h3>' +
+          '<p class="as-said">' + esc(m.said) + '</p>' +
+          '<div class="myth-badges">' + badgeFor(m.basis) + '</div></div></div>' +
+          '<div class="myth-body">' +
+          '<div class="correction"><span class="lbl">The one-line correction</span>' + esc(m.correction) + '</div>' +
+          '<div class="evidence"><span class="lbl">What the evidence says</span><p>' + m.evidence + '</p>' +
+          (m.boundary ? '<p class="boundary">' + esc(m.boundary) + '</p>' : '') +
+          '<p class="src">Source: <a href="' + m.sourceUrl + '" target="_blank" rel="noopener">' + esc(m.sourceName) + '</a>' +
+          (m.source2Url ? ' \u00B7 <a href="' + m.source2Url + '" target="_blank" rel="noopener">' + esc(m.source2Name) + '</a>' : '') + '</p>' +
+          '<p class="src" style="color:var(--ink-soft)"><strong>Why rank #' + m.rank + ':</strong> ' + esc(m.basisNote) + '</p></div>' +
+          '<div class="verdict"><span class="fmt">' + fmtLabel(m.format) + '</span><p><strong>Format verdict \u00B7 analyst opinion</strong>' + esc(m.verdictWhy) + '</p></div>' +
+          '<div class="hooks"><span class="block-lbl">Hooks \u2014 copy-ready</span><div class="hooks-grid">' +
+          '<div class="hook-col"><h4>Spoken (max 12 words)</h4>' + m.spoken.map(hookItem).join("") + '</div>' +
+          '<div class="hook-col"><h4>On-screen text (max 8 words)</h4>' + m.onscreen.map(hookItem).join("") + '</div>' +
+          '</div></div>' +
+          (m.scene ? sceneBlock(m.scene) : '') +
+          '</div></article>';
+        return html;
+      }).join("");
+
+      /* ---------- copy buttons ---------- */
+      function copyText(text, btn) {
+        function done() {
+          var old = btn.textContent;
+          btn.textContent = "Copied";
+          btn.classList.add("copied");
+          setTimeout(function () { btn.textContent = old; btn.classList.remove("copied"); }, 1600);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done, function () { fallback(); });
+        } else { fallback(); }
+        function fallback() {
+          var ta = document.createElement("textarea");
+          ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+          document.body.appendChild(ta); ta.select();
+          try { document.execCommand("copy"); } catch (e) {}
+          document.body.removeChild(ta); done();
+        }
+      }
+      document.addEventListener("click", function (ev) {
+        var btn = ev.target.closest ? ev.target.closest(".copy-btn") : null;
+        if (btn) copyText(btn.getAttribute("data-copy"), btn);
+      });
+
+      /* ---------- filters ---------- */
+      var filterBtns = document.querySelectorAll(".filters button");
+      filterBtns.forEach(function (b) {
+        b.addEventListener("click", function () {
+          filterBtns.forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
+          b.setAttribute("aria-pressed", "true");
+          var f = b.getAttribute("data-filter");
+          document.querySelectorAll(".myth-card").forEach(function (card) {
+            var show = f === "all" ||
+              (f === "scene" && card.getAttribute("data-scene") === "1") ||
+              card.getAttribute("data-format") === f;
+            card.classList.toggle("hidden", !show);
+          });
+        });
+      });
+
+      /* ---------- charts (hand-built from the cited source data) ---------- */
+      function barRow(label, pct, valText, terra) {
+        return '<div class="bar-row"><span>' + esc(label) + '</span>' +
+          '<span class="bar-track"><span class="bar-fill' + (terra ? " terra" : "") + '" style="display:block;width:' + pct + '%"></span></span>' +
+          '<span class="bar-val">' + esc(valText) + '</span></div>';
+      }
+      var virlo = [
+        { label: "POV setup", rate: 32.2, views: "25,409" },
+        { label: "Shock statement", rate: 30.8, views: "27,400" },
+        { label: "Curiosity / mystery", rate: 30.8, views: "29,096" },
+        { label: "Question", rate: 25.0, views: "14,268" },
+        { label: "Warning / \u201Cstop doing this\u201D", rate: 24.7, views: "13,398" }
+      ];
+      document.getElementById("virloChart").innerHTML =
+        '<p class="note" style="margin-bottom:6px;"><strong>Hit rate</strong> (bar) \u00B7 median views on the right</p>' +
+        virlo.map(function (v) {
+          return barRow(v.label, Math.round(v.rate / 32.2 * 100), v.rate.toFixed(1) + "% \u00B7 " + v.views, false);
+        }).join("");
+
+      var social = [
+        { label: "Saves \u2014 Carousels", val: 37, terra: true },
+        { label: "Saves \u2014 Reels", val: 35, terra: false },
+        { label: "Comments \u2014 Reels", val: 33, terra: false },
+        { label: "Comments \u2014 Carousels", val: 25, terra: true },
+        { label: "Shares \u2014 Reels", val: 5, terra: false },
+        { label: "Shares \u2014 Carousels", val: 3, terra: true }
+      ];
+      document.getElementById("socialChart").innerHTML =
+        '<p class="note" style="margin-bottom:6px;"><strong>Median per post</strong></p>' +
+        social.map(function (s) {
+          return barRow(s.label, Math.max(4, Math.round(s.val / 37 * 100)), String(s.val), s.terra);
+        }).join("");
+    </script>
+  </body>
+</html>
