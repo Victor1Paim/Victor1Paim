@@ -33,3 +33,4 @@ Pendente: o usuário vai adicionar skills de produção.
 - **Legenda queimada no vídeo:** tamanho grande (84 px em 1080×1920) para o público 50+, sem exagero visual.
 
 - **Linda falando (vídeos explicativos), a partir do Post 05:** enquadramento na parte superior: do peito para cima (cabeça, ombros e parte de cima do peito), com espaço acima da cabeça (topo da cabeça ~20% abaixo da borda), para nada ser cortado pela interface do Reels. Nada de corpo inteiro. Look novo gerado no HeyGen (remix de identidade, geração 7c1b93a320904446a7c8ac8ff9686c77); quando aprovado, vira avatar novo.
+- **Anúncios Meta (quando começarmos):** usar o banco de 30 ganchos adaptado em `guia-ganchos-e-engajamento.md` seção 6 (ganchos 21–30 para anúncio/VSL/quiz; ❌ e ⚠️ ficam fora do pago).
