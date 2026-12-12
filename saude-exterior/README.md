@@ -29,3 +29,5 @@ Pendente: o usuário vai adicionar skills de produção.
 - **Custo de imagem:** padrão = ChatGPT/Muse (assinatura, R$ 0) ou API em qualidade **média**; nunca "high" sem pedir.
 - **Pendente quando a chave Gemini entrar:** teste A/B das mesmas 2 cenas — gpt-image-2 médio vs Gemini (imagem) — comparar qualidade e custo. Gemini também será testado para voz (TTS) vs ElevenLabs.
 - **Aviso de IA:** nunca dentro do vídeo/imagem. O usuário coloca no título do post.
+- **Legendas de post:** sempre curtas e simples (1–2 linhas) + hashtags + comentário fixado. Nunca mencionar IA na legenda.
+- **Legenda queimada no vídeo:** tamanho grande (84 px em 1080×1920) para o público 50+, sem exagero visual.
