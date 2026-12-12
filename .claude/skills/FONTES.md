@@ -22,3 +22,4 @@ o projeto não usa Higgsfield.
 - De `claude/friendly-faraday-axanna` (canal 3D): motion-graphics, oversized-cursor, slideshow, visual-style, style-sampling, video-edit, video-understand, reverse-any-video, character-animation-qa, svg-character-animation, cartoon-3d-short, ig-* (audit, caption, carousel, comment, dm, human, plan, profile, reel, reply, repurpose, story, viral).
 - De `saude-sem-sermao/modelagem-conteudo-ofertas` e `claude/eagle-english`: bang-motion, whisper-legendas.
 - De `claude/epic-bardeen-p0g669`: gemini-midia.
+- motion-design: skill "Motion Design" enviada pelo usuário (zip, 12/12/2026)
