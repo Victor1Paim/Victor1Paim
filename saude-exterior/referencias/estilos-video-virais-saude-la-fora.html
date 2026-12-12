@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Estilos de Vídeo Virais — Saúde Lá Fora</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f3; --surface:#ffffff; --surface2:#eef2ec; --ink:#17211a; --muted:#5a6a5e;
+  --line:#d8e0d6; --green:#2f6b4a; --green-dark:#1e4a32; --terra:#c05a2a; --terra-soft:#fbeee6;
+  --gold:#b98a1d; --red:#b3372e; --red-soft:#fbeae8; --blue:#2b5f7a;
+  --chip:#e7ede5; --shadow:0 10px 30px rgba(23,33,26,.08);
+  --radius:16px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#101613; --surface:#1a211c; --surface2:#212b23; --ink:#edf2ec; --muted:#a7b8ab;
+  --line:#334038; --green:#6fbd8d; --green-dark:#9ed3b0; --terra:#e08a5c; --terra-soft:#33231b;
+  --gold:#d9b45c; --red:#e88a82; --red-soft:#33201e; --chip:#273329; --shadow:0 10px 30px rgba(0,0,0,.35); }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Sans 3",system-ui,sans-serif;font-size:17px;line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3,.display{font-family:"Archivo",system-ui,sans-serif;line-height:1.12;letter-spacing:-.01em}
+a{color:var(--green);text-underline-offset:3px}
+button,[role="button"],summary,select{min-height:2.25rem}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.topnav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topnav .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+.topnav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-weight:600;font-size:.92rem;padding:8px 12px;border-radius:999px}
+.topnav a:hover{background:var(--chip)}
+.hero{padding:44px 0 10px}
+.kicker{font-family:"Archivo";font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
+.hero h1{font-size:clamp(2.1rem,6vw,3.6rem);margin:.35em 0 .3em;max-width:16ch}
+.hero h1 em{font-family:"Newsreader",serif;font-style:italic;font-weight:500;color:var(--green)}
+.lede{font-size:1.18rem;color:var(--muted);max-width:68ch}
+.meta{margin-top:14px;font-size:.92rem;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0 8px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-family:"Archivo";font-size:1.7rem;color:var(--green-dark)}
+.stat span{font-size:.9rem;color:var(--muted);line-height:1.4;display:block}
+section{padding:34px 0 6px}
+h2{font-size:clamp(1.5rem,3.5vw,2.1rem);margin:0 0 8px}
+h2 .n{color:var(--terra);font-family:"Newsreader",serif;font-style:italic;margin-right:.35em}
+.sub{color:var(--muted);max-width:72ch;margin:0 0 18px}
+.note{background:var(--surface2);border-radius:12px;padding:14px 16px;font-size:.95rem;color:var(--muted);margin:16px 0}
+.note b{color:var(--ink)}
+/* priority queue */
+.queue{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.qitem{display:flex;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+.qnum{font-family:"Archivo";font-weight:800;font-size:1.5rem;color:var(--terra);line-height:1;min-width:2ch}
+.qitem h3{margin:0 0 4px;font-size:1.05rem}
+.qitem p{margin:0;font-size:.95rem;color:var(--muted)}
+.tool-tag{display:inline-block;margin-top:8px;font-size:.8rem;font-weight:700;background:var(--chip);border-radius:999px;padding:4px 10px;color:var(--green-dark)}
+.avoid-box{background:var(--red-soft);border:1px solid color-mix(in srgb,var(--red) 35%,transparent);border-radius:var(--radius);padding:16px;margin-top:12px}
+.avoid-box h3{margin:0 0 6px;color:var(--red);font-size:1.05rem}
+.avoid-box p{margin:0;font-size:.95rem}
+/* charts */
+.chart-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);margin-bottom:14px}
+.chart-card h3{margin:0 0 4px;font-size:1.1rem}
+.chart-card p{margin:0 0 14px;color:var(--muted);font-size:.93rem}
+.bar-row{display:grid;grid-template-columns:190px 1fr 64px;gap:10px;align-items:center;padding:6px 0;border-bottom:1px dashed var(--line);font-size:.95rem}
+.bar-row:last-child{border-bottom:none}
+.bar-track{background:var(--surface2);border-radius:999px;height:16px;overflow:hidden}
+.bar-fill{height:100%;border-radius:999px;background:var(--green)}
+.bar-fill.terra{background:var(--terra)} .bar-fill.gold{background:var(--gold)} .bar-fill.blue{background:var(--blue)}
+.bar-val{font-family:"Archivo";font-weight:700;text-align:right}
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.chipbtn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 14px;font:inherit;font-size:.92rem;font-weight:600;cursor:pointer;min-height:2.5rem}
+.chipbtn[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+@media (prefers-color-scheme: dark){.chipbtn[aria-pressed="true"]{color:#0e1a12}}
+/* format cards */
+.fgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.fcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);min-width:0;overflow-wrap:break-word;word-break:break-word}
+.fcard a,.sources a{overflow-wrap:anywhere}
+.fcard.hide{display:none}
+.fhead{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.fcard h3{margin:0;font-size:1.12rem}
+.fnum{font-family:"Newsreader",serif;font-style:italic;color:var(--terra);font-size:1.3rem;line-height:1}
+.badge{font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:4px 9px;white-space:normal;text-align:center;max-width:45%}
+.b-up{background:#e2f0e4;color:#1e4a32}.b-peak{background:#fdf0d8;color:#7a5410}.b-sat{background:#f6e3de;color:#8a2f28}.b-risk{background:var(--red-soft);color:var(--red)}
+@media (prefers-color-scheme: dark){.b-up{background:#22392a;color:#9ed3b0}.b-peak{background:#3a2f16;color:#e8c97a}.b-sat{background:#3a2622;color:#e8a49c}}
+.fcard p{margin:8px 0;font-size:.95rem}
+.fcard .why{color:var(--muted)}
+.struct{background:var(--surface2);border-radius:10px;padding:10px 12px;font-size:.9rem;margin:10px 0}
+.struct b{color:var(--green-dark)}
+.fmeta{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.fmeta span{font-size:.8rem;background:var(--chip);border-radius:999px;padding:4px 9px;font-weight:600}
+.src{font-size:.82rem;color:var(--muted);margin-top:10px}
+/* tables -> cards on mobile */
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:.95rem}
+th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{font-family:"Archivo";font-size:.85rem;letter-spacing:.04em;background:var(--surface2)}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.small{font-size:.88rem;color:var(--muted)}
+/* hooks */
+.hook{display:flex;gap:12px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px;box-shadow:var(--shadow)}
+.hook .en{font-family:"Archivo";font-weight:700;font-size:1.02rem}
+.hook .pt{color:var(--muted);font-size:.93rem}
+.hook .type{font-size:.78rem;font-weight:700;color:var(--terra);text-transform:uppercase;letter-spacing:.05em}
+.copybtn{margin-left:auto;flex:none;border:1px solid var(--line);background:var(--surface2);border-radius:10px;padding:8px 12px;font:inherit;font-size:.85rem;font-weight:700;cursor:pointer;min-height:2.5rem}
+.copybtn.done{background:var(--green);color:#fff;border-color:var(--green)}
+/* avoid table */
+.risk-high{color:var(--red);font-weight:700}
+/* sources */
+.sources{columns:2;column-gap:28px;font-size:.9rem}
+.sources li{margin-bottom:8px;break-inside:avoid}
+footer{padding:34px 0 20px;color:var(--muted);font-size:.9rem}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 16px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-weight:600;font-size:.92rem;opacity:0;pointer-events:none;transition:opacity .25s;z-index:50}
+.toast.show{opacity:1}
+@media (max-width:760px){
+  .stats{grid-template-columns:1fr 1fr}
+  .queue,.fgrid{grid-template-columns:minmax(0,1fr)}
+  .sources{columns:1}
+  .bar-row{grid-template-columns:1fr 56px}
+  .bar-track{grid-column:1/-1;order:3}
+  table,thead,tbody,tr,td{display:block;width:100%}
+  thead{display:none}
+  tr{border-bottom:2px solid var(--line);padding:6px 0}
+  td{border-bottom:none;padding:7px 14px}
+  td::before{content:attr(data-l);display:block;font-family:"Archivo";font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav class="topnav"><div class="wrap">
+<a href="#prioridades">Prioridades</a><a href="#organico">Orgânico</a><a href="#pago">Pago</a><a href="#ganchos">Ganchos</a><a href="#ferramentas">Mapa de ferramentas</a><a href="#evitar">O que evitar</a><a href="#lacunas">Lacunas</a><a href="#fontes">Fontes</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+<p class="kicker">Pesquisa · 12 de dezembro de 2026 · EUA, Reino Unido e mercado em inglês</p>
+<h1>O que está viralizando em saúde lá fora — <em>e o que produzir com as suas ferramentas</em></h1>
+<p class="lede">12 formatos orgânicos e os criativos pagos que estão performando agora em saúde, mobilidade, fitness 50+ e rotinas matinais — cada um com os números públicos das fontes, a estrutura gancho → meio → CTA e a ferramenta certa para produzir: <strong>Raygem</strong> (avatar falante / VSL), <strong>ChatGPT</strong> (imagens), <strong>voz por IA</strong> e <strong>Muse</strong> (vídeos UGC em clipes curtos).</p>
+<p class="meta">Janela da pesquisa: junho–dezembro de 2026, com base quantitativa principal de outubro–novembro de 2026. Plataformas: TikTok, Instagram Reels, YouTube Shorts e anúncios Meta/TikTok. Onde a fonte não traz o dado, esta página escreve <strong>“não disponível”</strong> — nada aqui é estimativa. Dados de Virlo, Volume, Blossom e Motion são de amostras próprias dessas ferramentas, não censos das plataformas.</p>
+<div class="stats">
+  <div class="stat"><b>20.262</b><span>vídeos de saúde e bem-estar analisados pelo Virlo (TikTok/Instagram, 6 out – 16 nov 2026); 21,5% bateram 2× as views usuais da conta</span></div>
+  <div class="stat"><b>29,8%</b><span>taxa de acerto do gancho de <i>shock statement</i> (afirmação chocante) — a melhor entre os ganchos de saúde no Virlo</span></div>
+  <div class="stat"><b>578.750</b><span>anúncios no benchmark Motion 2026 (6.015 contas Meta, US$ 1,29 bi, set/2025–jan/2026); só ~5% viram <i>winners</i></span></div>
+  <div class="stat"><b>92%</b><span>dos americanos 50+ querem transparência sobre conteúdo gerado por IA (National Poll on Healthy Aging / Univ. of Michigan, ~3.000 pessoas)</span></div>
+</div>
+</div></header>
+
+<main class="wrap">
+
+<section id="prioridades">
+<h2><span class="n">§</span>Produza nesta ordem</h2>
+<p class="sub">O resumo executivo da pesquisa, já traduzido para o Move Again 50+ e para o seu arsenal. A ordem segue a força da evidência, não a novidade.</p>
+<div class="queue">
+  <div class="qitem"><div class="qnum">1</div><div><h3>Explainer “personagem explica” — 1 pergunta, 1 mecanismo</h3><p>Formato nº 1 em saúde no Virlo (nov/2026): 103 contas com breakout, mediana de 4,7× as views usuais. Uma pergunta (“Por que seu joelho estala?”), um mecanismo simples, um passo prático.</p><span class="tool-tag">Raygem · avatar falante</span></div></div>
+  <div class="qitem"><div class="qnum">2</div><div><h3>Demo rápida de exercício, reps na tela, cortes de 2–3 s</h3><p>Volume (5 dez 2026): tipicamente 10× o alcance usual da conta. É também o formato de maior risco técnico da IA — só movimentos simples e lentos (ver mapa de ferramentas).</p><span class="tool-tag">Muse · UGC em clipes + voz IA</span></div></div>
+  <div class="qitem"><div class="qnum">3</div><div><h3>Stitch / reação / dueto contra um mito</h3><p>No pago em saúde e bem-estar (Motion 2026), Stitch tem 12,50% e Reaction 11,24% de <i>hit rate</i> — os dois maiores formatos visuais da vertical.</p><span class="tool-tag">Raygem · avatar falante</span></div></div>
+  <div class="qitem"><div class="qnum">4</div><div><h3>Listicle numerado — “coisas que eu queria saber”, “3 erros”</h3><p>Virlo: 26,2% dos listicles bateram 2× o usual, mediana 4,1×. Formato salvável e compartilhável por natureza; o melhor item vai por último.</p><span class="tool-tag">Raygem + ChatGPT (cards)</span></div></div>
+  <div class="qitem"><div class="qnum">5</div><div><h3>Rotina matinal realista e focada — não o “5am club”</h3><p>Blossom: rotina matinal genérica rende só 1,03×; com um foco só (self-care) sobe para 1,59×; abrir já dentro da rotina, 2,34× — contra 0,83× abrindo no despertador.</p><span class="tool-tag">Muse · UGC em clipes + voz IA</span></div></div>
+  <div class="qitem"><div class="qnum">6</div><div><h3>Personagem / articulação falante em série</h3><p>Tendência documentada de personificação de articulações (Care Toons AI) e de companions personificados. <strong>Views públicas da maioria dos casos: não disponível</strong> — a aposta é em série reconhecível, não em um viral isolado.</p><span class="tool-tag">ChatGPT (personagem) + voz IA</span></div></div>
+</div>
+<div class="avoid-box"><h3>Não use como peça central</h3><p>Antes/depois dramático, desafio extremo para 50+ e depoimento UGC de “cliente” interpretado por avatar de IA. Os três esbarram em política de plataforma e, nos EUA, na regra da FTC contra depoimento de pessoa que não existe — detalhes na seção <a href="#evitar">O que evitar</a>.</p></div>
+</section>
+
+<section>
+<h2><span class="n">§</span>Os números que sustentam a ordem</h2>
+<p class="sub">Duas leituras visuais das amostras principais. São dados das ferramentas de análise citadas — direção criativa, não dado oficial de plataforma.</p>
+
+<div class="chart-card">
+<h3>Virlo — % dos vídeos que bateram 2× as views usuais da conta (saúde e bem-estar)</h3>
+<p>Amostra: 20.262 vídeos, TikTok/Instagram, 6 out – 16 nov 2026. Fonte: Virlo.</p>
+<div class="bar-row"><span>Silent aesthetic / ASMR</span><div class="bar-track"><div class="bar-fill terra" style="width:98%"></div></div><span class="bar-val">29,4%</span></div>
+<div class="bar-row"><span>Rant / opinião forte</span><div class="bar-track"><div class="bar-fill terra" style="width:94%"></div></div><span class="bar-val">28,2%</span></div>
+<div class="bar-row"><span>Listicle numerado</span><div class="bar-track"><div class="bar-fill" style="width:87%"></div></div><span class="bar-val">26,2%</span></div>
+<div class="bar-row"><span>Storytime / confissão</span><div class="bar-track"><div class="bar-fill" style="width:86%"></div></div><span class="bar-val">25,7%</span></div>
+<div class="bar-row"><span>Explainer (1 pergunta)</span><div class="bar-track"><div class="bar-fill" style="width:64%"></div></div><span class="bar-val">19,2%</span></div>
+<p class="small" style="margin-top:12px">Atenção à leitura: o explainer tem a menor taxa desta lista, mas o maior volume (3.497 vídeos) e o maior número de contas com breakout (103) — é o formato mais replicável. O silent aesthetic tem a maior taxa e a maior mediana (7,1×), mas só 30 contas na amostra. Mediana de views vs. o usual: silent aesthetic 7,1× · rant 6,4× · storytime 5× · explainer 4,7× · listicle 4,1×.</p>
+</div>
+
+<div class="chart-card">
+<h3>Motion 2026 — <i>hit rate</i> por formato visual em anúncios de saúde e bem-estar (Meta)</h3>
+<p><i>Hit rate</i> = parcela de anúncios que viram <i>winners</i> (gastam ≥10× a mediana da conta). Base geral do relatório: 578.750 anúncios. Fonte: Motion Creative Benchmarks 2026.</p>
+<div class="bar-row"><span>Stitch</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-val">12,50%</span></div>
+<div class="bar-row"><span>Reaction video</span><div class="bar-track"><div class="bar-fill" style="width:90%"></div></div><span class="bar-val">11,24%</span></div>
+<div class="bar-row"><span>Unboxing</span><div class="bar-track"><div class="bar-fill gold" style="width:87%"></div></div><span class="bar-val">10,86%</span></div>
+<div class="bar-row"><span>Celebrity</span><div class="bar-track"><div class="bar-fill gold" style="width:83%"></div></div><span class="bar-val">10,35%</span></div>
+<div class="bar-row"><span>Founder</span><div class="bar-track"><div class="bar-fill" style="width:81%"></div></div><span class="bar-val">10,18%</span></div>
+<div class="bar-row"><span>Letter (carta lida)</span><div class="bar-track"><div class="bar-fill blue" style="width:78%"></div></div><span class="bar-val">9,78%</span></div>
+<div class="bar-row"><span>POV</span><div class="bar-track"><div class="bar-fill blue" style="width:70%"></div></div><span class="bar-val">8,70%</span></div>
+<div class="bar-row"><span>Transformation</span><div class="bar-track"><div class="bar-fill terra" style="width:67%"></div></div><span class="bar-val">8,43%</span></div>
+<p class="small" style="margin-top:12px">No geral (todas as verticais), os maiores <i>hit rates</i> são de formatos estáticos: texto puro 11,60% e imagem de produto com texto 8,75% — acima do UGC em vídeo (7,56%) e da alta produção (6,87%). Animação fica entre os últimos tipos (14º de 15, segundo leitura secundária do relatório). Tradução prática: teste ângulos em estático com imagem IA antes de produzir o vídeo.</p>
+</div>
+</section>
+
+<section id="organico">
+<h2><span class="n">1</span>Formatos virais do momento — orgânico</h2>
+<p class="sub">Os 12 estilos que mais estão performando nesses nichos agora. Filtre por momento (saturação) ou pela ferramenta que produz. Durações típicas são síntese dos playbooks e exemplos citados, não métrica oficial de plataforma.</p>
+<div class="filters" role="group" aria-label="Filtrar formatos">
+<button class="chipbtn" data-f="all" aria-pressed="true">Todos</button>
+<button class="chipbtn" data-f="subindo" aria-pressed="false">Subindo</button>
+<button class="chipbtn" data-f="auge" aria-pressed="false">No auge</button>
+<button class="chipbtn" data-f="saturando" aria-pressed="false">Saturando / com risco</button>
+<button class="chipbtn" data-f="raygem" aria-pressed="false">Raygem</button>
+<button class="chipbtn" data-f="ugc" aria-pressed="false">Muse · UGC</button>
+<button class="chipbtn" data-f="imagem" aria-pressed="false">ChatGPT · imagem</button>
+</div>
+<div class="fgrid" id="fgrid">
+
+<article class="fcard" data-sat="subindo" data-tool="raygem">
+<div class="fhead"><h3><span class="fnum">01</span> Explainer de 1 pergunta</h3><span class="badge b-up">Subindo</span></div>
+<p>Talking head ou personagem responde a uma única pergunta — “Por que seu joelho estala?” — com 1 mecanismo simples e 1 ação.</p>
+<p class="why"><b>Por que funciona:</b> é o formato nº 1 em saúde no Virlo — 3.497 vídeos, 19,2% bateram 2×, 103 contas com breakout, mediana 4,7×. O ciclo de 4 dez 2026 registra: <i>“medical doctor explainers are rising, especially surgery and procedure explainers built around a single-question hook”</i>.</p>
+<div class="struct"><b>Gancho →</b> pergunta-choque · <b>Meio →</b> mecanismo em linguagem leiga · <b>CTA →</b> 1 passo prático + “salve / siga para a parte 2”</div>
+<div class="fmeta"><span>30–60 s</span><span>Raygem · avatar</span><span>Voz IA de apoio</span></div>
+<p class="src">Fonte: Virlo (nov/2026 e ciclo de 4 dez 2026).</p>
+</article>
+
+<article class="fcard" data-sat="subindo" data-tool="imagem raygem">
+<div class="fhead"><h3><span class="fnum">02</span> Personagem 3D / articulação falante</h3><span class="badge b-up">Subindo</span></div>
+<p>Articulação, órgão ou mascote personificado fala em 1ª pessoa — “Eu sou seu joelho…” — com expressões, setas de pressão e fluido brilhando.</p>
+<p class="why"><b>Por que funciona:</b> baixa a barreira de um tema assustador e o personagem vira série reconhecível. A mesma lógica de companion personificado aparece em saúde mental: Finch/Ottopia citados pelo Virlo com 20,2M / 3,8M+ views. Ainda pouco explorado em mobilidade 50+ em inglês.</p>
+<div class="struct"><b>Gancho →</b> personagem se apresenta com a dor · <b>Meio →</b> explica o que acontece “por dentro” · <b>CTA →</b> 1 movimento que ajuda + pergunta nos comentários (“seu joelho estala ou dói?”)</div>
+<div class="fmeta"><span>30–90 s</span><span>ChatGPT · personagem</span><span>Voz IA</span><span>Raygem p/ reação</span></div>
+<p class="src">Exemplo: Care Toons AI (@caretoonsai, Instagram, 19 mar 2026) — joelho, quadril e punho “falando” das próprias vulnerabilidades; 160 mil seguidores na data do post indexado; <b>views do post: não disponível</b>. Smart Anatomy / Doctor Academy: animação 3D de ombro/joelho com narração calma — views: não disponível.</p>
+</article>
+
+<article class="fcard" data-sat="auge" data-tool="ugc">
+<div class="fhead"><h3><span class="fnum">03</span> Demo rapid-cut com reps na tela</h3><span class="badge b-peak">No auge</span></div>
+<p>Uma repetição limpa por exercício, cortes de 2–3 s, sets e reps escritos em texto grande o tempo todo.</p>
+<p class="why"><b>Por que funciona:</b> escaneável e copiável — o espectador salva para repetir. Volume: 13 contas, tipicamente 10× o alcance usual.</p>
+<div class="struct"><b>Gancho →</b> “[N] exercícios para [resultado]” · <b>Meio →</b> demos numeradas · <b>CTA →</b> “salve e faça comigo amanhã”</div>
+<div class="fmeta"><span>15–45 s</span><span>Muse · UGC em clipes</span><span>Voz IA por cima</span></div>
+<p class="src">Fonte: Volume, 5 dez 2026 (fitness geral, não só 50+). Risco técnico alto — ver mapa de ferramentas.</p>
+</article>
+
+<article class="fcard" data-sat="auge saturando" data-tool="ugc">
+<div class="fhead"><h3><span class="fnum">04</span> Antes/depois-relâmpago → a receita</h3><span class="badge b-risk">No auge · risco regulatório</span></div>
+<p>Flash de 1–3 s de antes/depois logo após o gancho; o resto do vídeo entrega o método.</p>
+<p class="why"><b>Por que funciona:</b> prova antes da promessa. Volume: 14 contas, tipicamente 14× o usual — o maior multiplicador da semana analisada.</p>
+<div class="struct"><b>Gancho →</b> “Como eu [resultado] em [prazo]” + flash · <b>Meio →</b> método em 3 passos · <b>CTA →</b> suave</div>
+<div class="fmeta"><span>20–60 s</span><span>Muse · UGC em clipes</span><span>ChatGPT · frame inicial</span></div>
+<p class="src">Fonte: Volume, 5 dez 2026. <b>Uso seguro:</b> no orgânico, como demonstração de movimento (sentar/levantar), não como promessa corporal. Em anúncio pago e no TikTok Shop há restrições fortes — seção “O que evitar”.</p>
+</article>
+
+<article class="fcard" data-sat="auge" data-tool="raygem">
+<div class="fhead"><h3><span class="fnum">05</span> Storytime / confissão</h3><span class="badge b-peak">No auge</span></div>
+<p>“Eu não conseguia abrir um pote — esse foi meu alerta.” Relato pessoal, câmera próxima, sem produção.</p>
+<p class="why"><b>Por que funciona:</b> Virlo — 25,7% bateram 2×, mediana 5×. Em saúde mental, confissões reconhecíveis superam “vender a solução”; abrir com um pensamento específico nos 3 primeiros segundos gerou vídeos de 600 mil+ views de forma consistente, segundo a fonte.</p>
+<div class="struct"><b>Gancho →</b> pensamento/situação específica em 3 s · <b>Meio →</b> virada e o que mudou · <b>CTA →</b> pergunta que convida relato</div>
+<div class="fmeta"><span>30–90 s</span><span>Raygem · narradora</span><span>Voz IA</span></div>
+<p class="src">Fonte: Virlo (nov/2026). <b>Trava:</b> com personagem de IA, enquadre como história da personagem/marca, ilustrativa — nunca como experiência de cliente real (FTC).</p>
+</article>
+
+<article class="fcard" data-sat="auge" data-tool="raygem imagem">
+<div class="fhead"><h3><span class="fnum">06</span> Listicle numerado</h3><span class="badge b-peak">No auge</span></div>
+<p>“3 sinais…”, “5 alimentos…”, “3 erros…” — número grande na tela a cada item, melhor item por último.</p>
+<p class="why"><b>Por que funciona:</b> Virlo — 26,2% bateram 2×, mediana 4,1×. Estrutura fácil de salvar e compartilhar.</p>
+<div class="struct"><b>Gancho →</b> número + promessa · <b>Meio →</b> itens rápidos · <b>CTA →</b> item final = ponte para o programa/produto</div>
+<div class="fmeta"><span>30–60 s</span><span>Raygem · avatar</span><span>ChatGPT · cards numerados</span></div>
+<p class="src">Fonte: Virlo (natural wellness); exemplo citado: “5 foods for lungs health” (lifehealth_hacks) — views: não disponível. Texto dos cards entra na edição, nunca gerado dentro da imagem (sai garbled).</p>
+</article>
+
+<article class="fcard" data-sat="subindo" data-tool="ugc">
+<div class="fhead"><h3><span class="fnum">07</span> Silent aesthetic / ASMR de rotina</h3><span class="badge b-up">Subindo</span></div>
+<p>Sem fala: sons reais (água, tecido, passos), um texto na tela, luz calma. Em anúncios de bem-estar, a variante citada é o “texture tourism” (scoop, fizz, drip).</p>
+<p class="why"><b>Por que funciona:</b> Virlo — 29,4% bateram 2× (a maior taxa da tabela), mediana 7,1×, embora com menos contas (30). Um post citado bateu 471× o usual: 7 s, texto grande no 1º frame, voz <i>faceless</i>.</p>
+<div class="struct"><b>Gancho →</b> texto grande no 1º frame · <b>Meio →</b> sequência sensorial · <b>CTA →</b> loop ou CTA em texto</div>
+<div class="fmeta"><span>7–30 s</span><span>Muse · UGC em clipes</span><span>Sem voz (som ambiente)</span></div>
+<p class="src">Fonte: Virlo, nov/2026 (@mlc.offocial, 471×); variante de anúncio citada pela TLinky. Evite mão em close — é onde a IA quebra.</p>
+</article>
+
+<article class="fcard" data-sat="subindo" data-tool="raygem">
+<div class="fhead"><h3><span class="fnum">08</span> Rant / opinião forte (“hot take” respeitoso)</h3><span class="badge b-up">Subindo</span></div>
+<p>Talking head indignado com um mito: “Parar de se mexer é o pior conselho para joelho dolorido.”</p>
+<p class="why"><b>Por que funciona:</b> Virlo — 28,2% bateram 2×, mediana 6,4× (a 2ª maior mediana da amostra).</p>
+<div class="struct"><b>Gancho →</b> afirmação chocante · <b>Meio →</b> “eis o porquê” · <b>CTA →</b> alternativa prática</div>
+<div class="fmeta"><span>20–60 s</span><span>Raygem · avatar</span></div>
+<p class="src">Fonte: Virlo, nov/2026 (categoria agregada; exemplo individual: não disponível).</p>
+</article>
+
+<article class="fcard" data-sat="auge saturando" data-tool="ugc">
+<div class="fhead"><h3><span class="fnum">09</span> Desafio de mobilidade / “teste” 50+</h3><span class="badge b-peak">No auge · saturando na versão “ameaça”</span></div>
+<p>“Se você não consegue fazer isso aos 55, aos 75 vai ser difícil”: sentar no chão e levantar sem as mãos, em 3 níveis. É o formato-âncora atual do nicho sênior.</p>
+<p class="why"><b>Por que funciona:</b> gera tentativa + comentário (“consegui / não consegui”).</p>
+<div class="struct"><b>Gancho →</b> texto-desafio no 1º frame · <b>Meio →</b> demo dos 3 desafios · <b>CTA →</b> “como você foi? comente”</div>
+<div class="fmeta"><span>30–60 s</span><span>Muse · UGC em clipes</span></div>
+<p class="src">Exemplos: Misty Tripoli (Facebook, 9 dez 2026) — 25 mil curtidas, 1,9 mil comentários, 250 mil seguidores; Claire @positivemindscoach_ (Instagram, 1 dez 2026) — mesmo roteiro, 1,1 mil curtidas, conta de 12 mil seguidores. <b>Crítica registrada nos comentários:</b> pessoas com artrose, prótese e dor crônica contestam o enquadramento — copie o formato, suavize a ameaça.</p>
+</article>
+
+<article class="fcard" data-sat="saturando subindo" data-tool="ugc">
+<div class="fhead"><h3><span class="fnum">10</span> Rotina matinal focada / day-in-the-life</h3><span class="badge b-sat">Genérica saturando · focada subindo</span></div>
+<p>Rotina com um fio só — “minha manhã de 7 minutos para destravar o corpo” — abrindo já dentro da ação, não no despertador.</p>
+<p class="why"><b>Por que funciona (só na versão focada):</b> Blossom, 853 vídeos: genérica = 1,03× o usual; self-care focada = 1,59×; workout routine = 1,19×; abrir direto num passo de self-care = 2,34× vs. abrir acordando = 0,83×. Buzzabout (out/2026): buscas por <i>morning routine</i> −24% nas últimas 4 semanas, ~120M views acumuladas — tema “cooling”.</p>
+<div class="struct"><b>Gancho →</b> já em movimento no 1º frame · <b>Meio →</b> 3–5 passos com horário na tela · <b>CTA →</b> “faça comigo por 7 dias”</div>
+<div class="fmeta"><span>30–90 s</span><span>Muse · sequência de clipes</span><span>Voz IA em off</span><span>Raygem · abertura de 3 s</span></div>
+<p class="src">Fontes: Blossom (dados extraídos em 27 nov 2026); Buzzabout (out/2026).</p>
+</article>
+
+<article class="fcard" data-sat="subindo" data-tool="raygem imagem">
+<div class="fhead"><h3><span class="fnum">11</span> Green screen sobre artigo, estudo ou comentário</h3><span class="badge b-up">Subindo</span></div>
+<p>Apresentadora em recorte sobre manchete, gráfico, certificado de laboratório ou comentário de seguidor.</p>
+<p class="why"><b>Por que funciona:</b> Virlo (10 dez 2026) — em suplementos, o que sobe é teste laboratorial de terceiros + comentário de farmacêutico, com CoA/gráfico na tela; desmistificação de creatina/magnésio em “rising/steady”.</p>
+<div class="struct"><b>Gancho →</b> manchete/afirmação na tela · <b>Meio →</b> apontar e traduzir · <b>CTA →</b> veredito em 1 frase</div>
+<div class="fmeta"><span>30–90 s</span><span>Raygem · recorte</span><span>ChatGPT · fundo/gráfico</span></div>
+<p class="src">Fonte: Virlo, 10 dez 2026 — vídeos de suplementos de 651 mil–781,7 mil views citados no ciclo (@floraclaire.knowsskin, 6 dez 2026, 781,7 mil). Só use artigo/estudo real e citado; gráfico inventado é desinformação de saúde.</p>
+</article>
+
+<article class="fcard" data-sat="auge" data-tool="ugc">
+<div class="fhead"><h3><span class="fnum">12</span> POV primeira pessoa</h3><span class="badge b-peak">No auge</span></div>
+<p>Câmera = olhos do espectador: “POV: você finalmente desce a escada sem segurar o corrimão.”</p>
+<p class="why"><b>Por que funciona:</b> formato nativo dos playbooks de hooks de 2026 (Fawaz Ahmed; Exposure) e 8,70% de <i>hit rate</i> como formato visual em saúde no pago (Motion). <b>Dados orgânicos específicos de mobilidade: não disponível.</b></p>
+<div class="struct"><b>Gancho →</b> texto POV no 1º frame · <b>Meio →</b> cena única · <b>CTA →</b> virada/alívio + CTA em texto</div>
+<div class="fmeta"><span>10–30 s</span><span>Muse · UGC em clipes</span><span>ChatGPT · capa</span></div>
+<p class="src">Fontes: playbooks citados na seção de ganchos; Motion 2026. Sem rosto, o POV evita lip sync e deriva facial; mãos em 1ª pessoa seguem sendo o ponto fraco.</p>
+</article>
+</div>
+
+<div class="note"><b>Em queda dentro do próprio nicho (Virlo):</b> quiropraxia / estalos de coluna ASMR e tutoriais “crack your back at home” estão marcados como <i>fading</i> — apesar de exemplos históricos enormes citados pela fonte (@ManhattanWellness, 75,8M views; @RingDinger, 42,8M views), o ciclo atual os classifica em declínio. Demonstrações de treino genéricas também aparecem como <i>fading</i>, enquanto a demo rotulada e copiável (formato 03) sobe — a diferença é a especificidade.</div>
+</section>
+
+<section id="pago">
+<h2><span class="n">2</span>Formatos que vendem — pago</h2>
+<p class="sub">Benchmark central: Motion Creative Benchmarks 2026 — 578.750 anúncios, 6.015 contas Meta, US$ 1,29 bilhão, setembro/2025–janeiro/2026. <i>Winner</i> = anúncio que gasta ≥10× a mediana da conta; só ~5% chegam lá.</p>
+<table>
+<thead><tr><th>Formato</th><th>Evidência recente</th><th>Estrutura que vende</th><th>Mudança 2026</th></tr></thead>
+<tbody>
+<tr><td data-l="Formato"><b>UGC depoimento / talking head</b></td><td data-l="Evidência">TikTok Creative Center (via análise Zonflip de Top Ads 2026): vantagem persistente do UGC sobre produção polida — “health supplements and fitness products show the strongest UGC advantage of any category”. Landing Partners (ago/2026): em suplementos no TikTok, <i>educational breakdowns</i> e <i>routine videos</i> com 1,5–2× mais view-through que os demais formatos de sua base (dado de agência, não de plataforma)</td><td data-l="Estrutura">Dor específica → o que já falhou → descoberta casual → demo em uso → payoff modesto com prazo (“no dia 6…”) → CTA suave + pergunta (CartViral, playbook set/2026)</td><td data-l="Mudança 2026">UGC de IA entra como volume de teste, não como substituto de prova social real</td></tr>
+<tr><td data-l="Formato"><b>Avatar / IA spokesperson</b></td><td data-l="Evidência">Primores (5 nov 2026), citando case da Creatify: IA a 70–80% da performance de um ator real, a custo por vídeo muito menor; “I found no independent test showing AI UGC beats real creators”. Tagshop/Motion: a vantagem defensável é custo por hipótese testada</td><td data-l="Estrutura">Avatar como apresentadora/educadora (não como “cliente”): gancho → mecanismo → convite para a VSL/aula</td><td data-l="Mudança 2026">Permitida nas três plataformas, mas com rótulo (tabela abaixo). Avatar dizendo “usei por 3 semanas” é o formato de maior risco jurídico nos EUA (FTC)</td></tr>
+<tr><td data-l="Formato"><b>VSL curta (anúncio) → VSL longa (página)</b></td><td data-l="Evidência">Sprites: anúncio Meta/Instagram de 30–90 s leva só gancho+problema e aponta para a VSL; VSL na página de 5–20 min (mobile 5–15 min). Trilochan Bhalla (2026, operador de afiliados nutra): VSLs “convert at 3–8% on cold traffic when the script and offer are tight” — <b>número do próprio autor, não auditoria</b>; tratar como relato, não benchmark</td><td data-l="Estrutura">VSL longa: gancho 0–30 s → problema → história → mecanismo → oferta → prova/garantia → fechamento (Sprites, roteiro de 12 min)</td><td data-l="Mudança 2026">O formato clássico de 30–60 min não morreu — se dividiu: curto nas redes, longo na página própria. É exatamente o desenho da Raygem</td></tr>
+<tr><td data-l="Formato"><b>Advertorial em vídeo / “especialista explica”</b></td><td data-l="Evidência">Landing Partners: <i>educational breakdowns</i> entre os formatos que mais convertem em suplementos. AdsBabe (atual. 28 nov 2026): três formatos “do the heavy lifting” em nutra no TikTok — UGC talking head, PAS 15–30 s e transformation diary; anúncios frios abaixo de 30 s</td><td data-l="Estrutura">PAS: 1 dor (“rigidez matinal”, “acordar às 3h”) → agitar com reframe biológico → solução → CTA</td><td data-l="Mudança 2026">Explicar mecanismo, não prometer cura — é também a linha que passa na revisão de anúncios</td></tr>
+<tr><td data-l="Formato"><b>Demonstração de exercício / rotina</b></td><td data-l="Evidência">Motion: formato Demo com 8,1% de <i>hit rate</i> geral e Unboxing 9,8% (leitura secundária via StaticFlow). TikTok (AdLiftr 2026, via StaticFlow): vídeo in-feed CTR 0,84% vs. imagem única 0,41%; CPA US$ 17,20 vs. US$ 28,40 (3.127 campanhas, fev–mai/2026 — todas as categorias, não só saúde)</td><td data-l="Estrutura">Produto/rotina já em uso no 1º frame, sem logo até o fim (AdsBabe)</td><td data-l="Mudança 2026">Rotina vira criativo: “morning routine add-on” é ângulo citado como conversor em nutra</td></tr>
+<tr><td data-l="Formato"><b>Estático texto-primeiro (contraponto)</b></td><td data-l="Evidência">Motion 2026: os dois maiores <i>hit rates</i> gerais são texto puro (11,60%) e imagem com texto (8,75%) — vídeo não é obrigatório para prospectar no Meta</td><td data-l="Estrutura">Imagem IA + texto grande para testar ângulos barato antes de produzir o vídeo</td><td data-l="Mudança 2026">Ignorar estático em 2026 é deixar o formato de maior <i>hit rate</i> fora do teste</td></tr>
+</tbody></table>
+
+<h3 style="margin-top:26px">O que mudou em 2026 — criativo 100% IA e divulgação</h3>
+<table>
+<thead><tr><th>Onde</th><th>Regra atual (síntese das fontes)</th></tr></thead>
+<tbody>
+<tr><td data-l="Onde"><b>TikTok Ads</b></td><td data-l="Regra">Criativo IA permitido <b>com</b> rótulo AIGC (“This ad contains AI-generated content”) ou disclaimer claro do anunciante; anúncio de IA não divulgado é rejeitado ou restrito; avatares do próprio TikTok são rotulados automaticamente</td></tr>
+<tr><td data-l="Onde"><b>Meta</b></td><td data-l="Regra">Sem dever geral de autodeclaração para anúncio comercial comum; a Meta aplica o selo “AI info” quando usa suas ferramentas e, <b>desde junho de 2026, detecta IA de terceiros via metadados C2PA</b>; dever de divulgação vale para anúncios políticos/de temas sociais com pessoa fotorrealista</td></tr>
+<tr><td data-l="Onde"><b>YouTube / Google</b></td><td data-l="Regra">Divulgação do criador + rótulos automáticos (maio/2026); painel “How this ad was made” em Search/YouTube/Discover desde julho de 2026</td></tr>
+<tr><td data-l="Onde"><b>União Europeia</b></td><td data-l="Regra">AI Act, art. 50(4): divulgação de deepfake a partir de <b>2 de agosto de 2026</b>, clara na primeira exposição. (A regra citada é da UE — não se aplica ao Reino Unido pós-Brexit.)</td></tr>
+<tr><td data-l="Onde"><b>EUA (FTC)</b></td><td data-l="Regra">Regra de reviews/depoimentos (em vigor desde 21 out 2024): proíbe depoimento de pessoa que não existe ou sem experiência real com o produto; guias de endorsement exigem consumidor real ou divulgação clara e conspícua de que não é consumidor real</td></tr>
+<tr><td data-l="Onde"><b>Efeito do rótulo</b></td><td data-l="Regra">Billo (dez/2026), citando experimento da Copenhagen Business School: posts emocionais rotulados como IA tiveram ~46 pontos a menos de engajamento emocional que os idênticos rotulados como humanos — o rótulo custa mais em conteúdo emocional/depoimento do que em educativo/mecânico. Total de conteúdos já rotulados pelo TikTok: 3 bi+ segundo EditClub; 5 bi+ segundo Billo — <b>fontes divergem; não há número único confirmado</b></td></tr>
+</tbody></table>
+<div class="note"><b>Bibliotecas e ferramentas:</b> TikTok Creative Center / Top Ads (gratuito, oficial — via Zonflip), Motion (benchmarks acima), AdsBabe e GetHookd/AdBeat — <b>nenhum dado público específico e verificável de GetHookd ou AdBeat para estes nichos foi encontrado nesta pesquisa: não disponível.</b></div>
+</section>
+
+<section id="ganchos">
+<h2><span class="n">3</span>Linguagem e execução</h2>
+<p class="sub">Ganchos que estão funcionando lá fora, em inglês, com tradução — toque em “Copiar” para levar o gancho. Padrões com evidência: <i>shock statement</i> teve a melhor taxa de acerto em saúde (29,8%, Virlo); hooks negativos (“stop…”, “nobody tells you…”) e de sintoma específico dominam os playbooks de suplementos/bem-estar de 2026. Regra que atravessa as fontes: o gancho precisa funcionar <b>sem som</b> (texto no 1º frame) e <b>nos 3 primeiros segundos</b>.</p>
+<div id="hooks"></div>
+
+<h3 style="margin-top:24px">Legendas e texto na tela</h3>
+<table>
+<thead><tr><th>Padrão</th><th>O que as fontes dizem</th></tr></thead>
+<tbody>
+<tr><td data-l="Padrão"><b>Legenda queimada, palavra por palavra, grande</b></td><td data-l="Detalhe">Quso/Fliki (guias Shorts 2026): legenda em todo Short; mensagem no terço central (zonas seguras de UI); 5–7 palavras por linha (Aicut)</td></tr>
+<tr><td data-l="Padrão"><b>Texto = gancho, não transcrição</b></td><td data-l="Detalhe">O 1º frame carrega a premissa em texto grande mesmo em vídeo falado; no silent aesthetic, o texto <b>é</b> o vídeo</td></tr>
+<tr><td data-l="Padrão"><b>Números na tela</b></td><td data-l="Detalhe">Em demos e listicles, reps/sets/números de item ficam na tela o tempo todo — é o que torna o vídeo “copiável” e salvável (Virlo/Volume)</td></tr>
+<tr><td data-l="Padrão"><b>“Assiste sem som”</b></td><td data-l="Detalhe">As fontes divergem: 70% (YTCalculators/Aicut) a 85% (Fliki). <b>Não há número oficial único — não disponível.</b> A conclusão operacional (legendar tudo) é consensual; o percentual exato, não</td></tr>
+</tbody></table>
+
+<h3 style="margin-top:24px">Áudio, cortes e CTAs</h3>
+<table>
+<thead><tr><th>Decisão</th><th>Recomendação sustentada</th></tr></thead>
+<tbody>
+<tr><td data-l="Decisão"><b>Talking head, explainer, storytime</b></td><td data-l="Recomendação"><b>Voz original manda.</b> Fliki: áudio original supera som em tendência em conteúdo educativo/talking head/storytelling; o “sweet spot” é voz limpa + cama musical em tendência em volume baixo</td></tr>
+<tr><td data-l="Decisão"><b>Descoberta / surfar trend</b></td><td data-l="Recomendação">Som em tendência dá “tailwind” de distribuição temporário em Shorts (Fliki); em rotina matinal, Buzzabout registra vlog/day-in-the-life como 64% dos posts</td></tr>
+<tr><td data-l="Decisão"><b>Bônus de áudio original no YouTube</b></td><td data-l="Recomendação">YTCalculators afirma bônus de 15–20% de distribuição desde março/2026 — <b>fonte única, sem confirmação oficial: não verificado</b></td></tr>
+<tr><td data-l="Decisão"><b>Ritmo de cortes</b></td><td data-l="Recomendação">Demo de exercício: 1 rep por corte de 2–3 s (Volume). VSL de IA bem executada: corte a cada 3–5 s, 1 frase = 1 b-roll (Versely, guia de workflow — dado de praticante). Movimento a cada poucos segundos para segurar retenção (Quso)</td></tr>
+<tr><td data-l="Decisão"><b>CTAs em uso</b></td><td data-l="Recomendação">Salvar (“save this for tomorrow morning”); comentar a própria experiência (“Does your knee crack or hurt? Comment below” — Care Toons AI); seguir para a parte 2/série; responder a comentário fixado; no pago, CTA suave + pergunta ao final do arco de 30–45 s (CartViral) e logo/produto só no fim (AdsBabe)</td></tr>
+<tr><td data-l="Decisão"><b>Hooks fortes e retenção</b></td><td data-l="Recomendação">Viral Finder cita “up to 40% more views” para hooks fortes — dado de blog de ferramenta, sem estudo primário identificado: tratar como direção, não como benchmark</td></tr>
+</tbody></table>
+
+<h3 style="margin-top:24px">Personagem de IA e o público 50+ — o que a evidência diz</h3>
+<table>
+<thead><tr><th>Evidência</th><th>O que diz</th></tr></thead>
+<tbody>
+<tr><td data-l="Evidência"><b>Frontiers in Public Health (4 jun 2026)</b> — idosos, N=101, contexto chinês de vídeos curtos</td><td data-l="O que diz">Idosos confiavam distinguir IA de pessoa real, mas os critérios eram instáveis em cenários muito realistas e eles <b>se apoiavam nos avisos da plataforma</b>; credenciais médicas e endosso institucional pesavam na credibilidade; vídeos apresentados por médicos tiveram avaliação ligeiramente maior que os de influenciadores digitais de IA; em IA, voz, expressão facial e movimento geravam mais cautela</td></tr>
+<tr><td data-l="Evidência"><b>National Poll on Healthy Aging / Univ. of Michigan</b> (via IHPI e Retirement Living, jun/2026) — ~3.000 americanos 50+</td><td data-l="O que diz">55% já usaram alguma IA; confiança em conteúdo de IA dividida (54% confiam / 46% não, na leitura do IHPI; outra leitura: só 4% confiam “muito” e 47% têm pouca/nenhuma confiança); <b>92% querem transparência</b> sobre se o conteúdo é gerado por IA; só metade se diz capaz de identificar erro em conteúdo de IA</td></tr>
+<tr><td data-l="Evidência"><b>JMIR Aging</b> — entrevistas, EUA, 65+, N=20 (via WeeklyAI)</td><td data-l="O que diz">14 de 20 experimentariam um “AI coach” de atividade física; queriam personalização e voz nas metas; preocupações fortes: privacidade e acurácia</td></tr>
+</tbody></table>
+<div class="note"><b>Síntese para a apresentadora-personagem:</b> personagem <b>assumidamente</b> de IA, em papel de educadora/apresentadora (não de médica, não de cliente), com voz e gesto consistentes, tende a cair do lado seguro de todas as evidências acima. O que corrói confiança: fotorrealismo que tenta “passar por humana”, credencial falsa e depoimento de uso.</div>
+</section>
+
+<section id="ferramentas">
+<h2><span class="n">4</span>Mapa formato → ferramenta</h2>
+<p class="sub">Suas quatro ferramentas: <b>(a)</b> Raygem — avatar falante e VSL · <b>(b)</b> ChatGPT — imagens · <b>(c)</b> voz por IA · <b>(d)</b> Muse — vídeos UGC em clipes curtos verticais.</p>
+<div class="note"><b>O limite técnico que governa o mapa (fontes de dez/2026):</b> geradores de vídeo IA trabalham em clipes curtos (frequentemente 8–10 s por geração, raramente &gt;30 s), com deriva de personagem/produto entre tomadas, texto na tela <i>garbled</i>, física e mãos quebrando (dedos a mais, líquido subindo, tampa “derretendo”), lip sync instável e objetos que somem/aparecem entre frames. Os modelos aprendem pixels, não esqueleto/física — joelhos, membros cruzados, giros e mãos são os casos de falha. Movimento corporal complexo e preciso — justamente exercício demonstrado — é o ponto mais fraco. (Predis; DailyAIIntel; análise de movimento humano, nov/2026.)</div>
+<table>
+<thead><tr><th>Formato</th><th>Melhor ferramenta</th><th>Dificuldade</th><th>Risco / o que a IA faz mal aqui</th></tr></thead>
+<tbody>
+<tr><td data-l="Formato"><b>Explainer 1 pergunta · “especialista explica”</b></td><td data-l="Ferramenta"><b>(a) Raygem</b> · apoio: (c) voz, (b) gráfico ao fundo</td><td data-l="Dificuldade">Baixa</td><td data-l="Risco">Lip sync em falas longas: quebrar em blocos curtos por resposta</td></tr>
+<tr><td data-l="Formato"><b>Personagem / mascote / articulação falante</b></td><td data-l="Ferramenta"><b>(b) ChatGPT</b> (personagem consistente) + <b>(c) voz IA</b> · apoio: (a) apresentadora reagindo</td><td data-l="Dificuldade">Média</td><td data-l="Risco">Consistência do mascote entre episódios; <b>não</b> usar (d) para o mascote “atuando” em cena longa — deriva visual</td></tr>
+<tr><td data-l="Formato"><b>Stitch / reação / dueto</b></td><td data-l="Ferramenta"><b>(a) Raygem</b> (metade da tela) · apoio: (b) tela do mito/comentário</td><td data-l="Dificuldade">Baixa</td><td data-l="Risco">Não fabricar o “vídeo original” reagido como se fosse de terceiro real</td></tr>
+<tr><td data-l="Formato"><b>Listicle / “coisas que eu queria saber” / “3 erros”</b></td><td data-l="Ferramenta"><b>(a) Raygem</b> · apoio: (b) cards numerados</td><td data-l="Dificuldade">Baixa</td><td data-l="Risco">Texto dos cards: gerar na edição, nunca dentro da imagem/vídeo IA (sai garbled)</td></tr>
+<tr><td data-l="Formato"><b>Storytime / confissão</b></td><td data-l="Ferramenta"><b>(a) Raygem</b> como narradora-apresentadora · apoio: (c) voz</td><td data-l="Dificuldade">Média — risco jurídico, não técnico</td><td data-l="Risco"><b>Nunca</b> apresentar a história como experiência de cliente real se não for (FTC). Enquadrar como história da personagem/marca, ilustrativa</td></tr>
+<tr><td data-l="Formato"><b>Demo rapid-cut de exercício</b></td><td data-l="Ferramenta"><b>(d) Muse · UGC</b> — só movimentos simples, lentos, sem cruzamento de membros · apoio: (c) narração, (b) tela inicial</td><td data-l="Dificuldade"><b>Alta</b></td><td data-l="Risco"><b>Maior risco técnico do portfólio:</b> joelho dobrando errado, mãos/pés deformados, amplitude impossível — em exercício para 50+, erro anatômico é também risco de segurança/confiança. Mitigação das fontes: câmera lenta, poucos elementos móveis, cortar antes do contato, plano B híbrido (filmar 2–3 s reais). Priorize o que a IA acerta (marcha no lugar, sentar-levantar de cadeira em plano aberto) e valide quadro a quadro</td></tr>
+<tr><td data-l="Formato"><b>Antes/depois de movimento (split screen)</b></td><td data-l="Ferramenta"><b>(d) Muse · UGC</b> (mesma cena, 2 estados) · apoio: (b) frame inicial</td><td data-l="Dificuldade">Alta</td><td data-l="Risco">Mesma pessoa/cenário nos dois lados (deriva) + trava de política. Preferir “antes/depois de amplitude numa mesma sessão”, demonstrativo, sem promessa</td></tr>
+<tr><td data-l="Formato"><b>Silent aesthetic / ASMR de rotina</b></td><td data-l="Ferramenta"><b>(d) Muse · UGC</b> (clipes curtos são o formato nativo) · (c) dispensável</td><td data-l="Dificuldade">Baixa–média</td><td data-l="Risco">Mãos em close (servir, abrir pote) quebram: privilegiar planos sem mão em close ou com objeto grande</td></tr>
+<tr><td data-l="Formato"><b>Rotina matinal focada / day-in-the-life</b></td><td data-l="Ferramenta"><b>(d) Muse · UGC</b> em sequência de clipes · apoio: (c) voz em off, (a) abertura de 3 s</td><td data-l="Dificuldade">Média</td><td data-l="Risco">Continuidade de roupa/cenário/luz entre clipes — montar como “passos” legendados, não como cena contínua</td></tr>
+<tr><td data-l="Formato"><b>POV primeira pessoa</b></td><td data-l="Ferramenta"><b>(d) Muse · UGC</b> · apoio: (b) frame de capa</td><td data-l="Dificuldade">Média</td><td data-l="Risco">POV sem rosto evita lip sync e deriva facial; mãos em 1ª pessoa continuam sendo o ponto fraco</td></tr>
+<tr><td data-l="Formato"><b>Green screen sobre artigo/estudo</b></td><td data-l="Ferramenta"><b>(a) Raygem</b> em recorte · apoio: (b) fundo = artigo/gráfico</td><td data-l="Dificuldade">Baixa</td><td data-l="Risco">Só artigo/estudo real e citado; gráfico inventado = desinformação de saúde</td></tr>
+<tr><td data-l="Formato"><b>UGC depoimento (pago)</b></td><td data-l="Ferramenta">(d) + (a) produzem tecnicamente</td><td data-l="Dificuldade">Baixa técnica · <b>alta jurídica</b></td><td data-l="Risco">Não produzir como “cliente real”. Alternativas seguras: apresentadora recomendando, “letter” lida pela apresentadora, depoimentos reais (fora do escopo das 4 ferramentas)</td></tr>
+<tr><td data-l="Formato"><b>VSL curta (anúncio 30–90 s)</b></td><td data-l="Ferramenta"><b>(a) Raygem</b> · apoio: (d) b-rolls curtos, (b) slides</td><td data-l="Dificuldade">Baixa–média</td><td data-l="Risco">—</td></tr>
+<tr><td data-l="Formato"><b>VSL longa (página, 5–20 min)</b></td><td data-l="Ferramenta"><b>(a) Raygem + (c) voz IA</b> · apoio: (b) slides/gráficos, (d) b-roll por frase</td><td data-l="Dificuldade">Média</td><td data-l="Risco">Lip sync e fadiga de avatar em 10+ min: intercalar avatar, slides e b-roll (estrutura Versely: corte a cada 3–5 s, 1 frase = 1 b-roll); prova e depoimentos precisam ser reais</td></tr>
+<tr><td data-l="Formato"><b>Estático texto-primeiro (Meta)</b></td><td data-l="Ferramenta"><b>(b) ChatGPT</b></td><td data-l="Dificuldade">Baixa</td><td data-l="Risco">É o formato de maior <i>hit rate</i> geral no Motion 2026 — produzir em lote para testar ângulos</td></tr>
+<tr><td data-l="Formato"><b>Founder / Letter</b></td><td data-l="Ferramenta"><b>(a) Raygem</b> · apoio: (c) voz</td><td data-l="Dificuldade">Baixa</td><td data-l="Risco">“Founder” com personagem de IA exige transparência de que é personagem da marca, não pessoa real</td></tr>
+</tbody></table>
+</section>
+
+<section id="evitar">
+<h2><span class="n">5</span>O que evitar agora</h2>
+<p class="sub">Formatos saturados, práticas penalizadas e as linhas que derrubam anúncio — com a fonte de cada uma. As plataformas <b>não</b> tratam tudo igual: onde elas divergem, está marcado.</p>
+<table>
+<thead><tr><th>Prática / formato</th><th>Status</th><th>Fonte</th></tr></thead>
+<tbody>
+<tr><td data-l="Prática"><b>Depoimento de IA como se fosse cliente</b> (“usei por 3 semanas”), sem ser consumidor real e sem divulgação clara</td><td data-l="Status"><span class="risk-high">Proibido nos EUA.</span> A regra FTC de reviews e depoimentos (em vigor desde 21 out 2024) cobre depoimento de pessoa que não existe / gerado por IA; guias de endorsement exigem consumidor real ou divulgação conspícua. Penalidade civil citada nas análises: até US$ 51.744 por violação (valor indexado varia por ano: US$ 53.088 numa leitura de nov/2026 — divergência por atualização anual)</td><td data-l="Fonte">WilmerHale / FTC · Primores</td></tr>
+<tr><td data-l="Prática"><b>Alegação médica</b> — curar, tratar, prevenir, diagnosticar doença/condição (dor articular incluída) em conteúdo de venda</td><td data-l="Status"><span class="risk-high">Proibido no TikTok Shop:</span> “Medical Claims: statements that may imply a product can treat, cure, or prevent a condition are prohibited”; disclaimer <b>não</b> torna alegação proibida aceitável. Meta: sem alegação de cura para lista de doenças incuráveis (diabetes, câncer, Alzheimer etc.); alegações precisam de lastro</td><td data-l="Fonte">TikTok Shop, Guia Fall 2026 (oficial) · TikTok, Requirements for Responsible Health Related Content</td></tr>
+<tr><td data-l="Prática"><b>Antes/depois exagerado ou enganoso</b></td><td data-l="Status">TikTok (política de conteúdo enganoso, atual. abr/2026): não permite comparações que deem “false or distorted impression”; proibição total para suplementos alimentares em 14 mercados. TikTok Shop: antes/depois que exagera = <i>misleading visuals</i>, ao lado de imagens IA/cartoon de médicos. <b>Meta divergiu em 2026:</b> reescreveu a regra em 22 jul 2026 e o antes/depois <b>voltou a ser permitido</b> para 18+, com indicação do tempo para o resultado — segue proibido: fala de inferioridade sobre a aparência, close de “pinçar gordura” e prazo-clickbait sem qualificador</td><td data-l="Fonte">AdTucon (lendo políticas das plataformas, 7 nov 2026) · Primores, Meta Ad Policy 2026</td></tr>
+<tr><td data-l="Prática"><b>Atributo pessoal no anúncio Meta</b> — “Você tem artrose?”, “Suas costas doem?” implicando que a marca conhece a saúde/idade do espectador</td><td data-l="Status"><span class="risk-high">Proibido</span> (Privacy Violations and Personal Attributes): “you/your” é permitido <b>sem</b> atributo; referência de passagem a faixa (“programa para mulheres acima de 40”) é permitida. Exemplo da própria Meta: “New diabetes treatment available” ✓ / “Do you have diabetes?” ✗</td><td data-l="Fonte">Primores, Meta personal attributes policy</td></tr>
+<tr><td data-l="Prática"><b>Conteúdo IA realista sem rótulo</b></td><td data-l="Status">TikTok: rótulo AIGC obrigatório; no orgânico, conteúdo realista sem confirmação/rótulo pode ficar inelegível; em anúncio, é rejeitado/restrito. Meta (desde dez/2026, segundo Billo): IA realista sem rótulo fica <b>fora das recomendações orgânicas</b>. YouTube: divulgação do criador + rótulos automáticos; programa de parceiros pune conteúdo “inautêntico”/massificado e repetitivo (regra renomeada em 15 jul 2025)</td><td data-l="Fonte">Billo · ContentIQ</td></tr>
+<tr><td data-l="Prática"><b>Conteúdo não-original / reciclado em massa</b></td><td data-l="Status">TikTok, Community Guidelines vigentes desde 24 set 2026: conteúdo reutilizado sem edição criativa, com marca d’água de outro, ou “low-quality/minimally edited” fica <b>inelegível para o For You feed</b> (não é remoção — é supressão de distribuição). Publicação automatizada repetitiva = spam. Risco direto para produção em lote com o mesmo template de avatar</td><td data-l="Fonte">ContentIQ · Post2All (só fontes oficiais TikTok)</td></tr>
+<tr><td data-l="Prática"><b>Close de pílula/cápsula sendo ingerida; promessa garantida; “médico” de IA</b></td><td data-l="Status">AdsBabe (compliance nutra TikTok): sem close de consumo de cápsulas; resultados como observação pessoal, não alegação clínica. TikTok Shop lista imagem IA/cartoon de médico como visual enganoso — mascote pode <b>ensinar</b>, não pode vestir jaleco de autoridade médica falsa</td><td data-l="Fonte">AdsBabe · TikTok Shop Fall 2026</td></tr>
+<tr><td data-l="Prática"><b>Desafios extremos para 50+</b> (burpee/box jump, agachamento máximo, desafios de 100 reps, “duas sessões por dia”)</td><td data-l="Status">Não é proibição de plataforma — é risco de lesão e de reputação: análise de coach certificado ACSM (28 nov 2026) lista esses formatos virais como os de maior risco articular para 40+ e propõe trocas de baixo impacto. Some-se a reação negativa já registrada nos comentários do mobility challenge “ameaçador”</td><td data-l="Fonte">Fig Performance</td></tr>
+<tr><td data-l="Prática"><b>Formatos saturados / em queda nestes nichos</b></td><td data-l="Status">Rotina matinal genérica “5am club” polida (1,03×; tema “cooling”, −24% em buscas); quiropraxia/ASMR de estalos e “crack your back at home” (<i>fading</i> no Virlo); workout demonstration genérica sem rótulo/reps; “motivational quotes” soltas</td><td data-l="Fonte">Blossom · Buzzabout · Virlo</td></tr>
+</tbody></table>
+<div class="note"><b>Nota sobre o Reino Unido:</b> as fontes desta pesquisa detalham EUA (FTC), plataformas globais e UE (AI Act). Regras publicitárias específicas do Reino Unido (ASA/CAP) para alegações de saúde e divulgação de IA <b>não foram verificadas em fonte oficial nesta rodada — não disponível.</b> Verificar antes de veicular pago no UK.</div>
+</section>
+
+<section id="lacunas">
+<h2><span class="n">§</span>O que a pesquisa não conseguiu verificar</h2>
+<p class="sub">Lacunas declaradas — para você não tomar decisão sobre número que não existe.</p>
+<table>
+<tbody>
+<tr><td data-l="Lacuna"><b>GetHookd e AdBeat</b></td><td data-l="Detalhe">Nenhum benchmark público específico destes nichos foi localizado — qualquer número atribuído a eles seria invenção</td></tr>
+<tr><td data-l="Lacuna"><b>Views exatas dos mascotes</b></td><td data-l="Detalhe">Na maioria dos exemplos de mascote/articulação falante (Care Toons AI, Smart Anatomy), as páginas indexadas trazem seguidores/curtidas, não views do vídeo</td></tr>
+<tr><td data-l="Lacuna"><b>Percentual “assiste sem som”</b></td><td data-l="Detalhe">Fontes variam entre 70% e 85%, sem fonte oficial única</td></tr>
+<tr><td data-l="Lacuna"><b>Total rotulado como IA pelo TikTok</b></td><td data-l="Detalhe">3 bi+ (EditClub) vs. 5 bi+ (Billo) — divergência aberta</td></tr>
+<tr><td data-l="Lacuna"><b>Regulação UK (ASA/CAP) e bônus de áudio original do YouTube</b></td><td data-l="Detalhe">Não confirmados em fonte oficial nesta rodada</td></tr>
+<tr><td data-l="Lacuna"><b>Natureza dos dados de performance</b></td><td data-l="Detalhe">Virlo, Volume, Blossom e Motion são amostras próprias de ferramentas comerciais — úteis para direção criativa, não equivalentes a dados oficiais das plataformas. Números de praticantes/agências (ex.: VSL 3–8%) estão identificados como relato do autor onde citados</td></tr>
+</tbody></table>
+</section>
+
+<section id="fontes">
+<h2><span class="n">§</span>Fontes</h2>
+<p class="sub">Todas as fontes da pesquisa, com nome e URL. Primárias e oficiais primeiro na leitura: TikTok Shop Creator and Content Policy Guide Fall 2026, TikTok Requirements for Responsible Health Related Content, regra FTC de reviews e depoimentos (via WilmerHale), Motion Creative Benchmarks 2026, Frontiers in Public Health (2026) e National Poll on Healthy Aging / University of Michigan.</p>
+<ul class="sources">
+<li><b>Virlo — Wellness TikTok Ideas: What’s Working Now (Nov 2026)</b><br><a href="https://virlo.ai/tiktok-ideas/health-and-wellness">virlo.ai/tiktok-ideas/health-and-wellness</a></li>
+<li><b>Virlo — Health &amp; Wellness agent (4 e 10 dez 2026)</b><br><a href="https://virlo.ai/agents/health-wellness-ideas-8zg535">virlo.ai/agents/health-wellness-ideas-8zg535</a></li>
+<li><b>Volume — What’s working in fitness on TikTok, Dec 5, 2026</b><br><a href="https://tryvolume.app/working/fitness/2026-12-05">tryvolume.app/working/fitness/2026-12-05</a></li>
+<li><b>Blossom — Are Morning Routine Videos Dead on TikTok and Reels? 2026 Data</b><br><a href="https://blossai.com/blog/are-morning-routine-videos-dead">blossai.com/blog/are-morning-routine-videos-dead</a></li>
+<li><b>Buzzabout — Morning Routine: Ideas and Trend Data (Oct 2026)</b><br><a href="https://buzzabout.ai/trends/morning-routine-tiktok">buzzabout.ai/trends/morning-routine-tiktok</a></li>
+<li><b>Care Toons AI (Instagram)</b><br><a href="https://www.instagram.com/reel/DWE7Aa-DJds/">instagram.com/reel/DWE7Aa-DJds</a></li>
+<li><b>Misty Tripoli — Mobility Challenge (Facebook, 9 dez 2026)</b><br><a href="https://www.facebook.com/reel/1710483970725760/">facebook.com/reel/1710483970725760</a></li>
+<li><b>Motion — Creative Benchmarks 2026 (PDF)</b><br><a href="https://content.motionapp.com/hubfs/Benchmarks-Report-2026.pdf?utm_campaign=4602456-Customer%20Marketing%3A%20Education&">content.motionapp.com — Benchmarks Report 2026</a></li>
+<li><b>StaticFlow — Static Ads vs Video Ads: What the 2026 Data Actually Says</b><br><a href="https://www.staticflow.store/blog/static-vs-video-ads">staticflow.store/blog/static-vs-video-ads</a></li>
+<li><b>Zonflip — TikTok Creative Center: The Seller’s Intelligence System</b><br><a href="https://zonflip.com/tiktok-creative-center-the-sellers-intelligence-system-youre-probably-using-wrong/">zonflip.com/tiktok-creative-center</a></li>
+<li><b>Landing Partners — TikTok Ads for Supplement and Vitamin Brands (2026)</b><br><a href="https://www.landing.partners/blog/tiktok-ads-supplement-brands-vitamins-advertising-2026">landing.partners/blog/tiktok-ads-supplement-brands</a></li>
+<li><b>AdsBabe — Nutra &amp; Supplements TikTok Ad Examples (atual. 28 nov 2026)</b><br><a href="https://adsbabe.com/guides/nutra/tiktok-ad-examples/">adsbabe.com/guides/nutra/tiktok-ad-examples</a></li>
+<li><b>CartViral — TikTok Hooks and Video Ideas for Supplements and Wellness (2026)</b><br><a href="http://cartviral.com/tiktok-playbooks/supplements-wellness">cartviral.com/tiktok-playbooks/supplements-wellness</a></li>
+<li><b>Sprites — Video Sales Letter (VSL): Script, Template and Examples</b><br><a href="https://www.sprites.ai/ai-video-production/video-sales-letter">sprites.ai/ai-video-production/video-sales-letter</a></li>
+<li><b>EditClub — Do AI Ads Work on Meta? Rules, Labels and Results</b><br><a href="https://www.editclub.co/blog/do-ai-ads-work-on-meta/">editclub.co/blog/do-ai-ads-work-on-meta</a></li>
+<li><b>Billo — Platform AI labeling in 2026</b><br><a href="https://billo.app/blog/ai-labeling/">billo.app/blog/ai-labeling</a></li>
+<li><b>Primores — How to make AI UGC ads within FTC and platform rules</b><br><a href="https://primores.org/blog/how-to-make-ai-ugc-ads/">primores.org/blog/how-to-make-ai-ugc-ads</a></li>
+<li><b>Primores — Meta Ad Policy for Health and Appearance Ads (2026)</b><br><a href="https://primores.org/wiki/marketing/meta-ad-policy/">primores.org/wiki/marketing/meta-ad-policy</a></li>
+<li><b>Primores — Meta personal attributes policy</b><br><a href="https://primores.org/blog/meta-personal-attributes-policy/">primores.org/blog/meta-personal-attributes-policy</a></li>
+<li><b>TLinky — TikTok Ad Creative Ideas for Wellness Products</b><br><a href="https://tlinky.com/tiktok-ad-creative-ideas-for-wellness-products/">tlinky.com/tiktok-ad-creative-ideas-for-wellness-products</a></li>
+<li><b>Fawaz Ahmed — Creative Hooks for Meta &amp; TikTok</b><br><a href="https://fawazahmed.com/creative-hooks-library-meta-tiktok-pakistan/">fawazahmed.com/creative-hooks-library</a></li>
+<li><b>Fliki — YouTube Shorts Algorithm Explained (2026)</b><br><a href="https://fliki.ai/blog/youtube-shorts-algorithm-explained">fliki.ai/blog/youtube-shorts-algorithm-explained</a></li>
+<li><b>Quso — How to Get More Views on Shorts: A 2026 Operator Playbook</b><br><a href="https://quso.ai/blog/how-to-get-more-views-on-shorts">quso.ai/blog/how-to-get-more-views-on-shorts</a></li>
+<li><b>Frontiers in Public Health — AI virtual digital human influencers vs. human influencers (2026)</b><br><a href="https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1805541/pdf">frontiersin.org — 10.3389/fpubh.2026.1805541</a></li>
+<li><b>IHPI / Univ. of Michigan — Older Americans are using AI</b><br><a href="https://ihpi.umich.edu/news-events/news/commentary-older-americans-are-using-ai-study-shows-how-and-what-they-think-it">ihpi.umich.edu — Older Americans and AI</a></li>
+<li><b>Retirement Living — Seniors are embracing AI, but with some caution</b><br><a href="https://www.retirementliving.com/seniors-are-embracing-artificial-intelligence-but-with-some-caution">retirementliving.com — Seniors and AI</a></li>
+<li><b>Predis — What Are the Limitations of AI Video Generators? (2026)</b><br><a href="https://predis.ai/resources/limitations-of-ai-video-generators/">predis.ai/resources/limitations-of-ai-video-generators</a></li>
+<li><b>DailyAIIntel — Current Limitations of AI Video Generators</b><br><a href="https://www.dailyaiintel.com/questions/what-are-the-current-limitations-of-ai-video-generators">dailyaiintel.com — AI video limitations</a></li>
+<li><b>Medium (Sourabh) — Why AI Video Still Struggles With Human Motion (nov/2026)</b><br><a href="https://medium.com/@sourabh_52353/why-ai-video-still-struggles-with-human-motion-aa19d8be9e5e">medium.com — AI video and human motion</a></li>
+<li><b>Versely — How to Make an AI VSL in 2026</b><br><a href="https://www.versely.studio/blog/how-to-make-an-ai-vsl-video-sales-letter-2026">versely.studio/blog/how-to-make-an-ai-vsl</a></li>
+<li><b>WilmerHale / FTC — Final rule banning fake reviews (PDF)</b><br><a href="https://www.wilmerhale.com/-/media/files/shared_content/editorial/publications/wh_publications/client_alert_pdfs/20241009-ftc-finalizes-rule-banning-fake-reviews.pdf">wilmerhale.com — FTC fake reviews rule</a></li>
+<li><b>TikTok Shop — Creator and Content Policy Guide, Fall 2026 (oficial)</b><br><a href="https://seller-us.tiktok.com/university/essay?knowledge_id=7224606040442645">seller-us.tiktok.com — essay 7224606040442645</a></li>
+<li><b>TikTok — Requirements for Responsible Health Related Content</b><br><a href="https://seller-br.tiktok.com/university/essay?knowledge_id=3537527768876817">seller-br.tiktok.com — essay 3537527768876817</a></li>
+<li><b>AdTucon — Nutra before/after ads policy (7 nov 2026)</b><br><a href="https://www.adtucon.io/blog/nutra-before-after-ads-policy">adtucon.io/blog/nutra-before-after-ads-policy</a></li>
+<li><b>ContentIQ — TikTok Unoriginal Content Rules and AIGC Labels</b><br><a href="https://contentiq.media/rules/tiktok">contentiq.media/rules/tiktok</a></li>
+<li><b>Post2All — TikTok not eligible for For You (só fontes oficiais TikTok)</b><br><a href="https://www.post2all.com/blog/tiktok-not-eligible-for-for-you">post2all.com/blog/tiktok-not-eligible-for-for-you</a></li>
+<li><b>Fig Performance — Viral Workout Trends That Hurt Over 40</b><br><a href="https://www.figperformance.com/guides/social-media-workouts-vs-acsm-certified-trainer">figperformance.com — social media workouts vs ACSM</a></li>
+</ul>
+</section>
+
+<footer>
+<p>Pesquisa realizada em 12 de dezembro de 2026 · Mercados: Estados Unidos, Reino Unido e mercado de língua inglesa · Feita para o contexto do Move Again 50+ e das ferramentas Raygem, ChatGPT (imagens), voz por IA e Muse (UGC). Números reproduzidos das fontes citadas, com as ressalvas de cada uma; onde a fonte não traz o dado, consta “não disponível”.</p>
+</footer>
+</main>
+<div class="toast" id="toast">Gancho copiado</div>
+
+<script>
+var HOOKS=[
+ {en:"Stop taking magnesium glycinate until you watch this.",pt:"“Pare de tomar glicinato de magnésio até assistir a isto.” — adaptar: “Stop stretching your knee until you watch this.”",type:"Negativo + green screen · TLinky (framework 1)"},
+ {en:"3 signs your [knees] are begging for [movement].",pt:"“3 sinais de que seus joelhos estão implorando por movimento.”",type:"Autodiagnóstico por sintomas · CartViral"},
+ {en:"I took [X] every day for 30 days — here’s what actually happened.",pt:"“Eu fiz [X] todos os dias por 30 dias — eis o que realmente aconteceu.”",type:"Teste de 30 dias / veredito adiado · CartViral"},
+ {en:"POV: you finally fixed your [morning stiffness].",pt:"“POV: você finalmente resolveu sua rigidez matinal.”",type:"POV de estado-resolvido · CartViral"},
+ {en:"Nobody talks about what sitting all day is doing to your hips.",pt:"“Ninguém fala do que ficar sentado o dia todo faz com o seu quadril.”",type:"Dano oculto / mecanismo · CartViral"},
+ {en:"If you can’t do this at 55, 75 is gonna be hard.",pt:"“Se você não consegue fazer isso aos 55, aos 75 vai ser difícil.” — usar suavizado: “Can you do this at 55? Let’s find out — safely.”",type:"Desafio-teste 50+ · Misty Tripoli / Claire (dez/2026)"},
+ {en:"After 45, your body stops making [X] the way it used to.",pt:"“Depois dos 45, seu corpo para de produzir [X] como antes.”",type:"Reframe biológico por idade · AdsBabe — um dos 3 hooks que mais convertem em nutra no TikTok"},
+ {en:"I couldn’t open a jar. That was my wake-up call.",pt:"“Eu não conseguia abrir um pote. Esse foi o meu alerta.”",type:"Confissão / ponto de virada · AdsBabe"},
+ {en:"How I [result] in [timeframe] — here’s what I did.",pt:"“Como eu [resultado] em [prazo] — eis o que eu fiz.”",type:"Antes/depois-relâmpago + método · Volume"},
+ {en:"[Number] exercises for [outcome]. / One move. [Number] muscles worked.",pt:"“[Número] exercícios para [resultado].” / “Um movimento. [Número] músculos trabalhados.”",type:"Demo rapid-cut / diagrama muscular · Volume"},
+ {en:"Things I wish I knew before [turning 50 / my knees gave out].",pt:"“Coisas que eu queria saber antes de [fazer 50 / meus joelhos falharem].”",type:"Lista de retrospecto · Fawaz Ahmed; Exposure"},
+ {en:"And this is where the silence speaks.",pt:"“E é aqui que o silêncio fala.” — o gancho é visual/textual (texto enorme no 1º frame), não falado",type:"Silent aesthetic · Virlo (post de 471×)"}
+];
+var hw=document.getElementById('hooks');
+HOOKS.forEach(function(h){
+  var d=document.createElement('div'); d.className='hook';
+  var body=document.createElement('div');
+  var t=document.createElement('div'); t.className='type'; t.textContent=h.type;
+  var en=document.createElement('div'); en.className='en'; en.textContent='“'+h.en+'”';
+  var pt=document.createElement('div'); pt.className='pt'; pt.textContent=h.pt;
+  body.appendChild(t); body.appendChild(en); body.appendChild(pt);
+  var b=document.createElement('button'); b.className='copybtn'; b.type='button'; b.textContent='Copiar';
+  b.addEventListener('click',function(){
+    var done=function(){ b.textContent='Copiado ✓'; b.classList.add('done'); showToast('Gancho copiado'); setTimeout(function(){b.textContent='Copiar';b.classList.remove('done');},1800); };
+    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(h.en).then(done,done); } else { done(); }
+  });
+  d.appendChild(body); d.appendChild(b); hw.appendChild(d);
+});
+var toast=document.getElementById('toast'),tt;
+function showToast(msg){ toast.textContent=msg; toast.classList.add('show'); clearTimeout(tt); tt=setTimeout(function(){toast.classList.remove('show');},1800); }
+/* filters */
+var btns=document.querySelectorAll('.chipbtn');
+btns.forEach(function(btn){
+  btn.addEventListener('click',function(){
+    btns.forEach(function(x){x.setAttribute('aria-pressed','false');});
+    btn.setAttribute('aria-pressed','true');
+    var f=btn.getAttribute('data-f');
+    document.querySelectorAll('.fcard').forEach(function(c){
+      var show = f==='all' || (c.getAttribute('data-sat')+' '+c.getAttribute('data-tool')).indexOf(f)>-1;
+      c.classList.toggle('hide',!show);
+    });
+  });
+});
+</script>
+</body>
+</html>
