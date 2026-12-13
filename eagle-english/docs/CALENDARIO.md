@@ -119,7 +119,7 @@ separados por plataforma. Depois de 2 semanas, comparar formatos pela mediana e 
 | dia | 9h | 18h30 |
 |---|---|---|
 | sáb 12/12 | Aula 23 DRINK (posts/2026-12-12_verbo-aula23-drink) | Natal 1 (posts/2026-12-12_natal-1-merry-christmas) |
-| dom 13/12 | — | Cena 01 Plataforma |
+| dom 13/12 | Aula 24 SLEEP (tarde, pedido do usuário) | Cena 01 Plataforma |
 | seg 14/12 | — | Cena 02 Up (movida de 17/12 → posts/2026-12-14_cena-02-up) |
 | ter 15/12 | — | Meme 07 Fala rápido |
 Depois de 15/12: grade nova depende da avaliação da semana de teste.
