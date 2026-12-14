@@ -67,7 +67,7 @@ def cartao(w_mm, h_mm, nome):
 
     centro(d, y, 'Aponte a câmera e monte sua ceia', sans(40), ESPRESSO, W); y += round(62 * k)
     centro(d, y, 'barradeck.vercel.app', sans_n(36), COBRE, W); y += round(90 * k)
-    centro(d, y, 'Encomendas até 10/12  ·  Retirada 24/12, das 10h às 15h', sans_n(30), MARROM, W); y += round(50 * k)
+    centro(d, y, 'Encomendas até 16/12  ·  Retirada 24/12, das 10h às 15h', sans_n(30), MARROM, W); y += round(50 * k)
     centro(d, y, 'WhatsApp (21) 98171-6022', sans(30), MARROM, W)
 
     png = os.path.join(AQUI, f'{nome}.png')
