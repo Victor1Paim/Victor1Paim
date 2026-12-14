@@ -2,10 +2,10 @@
   'use strict';
 
   const WHATSAPP = '5521981716022';
-  // Fim do prazo: 10/12/2026 23:59:59 (horário de Brasília)
+  // Fim do prazo: 16/12/2026 23:59:59 (horário de Brasília)
   // Ocasiões: cada uma tem data de retirada e prazo próprio de encomenda (horário de Brasília)
   const OCASIOES = [
-    { id: 'natal', nome: 'Natal', dia: '24/12', semana: 'quinta', prazo: new Date('2026-12-10T23:59:59-03:00'), prazoTxt: '10/12' },
+    { id: 'natal', nome: 'Natal', dia: '24/12', semana: 'quinta', prazo: new Date('2026-12-16T23:59:59-03:00'), prazoTxt: '16/12' },
     { id: 'reveillon', nome: 'Réveillon', dia: '31/12', semana: 'quinta', prazo: new Date('2026-12-20T23:59:59-03:00'), prazoTxt: '20/12' },
   ];
   const aberta = (o) => Date.now() <= o.prazo.getTime();
