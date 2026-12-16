@@ -1,0 +1,271 @@
+{
+ "template": "caderno2.html",
+ "passos": [
+  {
+   "fala": "g",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 478,
+     "s": 110,
+     "c": "r",
+     "txt": "3 QUESTÕES DE CRASE",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 606,
+     "s": 76,
+     "c": "z",
+     "txt": "que caíram em concurso 👀",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "q1",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 64,
+     "c": "r",
+     "txt": "1/3 · Cebraspe · TCDF · 2023",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 76,
+     "c": "b",
+     "txt": "“em relação à sua estrutura”",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 832,
+     "s": 80,
+     "c": "z",
+     "txt": "crase facultativa?",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "r1",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1068,
+     "s": 96,
+     "c": "v",
+     "txt": "✅ CERTO",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1186,
+     "s": 68,
+     "c": "b",
+     "txt": "possessivo: artigo opcional",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "q2",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 64,
+     "c": "r",
+     "txt": "2/3 · Cebraspe · PF · 2025",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 76,
+     "c": "b",
+     "txt": "“restrita apenas àqueles…”",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 832,
+     "s": 80,
+     "c": "z",
+     "txt": "crase facultativa?",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "r2",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1068,
+     "s": 96,
+     "c": "r",
+     "txt": "❌ ERRADO",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1186,
+     "s": 68,
+     "c": "b",
+     "txt": "restrita A + aqueles = àqueles",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1304,
+     "s": 68,
+     "c": "v",
+     "txt": "crase OBRIGATÓRIA",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "q3",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 64,
+     "c": "r",
+     "txt": "3/3 · Cebraspe · PO-AL · 2023",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 72,
+     "c": "b",
+     "txt": "crase no “a” antes de “formas”?",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "r3",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 832,
+     "s": 96,
+     "c": "r",
+     "txt": "❌ ERRADO",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 950,
+     "s": 68,
+     "c": "b",
+     "txt": "a + plural = sem crase",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1068,
+     "s": 68,
+     "c": "v",
+     "txt": "só se fosse “às formas”",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "res",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 360,
+     "s": 110,
+     "c": "r",
+     "txt": "RESUMO",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 80,
+     "c": "b",
+     "txt": "à sua → facultativa",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 832,
+     "s": 80,
+     "c": "b",
+     "txt": "a + aqueles → àqueles",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1068,
+     "s": 80,
+     "c": "b",
+     "txt": "a + plural → sem crase",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "cta",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1304,
+     "s": 80,
+     "c": "v",
+     "txt": "Quantas você acertou? 👇",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1432,
+     "s": 72,
+     "c": "z",
+     "txt": "Salva pra revisar ✅",
+     "anc": "middle"
+    }
+   ]
+  }
+ ],
+ "respiro": 0.5
+}
