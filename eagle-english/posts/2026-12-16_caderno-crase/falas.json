@@ -1,0 +1,79 @@
+{
+ "vozes": {
+  "pt": "Achird",
+  "en": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "titulo",
+   "lingua": "pt",
+   "texto": "Crase em cinquenta segundos. Presta atenção que isso cai em toda prova!"
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Salva pra revisar antes da prova, e segue o perfil pra mais aulas de concurso e ENEM!"
+  },
+  {
+   "id": "p1",
+   "lingua": "pt",
+   "texto": "Crase é a soma de dois As."
+  },
+  {
+   "id": "e1",
+   "lingua": "pt",
+   "texto": "A preposição, mais o artigo feminino."
+  },
+  {
+   "id": "p2",
+   "lingua": "pt",
+   "texto": "Quem vai, vai a algum lugar."
+  },
+  {
+   "id": "e2",
+   "lingua": "pt",
+   "texto": "E escola é feminina. A mais a: vou à escola."
+  },
+  {
+   "id": "p3",
+   "lingua": "pt",
+   "texto": "O truque: troque por uma palavra masculina."
+  },
+  {
+   "id": "e3",
+   "lingua": "pt",
+   "texto": "Vou ao colégio. Apareceu ao? Então tem crase."
+  },
+  {
+   "id": "p4",
+   "lingua": "pt",
+   "texto": "Com lugar, pense na volta."
+  },
+  {
+   "id": "e4",
+   "lingua": "pt",
+   "texto": "Volto da Bahia: vou à Bahia. Volto de Roma: vou a Roma."
+  },
+  {
+   "id": "p5",
+   "lingua": "pt",
+   "texto": "Antes de verbo, nunca tem crase."
+  },
+  {
+   "id": "e5",
+   "lingua": "pt",
+   "texto": "A partir de hoje, sem acento."
+  },
+  {
+   "id": "p6",
+   "lingua": "pt",
+   "texto": "Mas hora exata tem."
+  },
+  {
+   "id": "e6",
+   "lingua": "pt",
+   "texto": "Chego às dez horas."
+  }
+ ]
+}
