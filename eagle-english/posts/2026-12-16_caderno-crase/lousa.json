@@ -7,10 +7,10 @@
     {
      "t": "texto",
      "x": 540,
-     "y": 242,
-     "s": 90,
+     "y": 262,
+     "s": 104,
      "c": "r",
-     "txt": "Crase em 50 segundos",
+     "txt": "Crase sem medo ✏️",
      "anc": "middle"
     }
    ]
@@ -22,7 +22,7 @@
      "t": "texto",
      "x": 130,
      "y": 478,
-     "s": 70,
+     "s": 82,
      "c": "b",
      "txt": "Crase",
      "anc": "start"
@@ -34,9 +34,9 @@
    "el": [
     {
      "t": "texto",
-     "x": 560,
+     "x": 590,
      "y": 478,
-     "s": 64,
+     "s": 72,
      "c": "z",
      "txt": "a + a = à",
      "anc": "start"
@@ -49,8 +49,8 @@
     {
      "t": "texto",
      "x": 130,
-     "y": 596,
-     "s": 70,
+     "y": 714,
+     "s": 82,
      "c": "b",
      "txt": "Vou à escola",
      "anc": "start"
@@ -62,9 +62,9 @@
    "el": [
     {
      "t": "texto",
-     "x": 560,
-     "y": 596,
-     "s": 64,
+     "x": 590,
+     "y": 714,
+     "s": 72,
      "c": "z",
      "txt": "a escola (fem.)",
      "anc": "start"
@@ -77,8 +77,8 @@
     {
      "t": "texto",
      "x": 130,
-     "y": 714,
-     "s": 70,
+     "y": 950,
+     "s": 82,
      "c": "b",
      "txt": "Truque:",
      "anc": "start"
@@ -90,9 +90,9 @@
    "el": [
     {
      "t": "texto",
-     "x": 560,
-     "y": 714,
-     "s": 64,
+     "x": 590,
+     "y": 950,
+     "s": 72,
      "c": "z",
      "txt": "use o masculino",
      "anc": "start"
@@ -105,8 +105,8 @@
     {
      "t": "texto",
      "x": 130,
-     "y": 832,
-     "s": 70,
+     "y": 1186,
+     "s": 82,
      "c": "b",
      "txt": "Vou à Bahia",
      "anc": "start"
@@ -118,9 +118,9 @@
    "el": [
     {
      "t": "texto",
-     "x": 560,
-     "y": 832,
-     "s": 64,
+     "x": 590,
+     "y": 1186,
+     "s": 72,
      "c": "z",
      "txt": "volto DA Bahia",
      "anc": "start"
@@ -133,8 +133,8 @@
     {
      "t": "texto",
      "x": 130,
-     "y": 950,
-     "s": 70,
+     "y": 1422,
+     "s": 82,
      "c": "b",
      "txt": "A partir de",
      "anc": "start"
@@ -146,9 +146,9 @@
    "el": [
     {
      "t": "texto",
-     "x": 560,
-     "y": 950,
-     "s": 64,
+     "x": 590,
+     "y": 1422,
+     "s": 72,
      "c": "z",
      "txt": "verbo: sem crase",
      "anc": "start"
@@ -161,8 +161,8 @@
     {
      "t": "texto",
      "x": 130,
-     "y": 1068,
-     "s": 70,
+     "y": 1658,
+     "s": 82,
      "c": "b",
      "txt": "Às dez horas",
      "anc": "start"
@@ -174,9 +174,9 @@
    "el": [
     {
      "t": "texto",
-     "x": 560,
-     "y": 1068,
-     "s": 64,
+     "x": 590,
+     "y": 1658,
+     "s": 72,
      "c": "z",
      "txt": "hora: tem crase",
      "anc": "start"
@@ -190,8 +190,8 @@
     {
      "t": "texto",
      "x": 540,
-     "y": 242,
-     "s": 90,
+     "y": 262,
+     "s": 104,
      "c": "r",
      "txt": "RESUMO",
      "anc": "middle"
@@ -200,16 +200,16 @@
      "t": "texto",
      "x": 130,
      "y": 478,
-     "s": 70,
+     "s": 82,
      "c": "b",
      "txt": "Crase",
      "anc": "start"
     },
     {
      "t": "texto",
-     "x": 560,
+     "x": 590,
      "y": 478,
-     "s": 64,
+     "s": 72,
      "c": "z",
      "txt": "a + a = à",
      "anc": "start"
@@ -217,17 +217,17 @@
     {
      "t": "texto",
      "x": 130,
-     "y": 596,
-     "s": 70,
+     "y": 714,
+     "s": 82,
      "c": "b",
      "txt": "Vou à escola",
      "anc": "start"
     },
     {
      "t": "texto",
-     "x": 560,
-     "y": 596,
-     "s": 64,
+     "x": 590,
+     "y": 714,
+     "s": 72,
      "c": "z",
      "txt": "a escola (fem.)",
      "anc": "start"
@@ -235,17 +235,17 @@
     {
      "t": "texto",
      "x": 130,
-     "y": 714,
-     "s": 70,
+     "y": 950,
+     "s": 82,
      "c": "b",
      "txt": "Truque:",
      "anc": "start"
     },
     {
      "t": "texto",
-     "x": 560,
-     "y": 714,
-     "s": 64,
+     "x": 590,
+     "y": 950,
+     "s": 72,
      "c": "z",
      "txt": "use o masculino",
      "anc": "start"
@@ -253,17 +253,17 @@
     {
      "t": "texto",
      "x": 130,
-     "y": 832,
-     "s": 70,
+     "y": 1186,
+     "s": 82,
      "c": "b",
      "txt": "Vou à Bahia",
      "anc": "start"
     },
     {
      "t": "texto",
-     "x": 560,
-     "y": 832,
-     "s": 64,
+     "x": 590,
+     "y": 1186,
+     "s": 72,
      "c": "z",
      "txt": "volto DA Bahia",
      "anc": "start"
@@ -271,17 +271,17 @@
     {
      "t": "texto",
      "x": 130,
-     "y": 950,
-     "s": 70,
+     "y": 1422,
+     "s": 82,
      "c": "b",
      "txt": "A partir de",
      "anc": "start"
     },
     {
      "t": "texto",
-     "x": 560,
-     "y": 950,
-     "s": 64,
+     "x": 590,
+     "y": 1422,
+     "s": 72,
      "c": "z",
      "txt": "verbo: sem crase",
      "anc": "start"
@@ -289,17 +289,17 @@
     {
      "t": "texto",
      "x": 130,
-     "y": 1068,
-     "s": 70,
+     "y": 1658,
+     "s": 82,
      "c": "b",
      "txt": "Às dez horas",
      "anc": "start"
     },
     {
      "t": "texto",
-     "x": 560,
-     "y": 1068,
-     "s": 64,
+     "x": 590,
+     "y": 1658,
+     "s": 72,
      "c": "z",
      "txt": "hora: tem crase",
      "anc": "start"
@@ -312,8 +312,8 @@
     {
      "t": "texto",
      "x": 540,
-     "y": 1304,
-     "s": 76,
+     "y": 1894,
+     "s": 84,
      "c": "v",
      "txt": "Salva pra revisar ✅",
      "anc": "middle"
