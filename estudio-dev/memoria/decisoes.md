@@ -2,6 +2,7 @@
 
 | Data | Decisão | Motivo |
 |---|---|---|
+| 2026-12-16 | Barra Deck: Natal encerrado manualmente (prazo antecipado de 16/12 23h59 para 16/12 00h); faixa grande "Encomendas de Natal encerradas" no topo + pop-up de aviso (1x por visitante, chave `barradeck-aviso-natal`); Réveillon segue até 20/12 e já vem marcado no pedido | Pedido do usuário |
 | 2026-12-11 | Barra Deck: site desativado; página de encomendas pausadas publicada no mesmo projeto Vercel (links e QR codes continuam abrindo algo útil). Deploy via token Vercel salvo em Network secrets (api.vercel.com), pois o login por link da CLI falhou com invalid_client | Pedido do usuário |
 | 2026-11-19 | Barra Deck: GSAP 3.15 (local em assets/vendor, sem CDN) para 1) item voando ao carrinho 2) total animado 3) abertura do topo 5) cascata do cardápio. Lenis descartado (pouco ganho no celular, conflito com âncoras/gaveta) | Pedido do usuário |
 | 2026-11-17 | Barra Deck: nº do pedido `BD-DDMM-HHMM-XX – Ocasião` (dia/mês e hora do envio + 2 dígitos aleatórios). Sem numeração sequencial (site sem banco de dados) | Pedido do usuário (opção 1) |

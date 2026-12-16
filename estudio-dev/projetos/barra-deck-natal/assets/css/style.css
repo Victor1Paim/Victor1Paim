@@ -442,3 +442,19 @@ body, .band, .footer, .closing, .faq, .steps__list li, .delivery__card, .drawer,
 .promo__pdf { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; min-height: 44px; padding: 0 8px; font-size: 14px; font-weight: 500; color: var(--muted); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--line-strong); }
 .promo__pdf:hover { color: var(--brown); }
 .promo h2:focus { outline: none; }
+
+/* ---------- aviso grande: Natal encerrado ---------- */
+.aviso-natal { background: linear-gradient(120deg, #8A3F16, #B25A28 55%, #8A3F16); color: #fff; border-bottom: 3px solid var(--espresso); }
+.aviso-natal__in { display: flex; align-items: center; gap: 18px; padding-block: 22px; }
+.aviso-natal__icone { font-size: 44px; line-height: 1; flex: none; }
+.aviso-natal__txt { flex: 1; min-width: 0; }
+.aviso-natal__titulo { font: 700 clamp(26px, 4.2vw, 40px)/1.05 var(--serif); color: #fff; letter-spacing: -.01em; }
+.aviso-natal__sub { margin-top: 6px; font-size: clamp(15px, 1.6vw, 17px); color: #FBE7D8; }
+.aviso-natal__sub strong { color: #fff; }
+.aviso-natal__btn { flex: none; background: #fff !important; color: var(--brown) !important; box-shadow: 0 10px 24px -12px rgba(0,0,0,.5); }
+@media (max-width: 720px) {
+  .aviso-natal__in { flex-wrap: wrap; gap: 12px 14px; padding-block: 20px; }
+  .aviso-natal__icone { font-size: 34px; }
+  .aviso-natal__btn { width: 100%; }
+}
+.hero__facts .fl--off { color: var(--muted); font-style: italic; }

@@ -2,10 +2,10 @@
   'use strict';
 
   const WHATSAPP = '5521981716022';
-  // Fim do prazo: 16/12/2026 23:59:59 (horário de Brasília)
+  // Natal encerrado manualmente em 16/12/2026 (pedido do cliente). Réveillon segue até 20/12.
   // Ocasiões: cada uma tem data de retirada e prazo próprio de encomenda (horário de Brasília)
   const OCASIOES = [
-    { id: 'natal', nome: 'Natal', dia: '24/12', semana: 'quinta', prazo: new Date('2026-12-16T23:59:59-03:00'), prazoTxt: '16/12' },
+    { id: 'natal', nome: 'Natal', dia: '24/12', semana: 'quinta', prazo: new Date('2026-12-16T00:00:00-03:00'), prazoTxt: 'encerrado' },
     { id: 'reveillon', nome: 'Réveillon', dia: '31/12', semana: 'quinta', prazo: new Date('2026-12-20T23:59:59-03:00'), prazoTxt: '20/12' },
   ];
   const aberta = (o) => Date.now() <= o.prazo.getTime();
@@ -199,6 +199,18 @@
       const inp = $(`input[name="ocasiao"][value="${o.id}"]`);
       if (inp && !aberta(o)) { inp.disabled = true; inp.closest('label').classList.add('is-off'); inp.closest('label').title = 'Encomendas encerradas'; }
     });
+    // só uma ocasião aberta: já deixa marcada
+    const abertas = OCASIOES.filter(aberta);
+    if (abertas.length === 1) {
+      const so = $(`input[name="ocasiao"][value="${abertas[0].id}"]`);
+      if (so && !so.checked) { so.checked = true; so.dispatchEvent(new Event('change', { bubbles: true })); }
+    }
+    // aviso grande do Natal encerrado
+    const natal = OCASIOES.find((o) => o.id === 'natal');
+    if (!aberta(natal)) {
+      document.body.classList.add('natal-encerrado');
+      $$('[data-aviso-natal]').forEach((el) => { el.hidden = false; });
+    }
   }
 
   /* ---------- gaveta ---------- */
@@ -216,7 +228,7 @@
   /* ---------- pop-up do cardápio em PDF ---------- */
   function promo() {
     const dlg = $('[data-promo]');
-    const KEY = 'barradeck-promo-v2';
+    const KEY = document.body.classList.contains('natal-encerrado') ? 'barradeck-aviso-natal' : 'barradeck-promo-v2';
     if (!dlg || typeof dlg.showModal !== 'function') return;
     try { if (localStorage.getItem(KEY)) return; } catch (_) { /* sem storage: mostra mesmo assim */ }
     const fechar = () => {
@@ -234,9 +246,16 @@
       }
     });
     dlg.addEventListener('cancel', () => { try { localStorage.setItem(KEY, '1'); } catch (_) {} });
+    if (document.body.classList.contains('natal-encerrado')) {
+      $('.promo__eyebrow', dlg).textContent = 'Aviso importante';
+      $('#promo-title', dlg).textContent = 'Encomendas de Natal encerradas';
+      $('.promo__text', dlg).innerHTML = 'Obrigado pelo carinho! As encomendas para o <strong>Natal</strong> já estão encerradas. Os pedidos de <strong>Réveillon</strong> (retirada em 31/12) seguem abertos <strong>até 20/12</strong>.';
+      const go = $('[data-promo-go]', dlg);
+      if (go) go.firstChild.textContent = 'Pedir para o Réveillon ';
+    }
     setTimeout(() => {
       if (!$('[data-drawer]').open) dlg.showModal();
-    }, 1500);
+    }, 900);
   }
 
   /* ---------- toast ---------- */
