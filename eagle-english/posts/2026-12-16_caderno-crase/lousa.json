@@ -1,0 +1,325 @@
+{
+ "template": "caderno2.html",
+ "passos": [
+  {
+   "fala": "titulo",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 242,
+     "s": 90,
+     "c": "r",
+     "txt": "Crase em 50 segundos",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "p1",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 70,
+     "c": "b",
+     "txt": "Crase",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "e1",
+   "el": [
+    {
+     "t": "texto",
+     "x": 560,
+     "y": 478,
+     "s": 64,
+     "c": "z",
+     "txt": "a + a = à",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "p2",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 70,
+     "c": "b",
+     "txt": "Vou à escola",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "e2",
+   "el": [
+    {
+     "t": "texto",
+     "x": 560,
+     "y": 596,
+     "s": 64,
+     "c": "z",
+     "txt": "a escola (fem.)",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "p3",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 714,
+     "s": 70,
+     "c": "b",
+     "txt": "Truque:",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "e3",
+   "el": [
+    {
+     "t": "texto",
+     "x": 560,
+     "y": 714,
+     "s": 64,
+     "c": "z",
+     "txt": "use o masculino",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "p4",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 832,
+     "s": 70,
+     "c": "b",
+     "txt": "Vou à Bahia",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "e4",
+   "el": [
+    {
+     "t": "texto",
+     "x": 560,
+     "y": 832,
+     "s": 64,
+     "c": "z",
+     "txt": "volto DA Bahia",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "p5",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 950,
+     "s": 70,
+     "c": "b",
+     "txt": "A partir de",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "e5",
+   "el": [
+    {
+     "t": "texto",
+     "x": 560,
+     "y": 950,
+     "s": 64,
+     "c": "z",
+     "txt": "verbo: sem crase",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "p6",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1068,
+     "s": 70,
+     "c": "b",
+     "txt": "Às dez horas",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "e6",
+   "el": [
+    {
+     "t": "texto",
+     "x": 560,
+     "y": 1068,
+     "s": 64,
+     "c": "z",
+     "txt": "hora: tem crase",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "apaga": true,
+   "fala": "resumo",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 242,
+     "s": 90,
+     "c": "r",
+     "txt": "RESUMO",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 70,
+     "c": "b",
+     "txt": "Crase",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 560,
+     "y": 478,
+     "s": 64,
+     "c": "z",
+     "txt": "a + a = à",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 70,
+     "c": "b",
+     "txt": "Vou à escola",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 560,
+     "y": 596,
+     "s": 64,
+     "c": "z",
+     "txt": "a escola (fem.)",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 714,
+     "s": 70,
+     "c": "b",
+     "txt": "Truque:",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 560,
+     "y": 714,
+     "s": 64,
+     "c": "z",
+     "txt": "use o masculino",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 832,
+     "s": 70,
+     "c": "b",
+     "txt": "Vou à Bahia",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 560,
+     "y": 832,
+     "s": 64,
+     "c": "z",
+     "txt": "volto DA Bahia",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 950,
+     "s": 70,
+     "c": "b",
+     "txt": "A partir de",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 560,
+     "y": 950,
+     "s": 64,
+     "c": "z",
+     "txt": "verbo: sem crase",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1068,
+     "s": 70,
+     "c": "b",
+     "txt": "Às dez horas",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 560,
+     "y": 1068,
+     "s": 64,
+     "c": "z",
+     "txt": "hora: tem crase",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "cta",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1304,
+     "s": 76,
+     "c": "v",
+     "txt": "Salva pra revisar ✅",
+     "anc": "middle"
+    }
+   ]
+  }
+ ],
+ "respiro": 0.3
+}

@@ -61,7 +61,7 @@ def main(pasta):
     with sync_playwright() as pw:
         nav = pw.chromium.launch(executable_path=os.environ.get("CHROMIUM_PATH", "/opt/pw-browsers/chromium"))
         pg = nav.new_page(viewport={"width": W, "height": H})
-        pg.goto((PROJ / "templates" / "lousa.html").as_uri()); pg.wait_for_function("window.fontesOk === true")
+        pg.goto((PROJ / "templates" / cfg.get("template", "lousa.html")).as_uri()); pg.wait_for_function("window.fontesOk === true")
         for key, nome in unicos.items():
             e = json.loads(key)
             pg.evaluate("d => window.DADOS = d", {"elementos": telas[e["tela"]]})
