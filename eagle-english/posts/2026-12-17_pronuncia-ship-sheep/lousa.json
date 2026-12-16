@@ -1,0 +1,185 @@
+{
+ "template": "caderno2.html",
+ "passos": [
+  {
+   "fala": "g",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 478,
+     "s": 150,
+     "c": "r",
+     "txt": "SHIP × SHEEP",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 606,
+     "s": 84,
+     "c": "z",
+     "txt": "navio ou ovelha? 🤔",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "p1",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 832,
+     "s": 96,
+     "c": "b",
+     "txt": "SHIP = navio 🚢",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 170,
+     "y": 950,
+     "s": 78,
+     "c": "z",
+     "txt": "xíp  (i curto)",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "e1",
+   "el": [
+    {
+     "t": "circulo",
+     "x": 330,
+     "y": 802,
+     "rx": 190,
+     "ry": 70,
+     "c": "r",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "fala": "p2",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1186,
+     "s": 96,
+     "c": "b",
+     "txt": "SHEEP = ovelha 🐑",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 170,
+     "y": 1304,
+     "s": 78,
+     "c": "z",
+     "txt": "xííp  (i longo)",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "e2",
+   "el": [
+    {
+     "t": "circulo",
+     "x": 360,
+     "y": 1156,
+     "rx": 220,
+     "ry": 70,
+     "c": "r",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "fala": "p3",
+   "el": []
+  },
+  {
+   "fala": "e3",
+   "el": []
+  },
+  {
+   "fala": "p4",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1540,
+     "s": 86,
+     "c": "v",
+     "txt": "IT (ít) × EAT (íit)",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "e4",
+   "el": []
+  },
+  {
+   "fala": "r",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 360,
+     "s": 110,
+     "c": "r",
+     "txt": "RESUMO",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 88,
+     "c": "b",
+     "txt": "i curto → SHIP, IT",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 832,
+     "s": 88,
+     "c": "b",
+     "txt": "i longo → SHEEP, EAT",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "cta",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1186,
+     "s": 84,
+     "c": "v",
+     "txt": "Qual é mais difícil? 👇",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1314,
+     "s": 76,
+     "c": "z",
+     "txt": "Salva pra treinar ✅",
+     "anc": "middle"
+    }
+   ]
+  }
+ ],
+ "respiro": 0.35
+}
