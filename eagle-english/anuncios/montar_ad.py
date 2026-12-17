@@ -74,6 +74,7 @@ CSS = """*{box-sizing:border-box;margin:0}html,body{width:1080px;height:1920px;o
  -webkit-text-stroke:11px #0b0b0b;paint-order:stroke fill;text-transform:uppercase}
 @keyframes fala{0%{color:#ffd21f}100%{color:#ffd21f}}
 @keyframes brilho{from{transform:translateX(-160%) skewX(-20deg)}to{transform:translateX(260%) skewX(-20deg)}}
+@keyframes desce{50%{transform:translateY(18px)}}
 @keyframes gira{to{transform:rotate(360deg)}}
 @keyframes flash{0%{opacity:.85}100%{opacity:0}}
 @keyframes faisca{0%{transform:translate(0,0) scale(0);opacity:1}60%{opacity:1}100%{transform:translate(var(--x),var(--y)) scale(1);opacity:0}}
@@ -178,7 +179,7 @@ def cena_html(c, s, d, pags):
                                               (110, 500, -4, "LEGISLAÇÃO"), (650, 500, 4, "PLANO DE<br>ESTUDOS")]))
         return f'''<div class=topo><div class=raios style="animation:gira 14s linear {s:.2f}s both"></div><div class=bola style="width:900px;height:900px;left:90px;top:40px;opacity:.7"></div>{faiscas(s+0.5, 540, 420, 18)}
  {pill("Pacote CONFEF", "", 0)}{cov}<div class=pg style="width:330px;left:375px;top:170px;overflow:hidden;animation:pop .5s ease-out {s+0.6:.2f}s both"><img src="{capa}" style="width:330px;display:block">{brilho(s, 1.3)}</div>
- <div class=bot style="animation:pop .4s {s+0.9:.2f}s both, pulsa .8s ease-in-out {s+1.3:.2f}s infinite">CLIQUE EM SAIBA MAIS</div>
+ <div class=leg style="top:850px;font-size:56px;animation:pop .4s {s+0.9:.2f}s both">TOQUE EM <b>SAIBA MAIS</b><div style="font-size:70px;animation:desce .7s ease-in-out {s+1.2:.2f}s infinite">👇</div></div>
  <div class=legal>Material independente · sem vínculo com o CONFEF ou a Quadrix</div></div>'''
     raise ValueError(tp)
 
