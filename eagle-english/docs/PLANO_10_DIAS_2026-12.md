@@ -6,7 +6,7 @@ Datas/vagas de edital: conferir no edital OFICIAL no dia da produção; se não 
 | Dia | 09h verbo | 12h30 concurso | 18h30 concurso/ENEM |
 |---|---|---|---|
 | Qui 17 | Aula 27 | Pronúncia: ship × sheep | Crase (pronto, aprovado) |
-| Sex 18 | Aula 28 | 3 QUESTÕES QUE CAEM: Português (crase/concordância) | Lousa: questão anulada do ENEM (média × mediana) |
+| Sex 18 | Aula 28 RUN | 3 QUESTÕES QUE CAEM: crase | 3 QUESTÕES QUE CAEM: probabilidade (Quadrix CRC-RR 2024; ENEM anulada adiada: fonte não conferida) |
 | Sáb 19 | Aula 29 | 3 QUESTÕES QUE CAEM: RLM/porcentagem | Lousa: 3 QUESTÕES QUE CAEM: Informática |
 | Dom 20 | Aula 30 | Radar: editais com inscrição aberta (CONFEF, DPE-RN, CRC-PE), vídeo | Lousa: pegadinha da banca — concordância |
 | Seg 21 | Aula 31 | Pegadinha da banca: crase | Lousa: resumo de edital IF Sudeste MG (abre 21/12) |
