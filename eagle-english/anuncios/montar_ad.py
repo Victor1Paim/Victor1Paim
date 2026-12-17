@@ -221,7 +221,7 @@ def leg_html(ini, total):
     h = ""
     for k, bl in enumerate(blocos):
         t0, t1 = bl[0][1], (blocos[k + 1][0][1] if k + 1 < len(blocos) else min(bl[-1][2] + 0.4, total))
-        top = 1430 if bl[0][3] in ("cheia", "broll") else 1105
+        top = (1530 if bl[0][3] == "broll" else 1430) if bl[0][3] in ("cheia", "broll") else 1105
         spans = "".join(f'<span style="animation:fala {max(w[2]-w[1],0.05):.2f}s steps(1,end) {w[1]:.2f}s">{w[0]}</span> ' for w in bl)
         h += (f'<div class=lg style="top:{top}px;animation:vis {t1 - t0:.2f}s linear {t0:.2f}s both">'
               f'<div style="animation:pop .18s ease-out {t0:.2f}s both">{spans}</div></div>')
