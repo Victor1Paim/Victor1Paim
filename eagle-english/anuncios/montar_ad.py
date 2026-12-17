@@ -43,6 +43,7 @@ CSS = """*{box-sizing:border-box;margin:0}html,body{width:1080px;height:1920px;o
 @keyframes vis{0%{opacity:0}2%{opacity:1}98%{opacity:1}100%{opacity:0}}
 @keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.1)}100%{transform:scale(1)}}
 @keyframes sobe{from{transform:translateY(80px);opacity:0}to{transform:none;opacity:1}}
+@keyframes kb{from{transform:scale(1.0)}to{transform:scale(1.12)}}
 @keyframes zoom{from{transform:scale(.6)}to{transform:scale(1.3)}}
 @keyframes circ{from{stroke-dashoffset:2600}to{stroke-dashoffset:0}}
 @keyframes carimbo{0%{transform:scale(3) rotate(-12deg);opacity:0}100%{transform:scale(1) rotate(-12deg);opacity:1}}
@@ -111,6 +112,18 @@ def cena_html(c, s, d, pags):
         cols = "".join(f'<div class=col style="left:{60 + k*520}px;{a("pop", .4, t)}">{txt}<div class=big style="color:{cor}">{big}</div></div>'
                        for k, (txt, big, cor, t) in enumerate(c["colunas"]))
         return f'<div class=topo><div class=bola style="width:520px;height:520px;left:-180px;top:-160px"></div>{pill(c["pill"])}{cols}</div>'
+    if tp == "broll":  # imagem cheia (cobre o apresentador), zoom lento, legenda e fonte opcionais
+        b = "data:image/jpeg;base64," + base64.b64encode((D.parent / c["img"]).read_bytes()).decode()
+        leg = f'<div class=leg style="top:auto;bottom:520px;{a("pop", .45, .2)}">{c["texto"]}</div>' if c.get("texto") else ""
+        fon = f'<div class=legal style="top:auto;bottom:440px;color:#fff;text-shadow:0 2px 6px #000">{c["fonte"]}</div>' if c.get("fonte") else ""
+        return f'''<div style="position:absolute;inset:0;overflow:hidden;background:#000"><img src="{b}" style="width:1080px;height:1920px;object-fit:cover;
+ animation:kb {d + 0.5:.2f}s linear {s:.2f}s both"></div>{leg}{fon}'''
+    if tp == "folheia":  # páginas reais passando rápido no painel de cima
+        ps = c.get("paginas", [2, 3, 4, 5, 6, 7])
+        passo = max(0.35, (d - 0.3) / len(ps))
+        pgs = "".join(f'<img src="{img(pags, n)}" style="position:absolute;left:90px;top:40px;width:900px;border-radius:12px;box-shadow:0 20px 40px #0005;'
+                      f'transform:rotate({(-3, 2, -1, 3)[k % 4]}deg);animation:pop .25s ease-out {s + 0.1 + k*passo:.2f}s both">' for k, n in enumerate(ps))
+        return f'<div class=topo style="overflow:hidden">{pgs}{pill(c["pill"])}</div>'
     if tp == "cta":
         capa = img(pags, 1)
         cov = "".join(

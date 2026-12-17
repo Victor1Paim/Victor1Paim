@@ -1,0 +1,37 @@
+[
+ {
+  "id": "g",
+  "tipo": "item",
+  "pill": "Responde aí 👇",
+  "fonte": "QUADRIX · CRC-RR · ASSISTENTE ADMINISTRATIVO · 2024 · ITEM 7",
+  "enunciado": "Seria mantida a correção gramatical do texto caso o pronome “se” fosse deslocado para o início do período: “<mark>Se trata</mark>”.",
+  "contagem": 3,
+  "pausa": 3.0
+ },
+ {
+  "id": "r",
+  "tipo": "item",
+  "pill": "Gabarito",
+  "pcls": "r",
+  "fonte": "QUADRIX · CRC-RR · ASSISTENTE ADMINISTRATIVO · 2024 · ITEM 7",
+  "enunciado": "Seria mantida a correção gramatical do texto caso o pronome “se” fosse deslocado para o início do período: “<mark>Se trata</mark>”.",
+  "gabarito": "ERRADO",
+  "explica": "Certo: <b>Trata-se</b>."
+ },
+ {
+  "id": "p",
+  "tipo": "folheia",
+  "pill": "Regra · pegadinha · treino"
+ },
+ {
+  "id": "f",
+  "tipo": "broll",
+  "img": "2026-12-17_confef-campanha/broll/mesa_estudo.jpg",
+  "texto": "DO EDITAL<br>ATÉ A PROVA"
+ },
+ {
+  "id": "c",
+  "tipo": "cta",
+  "pausa": 0.8
+ }
+]

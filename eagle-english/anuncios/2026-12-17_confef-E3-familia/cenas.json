@@ -1,0 +1,28 @@
+[
+ {
+  "id": "g",
+  "tipo": "cheia",
+  "texto": "EU ESTUDO PELA<br><b>MINHA CASA</b>"
+ },
+ {
+  "id": "a",
+  "tipo": "broll",
+  "img": "2026-12-17_confef-campanha/broll/abraco.jpg"
+ },
+ {
+  "id": "b",
+  "tipo": "cheia",
+  "texto": "CARTEIRA ASSINADA<br><b>R$ 4.240</b> NO EDITAL"
+ },
+ {
+  "id": "p",
+  "tipo": "broll",
+  "img": "2026-12-17_confef-campanha/broll/quarto_noite.jpg",
+  "texto": "UM TEMA<br>POR NOITE"
+ },
+ {
+  "id": "c",
+  "tipo": "cta",
+  "pausa": 0.8
+ }
+]

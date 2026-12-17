@@ -1,0 +1,30 @@
+{
+ "voz": "ElevenLabs Davi Andrei 2CECaLAGTS5NRGxgbcxr",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Três segundos: essa frase tá certa ou errada?"
+  },
+  {
+   "id": "r",
+   "lingua": "pt",
+   "texto": "Errada. E é esse tipo de detalhe que a Quadrix cobra."
+  },
+  {
+   "id": "p",
+   "lingua": "pt",
+   "texto": "Esse pacote pega cada detalhe desse e coloca numa página: regra, pegadinha e treino."
+  },
+  {
+   "id": "f",
+   "lingua": "pt",
+   "texto": "Feito pro Assistente Administrativo do CONFEF, do edital até o dia da prova."
+  },
+  {
+   "id": "c",
+   "lingua": "pt",
+   "texto": "Comenta quanto você acertou e toque em Saiba mais."
+  }
+ ]
+}
