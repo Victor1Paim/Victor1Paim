@@ -52,7 +52,7 @@ def html():
 @keyframes vis{{0%{{opacity:0}}3%{{opacity:1}}97%{{opacity:1}}100%{{opacity:0}}}}
 @keyframes sobe{{from{{transform:translateY(700px)}}to{{transform:none}}}}
 @keyframes pop{{0%{{transform:scale(0)}}70%{{transform:scale(1.12)}}100%{{transform:scale(1)}}}}
-@keyframes zoom{{from{{transform:scale(1)}}to{{transform:scale(1.55) translate(0,-90px)}}}}
+@keyframes zoom{{from{{transform:scale(1)}}to{{transform:scale(1.3) translate(0,-60px)}}}}
 @keyframes circ{{from{{stroke-dashoffset:2400}}to{{stroke-dashoffset:0}}}}
 @keyframes entra{{from{{transform:translateX(-1200px)}}to{{transform:none}}}}
 @keyframes pulsa{{50%{{transform:scale(1.07)}}}}
