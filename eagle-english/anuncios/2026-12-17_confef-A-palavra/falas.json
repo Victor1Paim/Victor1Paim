@@ -1,0 +1,30 @@
+{
+ "voz": "ElevenLabs Davi Andrei 2CECaLAGTS5NRGxgbcxr",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Nessa questão da Quadrix, uma palavra só muda o gabarito. Olha qual é."
+  },
+  {
+   "id": "q",
+   "lingua": "pt",
+   "texto": "O item diz: no trecho “quatrocentas e quarenta e sete delas não tem quadras esportivas”, o verbo não concorda com o sujeito. Certo ou errado?"
+  },
+  {
+   "id": "r",
+   "lingua": "pt",
+   "texto": "Certo! O sujeito tá no plural, então o correto é têm, com acento. Sem o acento, a frase fica errada."
+  },
+  {
+   "id": "m",
+   "lingua": "pt",
+   "texto": "E é assim em cada tema: a pegadinha da banca já vem destacada, com questão real comentada."
+  },
+  {
+   "id": "c",
+   "lingua": "pt",
+   "texto": "Toque em Saiba mais e veja uma página completa."
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+#!/usr/bin/env python3
+"""Anúncios Edital Decifrado (UGC): apresentador HeyGen + tela dividida. Uso:
+  python3 montar_ad.py <pasta_anuncio> audio      -> junta as falas em audio/voz.mp3 (pausas de cenas.json)
+  python3 montar_ad.py <pasta_anuncio> video <apresentador.mp4> <pasta_paginas_png>
+cenas.json: lista de cenas, uma por fala: {"id","tipo",...,"pausa"}. Tipos: cheia, item, pagina, conta, compara, cta.
+As páginas do produto ficam FORA do repo (público)."""
+import base64, json, subprocess, shutil, sys
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+FPS, SPLIT = 30, 1080
+D = Path(sys.argv[1]).resolve()
+CENAS = json.load(open(D / "cenas.json"))
+
+
+def dur(f):
+    return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)]))
+
+
+def tempos():
+    ini, t = [], 0.0
+    for c in CENAS:
+        ini.append(t); t += dur(D / "audio" / f"{c['id']}.wav") + c.get("pausa", 0.3)
+    return ini, t
+
+
+def audio():
+    ent, fc, ini = [], [], tempos()[0]
+    for k, c in enumerate(CENAS):
+        ent += ["-i", str(D / "audio" / f"{c['id']}.wav")]
+        ms = int(ini[k] * 1000)
+        fc.append(f"[{k}:a]aresample=44100,aformat=channel_layouts=mono,adelay={ms}|{ms}[a{k}]")
+    fc = ";".join(fc) + ";" + "".join(f"[a{k}]" for k in range(len(CENAS))) + \
+        f"amix=inputs={len(CENAS)}:normalize=0,apad=pad_dur=0.8,loudnorm=I=-14:TP=-1.5[a]"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", *ent, "-filter_complex", fc, "-map", "[a]", "-b:a", "192k",
+                    str(D / "audio" / "voz.mp3")], check=True)
+    print("voz.mp3", round(dur(D / "audio" / "voz.mp3"), 1), "s")
+
+
+CSS = """*{box-sizing:border-box;margin:0}html,body{width:1080px;height:1920px;overflow:hidden;background:transparent;font-family:Poppins,sans-serif}
+.cena{position:absolute;inset:0;opacity:0}
+@keyframes vis{0%{opacity:0}2%{opacity:1}98%{opacity:1}100%{opacity:0}}
+@keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.1)}100%{transform:scale(1)}}
+@keyframes sobe{from{transform:translateY(80px);opacity:0}to{transform:none;opacity:1}}
+@keyframes zoom{from{transform:scale(.6)}to{transform:scale(1.3)}}
+@keyframes circ{from{stroke-dashoffset:2600}to{stroke-dashoffset:0}}
+@keyframes carimbo{0%{transform:scale(3) rotate(-12deg);opacity:0}100%{transform:scale(1) rotate(-12deg);opacity:1}}
+@keyframes pulsa{50%{transform:scale(1.07)}}
+@keyframes some{to{opacity:0;transform:scale(.4)}}
+.topo{position:absolute;left:0;top:0;width:1080px;height:1080px;background:#f6efdf;overflow:hidden;border-bottom:8px solid #ffd21f}
+.bola{position:absolute;border-radius:50%;background:#ffe78a}
+.leg{position:absolute;top:200px;left:50px;right:50px;text-align:center;font-weight:900;font-size:68px;line-height:1.12;color:#fff;-webkit-text-stroke:12px #0b0b0b;paint-order:stroke fill}
+.leg b{color:#ffd21f}
+.pill{position:absolute;left:50%;top:60px;transform:translateX(-50%);white-space:nowrap}
+.pill span{display:inline-block;background:#ffd21f;color:#0b0b0b;font-weight:800;font-size:54px;padding:12px 42px;border-radius:60px;box-shadow:0 8px 0 #d9a800}
+.pill.r span{background:#e2231a;color:#fff;box-shadow:0 8px 0 #9c140e}.pill.v span{background:#23a455;color:#fff;box-shadow:0 8px 0 #157a3b}
+.card{position:absolute;left:70px;right:70px;top:200px;background:#fff;border-radius:28px;border:6px solid #1d4fb8;padding:36px 40px;box-shadow:0 14px 0 #0f2f73}
+.card .f{font-size:24px;font-weight:800;color:#1d4fb8;letter-spacing:1px}.card .t{font-size:44px;font-weight:700;color:#13213d;line-height:1.3;margin-top:18px}
+.card mark{background:#ffd21f;padding:0 8px;border-radius:8px}
+.cb{display:flex;gap:40px;margin-top:30px;font-size:42px;font-weight:800}.cb span{border:4px solid #13213d;border-radius:14px;padding:6px 24px}
+.stamp{position:absolute;right:70px;top:640px;font-size:96px;font-weight:900;padding:6px 36px;border:10px solid;border-radius:22px;background:#fff}
+.cont{position:absolute;left:50%;top:700px;margin-left:-110px;width:220px;height:220px;border-radius:50%;background:#0b0b0b;color:#ffd21f;font-size:150px;font-weight:900;text-align:center;line-height:220px}
+.lin{position:absolute;left:90px;right:90px;font-size:66px;font-weight:900;color:#13213d;background:#fff;border-radius:24px;padding:18px 36px;box-shadow:0 10px 0 #d9cfb6;display:flex;justify-content:space-between}
+.col{position:absolute;top:210px;width:440px;background:#fff;border-radius:28px;padding:30px;text-align:center;box-shadow:0 12px 0 #d9cfb6;font-size:44px;font-weight:800;color:#13213d;line-height:1.5}
+.col .big{font-size:120px;font-weight:900;line-height:1.1;margin-top:14px}
+.cv{position:absolute;width:320px;height:240px;border-radius:14px;background:linear-gradient(160deg,#0f2f73,#2a6be0);color:#fff;padding:18px 20px;box-shadow:0 16px 34px #0006;border-left:16px solid #ffd21f}
+.cvt{font-size:18px;font-weight:800;color:#ffd21f;letter-spacing:2px}.cvn{font-size:38px;font-weight:900;line-height:1.05;margin-top:12px}.cvs{font-size:15px;margin-top:10px;opacity:.85}
+.bot{position:absolute;left:50%;margin-left:-380px;width:760px;top:910px;text-align:center;background:#ffd21f;border-radius:70px;font-weight:900;font-size:56px;padding:20px 0;box-shadow:0 10px 0 #d9a800}
+.legal{position:absolute;top:1028px;left:0;right:0;text-align:center;font-size:22px;color:#6b5a35;font-weight:700}
+.pg{position:absolute;box-shadow:0 22px 50px #0005;border-radius:10px}
+"""
+
+
+def img(pags, n):
+    return "data:image/png;base64," + base64.b64encode((pags / f"p-{n:02d}.png").read_bytes()).decode()
+
+
+def cena_html(c, s, d, pags):
+    a = lambda nome, dt, extra="": f"animation:{nome} {dt}s ease-out {s + extra:.2f}s both"
+    pill = lambda txt, cls="", t=0.2: f'<div class="pill {cls}" style="{a("pop", .45, t)}"><span>{txt}</span></div>'
+    tp = c["tipo"]
+    if tp == "cheia":
+        return f'<div class=leg style="{a("pop", .45, .1)}">{c["texto"]}</div>'
+    if tp == "item":
+        stamp = ""
+        if c.get("gabarito"):
+            cor = "#23a455" if c["gabarito"] == "CERTO" else "#e2231a"
+            stamp = f'<div class=stamp style="color:{cor};border-color:{cor};{a("carimbo", .35, .15)}">{c["gabarito"]}</div>'
+        conta = ""
+        if c.get("contagem"):
+            t0 = d - c["contagem"]
+            conta = "".join(f'<div class=cont style="animation:pop .25s ease-out {s+t0+k:.2f}s both, some .2s {s+t0+k+0.8:.2f}s forwards">{3-k}</div>' for k in range(3))
+        expl = f'<div class=card style="top:690px;border-color:#23a455;box-shadow:0 14px 0 #157a3b;{a("sobe", .4, .9)}"><div class=t style="font-size:40px;margin:0">{c["explica"]}</div></div>' if c.get("explica") else ""
+        return f'''<div class=topo><div class=bola style="width:520px;height:520px;right:-180px;top:-160px"></div>
+ {pill(c["pill"], c.get("pcls", ""))}
+ <div class=card style="{a("sobe", .4, .05)}"><div class=f>{c["fonte"]}</div><div class=t>{c["enunciado"]}</div>
+  {'' if c.get("gabarito") else '<div class=cb><span>☐ CERTO</span><span>☐ ERRADO</span></div>'}</div>{stamp}{expl}{conta}</div>'''
+    if tp == "pagina":
+        p = img(pags, c.get("pagina", 2))
+        return f'''<div class=topo><div class=bola style="width:520px;height:520px;left:-180px;top:-160px"></div>
+ <div style="position:absolute;left:0;top:62px;width:1080px;transform-origin:540px 498px;animation:zoom 1.4s ease-in-out {s+0.2:.2f}s both">
+  <img src="{p}" style="width:1080px;border-radius:10px">
+  <svg style="position:absolute;left:0;top:0;overflow:visible" width=1080 height=1600><ellipse cx=528 cy=498 rx=520 ry=95 fill=none stroke="#ffd21f" stroke-width=12 stroke-dasharray=2600 style="animation:circ .8s ease-out {s+1.7:.2f}s both"/></svg></div>
+ <div class="pill" style="top:860px;{a("pop", .45, .5)}"><span>{c["pill"]}</span></div></div>'''
+    if tp == "conta":
+        ls = "".join(f'<div class=lin style="top:{230+k*190}px;{a("sobe", .35, t)}"><span>{e}</span><span style="color:{cor}">{v}</span></div>'
+                     for k, (e, v, cor, t) in enumerate(c["linhas"]))
+        return f'<div class=topo><div class=bola style="width:520px;height:520px;right:-160px;bottom:-200px"></div>{pill(c["pill"])}{ls}</div>'
+    if tp == "compara":
+        cols = "".join(f'<div class=col style="left:{60 + k*520}px;{a("pop", .4, t)}">{txt}<div class=big style="color:{cor}">{big}</div></div>'
+                       for k, (txt, big, cor, t) in enumerate(c["colunas"]))
+        return f'<div class=topo><div class=bola style="width:520px;height:520px;left:-180px;top:-160px"></div>{pill(c["pill"])}{cols}</div>'
+    if tp == "cta":
+        capa = img(pags, 1)
+        cov = "".join(
+            f'<div class=cv style="left:{x}px;top:{y}px;transform:rotate({r}deg);animation:pop .45s ease-out {s+0.1+k*0.12:.2f}s both">'
+            f'<div class=cvt>PACOTE CONFEF</div><div class=cvn>{t}</div><div class=cvs>Assistente Administrativo · Quadrix</div></div>'
+            for k, (x, y, r, t) in enumerate([(60, 220, -9, "RACIOCÍNIO<br>LÓGICO"), (700, 220, 9, "INFORMÁTICA"),
+                                              (110, 500, -4, "LEGISLAÇÃO"), (650, 500, 4, "PLANO DE<br>ESTUDOS")]))
+        return f'''<div class=topo><div class=bola style="width:900px;height:900px;left:90px;top:40px;opacity:.7"></div>
+ {pill("Pacote CONFEF", "", 0)}{cov}<img class=pg src="{capa}" style="width:330px;left:375px;top:170px;animation:pop .5s ease-out {s+0.6:.2f}s both">
+ <div class=bot style="animation:pop .4s {s+0.9:.2f}s both, pulsa .8s ease-in-out {s+1.3:.2f}s infinite">CLIQUE EM SAIBA MAIS</div>
+ <div class=legal>Material independente · sem vínculo com o CONFEF ou a Quadrix</div></div>'''
+    raise ValueError(tp)
+
+
+def video(apres, pags):
+    ini, total = tempos()
+    total = dur(apres)
+    durs = [(ini[k + 1] if k + 1 < len(ini) else total) - ini[k] for k in range(len(ini))]
+    corpo = "".join(f'<div class=cena style="animation:vis {d:.2f}s linear {s:.2f}s both">{cena_html(c, s, d, pags)}</div>'
+                    for c, s, d in zip(CENAS, ini, durs))
+    doc = (f"<!doctype html><html><head><meta charset=utf-8><link href='https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900"
+           f"&display=swap' rel=stylesheet><style>{CSS}</style></head><body>{corpo}</body></html>")
+    q = D / "quadros"; shutil.rmtree(q, ignore_errors=True); q.mkdir()
+    (D / "anuncio.html").write_text(doc)
+    with sync_playwright() as p:
+        b = p.chromium.launch(executable_path="/opt/pw-browsers/chromium")
+        pg = b.new_page(viewport={"width": 1080, "height": 1920})
+        pg.goto((D / "anuncio.html").as_uri(), wait_until="networkidle"); pg.wait_for_timeout(800)
+        for k in range(int(total * FPS)):
+            pg.evaluate(f"document.getAnimations().forEach(a=>{{a.pause();a.currentTime={k / FPS * 1000}}})")
+            pg.screenshot(path=str(q / f"{k:05d}.png"), omit_background=True)
+        b.close()
+    # apresentador em tela cheia nas cenas "cheia"; nas outras, painel de baixo (meio corpo, centrado no rosto)
+    cheias = "+".join(f"between(t,{s:.2f},{s + d:.2f})" for c, s, d in zip(CENAS, ini, durs) if c["tipo"] == "cheia") or "0"
+    painel = 1920 - SPLIT
+    y = int(json.load(open(D / "cenas.json"))[0].get("rosto_y", 330)) if False else 330
+    fc = (f"[0:v]scale=1080:1920:flags=lanczos,setsar=1,split[a][b];[b]crop=1080:{painel}:0:{y}[pn];"
+          f"[a][pn]overlay=0:{SPLIT}:enable='not({cheias})'[base];[base][1:v]overlay=0:0,unsharp=5:5:0.6[v];[0:a]loudnorm=I=-14:TP=-1.5[au]")
+    (D / "video").mkdir(exist_ok=True)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(apres), "-framerate", str(FPS), "-i", str(q / "%05d.png"),
+                    "-filter_complex", fc, "-map", "[v]", "-map", "[au]", "-c:v", "libx264", "-preset", "slow", "-pix_fmt", "yuv420p",
+                    "-crf", "16", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.2f}", str(D / "video" / "final.mp4")], check=True)
+    shutil.rmtree(q); (D / "anuncio.html").unlink()
+    print("ok", round(total, 1), "s")
+
+
+if __name__ == "__main__":
+    audio() if sys.argv[2] == "audio" else video(Path(sys.argv[3]), Path(sys.argv[4]))
