@@ -31,7 +31,7 @@ PAGINA = """
   <div class="pcab">CONCORDÂNCIA VERBAL <span>Português · 1 página</span></div>
   <p class="pt">O verbo concorda com o núcleo do sujeito, <b>mesmo quando o sujeito vem depois do verbo</b>.</p>
   <p class="pt">Ter (3ª pessoa): ele <b>tem</b> · eles <b>têm</b> (com acento).</p>
-  <div class="peg"><div class="pegt">⚠ PEGADINHA DA QUADRIX</div>
+  <div class="peg" style="position:relative"><svg style="position:absolute;left:-30px;top:-34px;overflow:visible" width="740" height="230"><ellipse cx="370" cy="115" rx="372" ry="122" fill="none" stroke="#ffd23f" stroke-width="12" stroke-dasharray="2400" class="circ"/></svg><div class="pegt">⚠ PEGADINHA DA QUADRIX</div>
   “447 delas não <u>tem</u> quadras” — sujeito no plural pede <b>TÊM</b>, com acento.</div>
   <div class="ce"><div class="cet">CERTO OU ERRADO · Quadrix · CREF19/AL · 2024</div>
   Em “447 delas não tem quadras esportivas”, a forma verbal não concorda com o sujeito.
@@ -86,11 +86,17 @@ def html():
 <div class=cena style="animation:vis {DUR[1]}s linear {s[1]}s both">
  <div class=pill style="animation:pop .5s ease-out {s[1]+0.3}s both;margin-left:-330px">1 tema = 1 página</div>
  <img class=pers src="{f}" style="animation:sobe .5s ease-out {s[1]}s both">
+ <div style="position:absolute;left:453px;top:861px;width:174px;height:266px;background:#fff;border-radius:4px;padding:10px;animation:sobe .5s ease-out {s[1]}s both">
+  <div style="background:#0b0b0b;color:#ffd23f;font-weight:900;font-size:13px;padding:5px;border-radius:3px">CONCORDÂNCIA</div>
+  <div style="height:6px;background:#ddd;margin:9px 0 5px"></div><div style="height:6px;background:#ddd;width:80%;margin-bottom:9px"></div>
+  <div style="border:3px solid #e0312b;border-radius:5px;padding:5px;font-size:10px;font-weight:900;color:#e0312b">⚠ PEGADINHA</div>
+  <div style="height:6px;background:#ddd;margin:9px 0 5px"></div><div style="height:6px;background:#ddd;width:70%"></div>
+  <div style="border:2px solid #1f4fa8;border-radius:5px;margin-top:9px;height:60px"></div>
+ </div>
 </div>
 
 <div class=cena style="animation:vis {DUR[2]}s linear {s[2]}s both">
- <div style="position:absolute;top:200px;left:160px;transform-origin:50% 40%;animation:zoom {DUR[2]*0.45}s ease-in-out {s[2]+0.4}s both">{PAGINA}
- <svg style="position:absolute;left:10px;top:360px" width="760" height="300"><ellipse cx="380" cy="150" rx="370" ry="140" fill="none" stroke="#ffd23f" stroke-width="12" stroke-dasharray="2400" style="animation:circ .8s ease-out {s[2]+1.3}s both"/></svg></div>
+ <div style="position:absolute;top:200px;left:160px;transform-origin:50% 40%;animation:zoom {DUR[2]*0.45}s ease-in-out {s[2]+0.4}s both">{PAGINA.replace('class="circ"', f'style="animation:circ .8s ease-out {s[2]+1.3}s both"')}</div>
 </div>
 
 <div class=cena style="animation:vis {DUR[3]}s linear {s[3]}s both">
@@ -138,7 +144,7 @@ def render():
         f = D / "audio" / f"{i}.wav"
         if f.exists():
             ent += ["-i", str(f)]
-            filt.append(f"[{len(filt)+1}:a]adelay={int(INI[k]*1000)}|{int(INI[k]*1000)}[a{k}]")
+            d_=dur(i); filt.append(f"[{len(filt)+1}:a]afade=t=in:d=0.02,afade=t=out:st={max(d_-0.04,0):.3f}:d=0.04,adelay={int(INI[k]*1000)}|{int(INI[k]*1000)}[a{k}]")
     labels = "".join(x.split("]")[-1].join("[]") if False else f"[a{k}]" for k, i in enumerate(IDS) if (D / "audio" / f"{i}.wav").exists())
     fc = ";".join(filt) + f";{labels}amix=inputs={len(filt)}:normalize=0,loudnorm=I=-14:TP=-1.5[a]"
     (D / "video").mkdir(exist_ok=True)
