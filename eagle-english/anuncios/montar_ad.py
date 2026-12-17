@@ -70,6 +70,9 @@ CSS = """*{box-sizing:border-box;margin:0}html,body{width:1080px;height:1920px;o
 .bot{position:absolute;left:50%;margin-left:-380px;width:760px;top:910px;text-align:center;background:#ffd21f;border-radius:70px;font-weight:900;font-size:56px;padding:20px 0;box-shadow:0 10px 0 #d9a800}
 .legal{position:absolute;top:1028px;left:0;right:0;text-align:center;font-size:22px;color:#6b5a35;font-weight:700}
 .pg{position:absolute;box-shadow:0 22px 50px #0005;border-radius:10px}
+.lg{position:absolute;left:40px;right:40px;text-align:center;opacity:0;font-weight:900;font-size:62px;line-height:1.1;color:#fff;
+ -webkit-text-stroke:11px #0b0b0b;paint-order:stroke fill;text-transform:uppercase}
+@keyframes fala{0%{color:#ffd21f}100%{color:#ffd21f}}
 @keyframes brilho{from{transform:translateX(-160%) skewX(-20deg)}to{transform:translateX(260%) skewX(-20deg)}}
 @keyframes gira{to{transform:rotate(360deg)}}
 @keyframes flash{0%{opacity:.85}100%{opacity:0}}
@@ -155,7 +158,7 @@ def cena_html(c, s, d, pags):
     if tp == "broll":  # imagem cheia (cobre o apresentador), zoom lento, legenda e fonte opcionais
         b = "data:image/jpeg;base64," + base64.b64encode((D.parent / c["img"]).read_bytes()).decode()
         leg = f'{faiscas(s, 527, 1300) if re.search(r"[0-9]", c["texto"]) else ""}<div class=leg style="top:auto;bottom:520px;{a("pop", .45, .2)}">{rolar(c["texto"], s)}</div>' if c.get("texto") else ""
-        fon = f'<div class=legal style="top:auto;bottom:440px;color:#fff;text-shadow:0 2px 6px #000">{c["fonte"]}</div>' if c.get("fonte") else ""
+        fon = f'<div class=legal style="top:130px;left:60px;right:60px;font-size:26px;color:#fff;text-shadow:0 2px 8px #000">{c["fonte"]}</div>' if c.get("fonte") else ""
         return f'''<div style="position:absolute;inset:0;overflow:hidden;background:#000"><img src="{b}" style="width:1080px;height:1920px;object-fit:cover;
  animation:kb {d + 0.5:.2f}s linear {s:.2f}s both"></div>{leg}{fon}'''
     if tp == "folheia":  # páginas reais passando rápido no painel de cima
@@ -180,12 +183,56 @@ def cena_html(c, s, d, pags):
     raise ValueError(tp)
 
 
+def falas_txt():
+    return {f["id"]: f["texto"] for f in json.load(open(D / "falas.json"))["falas"]}
+
+
+def legendas(ini):
+    """Palavras do roteiro com tempo: início/fim da fala pelo Whisper, palavras distribuídas pelo nº de letras."""
+    cache = D / "audio" / "legenda.json"
+    if cache.exists():
+        lim = json.load(open(cache))
+    else:
+        import whisper
+        m = whisper.load_model("small"); lim = {}
+        for c in CENAS:
+            r = m.transcribe(str(D / "audio" / f"{c['id']}.wav"), language="pt", word_timestamps=True)
+            ws = [w for sg in r["segments"] for w in sg["words"]]
+            lim[c["id"]] = [ws[0]["start"], ws[-1]["end"]] if ws else [0, dur(D / "audio" / f"{c['id']}.wav")]
+        json.dump(lim, open(cache, "w"))
+    tx, out = falas_txt(), []
+    for c, s in zip(CENAS, ini):
+        pal = tx[c["id"]].replace("…", "").split()
+        a, b = lim[c["id"]]; tot = sum(len(w) + 2 for w in pal); t = s + a
+        for w in pal:
+            d = (b - a) * (len(w) + 2) / tot; out.append((w, t, t + d, c["tipo"])); t += d
+    return out
+
+
+def leg_html(ini, total):
+    """Legenda em blocos de até 3 palavras, palavra falada em amarelo. Fica sempre fora dos elementos da cena:
+    tela dividida -> faixa logo abaixo da divisão (topo do painel); cena cheia/b-roll -> y 1430 (acima da área da interface)."""
+    ws = legendas(ini); blocos, i = [], 0
+    while i < len(ws):
+        j = i + 1
+        while j < len(ws) and j - i < 3 and ws[j][3] == ws[i][3] and not ws[j - 1][0][-1] in ".?!:,": j += 1
+        blocos.append(ws[i:j]); i = j
+    h = ""
+    for k, bl in enumerate(blocos):
+        t0, t1 = bl[0][1], (blocos[k + 1][0][1] if k + 1 < len(blocos) else min(bl[-1][2] + 0.4, total))
+        top = 1430 if bl[0][3] in ("cheia", "broll") else 1105
+        spans = "".join(f'<span style="animation:fala {max(w[2]-w[1],0.05):.2f}s steps(1,end) {w[1]:.2f}s">{w[0]}</span> ' for w in bl)
+        h += (f'<div class=lg style="top:{top}px;animation:vis {t1 - t0:.2f}s linear {t0:.2f}s both">'
+              f'<div style="animation:pop .18s ease-out {t0:.2f}s both">{spans}</div></div>')
+    return h
+
+
 def video(apres, pags):
     ini, total = tempos()
     total = dur(apres)
     durs = [(ini[k + 1] if k + 1 < len(ini) else total) - ini[k] for k in range(len(ini))]
     corpo = "".join(f'<div class=cena style="animation:vis {d:.2f}s linear {s:.2f}s both">{cena_html(c, s, d, pags)}{f'<div class=flash style="animation:flash .22s ease-out {s:.2f}s both"></div>' if s > 0 else ''}</div>'
-                    for c, s, d in zip(CENAS, ini, durs))
+                    for c, s, d in zip(CENAS, ini, durs)) + leg_html(ini, total)
     doc = (f"<!doctype html><html><head><meta charset=utf-8><link href='https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900"
            f"&display=swap' rel=stylesheet><style>{CSS}</style></head><body>{corpo}</body></html>")
     q = D / "quadros"; shutil.rmtree(q, ignore_errors=True); q.mkdir()
