@@ -26,3 +26,10 @@ Pacote completo do Assistente Administrativo (resumos de todo o básico + comple
 ## Anúncio (rascunho)
 Gancho: "CONFEF abriu 100 vagas de Assistente Administrativo (R$ 4.240). Montei um kit grátis com o que cai."
 Lista com emoji do kit · "Grátis: toque em Saiba mais". Sem "de/por" falso, sem foto de "aprovado", sem dizer que é material oficial.
+
+## Cakto (criado 17/12/2026 via MCP) — funil pago, sem kit grátis
+- Principal: Pacote CONFEF — Assistente Administrativo · R$ 37 · produto 01ed7ad0-25cf-4dee-b368-f5bcbd4285d5 · oferta 3bx66gj · checkout https://pay.cakto.com.br/3bx66gj
+- Bump: Kit Discursiva de Atualidades — CONFEF · R$ 14,90 · produto 297e65c8-c335-441f-8b3c-b0657f0d9359 · oferta 38rc63j · bump DvpnysD
+- Upsell (configurar no painel): Simulados CONFEF — 3 provas estilo Quadrix · R$ 27 · produto 91ba765d-7e20-4a2e-95ac-d2ba3d7103a6 · oferta zmm9cio
+- Suporte: decifraedital.suporte@gmail.com (o campo supportEmail não mudou pela API: conferir no painel)
+- Entrega: área de membros cakto_v3 (subir PDFs pelo Chrome). NÃO ligar anúncio antes dos PDFs estarem na área.
