@@ -52,14 +52,14 @@ CSS = """*{box-sizing:border-box;margin:0}html,body{width:1080px;height:1920px;o
 .bola{position:absolute;border-radius:50%;background:#ffe78a}
 .leg{position:absolute;top:200px;left:50px;right:50px;text-align:center;font-weight:900;font-size:68px;line-height:1.12;color:#fff;-webkit-text-stroke:12px #0b0b0b;paint-order:stroke fill}
 .leg b{color:#ffd21f}
-.pill{position:absolute;left:50%;top:60px;transform:translateX(-50%);white-space:nowrap}
+.pill{position:absolute;left:0;right:0;top:60px;text-align:center;white-space:nowrap}
 .pill span{display:inline-block;background:#ffd21f;color:#0b0b0b;font-weight:800;font-size:54px;padding:12px 42px;border-radius:60px;box-shadow:0 8px 0 #d9a800}
 .pill.r span{background:#e2231a;color:#fff;box-shadow:0 8px 0 #9c140e}.pill.v span{background:#23a455;color:#fff;box-shadow:0 8px 0 #157a3b}
 .card{position:absolute;left:70px;right:70px;top:200px;background:#fff;border-radius:28px;border:6px solid #1d4fb8;padding:36px 40px;box-shadow:0 14px 0 #0f2f73}
 .card .f{font-size:24px;font-weight:800;color:#1d4fb8;letter-spacing:1px}.card .t{font-size:44px;font-weight:700;color:#13213d;line-height:1.3;margin-top:18px}
 .card mark{background:#ffd21f;padding:0 8px;border-radius:8px}
 .cb{display:flex;gap:40px;margin-top:30px;font-size:42px;font-weight:800}.cb span{border:4px solid #13213d;border-radius:14px;padding:6px 24px}
-.stamp{position:absolute;right:70px;top:640px;font-size:96px;font-weight:900;padding:6px 36px;border:10px solid;border-radius:22px;background:#fff}
+.stamp{position:absolute;right:70px;top:420px;font-size:96px;font-weight:900;padding:6px 36px;border:10px solid;border-radius:22px;background:#fff}
 .cont{position:absolute;left:50%;top:700px;margin-left:-110px;width:220px;height:220px;border-radius:50%;background:#0b0b0b;color:#ffd21f;font-size:150px;font-weight:900;text-align:center;line-height:220px}
 .lin{position:absolute;left:90px;right:90px;font-size:66px;font-weight:900;color:#13213d;background:#fff;border-radius:24px;padding:18px 36px;box-shadow:0 10px 0 #d9cfb6;display:flex;justify-content:space-between}
 .col{position:absolute;top:210px;width:440px;background:#fff;border-radius:28px;padding:30px;text-align:center;box-shadow:0 12px 0 #d9cfb6;font-size:44px;font-weight:800;color:#13213d;line-height:1.5}
