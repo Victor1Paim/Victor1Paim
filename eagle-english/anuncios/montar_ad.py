@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import os
 """Anúncios Edital Decifrado (UGC): apresentador HeyGen + tela dividida. Uso:
   python3 montar_ad.py <pasta_anuncio> audio      -> junta as falas em audio/voz.mp3 (pausas de cenas.json)
   python3 montar_ad.py <pasta_anuncio> video <apresentador.mp4> <pasta_paginas_png>
@@ -145,7 +146,7 @@ def video(apres, pags):
     # apresentador em tela cheia nas cenas "cheia"; nas outras, painel de baixo (meio corpo, centrado no rosto)
     cheias = "+".join(f"between(t,{s:.2f},{s + d:.2f})" for c, s, d in zip(CENAS, ini, durs) if c["tipo"] == "cheia") or "0"
     painel = 1920 - SPLIT
-    y = int(json.load(open(D / "cenas.json"))[0].get("rosto_y", 330)) if False else 330
+    y = int(os.environ.get("ROSTO_Y", "120"))
     fc = (f"[0:v]scale=1080:1920:flags=lanczos,setsar=1,split[a][b];[b]crop=1080:{painel}:0:{y}[pn];"
           f"[a][pn]overlay=0:{SPLIT}:enable='not({cheias})'[base];[base][1:v]overlay=0:0,unsharp=5:5:0.6[v];[0:a]loudnorm=I=-14:TP=-1.5[au]")
     (D / "video").mkdir(exist_ok=True)
