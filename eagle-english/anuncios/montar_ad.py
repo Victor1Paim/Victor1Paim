@@ -52,7 +52,7 @@ CSS = """*{box-sizing:border-box;margin:0}html,body{width:1080px;height:1920px;o
 .topo{position:absolute;left:0;top:0;width:1080px;height:1080px;background:#f6efdf;overflow:hidden;border-bottom:8px solid #ffd21f}
 .bola{position:absolute;border-radius:50%;background:#ffe78a}
 .leg{position:absolute;top:200px;left:50px;right:50px;text-align:center;font-weight:900;font-size:68px;line-height:1.12;color:#fff;-webkit-text-stroke:12px #0b0b0b;paint-order:stroke fill}
-.leg b{color:#ffd21f}
+.leg b{color:#ffd21f}.leg{white-space:nowrap}
 .pill{position:absolute;left:0;right:0;top:60px;text-align:center;white-space:nowrap}
 .pill span{display:inline-block;background:#ffd21f;color:#0b0b0b;font-weight:800;font-size:54px;padding:12px 42px;border-radius:60px;box-shadow:0 8px 0 #d9a800}
 .pill.r span{background:#e2231a;color:#fff;box-shadow:0 8px 0 #9c140e}.pill.v span{background:#23a455;color:#fff;box-shadow:0 8px 0 #157a3b}
@@ -64,12 +64,26 @@ CSS = """*{box-sizing:border-box;margin:0}html,body{width:1080px;height:1920px;o
 .cont{position:absolute;left:50%;top:700px;margin-left:-110px;width:220px;height:220px;border-radius:50%;background:#0b0b0b;color:#ffd21f;font-size:150px;font-weight:900;text-align:center;line-height:220px}
 .lin{position:absolute;left:90px;right:90px;font-size:66px;font-weight:900;color:#13213d;background:#fff;border-radius:24px;padding:18px 36px;box-shadow:0 10px 0 #d9cfb6;display:flex;justify-content:space-between}
 .col{position:absolute;top:210px;width:440px;background:#fff;border-radius:28px;padding:30px;text-align:center;box-shadow:0 12px 0 #d9cfb6;font-size:44px;font-weight:800;color:#13213d;line-height:1.5}
-.col .big{font-size:120px;font-weight:900;line-height:1.1;margin-top:14px}
+.col .big{white-space:nowrap;font-size:110px;font-weight:900;line-height:1.1;margin-top:14px}
 .cv{position:absolute;width:320px;height:240px;border-radius:14px;background:linear-gradient(160deg,#0f2f73,#2a6be0);color:#fff;padding:18px 20px;box-shadow:0 16px 34px #0006;border-left:16px solid #ffd21f}
 .cvt{font-size:18px;font-weight:800;color:#ffd21f;letter-spacing:2px}.cvn{font-size:38px;font-weight:900;line-height:1.05;margin-top:12px}.cvs{font-size:15px;margin-top:10px;opacity:.85}
 .bot{position:absolute;left:50%;margin-left:-380px;width:760px;top:910px;text-align:center;background:#ffd21f;border-radius:70px;font-weight:900;font-size:56px;padding:20px 0;box-shadow:0 10px 0 #d9a800}
 .legal{position:absolute;top:1028px;left:0;right:0;text-align:center;font-size:22px;color:#6b5a35;font-weight:700}
 .pg{position:absolute;box-shadow:0 22px 50px #0005;border-radius:10px}
+@keyframes brilho{from{transform:translateX(-160%) skewX(-20deg)}to{transform:translateX(260%) skewX(-20deg)}}
+@keyframes gira{to{transform:rotate(360deg)}}
+@keyframes flash{0%{opacity:.85}100%{opacity:0}}
+@keyframes faisca{0%{transform:translate(0,0) scale(0);opacity:1}60%{opacity:1}100%{transform:translate(var(--x),var(--y)) scale(1);opacity:0}}
+@keyframes rola{from{transform:translateY(0)}to{transform:translateY(var(--ate))}}
+@keyframes soco{0%{transform:scale(1)}40%{transform:scale(1.18)}100%{transform:scale(1)}}
+.shine{position:relative;overflow:hidden}.shine::after{content:"";position:absolute;top:-20%;bottom:-20%;left:0;width:35%;
+ background:linear-gradient(90deg,transparent,#fff9,transparent);animation:inherit;animation-name:none}
+.brl{position:absolute;top:-20%;bottom:-20%;left:0;width:35%;background:linear-gradient(90deg,transparent,#ffffffb0,transparent);pointer-events:none}
+.raios{position:absolute;left:50%;top:50%;width:1800px;height:1800px;margin:-900px 0 0 -900px;border-radius:50%;
+ background:repeating-conic-gradient(#ffd21f55 0 8deg,transparent 8deg 22deg);opacity:.9}
+.flash{position:absolute;inset:0;background:#fff;pointer-events:none}
+.fx{position:absolute;width:26px;height:26px;background:#ffd21f;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+.dg{display:inline-block;height:1.1em;overflow:hidden;vertical-align:bottom;line-height:1.1em}.dg span{display:block}
 """
 
 
@@ -77,12 +91,37 @@ def img(pags, n):
     return "data:image/png;base64," + base64.b64encode((pags / f"p-{n:02d}.png").read_bytes()).decode()
 
 
+import re, random
+def rolar(txt, s, t0=0.2):
+    """Dígitos viram rolos de 0-9 que giram até o número (contador estilo After Effects)."""
+    k = [0]
+    def dg(m):
+        n = int(m.group()); k[0] += 1; t = s + t0 + 0.06 * k[0]
+        tira = "".join(f"<span>{(n + 1 + i) % 10}</span>" for i in range(20))
+        return (f'<span class=dg><span style="--ate:-20.9em;animation:rola .9s cubic-bezier(.2,.7,.2,1) {t:.2f}s both">'
+                f'{tira}</span></span>')
+    return re.sub(r"[0-9]", dg, txt)
+
+def faiscas(s, cx, cy, n=14):
+    r = random.Random(int(s * 100)); out = ""
+    for i in range(n):
+        x, y = r.randint(-420, 420), r.randint(-260, 260)
+        out += f'<div class=fx style="left:{cx}px;top:{cy}px;--x:{x}px;--y:{y}px;animation:faisca .9s ease-out {s + 0.25 + r.random()*0.25:.2f}s both"></div>'
+    return out
+
+def brilho(s, atraso=0.6, dur=0.9):
+    return f'<div class=brl style="animation:brilho {dur}s ease-in-out {s + atraso:.2f}s both"></div>'
+
 def cena_html(c, s, d, pags):
     a = lambda nome, dt, extra="": f"animation:{nome} {dt}s ease-out {s + extra:.2f}s both"
     pill = lambda txt, cls="", t=0.2: f'<div class="pill {cls}" style="{a("pop", .45, t)}"><span>{txt}</span></div>'
     tp = c["tipo"]
     if tp == "cheia":
-        return f'<div class=leg style="{a("pop", .45, .1)}">{c["texto"]}</div>'
+        txt = c["texto"]
+        if re.search(r"[0-9]", txt):
+            return (f'{faiscas(s, 527, 300)}<div class=leg style="{a("pop", .45, .1)}"><div style="animation:soco .5s ease-out {s+1.2:.2f}s both;'
+                    f'text-shadow:0 0 40px #ffd21f">{rolar(txt, s)}</div></div>')
+        return f'<div class=leg style="{a("pop", .45, .1)}">{txt}</div>'
     if tp == "item":
         stamp = ""
         if c.get("gabarito"):
@@ -109,12 +148,13 @@ def cena_html(c, s, d, pags):
                      for k, (e, v, cor, t) in enumerate(c["linhas"]))
         return f'<div class=topo><div class=bola style="width:520px;height:520px;right:-160px;bottom:-200px"></div>{pill(c["pill"])}{ls}</div>'
     if tp == "compara":
-        cols = "".join(f'<div class=col style="left:{60 + k*520}px;{a("pop", .4, t)}">{txt}<div class=big style="color:{cor}">{big}</div></div>'
+        cols = "".join(f'<div class=col style="left:{60 + k*520}px;{a("pop", .4, t)}">{txt}<div class=big style="color:{cor}">{rolar(big, s, t)}</div></div>'
                        for k, (txt, big, cor, t) in enumerate(c["colunas"]))
-        return f'<div class=topo><div class=bola style="width:520px;height:520px;left:-180px;top:-160px"></div>{pill(c["pill"])}{cols}</div>'
+        fon = f'<div class=legal style="top:auto;bottom:40px;font-size:26px">{c["fonte"]}</div>' if c.get("fonte") else ""
+        return f'<div class=topo><div class=bola style="width:520px;height:520px;left:-180px;top:-160px"></div>{pill(c["pill"])}{cols}{fon}</div>'
     if tp == "broll":  # imagem cheia (cobre o apresentador), zoom lento, legenda e fonte opcionais
         b = "data:image/jpeg;base64," + base64.b64encode((D.parent / c["img"]).read_bytes()).decode()
-        leg = f'<div class=leg style="top:auto;bottom:520px;{a("pop", .45, .2)}">{c["texto"]}</div>' if c.get("texto") else ""
+        leg = f'{faiscas(s, 527, 1300) if re.search(r"[0-9]", c["texto"]) else ""}<div class=leg style="top:auto;bottom:520px;{a("pop", .45, .2)}">{rolar(c["texto"], s)}</div>' if c.get("texto") else ""
         fon = f'<div class=legal style="top:auto;bottom:440px;color:#fff;text-shadow:0 2px 6px #000">{c["fonte"]}</div>' if c.get("fonte") else ""
         return f'''<div style="position:absolute;inset:0;overflow:hidden;background:#000"><img src="{b}" style="width:1080px;height:1920px;object-fit:cover;
  animation:kb {d + 0.5:.2f}s linear {s:.2f}s both"></div>{leg}{fon}'''
@@ -123,16 +163,18 @@ def cena_html(c, s, d, pags):
         passo = max(0.35, (d - 0.3) / len(ps))
         pgs = "".join(f'<img src="{img(pags, n)}" style="position:absolute;left:90px;top:40px;width:900px;border-radius:12px;box-shadow:0 20px 40px #0005;'
                       f'transform:rotate({(-3, 2, -1, 3)[k % 4]}deg);animation:pop .25s ease-out {s + 0.1 + k*passo:.2f}s both">' for k, n in enumerate(ps))
-        return f'<div class=topo style="overflow:hidden">{pgs}{pill(c["pill"])}</div>'
+        return (f'<div class=topo style="overflow:hidden"><div class=raios style="animation:gira 12s linear {s:.2f}s both"></div>{pgs}'
+                f'<div style="position:absolute;left:90px;top:40px;width:900px;height:1000px;overflow:hidden">{brilho(s, d - 0.9)}</div>{pill(c["pill"])}</div>')
     if tp == "cta":
         capa = img(pags, 1)
         cov = "".join(
             f'<div class=cv style="left:{x}px;top:{y}px;transform:rotate({r}deg);animation:pop .45s ease-out {s+0.1+k*0.12:.2f}s both">'
-            f'<div class=cvt>PACOTE CONFEF</div><div class=cvn>{t}</div><div class=cvs>Assistente Administrativo · Quadrix</div></div>'
+            f'<div class=cvt>PACOTE CONFEF</div><div class=cvn>{t}</div><div class=cvs>Assistente Administrativo · Quadrix</div>'
+            f'<div style="position:absolute;inset:0;overflow:hidden;border-radius:14px">{brilho(s, 0.9 + k*0.15)}</div></div>'
             for k, (x, y, r, t) in enumerate([(60, 220, -9, "RACIOCÍNIO<br>LÓGICO"), (700, 220, 9, "INFORMÁTICA"),
                                               (110, 500, -4, "LEGISLAÇÃO"), (650, 500, 4, "PLANO DE<br>ESTUDOS")]))
-        return f'''<div class=topo><div class=bola style="width:900px;height:900px;left:90px;top:40px;opacity:.7"></div>
- {pill("Pacote CONFEF", "", 0)}{cov}<img class=pg src="{capa}" style="width:330px;left:375px;top:170px;animation:pop .5s ease-out {s+0.6:.2f}s both">
+        return f'''<div class=topo><div class=raios style="animation:gira 14s linear {s:.2f}s both"></div><div class=bola style="width:900px;height:900px;left:90px;top:40px;opacity:.7"></div>{faiscas(s+0.5, 540, 420, 18)}
+ {pill("Pacote CONFEF", "", 0)}{cov}<div class=pg style="width:330px;left:375px;top:170px;overflow:hidden;animation:pop .5s ease-out {s+0.6:.2f}s both"><img src="{capa}" style="width:330px;display:block">{brilho(s, 1.3)}</div>
  <div class=bot style="animation:pop .4s {s+0.9:.2f}s both, pulsa .8s ease-in-out {s+1.3:.2f}s infinite">CLIQUE EM SAIBA MAIS</div>
  <div class=legal>Material independente · sem vínculo com o CONFEF ou a Quadrix</div></div>'''
     raise ValueError(tp)
@@ -142,7 +184,7 @@ def video(apres, pags):
     ini, total = tempos()
     total = dur(apres)
     durs = [(ini[k + 1] if k + 1 < len(ini) else total) - ini[k] for k in range(len(ini))]
-    corpo = "".join(f'<div class=cena style="animation:vis {d:.2f}s linear {s:.2f}s both">{cena_html(c, s, d, pags)}</div>'
+    corpo = "".join(f'<div class=cena style="animation:vis {d:.2f}s linear {s:.2f}s both">{cena_html(c, s, d, pags)}{f'<div class=flash style="animation:flash .22s ease-out {s:.2f}s both"></div>' if s > 0 else ''}</div>'
                     for c, s, d in zip(CENAS, ini, durs))
     doc = (f"<!doctype html><html><head><meta charset=utf-8><link href='https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900"
            f"&display=swap' rel=stylesheet><style>{CSS}</style></head><body>{corpo}</body></html>")
@@ -161,7 +203,8 @@ def video(apres, pags):
     painel = 1920 - SPLIT
     y = int(os.environ.get("ROSTO_Y", "120"))
     fc = (f"[0:v]scale=1080:1920:flags=lanczos,setsar=1,split[a][b];[b]crop=1080:{painel}:0:{y}[pn];"
-          f"[a][pn]overlay=0:{SPLIT}:enable='not({cheias})'[base];[base][1:v]overlay=0:0,unsharp=5:5:0.6[v]")
+          f"color=c=0xf6efdf:s=1080x1920:r={FPS}[cv];[cv][pn]overlay=0:{SPLIT}:shortest=1[sp];"
+          f"[sp][a]overlay=0:0:enable='{cheias}'[base];[base][1:v]overlay=0:0,unsharp=5:5:0.6[v]")
     (D / "video").mkdir(exist_ok=True)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(apres), "-framerate", str(FPS), "-i", str(q / "%05d.png"), "-i", str(D / "audio" / "voz.mp3"),
                     "-filter_complex", fc, "-map", "[v]", "-map", "2:a", "-c:v", "libx264", "-preset", "slow", "-pix_fmt", "yuv420p",
