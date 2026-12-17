@@ -1,0 +1,30 @@
+[
+ {
+  "id": "g",
+  "tipo": "cheia",
+  "texto": "6 DIAS DE TRABALHO<br><b>1 DE FOLGA</b>"
+ },
+ {
+  "id": "a",
+  "tipo": "broll",
+  "img": "2026-12-17_confef-campanha/broll/quarto_noite.jpg",
+  "texto": "SALÁRIO<br><b>PARADO</b>"
+ },
+ {
+  "id": "b",
+  "tipo": "broll",
+  "img": "2026-12-17_confef-campanha/broll/escritorio.jpg",
+  "texto": "R$ 4.240 · 40H",
+  "fonte": "Edital CONFEF nº 1/2026 · cargo 200 · CLT · 40h · Brasília/DF"
+ },
+ {
+  "id": "p",
+  "tipo": "folheia",
+  "pill": "Depois do turno"
+ },
+ {
+  "id": "c",
+  "tipo": "cta",
+  "pausa": 0.8
+ }
+]
