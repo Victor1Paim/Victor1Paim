@@ -11,6 +11,7 @@ FPS = 30
 IDS = ["g", "p", "q", "m", "c"]
 PAD = 0.35
 APRES, PAGS = Path(sys.argv[1]), Path(sys.argv[2])
+CROPY = int(sys.argv[3]) if len(sys.argv) > 3 else 300
 SPLIT = 1080  # altura do painel de cima nas cenas divididas
 
 
@@ -49,7 +50,7 @@ def html():
 @keyframes pop{{0%{{transform:scale(0)}}70%{{transform:scale(1.1)}}100%{{transform:scale(1)}}}}
 @keyframes popr{{0%{{transform:scale(0) rotate(-3deg)}}70%{{transform:scale(1.1) rotate(-3deg)}}100%{{transform:scale(1) rotate(-3deg)}}}}
 @keyframes entra{{from{{transform:translate(900px,80px) rotate(14deg)}}to{{transform:rotate(-4deg)}}}}
-@keyframes zoom{{from{{transform:scale(.62)}}to{{transform:scale(1.25)}}}}
+@keyframes zoom{{from{{transform:scale(.6)}}to{{transform:scale(1.3)}}}}
 @keyframes circ{{from{{stroke-dashoffset:2600}}to{{stroke-dashoffset:0}}}}
 @keyframes voa{{from{{transform:translateY(1200px) rotate(30deg)}}}}
 @keyframes pulsa{{50%{{transform:scale(1.07)}}}}
@@ -88,12 +89,12 @@ def html():
 
 <div class=cena style="animation:vis {d[2]}s linear {s[2]}s both">
  <div class=topo><div class=bola style="width:520px;height:520px;background:#ffe78a;left:-180px;top:-160px"></div>
-  <div style="position:absolute;left:0;top:-330px;width:1080px;transform-origin:540px 820px;animation:zoom 1.4s ease-in-out {s[2]+0.2}s both">
+  <div style="position:absolute;left:0;top:62px;width:1080px;transform-origin:540px 498px;animation:zoom 1.4s ease-in-out {s[2]+0.2}s both">
    <img src="{p2}" style="width:1080px;border-radius:10px">
-   <svg style="position:absolute;left:0;top:0;overflow:visible" width=1080 height=1600><ellipse cx=530 cy=500 rx=510 ry=105 fill=none stroke="#ffd21f"
+   <svg style="position:absolute;left:0;top:0;overflow:visible" width=1080 height=1600><ellipse cx=528 cy=498 rx=520 ry=95 fill=none stroke="#ffd21f"
     stroke-width=12 stroke-dasharray=2600 style="animation:circ .8s ease-out {s[2]+1.7}s both"/></svg>
   </div>
-  <div class=pill style="margin-left:-330px;top:50px;background:#e2231a;color:#fff;box-shadow:0 8px 0 #9c140e;animation:pop .45s ease-out {s[2]+0.4}s both">⚠ pegadinha da banca</div>
+  <div class=pill style="margin-left:-330px;top:840px;background:#e2231a;color:#fff;box-shadow:0 8px 0 #9c140e;animation:pop .45s ease-out {s[2]+0.4}s both">⚠ pegadinha da banca</div>
  </div>
 </div>
 
@@ -138,7 +139,7 @@ def render():
     # apresentador: tela cheia na cena 1; depois painel de baixo (rosto recortado), com leve zoom
     painel = 1920 - SPLIT
     fc = (f"[0:v]scale=1080:1920,setsar=1,split[a][b];"
-          f"[b]crop=1080:{painel}:0:260,scale=1080:{painel}[pn];"
+          f"[b]scale=1350:2400,crop=1080:{painel}:135:{CROPY}[pn];"
           f"[a][pn]overlay=0:{SPLIT}:enable='gte(t,{t1:.2f})'[base];"
           f"[base][1:v]overlay=0:0[v];[0:a]loudnorm=I=-14:TP=-1.5[au]")
     (D / "video").mkdir(exist_ok=True)
