@@ -161,10 +161,10 @@ def video(apres, pags):
     painel = 1920 - SPLIT
     y = int(os.environ.get("ROSTO_Y", "120"))
     fc = (f"[0:v]scale=1080:1920:flags=lanczos,setsar=1,split[a][b];[b]crop=1080:{painel}:0:{y}[pn];"
-          f"[a][pn]overlay=0:{SPLIT}:enable='not({cheias})'[base];[base][1:v]overlay=0:0,unsharp=5:5:0.6[v];[0:a]loudnorm=I=-14:TP=-1.5[au]")
+          f"[a][pn]overlay=0:{SPLIT}:enable='not({cheias})'[base];[base][1:v]overlay=0:0,unsharp=5:5:0.6[v]")
     (D / "video").mkdir(exist_ok=True)
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(apres), "-framerate", str(FPS), "-i", str(q / "%05d.png"),
-                    "-filter_complex", fc, "-map", "[v]", "-map", "[au]", "-c:v", "libx264", "-preset", "slow", "-pix_fmt", "yuv420p",
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(apres), "-framerate", str(FPS), "-i", str(q / "%05d.png"), "-i", str(D / "audio" / "voz.mp3"),
+                    "-filter_complex", fc, "-map", "[v]", "-map", "2:a", "-c:v", "libx264", "-preset", "slow", "-pix_fmt", "yuv420p",
                     "-crf", "16", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.2f}", str(D / "video" / "final.mp4")], check=True)
     shutil.rmtree(q); (D / "anuncio.html").unlink()
     print("ok", round(total, 1), "s")
