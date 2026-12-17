@@ -139,7 +139,7 @@ def render():
     # apresentador: tela cheia na cena 1; depois painel de baixo (rosto recortado), com leve zoom
     painel = 1920 - SPLIT
     fc = (f"[0:v]scale=1080:1920,setsar=1,split[a][b];"
-          f"[b]scale=1350:2400,crop=1080:{painel}:135:{CROPY}[pn];"
+          f"[b]crop=1080:{painel}:0:{CROPY}[pn];"
           f"[a][pn]overlay=0:{SPLIT}:enable='gte(t,{t1:.2f})'[base];"
           f"[base][1:v]overlay=0:0[v];[0:a]loudnorm=I=-14:TP=-1.5[au]")
     (D / "video").mkdir(exist_ok=True)
