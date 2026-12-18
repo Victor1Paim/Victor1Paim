@@ -21,12 +21,12 @@ PUBLICAS = [
     "Enviado! 📩 Dá uma olhada no direct, tem a solução pra você destravar 🦅",
 ]
 VELHOS = [
-    "Oi! 🦅 O teste de 1 minuto pra descobrir onde você trava no inglês tá no link da bio 👆",
-    "Bora destravar! 💪 O link do teste rápido tá na nossa bio 👆🦅",
-    "Tá no link da bio! 👆 Faz o teste de 1 minuto e descobre onde você trava 🇺🇸",
+    "Oi! 🦅 O link pra destravar seu inglês tá na bio 👆",
+    "Bora destravar! 💪 O link do Eagle English tá na nossa bio 👆🦅",
+    "Tá no link da bio! 👆 Aula curtinha, sem decoreba e sem mensalidade 🇺🇸",
 ]
-DIRECT = ("Oi! 🦅 Que bom que você quer aprender! Faz esse teste rápido de 1 minuto e descobre onde você trava no inglês "
-          "e o jeito mais fácil pra destravar, sem decoreba e sem mensalidade 👇\n" + LINK)
+DIRECT = ("Oi! 🦅 Que bom que você quer aprender! Aqui tá o Eagle English: aulas curtinhas, frases de verdade "
+          "e a pronúncia escrita do jeito que se lê em português. Sem decoreba e sem mensalidade 👇\n" + LINK)
 
 
 def api(metodo, caminho, **params):

@@ -16,8 +16,8 @@ TOK_FILE = _meta_token.padrao()
 ESTADO = os.path.join(os.path.dirname(TOK_FILE), "stories_respondidos.json")
 LINK = "https://eagle-viagem.vercel.app/?utm_source=instagram&utm_medium=dm&utm_campaign=story"
 TEXTOS = [
-    "Oi! 🦅 Valeu por responder o story! Quer descobrir onde você trava no inglês? Faz esse teste de 1 minuto, é rapidinho 👇\n" + LINK,
-    "Oi! 🦅 Que bom te ver por aqui! Fiz um teste de 1 minuto que mostra onde você trava no inglês e o jeito mais fácil de destravar 👇\n" + LINK,
+    "Oi! 🦅 Valeu por responder o story! Aqui tá o Eagle English: aulas curtinhas e pronúncia escrita do jeito que se lê em português, sem mensalidade 👇\n" + LINK,
+    "Oi! 🦅 Que bom te ver por aqui! Quer destravar o inglês sem decoreba? Dá uma olhada no Eagle English 👇\n" + LINK,
 ]
 
 

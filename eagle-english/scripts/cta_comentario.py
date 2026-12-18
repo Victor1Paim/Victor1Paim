@@ -8,7 +8,7 @@ Uso: python3 scripts/cta_comentario.py AAAA-MM-DD <slot> [aula]  → imprime a l
 import sys
 
 LINHAS = {
-    "INGLÊS": '💬 Quer aprender inglês? Comenta "INGLÊS" aqui embaixo que eu te mando no direct o teste de 1 minuto!',
+    "INGLÊS": '💬 Quer aprender inglês? Comenta "INGLÊS" aqui embaixo que eu te mando no direct o link pra destravar!',
     "APRENDER": '💬 Quer aprender inglês do jeito fácil? Comenta "APRENDER" aqui embaixo que eu te mando no direct!',
 }
 
