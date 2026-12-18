@@ -24,3 +24,6 @@
 ## 18/12/2026 — Barra Deck: acabamento premium (checklist de página de vendas)
 - Aplicado: título do topo com máscara (linhas sobem do recorte), botões com mola + seta que recua/avança, alvos de toque 48 px, esqueleto com brilho nas fotos, zoom da foto do prato saindo do ponto do toque (fotos 640 agora publicadas), "Abrindo o WhatsApp…" no envio (abre na hora, sem atraso, para não cair no bloqueio de pop-up), pulso no total, FAQ abrindo com altura suave, categorias com encaixe e bordas esmaecidas no celular, revelar sem piscar acima da dobra + sequência de 70 ms, `utm_source` vai como "Origem" no fim da mensagem.
 - Não aplicado (não cabe em pedido sem pagamento): caixa de preço/parcelas, checkout, pixel/API de conversões. Números que contam: sem número real útil.
+
+## 18/12/2026 — Barra Deck: Réveillon prorrogado
+- Prazo das encomendas de Réveillon passou de 20/12 para **26/12 às 23h59** (pedido do cliente). Retirada continua 31/12.

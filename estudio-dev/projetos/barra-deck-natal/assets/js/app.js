@@ -2,11 +2,11 @@
   'use strict';
 
   const WHATSAPP = '5521981716022';
-  // Natal encerrado manualmente em 16/12/2026 (pedido do cliente). Réveillon segue até 20/12.
+  // Natal encerrado manualmente em 16/12/2026 (pedido do cliente). Réveillon prorrogado até 26/12 (pedido do cliente em 18/12).
   // Ocasiões: cada uma tem data de retirada e prazo próprio de encomenda (horário de Brasília)
   const OCASIOES = [
     { id: 'natal', nome: 'Natal', dia: '24/12', semana: 'quinta', prazo: new Date('2026-12-16T00:00:00-03:00'), prazoTxt: 'encerrado' },
-    { id: 'reveillon', nome: 'Réveillon', dia: '31/12', semana: 'quinta', prazo: new Date('2026-12-20T23:59:59-03:00'), prazoTxt: '20/12' },
+    { id: 'reveillon', nome: 'Réveillon', dia: '31/12', semana: 'quinta', prazo: new Date('2026-12-26T23:59:59-03:00'), prazoTxt: '26/12' },
   ];
   const aberta = (o) => Date.now() <= o.prazo.getTime();
   const DEADLINE = new Date(Math.max(...OCASIOES.map((o) => o.prazo.getTime())));
@@ -259,7 +259,7 @@
     if (document.body.classList.contains('natal-encerrado')) {
       $('.promo__eyebrow', dlg).textContent = 'Aviso importante';
       $('#promo-title', dlg).textContent = 'Encomendas de Natal encerradas';
-      $('.promo__text', dlg).innerHTML = 'Obrigado pelo carinho! As encomendas para o <strong>Natal</strong> já estão encerradas. Os pedidos de <strong>Réveillon</strong> (retirada em 31/12) seguem abertos <strong>até 20/12</strong>.';
+      $('.promo__text', dlg).innerHTML = 'Obrigado pelo carinho! As encomendas para o <strong>Natal</strong> já estão encerradas. Os pedidos de <strong>Réveillon</strong> (retirada em 31/12) seguem abertos <strong>até 26/12</strong>.';
       const go = $('[data-promo-go]', dlg);
       if (go) go.firstChild.textContent = 'Pedir para o Réveillon ';
     }
