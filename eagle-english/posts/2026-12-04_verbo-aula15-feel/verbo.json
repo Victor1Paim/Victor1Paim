@@ -1,0 +1,234 @@
+{
+ "aula": 15,
+ "verbo": "FEEL",
+ "significado": "SENTIR",
+ "fundo_inicio": 33,
+ "pronuncias": {
+  "FEEL": "fíl",
+  "FELT": "félt",
+  "I feel good.": "ái fíl gúd",
+  "How do you feel?": "ráu du iú fíl?",
+  "I felt sick.": "ái félt sík"
+ },
+ "passos": [
+  {
+   "pt": "pt1",
+   "caixas": [
+    [
+     "1 verbo por dia",
+     "am",
+     "min"
+    ],
+    [
+     "100 dias seguidos",
+     "vm"
+    ]
+   ],
+   "bloco": 1
+  },
+  {
+   "pt": "pt2",
+   "bloco": 1
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "FEEL",
+     "am",
+     "g"
+    ],
+    [
+     "fíl",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt3",
+   "caixas": [
+    [
+     "FEEL",
+     "am",
+     "g"
+    ],
+    [
+     "fíl",
+     "pr"
+    ],
+    [
+     "SENTIR",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "FEEL",
+     "am",
+     "g"
+    ],
+    [
+     "fíl",
+     "pr"
+    ],
+    [
+     "SENTIR",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt4",
+   "bloco": 1
+  },
+  {
+   "pt": "pt5",
+   "caixas": [
+    [
+     "Eu me sinto bem",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en2",
+   "vezes": 2,
+   "caixas": [
+    [
+     "I feel good.",
+     "am"
+    ],
+    [
+     "ái fíl gúd",
+     "pr"
+    ],
+    [
+     "Eu me sinto bem",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt6",
+   "bloco": 1
+  },
+  {
+   "pt": "pt7",
+   "caixas": [
+    [
+     "Como você se sente?",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en3",
+   "vezes": 2,
+   "caixas": [
+    [
+     "How do you feel?",
+     "am"
+    ],
+    [
+     "ráu du iú fíl?",
+     "pr"
+    ],
+    [
+     "Como você se sente?",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt8",
+   "bloco": 1
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "FELT",
+     "am",
+     "g"
+    ],
+    [
+     "félt",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt9",
+   "caixas": [
+    [
+     "FELT",
+     "am",
+     "g"
+    ],
+    [
+     "félt",
+     "pr"
+    ],
+    [
+     "PASSADO DE FEEL",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "FELT",
+     "am",
+     "g"
+    ],
+    [
+     "félt",
+     "pr"
+    ],
+    [
+     "PASSADO DE FEEL",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt10",
+   "bloco": 1
+  },
+  {
+   "en": "en5",
+   "vezes": 2,
+   "caixas": [
+    [
+     "I felt sick.",
+     "am"
+    ],
+    [
+     "ái félt sík",
+     "pr"
+    ],
+    [
+     "Eu passei mal.",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt11",
+   "fim": "SEGUE ✅\nE COMENTA\n“APRENDER”",
+   "bloco": 1
+  }
+ ]
+}

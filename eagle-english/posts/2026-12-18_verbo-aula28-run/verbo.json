@@ -1,0 +1,243 @@
+{
+  "aula": 28,
+  "verbo": "RUN",
+  "significado": "CORRER",
+  "fundo_inicio": 23,
+  "pronuncias": {
+    "RUN": "rân",
+    "RAN": "rén",
+    "I run in the park.": "ái rân în dhê párk",
+    "Don't run!": "dôunt rân",
+    "I ran home.": "ái rén hôum"
+  },
+  "passos": [
+    {
+      "pt": "gancho",
+      "caixas": [
+        [
+          "VOCÊ SABE? 🤔",
+          "vm"
+        ],
+        [
+          "Diz em inglês: “Eu corri pra casa”",
+          "br"
+        ]
+      ],
+      "bloco": 1
+    },
+    {
+      "pt": "pt2",
+      "bloco": 1
+    },
+    {
+      "en": "en1",
+      "caixas": [
+        [
+          "RUN",
+          "am",
+          "g"
+        ],
+        [
+          "rân",
+          "pr"
+        ]
+      ],
+      "pausa": 0.3
+    },
+    {
+      "pt": "pt3",
+      "caixas": [
+        [
+          "RUN",
+          "am",
+          "g"
+        ],
+        [
+          "rân",
+          "pr"
+        ],
+        [
+          "CORRER",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en1",
+      "caixas": [
+        [
+          "RUN",
+          "am",
+          "g"
+        ],
+        [
+          "rân",
+          "pr"
+        ],
+        [
+          "CORRER",
+          "br"
+        ]
+      ],
+      "pausa": 1.3
+    },
+    {
+      "pt": "pt4",
+      "bloco": 1
+    },
+    {
+      "pt": "pt5",
+      "caixas": [
+        [
+          "Eu corro no parque",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en2",
+      "vezes": 2,
+      "caixas": [
+        [
+          "I run in the park.",
+          "am"
+        ],
+        [
+          "ái rân în dhê párk",
+          "pr"
+        ],
+        [
+          "Eu corro no parque",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt6",
+      "bloco": 1
+    },
+    {
+      "pt": "pt7",
+      "caixas": [
+        [
+          "Não corre!",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en3",
+      "vezes": 2,
+      "caixas": [
+        [
+          "Don't run!",
+          "am"
+        ],
+        [
+          "dôunt rân",
+          "pr"
+        ],
+        [
+          "Não corre!",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt8",
+      "bloco": 1
+    },
+    {
+      "en": "en4",
+      "caixas": [
+        [
+          "RAN",
+          "am",
+          "g"
+        ],
+        [
+          "rén",
+          "pr"
+        ]
+      ],
+      "pausa": 0.3
+    },
+    {
+      "pt": "pt9",
+      "caixas": [
+        [
+          "RAN",
+          "am",
+          "g"
+        ],
+        [
+          "rén",
+          "pr"
+        ],
+        [
+          "PASSADO DE RUN",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en4",
+      "caixas": [
+        [
+          "RAN",
+          "am",
+          "g"
+        ],
+        [
+          "rén",
+          "pr"
+        ],
+        [
+          "PASSADO DE RUN",
+          "br"
+        ]
+      ],
+      "pausa": 1.3
+    },
+    {
+      "pt": "pt10",
+      "bloco": 1,
+      "caixas": [
+        [
+          "Lembra da pergunta?",
+          "vm"
+        ],
+        [
+          "“Eu corri pra casa” em inglês é…",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en5",
+      "vezes": 2,
+      "caixas": [
+        [
+          "I ran home.",
+          "am"
+        ],
+        [
+          "ái rén hôum",
+          "pr"
+        ],
+        [
+          "Eu corri pra casa.",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt11",
+      "fim": "COMENTA\n“APRENDER” 👇",
+      "bloco": 1
+    }
+  ]
+}

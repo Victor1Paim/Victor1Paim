@@ -1,0 +1,44 @@
+{
+ "clipe": "brutos/serie01.mp4",
+ "crop": "532:318:93:324",
+ "lento": 0.65,
+ "titulo": [
+  "Fale como nativo ⚡",
+  "(inglês com séries)"
+ ],
+ "falas": [
+  {
+   "ini": 1.7,
+   "fim": 2.5,
+   "en": "What's the matter?",
+   "pron": "uáts dhâ mérâr?",
+   "pt": "O que foi?",
+   "foco": 0.3
+  },
+  {
+   "ini": 2.85,
+   "fim": 3.55,
+   "en": "You look depressed.",
+   "pron": "iú lúk diprést",
+   "pt": "Você parece pra baixo.",
+   "foco": 0.3
+  },
+  {
+   "ini": 4.0,
+   "fim": 8.3,
+   "en": "I waited in line all day yesterday... they sold out.",
+   "pron": "ái uêirid in láin ól dêi iéstârdei... dhêi sôld áut",
+   "pt": "Fiquei na fila o dia todo ontem... e esgotou!",
+   "vez": false
+  },
+  {
+   "ini": 8.9,
+   "fim": 10.65,
+   "en": "No problem. I got tickets.",
+   "pron": "nôu próblem. ái gót tíkets",
+   "pt": "Sem problema. Eu tenho ingressos.",
+   "foco": 0.3
+  }
+ ],
+ "cta": "Já fez cursinho e não aprendeu? Aqui é do jeito fácil."
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&display=swap">
+<!-- LOUSA (16/12): quadro negro com giz animado. window.render({k, p}): elementos 0..k-1 inteiros, elemento k revelado em p (0..1). -->
+<style>
+*{margin:0;padding:0} html,body{width:1080px;height:1920px;overflow:hidden;background:#3b2414}
+#q{position:absolute;left:40px;top:40px;width:1000px;height:1840px;border-radius:14px;
+ background:radial-gradient(ellipse at 40% 35%,#2f4a3c 0%,#22382d 55%,#182a21 100%);box-shadow:inset 0 0 120px #000a, 0 0 0 18px #6b4426, 0 0 0 26px #4a2d17}
+#ap{position:absolute;inset:0;opacity:.18;background:
+ radial-gradient(ellipse 260px 90px at 25% 70%,#fff3 0,transparent 70%),radial-gradient(ellipse 300px 70px at 70% 20%,#fff2 0,transparent 70%),
+ radial-gradient(ellipse 200px 60px at 60% 85%,#fff2 0,transparent 70%)}
+svg{position:absolute;inset:0}
+text{font-family:Caveat,cursive;font-weight:700}
+</style></head><body>
+<div id="q"><div id="ap"></div></div>
+<svg id="s" width="1080" height="1920"><defs>
+<filter id="giz" x="-5%" y="-5%" width="110%" height="110%">
+ <feTurbulence type="fractalNoise" baseFrequency="1.3" numOctaves="2" seed="7" result="n"/>
+ <feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G" result="d"/>
+ <feTurbulence type="fractalNoise" baseFrequency="2.2" numOctaves="1" seed="2" result="n2"/>
+ <feColorMatrix in="n2" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.7" result="m"/>
+ <feComposite in="d" in2="m" operator="in"/></filter></defs>
+<g id="g" filter="url(#giz)"></g></svg>
+<script>
+const NS="http://www.w3.org/2000/svg", COR={b:"#f4f1e8",a:"#ffe36b",r:"#ff8fb1",z:"#8fd3ff",v:"#9bf28f"};
+const esc=s=>String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+function el(e,p,i){
+  const c=COR[e.c||"b"]||e.c;
+  if(e.t==="texto"){
+    const id="cl"+i, len=String(e.txt).length*(e.s||80)*0.5+40, x0=(e.anc==='middle'?e.x-len/2:e.x-20);
+    return `<clipPath id="${id}"><rect x="${x0}" y="0" width="${len*p}" height="1920"/></clipPath>
+    <text x="${e.x}" y="${e.y}" font-size="${e.s||80}" fill="${c}" text-anchor="${e.anc||'start'}" clip-path="url(#${id})">${esc(e.txt)}</text>`;}
+  const L=e.L||1400, da=`stroke-dasharray="${L}" stroke-dashoffset="${L*(1-p)}"`, st=`fill="none" stroke="${c}" stroke-width="${e.w||8}" stroke-linecap="round" ${da}`;
+  if(e.t==="circulo") return `<ellipse cx="${e.x}" cy="${e.y}" rx="${e.rx}" ry="${e.ry}" ${st} transform="rotate(-4 ${e.x} ${e.y})"/>`;
+  if(e.t==="linha") return `<path d="M${e.x1} ${e.y1} Q${(e.x1+e.x2)/2} ${(e.y1+e.y2)/2+(e.curva||0)} ${e.x2} ${e.y2}" ${st}/>`;
+  if(e.t==="seta"){const a=Math.atan2(e.y2-e.y1,e.x2-e.x1),h=28;
+    const cab=p>0.95?`<path d="M${e.x2-h*Math.cos(a-0.5)} ${e.y2-h*Math.sin(a-0.5)} L${e.x2} ${e.y2} L${e.x2-h*Math.cos(a+0.5)} ${e.y2-h*Math.sin(a+0.5)}" fill="none" stroke="${c}" stroke-width="${e.w||8}" stroke-linecap="round"/>`:"";
+    return `<path d="M${e.x1} ${e.y1} L${e.x2} ${e.y2}" ${st}/>`+cab;}
+  return "";}
+window.render=st=>{const D=window.DADOS;let h="";
+  D.elementos.forEach((e,i)=>{ if(i<st.k) h+=el(e,1,i); else if(i===st.k) h+=el(e,st.p,i);});
+  document.getElementById("g").innerHTML=h;};
+document.fonts.load('80px Caveat').then(()=>{window.fontesOk=true;});
+</script></body></html>

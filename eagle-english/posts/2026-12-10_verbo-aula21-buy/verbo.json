@@ -1,0 +1,243 @@
+{
+  "aula": 21,
+  "verbo": "BUY",
+  "significado": "COMPRAR",
+  "fundo_inicio": 43,
+  "pronuncias": {
+    "BUY": "bái",
+    "BOUGHT": "bót",
+    "I buy bread every day.": "ái bái bréd évri dêi",
+    "Let's buy it!": "léts bái it",
+    "I bought a new phone.": "ái bót a niú fôun"
+  },
+  "passos": [
+    {
+      "pt": "gancho",
+      "caixas": [
+        [
+          "PARA! ✋",
+          "vm"
+        ],
+        [
+          "Diz em inglês: “Comprei um celular novo”",
+          "br"
+        ]
+      ],
+      "bloco": 1
+    },
+    {
+      "pt": "pt2",
+      "bloco": 1
+    },
+    {
+      "en": "en1",
+      "caixas": [
+        [
+          "BUY",
+          "am",
+          "g"
+        ],
+        [
+          "bái",
+          "pr"
+        ]
+      ],
+      "pausa": 0.3
+    },
+    {
+      "pt": "pt3",
+      "caixas": [
+        [
+          "BUY",
+          "am",
+          "g"
+        ],
+        [
+          "bái",
+          "pr"
+        ],
+        [
+          "COMPRAR",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en1",
+      "caixas": [
+        [
+          "BUY",
+          "am",
+          "g"
+        ],
+        [
+          "bái",
+          "pr"
+        ],
+        [
+          "COMPRAR",
+          "br"
+        ]
+      ],
+      "pausa": 1.3
+    },
+    {
+      "pt": "pt4",
+      "bloco": 1
+    },
+    {
+      "pt": "pt5",
+      "caixas": [
+        [
+          "Compro pão todo dia",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en2",
+      "vezes": 2,
+      "caixas": [
+        [
+          "I buy bread every day.",
+          "am"
+        ],
+        [
+          "ái bái bréd évri dêi",
+          "pr"
+        ],
+        [
+          "Compro pão todo dia",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt6",
+      "bloco": 1
+    },
+    {
+      "pt": "pt7",
+      "caixas": [
+        [
+          "Vamos comprar!",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en3",
+      "vezes": 2,
+      "caixas": [
+        [
+          "Let's buy it!",
+          "am"
+        ],
+        [
+          "léts bái it",
+          "pr"
+        ],
+        [
+          "Vamos comprar!",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt8",
+      "bloco": 1
+    },
+    {
+      "en": "en4",
+      "caixas": [
+        [
+          "BOUGHT",
+          "am",
+          "g"
+        ],
+        [
+          "bót",
+          "pr"
+        ]
+      ],
+      "pausa": 0.3
+    },
+    {
+      "pt": "pt9",
+      "caixas": [
+        [
+          "BOUGHT",
+          "am",
+          "g"
+        ],
+        [
+          "bót",
+          "pr"
+        ],
+        [
+          "PASSADO DE BUY",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en4",
+      "caixas": [
+        [
+          "BOUGHT",
+          "am",
+          "g"
+        ],
+        [
+          "bót",
+          "pr"
+        ],
+        [
+          "PASSADO DE BUY",
+          "br"
+        ]
+      ],
+      "pausa": 1.3
+    },
+    {
+      "pt": "pt10",
+      "bloco": 1,
+      "caixas": [
+        [
+          "Lembra da pergunta?",
+          "vm"
+        ],
+        [
+          "“Comprei um celular novo” em inglês é…",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en5",
+      "vezes": 2,
+      "caixas": [
+        [
+          "I bought a new phone.",
+          "am"
+        ],
+        [
+          "ái bót a niú fôun",
+          "pr"
+        ],
+        [
+          "Comprei um celular novo.",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt11",
+      "fim": "COMENTA\n“APRENDER” 👇",
+      "bloco": 1
+    }
+  ]
+}

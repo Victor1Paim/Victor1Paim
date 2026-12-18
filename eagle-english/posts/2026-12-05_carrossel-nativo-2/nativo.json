@@ -1,0 +1,14 @@
+{"capa": {"sub": "Mesma ideia, jeito de nativo 🇺🇸", "prop": "🇺🇸"},
+ "pares": [
+  {"ini": {"en": "Let's go now.", "pron": "léts gôu náu", "pt": "Vamos agora.", "pose": "neutro", "prop": "🚶"},
+   "nat": {"en": "Let's hit the road!", "pron": "léts rít dâ rôud!", "pt": "Pé na estrada!", "pose": "feliz", "prop": "🚗"}},
+  {"ini": {"en": "It's very expensive.", "pron": "its véri ekspénsiv", "pt": "É muito caro.", "pose": "triste", "prop": "💰"},
+   "nat": {"en": "That's a rip-off!", "pron": "dhéts a ríp óf!", "pt": "Que roubo!", "pose": "pensando", "prop": "💸"}},
+  {"ini": {"en": "I'm very busy.", "pron": "áim véri bízi", "pt": "Tô muito ocupado.", "pose": "neutro", "prop": "📋"},
+   "nat": {"en": "I'm swamped!", "pron": "áim suómpt!", "pt": "Tô atolado!", "pose": "triste", "prop": "📚"}},
+  {"ini": {"en": "Wait a moment.", "pron": "uêit a môument", "pt": "Espera um momento.", "pose": "neutro", "prop": "⏳"},
+   "nat": {"en": "Just a sec!", "pron": "djâst a sék!", "pt": "Só um segundinho!", "pose": "confiante", "prop": "⏱️"}},
+  {"ini": {"en": "I'm going to sleep.", "pron": "áim gôuin tu slíp", "pt": "Vou dormir.", "pose": "neutro", "prop": "🌙"},
+   "nat": {"en": "I'm gonna crash.", "pron": "áim gâna krésh", "pt": "Vou capotar!", "pose": "triste", "prop": "🛌"}}
+ ],
+ "cta": {"perfil": "img/perfil.jpg", "fundo": "#0c0f14", "texto": "Inglês do jeito fácil, sem decoreba: aula curtinha e pronúncia escrita 🇺🇸 Link no perfil!"}}

@@ -1,0 +1,22 @@
+{
+ "aula": 0,
+ "selo": "PARES MÍNIMOS",
+ "verbo": "THREE × TREE",
+ "significado": "",
+ "fundo_inicio": 27,
+ "capa": [["THREE 🔢 × TREE 🌳", "am", "min"], ["thrí × trí", "pr"], ["Seu ouvido acerta? 👂", "vm"]],
+ "passos": [
+  {"pt": "gancho", "caixas": [["THREE 🔢 × TREE 🌳", "am", "min"], ["Três ou árvore?", "br"], ["Seu ouvido acerta? 👂", "vm"]], "bloco": 1},
+  {"en": "e1", "vezes": 2, "caixas": [["Three", "am", "g"], ["thrí", "pr"], ["três 🔢", "br"]], "pausa": 0.4},
+  {"pt": "p2", "caixas": [["Three", "am", "g"], ["thrí", "pr"], ["👅 língua entre os dentes", "br"]]},
+  {"en": "e2", "vezes": 2, "caixas": [["Tree", "am", "g"], ["trí", "pr"], ["árvore 🌳", "br"]], "pausa": 0.4},
+  {"pt": "p3", "caixas": [["Tree", "am", "g"], ["trí", "pr"], ["🚫 língua longe dos dentes", "br"]]},
+  {"pt": "p4", "caixas": [["TESTE 👂", "vm"], ["three ou tree?", "br"]], "bloco": 1},
+  {"en": "e2", "caixas": [["1️⃣ ???", "am", "g"], ["three ou tree?", "br"]], "pausa": 1.6},
+  {"en": "e1", "caixas": [["2️⃣ ???", "am", "g"], ["three ou tree?", "br"]], "pausa": 1.6},
+  {"en": "e3", "caixas": [["3️⃣ ???", "am", "g"], ["e essa? 🤔", "br"]], "pausa": 1.8},
+  {"pt": "p5", "caixas": [["1️⃣ tree · 2️⃣ three", "am", "min"], ["3️⃣ three trees 🌳🌳🌳", "am", "min"], ["thrí trís = três árvores", "pr"]]},
+  {"en": "e3", "caixas": [["Three trees", "am", "g"], ["thrí trís", "pr"], ["três árvores", "br"]], "pausa": 0.4},
+  {"pt": "p6", "fim": "COMENTA\nACERTEI ✅\nou ERREI ❌ 👇", "bloco": 1}
+ ]
+}

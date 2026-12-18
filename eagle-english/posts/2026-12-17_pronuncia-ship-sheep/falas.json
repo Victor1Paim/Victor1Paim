@@ -1,0 +1,68 @@
+{
+ "vozes": {
+  "pt": "Achird",
+  "en": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Ship ou sheep? Uma vogal muda o navio pra ovelha!"
+  },
+  {
+   "id": "p1",
+   "lingua": "pt",
+   "texto": "Com o i curtinho e rápido, é navio:"
+  },
+  {
+   "id": "e1",
+   "lingua": "en",
+   "texto": "Ship.",
+   "modelo": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "id": "p2",
+   "lingua": "pt",
+   "texto": "Esticando o som, vira ovelha:"
+  },
+  {
+   "id": "e2",
+   "lingua": "en",
+   "texto": "Sheep.",
+   "modelo": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "id": "p3",
+   "lingua": "pt",
+   "texto": "Agora escuta os dois, um atrás do outro:"
+  },
+  {
+   "id": "e3",
+   "lingua": "en",
+   "texto": "Ship..... Sheep.",
+   "modelo": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "id": "p4",
+   "lingua": "pt",
+   "texto": "O mesmo truque vale pra estes dois:"
+  },
+  {
+   "id": "e4",
+   "lingua": "en",
+   "texto": "It..... Eat.",
+   "modelo": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "id": "r",
+   "lingua": "pt",
+   "texto": "Resumindo: i curto, navio. I longo, ovelha. Treina em voz alta!"
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Comenta qual dos dois você acha mais difícil. E salva pra treinar depois!"
+  }
+ ]
+}

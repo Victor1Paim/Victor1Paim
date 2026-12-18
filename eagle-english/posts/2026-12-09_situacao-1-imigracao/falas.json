@@ -1,0 +1,16 @@
+{
+ "vozes": {"pt": "Achird", "en": "Achird"},
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {"id": "gancho", "lingua": "pt", "tipo_gancho": "problema", "texto": "Chegou na imigração e o agente pergunta isso. Você saberia responder?"},
+  {"id": "e1", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "What's the purpose of your trip?"},
+  {"id": "p2", "lingua": "pt", "texto": "Ele quer saber o motivo da viagem. Responde assim:"},
+  {"id": "e2", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "I'm here on vacation."},
+  {"id": "p3", "lingua": "pt", "texto": "Estou aqui de férias. Se ele perguntar quanto tempo, você diz:"},
+  {"id": "e3", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "I'll stay for ten days."},
+  {"id": "p4", "lingua": "pt", "texto": "Vou ficar dez dias. E pra dizer onde você vai ficar:"},
+  {"id": "e4", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "I'm staying at a hotel."},
+  {"id": "p5", "lingua": "pt", "texto": "Vou ficar num hotel. Agora a resposta completa, do começo ao fim:"},
+  {"id": "p6", "lingua": "pt", "texto": "Comenta viagem, que eu te mando essas frases no direct!"}
+ ]
+}

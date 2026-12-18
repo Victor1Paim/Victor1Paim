@@ -1,0 +1,64 @@
+{
+ "selo": "@eagle.english.br",
+ "fundo_video": "maldivas",
+ "fundo_inicio": 38,
+ "contagem": 1.5,
+ "capa": "Como se diz\nno restaurante? 🍽️",
+ "itens": [
+  {
+   "en": "No ice, please.",
+   "pt": "sem gelo, por favor",
+   "q": "qn1",
+   "r": "rn1"
+  },
+  {
+   "en": "Just water.",
+   "pt": "só água",
+   "q": "qn2",
+   "r": "rn2"
+  },
+  {
+   "en": "No onions, please.",
+   "pt": "sem cebola, por favor",
+   "q": "q4",
+   "r": "r4"
+  },
+  {
+   "en": "This is delicious!",
+   "pt": "isso está delicioso",
+   "q": "q5",
+   "r": "r5"
+  },
+  {
+   "en": "It's too spicy.",
+   "pt": "está muito apimentado",
+   "q": "q7",
+   "r": "r7"
+  },
+  {
+   "en": "More bread, please.",
+   "pt": "mais pão, por favor",
+   "q": "qn3",
+   "r": "rn3"
+  },
+  {
+   "en": "No sugar, please.",
+   "pt": "sem açúcar, por favor",
+   "q": "qn4",
+   "r": "rn4"
+  },
+  {
+   "en": "Can I pay by card?",
+   "pt": "posso pagar no cartão",
+   "q": "q12",
+   "r": "r12"
+  }
+ ],
+ "reganchos": {
+  "3": "rg1",
+  "6": "rg2"
+ },
+ "capa_sub": "8 frases pro restaurante",
+ "cta": "cta",
+ "respiro": 0.2
+}

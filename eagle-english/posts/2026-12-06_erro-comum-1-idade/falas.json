@@ -1,0 +1,13 @@
+{
+ "vozes": {"pt": "Achird", "en": "Achird"},
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {"id": "p1", "lingua": "pt", "texto": "Você fala assim?"},
+  {"id": "e1", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "I have thirty years."},
+  {"id": "p2", "lingua": "pt", "texto": "Cuidado! Pro americano, isso soa como: eu possuo trinta anos. Guardados onde?"},
+  {"id": "p3", "lingua": "pt", "texto": "Em inglês, a idade vem com o verbo ser. O certo é:"},
+  {"id": "e2", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "I'm thirty years old."},
+  {"id": "p4", "lingua": "pt", "texto": "Eu tenho trinta anos. Agora repete comigo:"},
+  {"id": "p5", "lingua": "pt", "texto": "Sua vez: quantos anos você tem? Comenta aqui em inglês, com a sua idade no meio."}
+ ]
+}

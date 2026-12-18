@@ -1,0 +1,243 @@
+{
+  "aula": 22,
+  "verbo": "EAT",
+  "significado": "COMER",
+  "fundo_inicio": 3,
+  "pronuncias": {
+    "EAT": "ít",
+    "ATE": "êit",
+    "I eat rice and beans.": "ái ít ráis énd bíns",
+    "Eat with us!": "ít uíth âs",
+    "I already ate.": "ái ólrédi êit"
+  },
+  "passos": [
+    {
+      "pt": "gancho",
+      "caixas": [
+        [
+          "PARA! ✋",
+          "vm"
+        ],
+        [
+          "Diz em inglês: “Eu já comi”",
+          "br"
+        ]
+      ],
+      "bloco": 1
+    },
+    {
+      "pt": "pt2",
+      "bloco": 1
+    },
+    {
+      "en": "en1",
+      "caixas": [
+        [
+          "EAT",
+          "am",
+          "g"
+        ],
+        [
+          "ít",
+          "pr"
+        ]
+      ],
+      "pausa": 0.3
+    },
+    {
+      "pt": "pt3",
+      "caixas": [
+        [
+          "EAT",
+          "am",
+          "g"
+        ],
+        [
+          "ít",
+          "pr"
+        ],
+        [
+          "COMER",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en1",
+      "caixas": [
+        [
+          "EAT",
+          "am",
+          "g"
+        ],
+        [
+          "ít",
+          "pr"
+        ],
+        [
+          "COMER",
+          "br"
+        ]
+      ],
+      "pausa": 1.3
+    },
+    {
+      "pt": "pt4",
+      "bloco": 1
+    },
+    {
+      "pt": "pt5",
+      "caixas": [
+        [
+          "Eu como arroz e feijão",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en2",
+      "vezes": 2,
+      "caixas": [
+        [
+          "I eat rice and beans.",
+          "am"
+        ],
+        [
+          "ái ít ráis énd bíns",
+          "pr"
+        ],
+        [
+          "Eu como arroz e feijão",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt6",
+      "bloco": 1
+    },
+    {
+      "pt": "pt7",
+      "caixas": [
+        [
+          "Come com a gente!",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en3",
+      "vezes": 2,
+      "caixas": [
+        [
+          "Eat with us!",
+          "am"
+        ],
+        [
+          "ít uíth âs",
+          "pr"
+        ],
+        [
+          "Come com a gente!",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt8",
+      "bloco": 1
+    },
+    {
+      "en": "en4",
+      "caixas": [
+        [
+          "ATE",
+          "am",
+          "g"
+        ],
+        [
+          "êit",
+          "pr"
+        ]
+      ],
+      "pausa": 0.3
+    },
+    {
+      "pt": "pt9",
+      "caixas": [
+        [
+          "ATE",
+          "am",
+          "g"
+        ],
+        [
+          "êit",
+          "pr"
+        ],
+        [
+          "PASSADO DE EAT",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en4",
+      "caixas": [
+        [
+          "ATE",
+          "am",
+          "g"
+        ],
+        [
+          "êit",
+          "pr"
+        ],
+        [
+          "PASSADO DE EAT",
+          "br"
+        ]
+      ],
+      "pausa": 1.3
+    },
+    {
+      "pt": "pt10",
+      "bloco": 1,
+      "caixas": [
+        [
+          "Lembra da pergunta?",
+          "vm"
+        ],
+        [
+          "“Eu já comi” em inglês é…",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en5",
+      "vezes": 2,
+      "caixas": [
+        [
+          "I already ate.",
+          "am"
+        ],
+        [
+          "ái ólrédi êit",
+          "pr"
+        ],
+        [
+          "Eu já comi.",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt11",
+      "fim": "COMENTA\n“APRENDER” 👇",
+      "bloco": 1
+    }
+  ]
+}
