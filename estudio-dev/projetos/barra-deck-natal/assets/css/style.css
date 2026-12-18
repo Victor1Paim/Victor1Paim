@@ -197,7 +197,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   align-items: center; column-gap: 14px; row-gap: 8px; padding: 18px 4px; border-bottom: 1px solid var(--line);
   transition: background-color .3s var(--ease);
 }
-.item__ph { grid-area: ph; width: 88px; height: 88px; border-radius: 16px; object-fit: cover; box-shadow: 0 8px 18px -10px rgba(42, 20, 9, .45); background: var(--sand); }
+.item__ph { width: 88px; height: 88px; border-radius: 16px; object-fit: cover; box-shadow: 0 8px 18px -10px rgba(42, 20, 9, .45); background: var(--sand); }
 @media (max-width: 560px) { .item__ph { width: 76px; height: 76px; border-radius: 14px; } }
 .item__txt { grid-area: txt; min-width: 0; }
 .item__name { font: 600 22px/1.15 var(--serif); color: var(--brown); }
@@ -458,3 +458,87 @@ body, .band, .footer, .closing, .faq, .steps__list li, .delivery__card, .drawer,
   .aviso-natal__btn { width: 100%; }
 }
 .hero__facts .fl--off { color: var(--muted); font-style: italic; }
+
+/* ================= Acabamento premium (checklist) ================= */
+/* título do topo: cada linha sobe de dentro de um recorte */
+.hero h1 .ln { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
+.hero h1 .ln > * { display: inline-block; }
+
+/* botões com mola: crescem no hover, encolhem no clique, a seta recua antes de avançar */
+.btn, .add, .icon-btn, .stepper button {
+  transition: background-color .25s var(--ease), color .25s var(--ease), border-color .25s var(--ease), box-shadow .25s var(--ease), transform .45s cubic-bezier(.34, 1.56, .64, 1);
+}
+.btn:hover, .add:hover { transform: scale(1.03); }
+.btn:active, .add:active, .icon-btn:active { transform: scale(.96); transition-duration: .12s; }
+.stepper button:active { transform: scale(.85); }
+.btn--primary:hover, .btn--whats:hover { transform: translateY(-1px) scale(1.03); }
+.btn--primary:active, .btn--whats:active { transform: scale(.96); }
+.btn--link:hover { transform: none; }
+.btn .seta { flex: none; transition: transform .45s cubic-bezier(.34, 1.56, .64, 1); }
+.btn:hover .seta { animation: seta .55s cubic-bezier(.34, 1.56, .64, 1) forwards; }
+@keyframes seta { 0% { transform: none; } 35% { transform: translateX(-4px); } 100% { transform: translateX(4px); } }
+
+/* alvos de toque de pelo menos 48 px */
+.btn--ghost, .add { min-height: 48px; }
+.stepper { height: 48px; }
+.stepper button { width: 48px; height: 48px; }
+
+/* esqueleto: brilho no lugar da foto enquanto ela carrega */
+img.sk { background: linear-gradient(100deg, var(--sand) 30%, #FBF0E6 50%, var(--sand) 70%) 0 0 / 300% 100%; animation: sk 1.3s linear infinite; }
+img.sk.ok { animation: none; background: var(--sand); }
+@keyframes sk { from { background-position: 100% 0; } to { background-position: 0 0; } }
+
+/* foto do prato clicável */
+.item__zoom { grid-area: ph; display: block; padding: 0; border: 0; background: none; border-radius: 16px; cursor: zoom-in; position: relative; }
+.item__zoom .item__ph { transition: transform .45s cubic-bezier(.34, 1.56, .64, 1), box-shadow .3s var(--ease); }
+.item__zoom:hover .item__ph { transform: scale(1.06) rotate(-1.5deg); box-shadow: 0 14px 24px -12px rgba(42, 20, 9, .55); }
+.item__zoom::after {
+  content: ''; position: absolute; right: -4px; bottom: -4px; width: 26px; height: 26px; border-radius: 50%;
+  background: var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='10.5' cy='10.5' r='6' fill='none' stroke='%23A04E1F' stroke-width='2'/%3E%3Cpath d='M15 15l5 5M10.5 8v5M8 10.5h5' stroke='%23A04E1F' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center / 15px no-repeat;
+  box-shadow: 0 2px 6px rgba(42, 20, 9, .25); opacity: .95;
+}
+@media (max-width: 560px) { .item__zoom::after { width: 22px; height: 22px; background-size: 13px; } }
+
+/* zoom que sai do ponto do clique */
+.zoom { border: 0; padding: 0; margin: 0; width: 100%; height: 100%; max-width: none; max-height: none; background: transparent; display: none; place-items: center; }
+.zoom[open] { display: grid; }
+.zoom::backdrop { background: rgba(42, 20, 9, .82); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); animation: fadeIn .3s var(--ease); }
+.zoom__fig { margin: 0; width: min(560px, 88vw); transform-origin: var(--ox, 50%) var(--oy, 50%); animation: zoomIn .42s cubic-bezier(.2, .9, .25, 1.05); cursor: zoom-out; }
+.zoom__fig img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 22px; box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .6); background: var(--sand); }
+.zoom__fig figcaption { margin-top: 14px; text-align: center; font: 600 26px/1.2 var(--serif); color: #FCF3EC; }
+.zoom__close { position: fixed; top: max(16px, env(safe-area-inset-top)); right: 16px; background: rgba(252, 243, 236, .12); border-color: rgba(252, 243, 236, .35); color: #FCF3EC; }
+.zoom.saindo .zoom__fig { animation: zoomOut .22s ease-in forwards; }
+.zoom.saindo::backdrop { opacity: 0; transition: opacity .22s; }
+@keyframes zoomIn { from { opacity: 0; transform: translate(calc(var(--ox, 50vw) - 50vw), calc(var(--oy, 50vh) - 50vh)) scale(.15); } to { opacity: 1; transform: none; } }
+@keyframes zoomOut { to { opacity: 0; transform: scale(.9); } }
+@keyframes fadeIn { from { opacity: 0; } }
+
+/* botão do WhatsApp: "Abrindo o WhatsApp…" */
+.btn.is-busy { pointer-events: none; }
+.spin { width: 18px; height: 18px; border-radius: 50%; border: 2.5px solid rgba(255, 255, 255, .35); border-top-color: #fff; animation: girar .7s linear infinite; }
+@keyframes girar { to { transform: rotate(360deg); } }
+
+/* dúvidas: abrem com altura suave; o + vira × */
+.faq__item { transition: border-color .25s var(--ease), box-shadow .25s var(--ease); interpolate-size: allow-keywords; }
+.faq__item[open] { border-color: var(--line-strong); box-shadow: var(--shadow); }
+.faq__item::details-content { height: 0; overflow: clip; transition: height .35s var(--ease), content-visibility .35s allow-discrete; }
+.faq__item[open]::details-content { height: auto; }
+.faq__item summary::after { transition: transform .35s cubic-bezier(.34, 1.56, .64, 1); }
+
+/* categorias no celular: encaixe ao arrastar e bordas esmaecidas */
+.cats a { scroll-snap-align: center; }
+@media (max-width: 899px) {
+  .cats__in { -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 18px, #000 calc(100% - 28px), transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 18px, #000 calc(100% - 28px), transparent 100%); }
+}
+
+/* o que já está na tela ao abrir não pisca */
+.js .reveal.no-anim { transition: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .btn, .add, .icon-btn, .stepper button, .item__zoom .item__ph, .btn .seta { transition: none; }
+  .btn:hover, .add:hover, .btn:active, .add:active, .item__zoom:hover .item__ph { transform: none; }
+  .btn:hover .seta { animation: none; }
+  img.sk { animation: none; }
+  .zoom__fig, .zoom::backdrop, .zoom.saindo .zoom__fig { animation: none; }
+  .faq__item::details-content { transition: none; }
+}

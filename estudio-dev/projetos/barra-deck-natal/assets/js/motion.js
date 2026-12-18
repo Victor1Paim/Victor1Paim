@@ -28,7 +28,11 @@
       ultimoTotal = valor;
       tweenTotal = g.to(obj, {
         v: valor, duration: 0.6, ease: 'power2.out',
-        onUpdate: () => pinta(Math.round(obj.v)), onComplete: () => pinta(valor),
+        onUpdate: () => pinta(Math.round(obj.v)),
+        onComplete: () => {
+          pinta(valor);
+          g.fromTo(els, { scale: 1.08, color: '#C0652F' }, { scale: 1, color: '', duration: 0.6, ease: 'back.out(3)', clearProps: 'transform,color' });
+        },
       });
     },
 
@@ -71,8 +75,7 @@
     const t = '.hero__text';
     const tl = g.timeline({ defaults: { ease: 'power3.out', duration: 0.8 } });
     tl.from(`${t} .eyebrow`, { y: 16, autoAlpha: 0 })
-      .from(`${t} h1`, { y: 34, autoAlpha: 0, duration: 0.9 }, '-=0.5')
-      .from(`${t} h1 em`, { y: 18, autoAlpha: 0 }, '-=0.55')
+      .from(`${t} h1 .ln > *`, { yPercent: 115, duration: 1, stagger: 0.08, ease: 'power4.out' }, '-=0.5')
       .from(`${t} .lead`, { y: 18, autoAlpha: 0 }, '-=0.5')
       .from(`${t} .hero__cta > *`, { y: 16, autoAlpha: 0, stagger: 0.1 }, '-=0.5')
       .from(`${t} .hero__facts > div`, { y: 14, autoAlpha: 0, stagger: 0.1 }, '-=0.5')

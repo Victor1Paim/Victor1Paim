@@ -98,6 +98,16 @@
 
   const isClosed = () => Date.now() > DEADLINE.getTime();
 
+  // origem da visita (?utm_source=instagram), guardada na sessão para ir junto no pedido
+  const origem = () => {
+    try {
+      const u = new URLSearchParams(location.search).get('utm_source');
+      if (u) sessionStorage.setItem('bd-origem', u.slice(0, 40));
+      return sessionStorage.getItem('bd-origem') || '';
+    } catch (_) { return ''; }
+  };
+  origem();
+
   /* ---------- estado ---------- */
   let cart = {};
   try {
@@ -126,12 +136,12 @@
             <h3 id="${c.id}-t">${c.title}</h3>
             ${c.note ? `<p class="cat__note">${c.note}</p>` : ''}
           </div>
-          <figure class="cat__img"><img src="/assets/img/${c.img}" alt="${esc(c.alt)}" loading="lazy" decoding="async"></figure>
+          <figure class="cat__img"><img class="sk" src="/assets/img/${c.img}" alt="${esc(c.alt)}" loading="lazy" decoding="async"></figure>
         </div>
         <ul class="items">
           ${c.items.map(([id, name, detail, price, photo]) => `
             <li class="item" data-item="${id}">
-              <img class="item__ph" src="/assets/img/${photo ? `${photo}-240` : `pratos/mini/${id}`}.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
+              <button class="item__zoom" type="button" data-zoom-src="/assets/img/${photo ? `${photo}-640` : `pratos/${id}`}.webp" data-zoom-name="${esc(name)}" aria-label="Ver foto: ${esc(name)}"><img class="item__ph sk" src="/assets/img/${photo ? `${photo}-240` : `pratos/mini/${id}`}.webp" alt="" width="640" height="640" loading="lazy" decoding="async"></button>
               <div class="item__txt">
                 <p class="item__name">${esc(name)}</p>
                 ${detail ? `<p class="item__detail">${esc(detail)}</p>` : ''}
@@ -387,8 +397,16 @@
       ...(v('obs') ? ['', `*Observações:* ${v('obs')}`] : []),
       '',
       'Aguardo a confirmação da disponibilidade, do valor final e da forma de pagamento. Obrigado!',
+      ...(origem() ? ['', `_Origem: ${origem()}_`] : []),
     ].join('\n');
     window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    const btn = $('[data-send]');
+    if (btn && !btn.classList.contains('is-busy')) {
+      const orig = btn.innerHTML;
+      btn.classList.add('is-busy');
+      btn.innerHTML = '<span class="spin" aria-hidden="true"></span> Abrindo o WhatsApp…';
+      setTimeout(() => { btn.innerHTML = orig; btn.classList.remove('is-busy'); }, 2200);
+    }
   });
 
   /* ---------- categoria ativa + revelar ---------- */
@@ -398,7 +416,14 @@
       const io = new IntersectionObserver((ents) => ents.forEach((en) => {
         if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
       }), { rootMargin: '0px 0px -8% 0px' });
-      $$('.reveal').forEach((el) => io.observe(el));
+      $$('.reveal').forEach((el) => {
+        const r = el.getBoundingClientRect();
+        if (r.top < window.innerHeight && r.bottom > 0) { el.classList.add('in', 'no-anim'); return; }
+        const irmaos = [...el.parentElement.children].filter((x) => x.classList.contains('reveal'));
+        const i = irmaos.indexOf(el);
+        if (i > 0) el.style.transitionDelay = `${Math.min(i, 6) * 70}ms`;
+        io.observe(el);
+      });
     } else {
       $$('.reveal').forEach((el) => el.classList.add('in'));
     }
@@ -432,8 +457,52 @@
   };
   window.addEventListener('scroll', onScroll, { passive: true });
 
+  /* ---------- esqueleto: brilho até a foto carregar ---------- */
+  function skeleton() {
+    $$('img.sk').forEach((img) => {
+      const ok = () => img.classList.add('ok');
+      if (img.complete && img.naturalWidth) ok(); else { img.addEventListener('load', ok, { once: true }); img.addEventListener('error', ok, { once: true }); }
+    });
+  }
+
+  /* ---------- zoom da foto saindo do ponto do toque ---------- */
+  function zoom() {
+    const dlg = $('[data-zoom]');
+    if (!dlg || typeof dlg.showModal !== 'function') return;
+    const img = $('[data-zoom-img]', dlg), cap = $('[data-zoom-cap]', dlg);
+    let volta = null;
+    document.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-zoom-src]');
+      if (!b) return;
+      volta = b;
+      const r = b.getBoundingClientRect();
+      const x = e.clientX || r.left + r.width / 2, y = e.clientY || r.top + r.height / 2;
+      dlg.style.setProperty('--ox', `${x}px`);
+      dlg.style.setProperty('--oy', `${y}px`);
+      img.src = b.querySelector('img').currentSrc || b.querySelector('img').src; // miniatura na hora
+      img.alt = b.dataset.zoomName;
+      cap.textContent = b.dataset.zoomName;
+      const grande = new Image();
+      grande.onload = () => { if (volta === b) img.src = grande.src; };
+      grande.src = b.dataset.zoomSrc;
+      dlg.classList.remove('saindo');
+      dlg.showModal();
+      document.body.classList.add('lock');
+    });
+    const fechar = () => {
+      if (!dlg.open || dlg.classList.contains('saindo')) return;
+      dlg.classList.add('saindo');
+      setTimeout(() => { dlg.close(); }, 220);
+    };
+    dlg.addEventListener('close', () => { dlg.classList.remove('saindo'); document.body.classList.remove('lock'); if (volta) volta.focus(); volta = null; });
+    dlg.addEventListener('cancel', (e) => { e.preventDefault(); fechar(); });
+    dlg.addEventListener('click', fechar);
+  }
+
   document.documentElement.classList.add('js');
   buildMenu();
+  skeleton();
+  zoom();
   renderDeadline();
   promo();
   render();

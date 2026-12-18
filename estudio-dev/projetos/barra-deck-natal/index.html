@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script>try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('gsap-pending')}catch(e){}</script>
-  <link rel="stylesheet" href="/assets/css/style.css?v=d082f617">
+  <link rel="stylesheet" href="/assets/css/style.css?v=5e13bbcb">
   <link rel="preload" as="image" href="/assets/img/cheesecake-1200.webp" imagesrcset="/assets/img/cheesecake-640.webp 640w, /assets/img/cheesecake-1200.webp 1200w" imagesizes="(min-width: 960px) 40vw, 80vw">
 </head>
 <body>
@@ -54,17 +54,17 @@
           <p class="aviso-natal__titulo">Encomendas de Natal encerradas</p>
           <p class="aviso-natal__sub">Obrigado pelo carinho! Os pedidos de <strong>Réveillon</strong> (retirada em 31/12) seguem abertos <strong>até 20/12</strong>.</p>
         </div>
-        <a class="btn btn--primary aviso-natal__btn" href="#cardapio">Pedir para o Réveillon</a>
+        <a class="btn btn--primary aviso-natal__btn" href="#cardapio">Pedir para o Réveillon <svg class="seta" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M5 12h13m0 0-5-5m5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
     </section>
     <section class="hero">
       <div class="wrap hero__in">
         <div class="hero__text">
           <p class="eyebrow"><span class="spark" aria-hidden="true">✦</span> Natal e Réveillon 2026</p>
-          <h1>O fogão é nosso. <em>A noite é sua.</em></h1>
+          <h1><span class="ln"><span>O fogão é nosso.</span></span> <span class="ln"><em>A noite é sua.</em></span></h1>
           <p class="lead">Você monta a ceia no site e a gente cozinha. No dia 24 ou 31, é só retirar, servir e ficar com a sua gente.</p>
           <div class="hero__cta">
-            <a class="btn btn--primary" href="#cardapio">Montar minha ceia</a>
+            <a class="btn btn--primary" href="#cardapio">Montar minha ceia <svg class="seta" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M5 12h13m0 0-5-5m5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             <a class="btn btn--link" href="#como-funciona">Como funciona</a>
           </div>
           <dl class="hero__facts">
@@ -167,7 +167,7 @@
         <span class="ornament" aria-hidden="true"></span>
         <h2>Sabor de casa, capricho de restaurante</h2>
         <p>A ceia que a sua família reconhece, feita pela nossa cozinha. Encomendas de <strong>Natal encerradas</strong>. Réveillon até <strong>20/12</strong>.</p>
-        <a class="btn btn--primary" href="#cardapio">Montar minha ceia</a>
+        <a class="btn btn--primary" href="#cardapio">Montar minha ceia <svg class="seta" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M5 12h13m0 0-5-5m5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
     </section>
   </main>
@@ -292,12 +292,23 @@
     <p class="promo__text">Escolha os pratos, veja o total na hora e envie o pedido pelo WhatsApp. Sem pagar nada online.</p>
     <a class="btn btn--primary btn--block" href="#cardapio" data-promo-go>
       Montar minha ceia
-      <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M5 12h13m0 0-5-5m5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg class="seta" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M5 12h13m0 0-5-5m5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </a>
     <a class="promo__pdf" href="/cardapio-ceia-natal-2026-barra-deck.pdf" download data-promo-dl>
       <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
       Prefere ver em PDF? Baixar cardápio
     </a>
+  </dialog>
+
+  <!-- Zoom da foto do prato -->
+  <dialog class="zoom" data-zoom aria-label="Foto do prato">
+    <figure class="zoom__fig">
+      <img data-zoom-img alt="" width="640" height="640">
+      <figcaption data-zoom-cap></figcaption>
+    </figure>
+    <button class="icon-btn zoom__close" type="button" data-zoom-close aria-label="Fechar foto">
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
   </dialog>
 
   <div class="toast" role="status" aria-live="polite" data-toast></div>
@@ -308,7 +319,7 @@
    "servesCuisine":"Brasileira","slogan":"Sabor, Hospitalidade e Boa Companhia"}
   </script>
   <script src="/assets/vendor/gsap-3.15.1.min.js" defer></script>
-  <script src="/assets/js/motion.js?v=7c87ed56" defer></script>
-  <script src="/assets/js/app.js?v=888b76ea" defer></script>
+  <script src="/assets/js/motion.js?v=b9488ed0" defer></script>
+  <script src="/assets/js/app.js?v=86bb9edb" defer></script>
 </body>
 </html>

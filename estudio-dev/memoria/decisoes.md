@@ -20,3 +20,7 @@
 | 2026-11-13 | Skills de terceiros instaladas (ver `.claude/skills/TERCEIROS.md`) | Pedido do usuário |
 | 2026-11-13 | Stack padrão: Astro (páginas/sites), Next.js + Supabase (apps), Expo (mobile) | Rápido, barato de hospedar, ecossistema maduro |
 | 2026-11-13 | Estúdio Dev em branch separado `estudio-dev` | Pedido do usuário |
+
+## 18/12/2026 — Barra Deck: acabamento premium (checklist de página de vendas)
+- Aplicado: título do topo com máscara (linhas sobem do recorte), botões com mola + seta que recua/avança, alvos de toque 48 px, esqueleto com brilho nas fotos, zoom da foto do prato saindo do ponto do toque (fotos 640 agora publicadas), "Abrindo o WhatsApp…" no envio (abre na hora, sem atraso, para não cair no bloqueio de pop-up), pulso no total, FAQ abrindo com altura suave, categorias com encaixe e bordas esmaecidas no celular, revelar sem piscar acima da dobra + sequência de 70 ms, `utm_source` vai como "Origem" no fim da mensagem.
+- Não aplicado (não cabe em pedido sem pagamento): caixa de preço/parcelas, checkout, pixel/API de conversões. Números que contam: sem número real útil.
