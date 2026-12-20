@@ -1,0 +1,243 @@
+{
+  "aula": 31,
+  "verbo": "DRIVE",
+  "significado": "DIRIGIR",
+  "fundo_inicio": 28,
+  "pronuncias": {
+    "DRIVE": "dráiv",
+    "DROVE": "drôuv",
+    "I can drive.": "ái kén dráiv",
+    "Can you drive?": "kén iú dráiv",
+    "She drove to work.": "xí drôuv tu uârk"
+  },
+  "passos": [
+    {
+      "pt": "gancho",
+      "caixas": [
+        [
+          "DÁ VERGONHA? 😳",
+          "vm"
+        ],
+        [
+          "Diz em inglês: “Ela foi de carro pro trabalho”",
+          "br"
+        ]
+      ],
+      "bloco": 1
+    },
+    {
+      "pt": "pt2",
+      "bloco": 1
+    },
+    {
+      "en": "en1",
+      "caixas": [
+        [
+          "DRIVE",
+          "am",
+          "g"
+        ],
+        [
+          "dráiv",
+          "pr"
+        ]
+      ],
+      "pausa": 0.3
+    },
+    {
+      "pt": "pt3",
+      "caixas": [
+        [
+          "DRIVE",
+          "am",
+          "g"
+        ],
+        [
+          "dráiv",
+          "pr"
+        ],
+        [
+          "DIRIGIR",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en1",
+      "caixas": [
+        [
+          "DRIVE",
+          "am",
+          "g"
+        ],
+        [
+          "dráiv",
+          "pr"
+        ],
+        [
+          "DIRIGIR",
+          "br"
+        ]
+      ],
+      "pausa": 1.3
+    },
+    {
+      "pt": "pt4",
+      "bloco": 1
+    },
+    {
+      "pt": "pt5",
+      "caixas": [
+        [
+          "Eu sei dirigir",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en2",
+      "vezes": 2,
+      "caixas": [
+        [
+          "I can drive.",
+          "am"
+        ],
+        [
+          "ái kén dráiv",
+          "pr"
+        ],
+        [
+          "Eu sei dirigir",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt6",
+      "bloco": 1
+    },
+    {
+      "pt": "pt7",
+      "caixas": [
+        [
+          "Você sabe dirigir?",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en3",
+      "vezes": 2,
+      "caixas": [
+        [
+          "Can you drive?",
+          "am"
+        ],
+        [
+          "kén iú dráiv",
+          "pr"
+        ],
+        [
+          "Você sabe dirigir?",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt8",
+      "bloco": 1
+    },
+    {
+      "en": "en4",
+      "caixas": [
+        [
+          "DROVE",
+          "am",
+          "g"
+        ],
+        [
+          "drôuv",
+          "pr"
+        ]
+      ],
+      "pausa": 0.3
+    },
+    {
+      "pt": "pt9",
+      "caixas": [
+        [
+          "DROVE",
+          "am",
+          "g"
+        ],
+        [
+          "drôuv",
+          "pr"
+        ],
+        [
+          "PASSADO DE DRIVE",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en4",
+      "caixas": [
+        [
+          "DROVE",
+          "am",
+          "g"
+        ],
+        [
+          "drôuv",
+          "pr"
+        ],
+        [
+          "PASSADO DE DRIVE",
+          "br"
+        ]
+      ],
+      "pausa": 1.3
+    },
+    {
+      "pt": "pt10",
+      "bloco": 1,
+      "caixas": [
+        [
+          "Lembra da pergunta?",
+          "vm"
+        ],
+        [
+          "“Ela foi de carro pro trabalho” em inglês é…",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en5",
+      "vezes": 2,
+      "caixas": [
+        [
+          "She drove to work.",
+          "am"
+        ],
+        [
+          "xí drôuv tu uârk",
+          "pr"
+        ],
+        [
+          "Ela foi de carro pro trabalho.",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt11",
+      "fim": "COMENTA\n“APRENDER” 👇",
+      "bloco": 1
+    }
+  ]
+}
