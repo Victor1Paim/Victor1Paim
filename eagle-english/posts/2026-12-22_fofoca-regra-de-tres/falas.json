@@ -1,0 +1,58 @@
+{
+ "vozes": {
+  "pt": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Senta que lá vem fofoca: a regra de três tem um segredo que a banca não te conta."
+  },
+  {
+   "id": "p1",
+   "lingua": "pt",
+   "texto": "Olha só: se três cadernos custam doze reais, quanto custam cinco?"
+  },
+  {
+   "id": "p2",
+   "lingua": "pt",
+   "texto": "Monta duas colunas: cadernos de um lado, reais do outro. Três está para doze, assim como cinco está para x."
+  },
+  {
+   "id": "p3",
+   "lingua": "pt",
+   "texto": "Agora multiplica cruzado: três x é igual a doze vezes cinco, que dá sessenta."
+  },
+  {
+   "id": "p4",
+   "lingua": "pt",
+   "texto": "Divide sessenta por três: x é igual a vinte. Cinco cadernos custam vinte reais."
+  },
+  {
+   "id": "p5",
+   "lingua": "pt",
+   "texto": "Agora o babado: quatro pedreiros fazem um muro em seis dias. Oito pedreiros fazem em quantos dias?"
+  },
+  {
+   "id": "p6",
+   "lingua": "pt",
+   "texto": "Mais gente, menos dias. Uma sobe e a outra desce: é inversa! Aí não cruza, multiplica em linha: quatro vezes seis é igual a oito x."
+  },
+  {
+   "id": "p7",
+   "lingua": "pt",
+   "texto": "Vinte e quatro dividido por oito: x é igual a três. Três dias."
+  },
+  {
+   "id": "res",
+   "lingua": "pt",
+   "texto": "Resumindo: monta as colunas. Se as duas sobem juntas, é direta: multiplica cruzado. Se uma sobe e a outra desce, é inversa: multiplica em linha."
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Comenta DECIFREI se você entendeu e salva pra revisar!"
+  }
+ ]
+}

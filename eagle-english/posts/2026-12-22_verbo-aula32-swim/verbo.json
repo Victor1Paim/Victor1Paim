@@ -1,0 +1,243 @@
+{
+ "aula": 32,
+ "verbo": "SWIM",
+ "significado": "NADAR",
+ "fundo_inicio": 28,
+ "pronuncias": {
+  "SWIM": "suím",
+  "SWAM": "suém",
+  "I swim every day.": "ái suím évri dêi",
+  "Do you swim?": "du iú suím",
+  "We swam in the sea.": "uí suém in dâ sí"
+ },
+ "passos": [
+  {
+   "pt": "gancho",
+   "caixas": [
+    [
+     "ATENÇÃO ⚠️",
+     "vm"
+    ],
+    [
+     "Diz em inglês: “A gente nadou no mar”",
+     "br"
+    ]
+   ],
+   "bloco": 1
+  },
+  {
+   "pt": "pt2",
+   "bloco": 1
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "SWIM",
+     "am",
+     "g"
+    ],
+    [
+     "suím",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt3",
+   "caixas": [
+    [
+     "SWIM",
+     "am",
+     "g"
+    ],
+    [
+     "suím",
+     "pr"
+    ],
+    [
+     "NADAR",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "SWIM",
+     "am",
+     "g"
+    ],
+    [
+     "suím",
+     "pr"
+    ],
+    [
+     "NADAR",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt4",
+   "bloco": 1
+  },
+  {
+   "pt": "pt5",
+   "caixas": [
+    [
+     "Eu nado todo dia",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en2",
+   "vezes": 2,
+   "caixas": [
+    [
+     "I swim every day.",
+     "am"
+    ],
+    [
+     "ái suím évri dêi",
+     "pr"
+    ],
+    [
+     "Eu nado todo dia",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt6",
+   "bloco": 1
+  },
+  {
+   "pt": "pt7",
+   "caixas": [
+    [
+     "Você nada?",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en3",
+   "vezes": 2,
+   "caixas": [
+    [
+     "Do you swim?",
+     "am"
+    ],
+    [
+     "du iú suím",
+     "pr"
+    ],
+    [
+     "Você nada?",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt8",
+   "bloco": 1
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "SWAM",
+     "am",
+     "g"
+    ],
+    [
+     "suém",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt9",
+   "caixas": [
+    [
+     "SWAM",
+     "am",
+     "g"
+    ],
+    [
+     "suém",
+     "pr"
+    ],
+    [
+     "PASSADO DE SWIM",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "SWAM",
+     "am",
+     "g"
+    ],
+    [
+     "suém",
+     "pr"
+    ],
+    [
+     "PASSADO DE SWIM",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt10",
+   "bloco": 1,
+   "caixas": [
+    [
+     "Lembra da pergunta?",
+     "vm"
+    ],
+    [
+     "“A gente nadou no mar” em inglês é…",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en5",
+   "vezes": 2,
+   "caixas": [
+    [
+     "We swam in the sea.",
+     "am"
+    ],
+    [
+     "uí suém in dâ sí",
+     "pr"
+    ],
+    [
+     "A gente nadou no mar.",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt11",
+   "fim": "COMENTA\n“APRENDER” 👇",
+   "bloco": 1
+  }
+ ]
+}
