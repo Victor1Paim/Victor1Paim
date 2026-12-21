@@ -29,3 +29,7 @@
 - Carrinho no site **sem pagamento**; o pedido sai organizado para o **WhatsApp** do cliente.
 - Sempre avisar que **endereço de entrega e taxa são sob consulta** pelo WhatsApp.
 - Hospedagem: **Vercel**.
+
+## Barra Deck — arquivos de produção (regra do cliente, 21/12/2026)
+- Folhas de produção, listas de retirada/entrega e planilhas da cozinha **nunca** mostram valores (R$, total, taxa, preço). Só itens, quantidades, horários, clientes e observações.
+- Fluxo combinado: o cliente vai criar uma pasta nova no Drive só com pedidos conferidos e confirmados; a divisão final da produção é feita a partir dela.
