@@ -19,3 +19,4 @@
 - Folhas de produção A4: tabela por praça com colunas de horário = paisagem; cartão por pedido (retirada/entrega) = retrato. Cada divisão começa em página própria. Nunca colocar valor em R$.
 - Conferência de comandas em foto: ler tudo, validar preço × quantidade e somas, comparar com uma segunda leitura por código do pedido, procurar foto repetida por md5 e foto com dois pedidos. Contar pedidos, não fotos.
 - PDF pelo Chromium: a borda direita de tabelas com 100% de largura sai cortada; dar 2 px de respiro na seção.
+- Rotas de entrega: geocodificar só rua e número (Nominatim, sem nome de cliente), matriz de tempos no OSRM e limitar cada viagem por volume estimado de embalagens.
