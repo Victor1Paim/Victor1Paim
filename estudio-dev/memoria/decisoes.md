@@ -27,3 +27,7 @@
 
 ## 18/12/2026 — Barra Deck: Réveillon prorrogado
 - Prazo das encomendas de Réveillon passou de 20/12 para **26/12 às 23h59** (pedido do cliente). Retirada continua 31/12.
+
+## 21/12/2026 — Barra Deck: produção do Natal
+- 93 comandas (fotos no Drive) lidas e consolidadas. Planilha e PDF de produção em `estudio-dev/privado/barra-deck-natal-producao/` (fora do git: dados de clientes).
+- Leitura de fotos de comanda: OCR com gpt-5.5 via proxy + checagem soma x total; diferenças nas entregas = taxa de entrega.

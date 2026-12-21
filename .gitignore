@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+
+# dados de clientes (não versionar)
+estudio-dev/privado/
