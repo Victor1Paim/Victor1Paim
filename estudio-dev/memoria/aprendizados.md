@@ -16,3 +16,6 @@
 - Cardápio em PDF achatado (uma imagem por página): recortar logo e fotos com PIL; fundo creme da logo removido por distância de cor.
 - Detector do `impeccable` acusa "cream palette" e "serif itálico"; manter quando vêm da identidade do cliente.
 - Checklist premium reaproveitável para sites de pedido: ver decisão de 18/12/2026 (Barra Deck). Nunca atrasar `window.open` (spinner antes de redirecionar) — navegadores bloqueiam pop-up fora do clique; mostrar o estado depois de abrir.
+- Folhas de produção A4: tabela por praça com colunas de horário = paisagem; cartão por pedido (retirada/entrega) = retrato. Cada divisão começa em página própria. Nunca colocar valor em R$.
+- Conferência de comandas em foto: ler tudo, validar preço × quantidade e somas, comparar com uma segunda leitura por código do pedido, procurar foto repetida por md5 e foto com dois pedidos. Contar pedidos, não fotos.
+- PDF pelo Chromium: a borda direita de tabelas com 100% de largura sai cortada; dar 2 px de respiro na seção.
