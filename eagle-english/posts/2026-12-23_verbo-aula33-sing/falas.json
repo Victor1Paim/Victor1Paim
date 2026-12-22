@@ -1,0 +1,101 @@
+{
+ "vozes": {
+  "pt": "Achird",
+  "en": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "falas_en",
+   "lingua": "en",
+   "modelo": "gemini-3.8-flash-lite-tts",
+   "texto": "Sing.....\n\nI sing in the shower......\n\nDo you sing?....\n\nSang.....\n\nShe sang a song."
+  },
+  {
+   "id": "gancho",
+   "lingua": "pt",
+   "texto": "Você sabe dizer em inglês: ela cantou uma música? Fica até o fim!",
+   "tipo_gancho": "curiosidade"
+  },
+  {
+   "id": "pt2",
+   "lingua": "pt",
+   "texto": "Hoje, o verbo do dia é:"
+  },
+  {
+   "id": "pt3",
+   "lingua": "pt",
+   "texto": "Que quer dizer cantar. Repita comigo:"
+  },
+  {
+   "id": "pt4",
+   "lingua": "pt",
+   "texto": "Vou te dar dois exemplos. O primeiro:"
+  },
+  {
+   "id": "pt5",
+   "lingua": "pt",
+   "texto": "Eu canto no chuveiro."
+  },
+  {
+   "id": "pt6",
+   "lingua": "pt",
+   "texto": "E o outro:"
+  },
+  {
+   "id": "pt7",
+   "lingua": "pt",
+   "texto": "Você canta?"
+  },
+  {
+   "id": "pt8",
+   "lingua": "pt",
+   "texto": "Agora presta atenção: no passado, ele muda:"
+  },
+  {
+   "id": "pt9",
+   "lingua": "pt",
+   "texto": "Repita comigo:"
+  },
+  {
+   "id": "pt10",
+   "lingua": "pt",
+   "texto": "E a resposta do começo: ela cantou uma música, em inglês, é:"
+  },
+  {
+   "id": "pt11",
+   "lingua": "pt",
+   "texto": "Comenta aprender, que eu te mando o teste no direct!"
+  },
+  {
+   "id": "en1",
+   "lingua": "en",
+   "texto": "Sing.",
+   "recorte": true
+  },
+  {
+   "id": "en2",
+   "lingua": "en",
+   "texto": "I sing in the shower.",
+   "recorte": true
+  },
+  {
+   "id": "en3",
+   "lingua": "en",
+   "texto": "Do you sing?",
+   "recorte": true
+  },
+  {
+   "id": "en4",
+   "lingua": "en",
+   "texto": "Sang.",
+   "recorte": true
+  },
+  {
+   "id": "en5",
+   "lingua": "en",
+   "texto": "She sang a song.",
+   "recorte": true
+  }
+ ]
+}
