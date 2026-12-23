@@ -1,0 +1,101 @@
+{
+ "vozes": {
+  "pt": "Achird",
+  "en": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "falas_en",
+   "lingua": "en",
+   "modelo": "gemini-3.8-flash-lite-tts",
+   "texto": "Teach.....\n\nI teach English......\n\nDo you teach?....\n\nTaught.....\n\nMy mom taught me."
+  },
+  {
+   "id": "gancho",
+   "lingua": "pt",
+   "texto": "Travou pra dizer em inglês: minha mãe me ensinou? A resposta tá no fim!",
+   "tipo_gancho": "problema"
+  },
+  {
+   "id": "pt2",
+   "lingua": "pt",
+   "texto": "Hoje, o verbo do dia é:"
+  },
+  {
+   "id": "pt3",
+   "lingua": "pt",
+   "texto": "Que quer dizer ensinar. Repita comigo:"
+  },
+  {
+   "id": "pt4",
+   "lingua": "pt",
+   "texto": "Vou te dar dois exemplos. O primeiro:"
+  },
+  {
+   "id": "pt5",
+   "lingua": "pt",
+   "texto": "Eu ensino inglês."
+  },
+  {
+   "id": "pt6",
+   "lingua": "pt",
+   "texto": "E o outro:"
+  },
+  {
+   "id": "pt7",
+   "lingua": "pt",
+   "texto": "Você ensina?"
+  },
+  {
+   "id": "pt8",
+   "lingua": "pt",
+   "texto": "Agora presta atenção: no passado, ele muda:"
+  },
+  {
+   "id": "pt9",
+   "lingua": "pt",
+   "texto": "Repita comigo:"
+  },
+  {
+   "id": "pt10",
+   "lingua": "pt",
+   "texto": "E a resposta do começo: minha mãe me ensinou, em inglês, é:"
+  },
+  {
+   "id": "pt11",
+   "lingua": "pt",
+   "texto": "Comenta aprender, que eu te mando o teste no direct!"
+  },
+  {
+   "id": "en1",
+   "lingua": "en",
+   "texto": "Teach.",
+   "recorte": true
+  },
+  {
+   "id": "en2",
+   "lingua": "en",
+   "texto": "I teach English.",
+   "recorte": true
+  },
+  {
+   "id": "en3",
+   "lingua": "en",
+   "texto": "Do you teach?",
+   "recorte": true
+  },
+  {
+   "id": "en4",
+   "lingua": "en",
+   "texto": "Taught.",
+   "recorte": true
+  },
+  {
+   "id": "en5",
+   "lingua": "en",
+   "texto": "My mom taught me.",
+   "recorte": true
+  }
+ ]
+}

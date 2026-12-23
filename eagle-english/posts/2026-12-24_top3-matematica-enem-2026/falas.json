@@ -1,0 +1,48 @@
+{
+ "vozes": {
+  "pt": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Três temas que caíram na prova de Matemática do Enem 2026, e que você precisa revisar."
+  },
+  {
+   "id": "fonte",
+   "lingua": "pt",
+   "texto": "Segundo professores ouvidos pelo jornal O Povo, sobre a prova de quinze de novembro."
+  },
+  {
+   "id": "t3",
+   "lingua": "pt",
+   "texto": "Primeiro: média. Média, mediana e moda."
+  },
+  {
+   "id": "t2",
+   "lingua": "pt",
+   "texto": "Segundo: porcentagem. Aumento, desconto e juros."
+  },
+  {
+   "id": "t1",
+   "lingua": "pt",
+   "texto": "Terceiro: geometria plana. Áreas, perímetros e semelhança."
+  },
+  {
+   "id": "dica",
+   "lingua": "pt",
+   "texto": "Dica: esses temas aparecem todo ano no Enem. Comece a revisão por eles."
+  },
+  {
+   "id": "res",
+   "lingua": "pt",
+   "texto": "Resumo: média, porcentagem e geometria plana."
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Salva pra revisar. E se curtiu, comenta decifrei!"
+  }
+ ]
+}
