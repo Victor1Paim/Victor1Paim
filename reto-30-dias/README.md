@@ -19,6 +19,15 @@ Independente do Halftone, Desvendando Ideias e Saúde Exterior. Decisões pergun
 ## Página de vendas (modelar)
 - Modelar também a página de vendas para o público LATAM: espanhol neutro, preço na moeda escolhida, checkout Kiwify. Usar as skills pagina-de-vendas e criar-oferta quando chegar a hora.
 
+## Ofertas extras (criar na Kiwify depois de preço/moeda)
+Ideias para validar na decisão 3 (formato guia, sem promessa de kg):
+- **Order bump 1:** "Recetario 30 Días" — comidas simples y rápidas para acompañar el reto (receta como comida para incluir na rotina, nunca "quema grasa").
+- **Order bump 2:** "Rutina Express 10 min" — versão curta para os dias corridos.
+- **Order bump 3:** "Planner imprimible" — calendário, lista de compras e checklist de água/sono.
+- **Upsell:** "Reto 60 Días · Nivel 2" — continuação com fases 4 a 6 e variações.
+- **Downsell:** o upsell em versão só PDF, mais barato.
+- Checklist Kiwify: product_create (kind club, área 2ae68c98…) → bump_create ×2–3 → offer_create (upsell/downsell) → cupom de ano novo (ex. AÑONUEVO) → pixel Meta.
+
 ## Criativo da virada (prazo ~29/12)
 Calendário 2026 → 2027 · tênis amarrado no escuro · porta abrindo · só a sombra correndo ao amanhecer ·
 "Este año no empiezo el lunes. Empiezo hoy." Sem rosto, sem corpo.
