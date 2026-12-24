@@ -15,6 +15,7 @@ Independente do Halftone, Desvendando Ideias e Saúde Exterior. Decisões pergun
 - Área de membros: **Reto 30 Días en Casa** · club `2ae68c98-e3a1-4486-ba0b-f27b27ee6a8d` · turma "Grupo A" `201234f2-8d11-44b6-893f-57ed96d80b15`
 - Curso `0530d7ae-ea10-4252-8572-22c2881f5a8d`: 6 módulos, 44 aulas em RASCUNHO (Empieza aquí · Fase 1 · Fase 2 · Fase 3 · Biblioteca de ejercicios · Seguimiento).
 - Produto: `e3620890-fff1-11f1-86bb-9d0ea3d65bf3` · US$ 9,90 · idioma ES · garantia 7 dias · checkout https://pay.kiwify.com/KCsP4AT
+- Bump Recetario 30 Días: produto `fb784340-fff1-11f1-8533-a3a4d6fd2e19` · US$ 6,90 (ES, 7 dias). Kiwify exige mínimo US$ 5,00 por produto.
 - Pendente: apagar os 2 módulos de exemplo da Kiwify ("Configurando as Aulas", "Organizando o Conteúdo"); escrever as aulas; produto/preço (decisão).
 
 ## Página de vendas (modelar)
