@@ -19,6 +19,9 @@ Independente do Halftone, Desvendando Ideias e Saúde Exterior. Decisões pergun
 - Bump Rutina Express 10 min: `12c93220-fff2-11f1-8853-970e0b62a5e0` · US$ 5,90 · link KDYorz8
 - Bump Planner Imprimible: `138ca930-fff2-11f1-a2d8-7b71613b4382` · US$ 5,00 · link XhLh1v9 (Recetario: link AJIrAsM)
 - 3 bumps ligados ao checkout do Reto (24/12): Recetario (1), Rutina Express (2), Planner (3).
+- Upsell Reto 60 Días · Nivel 2: `5627bf50-fff2-11f1-8533-a3a4d6fd2e19` · US$ 14,90 · link HpL9xc2
+- Downsell Reto 60 Días (PDF): `56e4f4d0-fff2-11f1-8853-970e0b62a5e0` · US$ 7,90 · link BzzcUhh
+- O fluxo de upsell de 1 clique (mostrar depois da compra e o downsell se recusar) se configura no Dashboard da Kiwify; o conector não faz isso.
 - Pendente: apagar os 2 módulos de exemplo da Kiwify ("Configurando as Aulas", "Organizando o Conteúdo"); escrever as aulas; produto/preço (decisão).
 
 ## Página de vendas (modelar)
@@ -42,5 +45,5 @@ Calendário 2026 → 2027 · tênis amarrado no escuro · porta abrindo · só a
 |---|---|---|
 | 1 | Idioma/mercado | ✅ Espanhol, LATAM (24/12/2026) |
 | 2 | Moeda | ✅ USD para toda LATAM (24/12/2026) |
-| 3 | Preço do principal | ✅ US$ 9,90 (24/12/2026); bumps ✅ US$ 6,90 · 5,90 · 5,00; upsell: ⬜ |
+| 3 | Preço do principal | ✅ US$ 9,90 (24/12/2026); bumps ✅ US$ 6,90 · 5,90 · 5,00; upsell ✅ US$ 14,90 · downsell ✅ US$ 7,90 |
 | 4 | Nome final e marca | ⬜ (provisório: Reto 30 Días en Casa) |
