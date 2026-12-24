@@ -16,6 +16,9 @@ Independente do Halftone, Desvendando Ideias e Saúde Exterior. Decisões pergun
 - Curso `0530d7ae-ea10-4252-8572-22c2881f5a8d`: 6 módulos, 44 aulas em RASCUNHO (Empieza aquí · Fase 1 · Fase 2 · Fase 3 · Biblioteca de ejercicios · Seguimiento).
 - Pendente: apagar os 2 módulos de exemplo da Kiwify ("Configurando as Aulas", "Organizando o Conteúdo"); escrever as aulas; produto/preço (decisão).
 
+## Página de vendas (modelar)
+- Modelar também a página de vendas para o público LATAM: espanhol neutro, preço na moeda escolhida, checkout Kiwify. Usar as skills pagina-de-vendas e criar-oferta quando chegar a hora.
+
 ## Criativo da virada (prazo ~29/12)
 Calendário 2026 → 2027 · tênis amarrado no escuro · porta abrindo · só a sombra correndo ao amanhecer ·
 "Este año no empiezo el lunes. Empiezo hoy." Sem rosto, sem corpo.
