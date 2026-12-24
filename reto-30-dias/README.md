@@ -16,6 +16,8 @@ Independente do Halftone, Desvendando Ideias e Saúde Exterior. Decisões pergun
 - Curso `0530d7ae-ea10-4252-8572-22c2881f5a8d`: 6 módulos, 44 aulas em RASCUNHO (Empieza aquí · Fase 1 · Fase 2 · Fase 3 · Biblioteca de ejercicios · Seguimiento).
 - Produto: `e3620890-fff1-11f1-86bb-9d0ea3d65bf3` · US$ 9,90 · idioma ES · garantia 7 dias · checkout https://pay.kiwify.com/KCsP4AT
 - Bump Recetario 30 Días: produto `fb784340-fff1-11f1-8533-a3a4d6fd2e19` · US$ 6,90 (ES, 7 dias). Kiwify exige mínimo US$ 5,00 por produto.
+- Bump Rutina Express 10 min: `12c93220-fff2-11f1-8853-970e0b62a5e0` · US$ 5,90 · link KDYorz8
+- Bump Planner Imprimible: `138ca930-fff2-11f1-a2d8-7b71613b4382` · US$ 5,00 · link XhLh1v9 (Recetario: link AJIrAsM)
 - Pendente: apagar os 2 módulos de exemplo da Kiwify ("Configurando as Aulas", "Organizando o Conteúdo"); escrever as aulas; produto/preço (decisão).
 
 ## Página de vendas (modelar)
@@ -39,5 +41,5 @@ Calendário 2026 → 2027 · tênis amarrado no escuro · porta abrindo · só a
 |---|---|---|
 | 1 | Idioma/mercado | ✅ Espanhol, LATAM (24/12/2026) |
 | 2 | Moeda | ✅ USD para toda LATAM (24/12/2026) |
-| 3 | Preço do principal | ✅ US$ 9,90 (24/12/2026); bumps e upsell: ⬜ |
+| 3 | Preço do principal | ✅ US$ 9,90 (24/12/2026); bumps ✅ US$ 6,90 · 5,90 · 5,00; upsell: ⬜ |
 | 4 | Nome final e marca | ⬜ (provisório: Reto 30 Días en Casa) |
