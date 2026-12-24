@@ -25,6 +25,7 @@ Independente do Halftone, Desvendando Ideias e Saúde Exterior. Decisões pergun
 - Pendente: apagar os 2 módulos de exemplo da Kiwify ("Configurando as Aulas", "Organizando o Conteúdo"); escrever as aulas; produto/preço (decisão).
 
 ## Página de vendas (modelar)
+- Usar a skill **dev-senior** (vinda do branch estudio-dev): HTML + Tailwind estático na Vercel, acabamento premium do Barra Deck (título com máscara, botões com mola, revelar sem piscar, FAQ suave, toque 48 px), visual Casa Activa (azul-marinho + laranja), Lighthouse ≥ 90.
 - Modelar também a página de vendas para o público LATAM: espanhol neutro, preço na moeda escolhida, checkout Kiwify. Usar as skills pagina-de-vendas e criar-oferta quando chegar a hora.
 
 ## Ofertas extras (criar na Kiwify depois de preço/moeda)

@@ -23,3 +23,4 @@ o projeto não usa Higgsfield.
 - De `saude-sem-sermao/modelagem-conteudo-ofertas` e `claude/eagle-english`: bang-motion, whisper-legendas.
 - De `claude/epic-bardeen-p0g669`: gemini-midia.
 - motion-design: skill "Motion Design" enviada pelo usuário (zip, 12/12/2026)
+- dev-senior: skill do branch estudio-dev (24/12/2026), com a memória do Estúdio Dev e o site Barra Deck como referência premium.
