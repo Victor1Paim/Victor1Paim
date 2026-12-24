@@ -47,4 +47,5 @@ configuração do ambiente e é injetado nas chamadas; o Claude nunca vê o valo
 ## Estado (24/12/2026)
 - Portfólio empresarial "Move Again 50+" criado (e-mail supportmoveagain50@gmail.com).
 - Página "Move Again 50+" criada · Page ID **1524808224049585** · categoria "Site de saúde e boa forma".
-- Faltam: foto da Página (`marca/avatar-perfil.png`), idioma inglês, vínculo com o Instagram, criação do app "Move Again Content Tool", token.
+- App "Move Again Content Tool" criado · App ID **1681085076230899** · 9 permissões prontas para teste.
+- Faltam: foto da Página (`marca/avatar-perfil.png`), idioma inglês, vínculo com o Instagram, token.
