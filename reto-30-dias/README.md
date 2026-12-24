@@ -36,6 +36,6 @@ Calendário 2026 → 2027 · tênis amarrado no escuro · porta abrindo · só a
 | # | Decisão | Escolha |
 |---|---|---|
 | 1 | Idioma/mercado | ✅ Espanhol, LATAM (24/12/2026) |
-| 2 | Países de largada e moeda (USD ou moeda local) | ⬜ |
+| 2 | Moeda | ✅ USD para toda LATAM (24/12/2026) |
 | 3 | Preço e ofertas (bump/upsell) | ⬜ |
 | 4 | Nome final e marca | ⬜ (provisório: Reto 30 Días en Casa) |
