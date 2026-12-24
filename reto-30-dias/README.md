@@ -18,6 +18,7 @@ Independente do Halftone, Desvendando Ideias e Saúde Exterior. Decisões pergun
 - Bump Recetario 30 Días: produto `fb784340-fff1-11f1-8533-a3a4d6fd2e19` · US$ 6,90 (ES, 7 dias). Kiwify exige mínimo US$ 5,00 por produto.
 - Bump Rutina Express 10 min: `12c93220-fff2-11f1-8853-970e0b62a5e0` · US$ 5,90 · link KDYorz8
 - Bump Planner Imprimible: `138ca930-fff2-11f1-a2d8-7b71613b4382` · US$ 5,00 · link XhLh1v9 (Recetario: link AJIrAsM)
+- 3 bumps ligados ao checkout do Reto (24/12): Recetario (1), Rutina Express (2), Planner (3).
 - Pendente: apagar os 2 módulos de exemplo da Kiwify ("Configurando as Aulas", "Organizando o Conteúdo"); escrever as aulas; produto/preço (decisão).
 
 ## Página de vendas (modelar)
