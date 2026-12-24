@@ -43,3 +43,8 @@ configuração do ambiente e é injetado nas chamadas; o Claude nunca vê o valo
 - Leitura de métricas e comentários: livre.
 - **Publicar, responder comentário ou mexer em anúncio: só com a sua confirmação a cada vez.**
 - Para revogar: Configurações do negócio → Usuários do sistema → claude-bot → Revogar tokens.
+
+## Estado (24/12/2026)
+- Portfólio empresarial "Move Again 50+" criado (e-mail supportmoveagain50@gmail.com).
+- Página "Move Again 50+" criada · Page ID **1524808224049585** · categoria "Site de saúde e boa forma".
+- Faltam: foto da Página (`marca/avatar-perfil.png`), idioma inglês, vínculo com o Instagram, criação do app "Move Again Content Tool", token.
