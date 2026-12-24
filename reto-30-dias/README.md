@@ -47,3 +47,9 @@ Calendário 2026 → 2027 · tênis amarrado no escuro · porta abrindo · só a
 | 2 | Moeda | ✅ USD para toda LATAM (24/12/2026) |
 | 3 | Preço do principal | ✅ US$ 9,90 (24/12/2026); bumps ✅ US$ 6,90 · 5,90 · 5,00; upsell ✅ US$ 14,90 · downsell ✅ US$ 7,90 |
 | 4 | Nome final e marca | ⬜ (provisório: Reto 30 Días en Casa) |
+
+## Referência "vitrine" (24/12) — `referencias/vitrine/`
+- Já existe versão em espanhol do guia ("Reto de Calistenia 30 Días", marca **Casa Activa**, azul-marinho + laranja, capa com mulher fazendo prancha, mockup tablet+celular+fichas, selo "Sin equipo", faixa "30 días · 17 ejercicios ilustrados · 3 niveles").
+- Copy pronta em espanhol: título SEO, 13 etiquetas, descrição "qué incluye", aviso de saúde. Reaproveitar na página de vendas e nas aulas.
+- Ideia nova: **pacote com 5 guias de treino em casa** (sugestão USD 24,90) → candidato a upsell ou a order bump "lleva los 5".
+- Pendente: confirmar se o PDF em espanhol existe (se sim, vira a entrega principal e economiza a tradução); decidir nome/marca (Casa Activa?).
