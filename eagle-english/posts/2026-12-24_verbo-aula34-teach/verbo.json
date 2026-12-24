@@ -1,0 +1,243 @@
+{
+ "aula": 34,
+ "verbo": "TEACH",
+ "significado": "ENSINAR",
+ "fundo_inicio": 33,
+ "pronuncias": {
+  "TEACH": "tîtch",
+  "TAUGHT": "tót",
+  "I teach English.": "ái tîtch ínglich",
+  "Do you teach?": "du iú tîtch",
+  "My mom taught me.": "mái mãm tót mi"
+ },
+ "passos": [
+  {
+   "pt": "gancho",
+   "caixas": [
+    [
+     "TRAVOU? 🤔",
+     "vm"
+    ],
+    [
+     "Diz em inglês: “Minha mãe me ensinou”",
+     "br"
+    ]
+   ],
+   "bloco": 1
+  },
+  {
+   "pt": "pt2",
+   "bloco": 1
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "TEACH",
+     "am",
+     "g"
+    ],
+    [
+     "tîtch",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt3",
+   "caixas": [
+    [
+     "TEACH",
+     "am",
+     "g"
+    ],
+    [
+     "tîtch",
+     "pr"
+    ],
+    [
+     "ENSINAR",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "TEACH",
+     "am",
+     "g"
+    ],
+    [
+     "tîtch",
+     "pr"
+    ],
+    [
+     "ENSINAR",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt4",
+   "bloco": 1
+  },
+  {
+   "pt": "pt5",
+   "caixas": [
+    [
+     "Eu ensino inglês",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en2",
+   "vezes": 2,
+   "caixas": [
+    [
+     "I teach English.",
+     "am"
+    ],
+    [
+     "ái tîtch ínglich",
+     "pr"
+    ],
+    [
+     "Eu ensino inglês",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt6",
+   "bloco": 1
+  },
+  {
+   "pt": "pt7",
+   "caixas": [
+    [
+     "Você ensina?",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en3",
+   "vezes": 2,
+   "caixas": [
+    [
+     "Do you teach?",
+     "am"
+    ],
+    [
+     "du iú tîtch",
+     "pr"
+    ],
+    [
+     "Você ensina?",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt8",
+   "bloco": 1
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "TAUGHT",
+     "am",
+     "g"
+    ],
+    [
+     "tót",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt9",
+   "caixas": [
+    [
+     "TAUGHT",
+     "am",
+     "g"
+    ],
+    [
+     "tót",
+     "pr"
+    ],
+    [
+     "PASSADO DE TEACH",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "TAUGHT",
+     "am",
+     "g"
+    ],
+    [
+     "tót",
+     "pr"
+    ],
+    [
+     "PASSADO DE TEACH",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt10",
+   "bloco": 1,
+   "caixas": [
+    [
+     "Lembra da pergunta?",
+     "vm"
+    ],
+    [
+     "“Minha mãe me ensinou” em inglês é…",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en5",
+   "vezes": 2,
+   "caixas": [
+    [
+     "My mom taught me.",
+     "am"
+    ],
+    [
+     "mái mãm tót mi",
+     "pr"
+    ],
+    [
+     "Minha mãe me ensinou.",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt11",
+   "fim": "COMENTA\n“APRENDER” 👇",
+   "bloco": 1
+  }
+ ]
+}

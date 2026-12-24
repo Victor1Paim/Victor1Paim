@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&family=Oswald:wght@500;600;700&display=swap">
+<!-- PADRÃO OFICIAL DOS VÍDEOS (docs/PADRAO_VIDEO.md), medido nos Reels publicados:
+     foto do cenário em cor cheia (sem véu) · mascote grande no centro (entra depois, no ffmpeg) ·
+     legendas Poppins Black com contorno preto · cartões de ponte/etiqueta em Oswald, marinho e vermelho. -->
+<style>
+  :root { --amarelo:#FDDF33; --verde:#7CFD4E; --marinho:#0B1F4B; --vermelho:#E63946; --creme:#F7F3EA; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:1080px; height:1920px; overflow:hidden; }
+  body { position:relative; background:#333; }
+  #fundo { position:absolute; inset:0; background-size:cover; background-position:center; }
+  /* leve escurecido só no topo, para a legenda ler em qualquer foto */
+  #topo { position:absolute; left:0; right:0; top:0; height:760px;
+          background:linear-gradient(rgba(0,0,0,.18), rgba(0,0,0,0)); }
+  .leg { position:absolute; left:70px; right:70px; top:260px; text-align:center; font-family:"Poppins";
+         paint-order:stroke fill; -webkit-text-stroke:14px #000; letter-spacing:-0.03em; }
+  .leg div { text-wrap:balance; }
+  .leg .branco { color:#fff; font-weight:900; font-size:78px; line-height:1.08; }
+  .leg .en { color:var(--amarelo); font-weight:900; font-size:86px; line-height:1.05; }
+  .leg .pron { color:#fff; font-weight:800; font-size:40px; margin-top:14px; -webkit-text-stroke:9px #000; letter-spacing:-0.01em; }
+  .leg .pt { color:var(--verde); font-weight:900; font-size:64px; margin-top:16px; line-height:1.08; }
+  .cartao { position:absolute; left:60px; right:60px; top:250px; background:var(--creme); border:7px solid var(--marinho);
+            border-radius:34px; padding:34px 30px; text-align:center; text-wrap:balance; font-family:"Oswald"; font-weight:500;
+            color:var(--marinho); font-size:66px; line-height:1.16; box-shadow:0 10px 30px rgba(0,0,0,.25); }
+  .vermelho { color:var(--vermelho); }
+  /* progresso visível (promessa numerada): "3/6" acima da legenda */
+  .prog { position:absolute; left:50%; transform:translateX(-50%); top:176px; background:var(--marinho); color:#fff;
+          font-family:"Poppins"; font-weight:800; font-size:34px; padding:6px 26px; border-radius:40px;
+          border:4px solid #fff; box-shadow:0 6px 18px rgba(0,0,0,.3); }
+  .tag { position:absolute; left:50%; transform:translateX(-50%); top:240px; background:var(--creme);
+         border:6px solid var(--marinho); border-radius:24px; padding:6px 30px; font-family:"Oswald"; font-weight:500;
+         font-size:76px; color:var(--marinho); white-space:nowrap; box-shadow:0 8px 24px rgba(0,0,0,.25); }
+  .pagina { position:absolute; left:50%; transform:translateX(-50%); top:380px; width:720px;
+            box-shadow:0 14px 40px rgba(0,0,0,.35); border-radius:34px; }
+  /* fechamento novo (dados da página de vendas) */
+  .kit { position:absolute; left:0; right:0; top:420px; height:760px; }
+  .kit img { position:absolute; width:290px; border-radius:16px; box-shadow:0 12px 30px rgba(0,0,0,.35); border:4px solid #fff; }
+  .lista { position:absolute; left:340px; right:60px; top:1170px; background:var(--creme); border:6px solid var(--marinho);
+           border-radius:28px; padding:22px 30px; font-family:"Poppins"; font-weight:800; font-size:31px; color:var(--marinho); line-height:1.4; }
+  .lista b { color:var(--vermelho); }
+  .preco { position:absolute; left:70px; right:70px; top:420px; display:flex; flex-direction:column; align-items:center; gap:26px; }
+  .preco .de { background:var(--creme); border:6px solid var(--marinho); border-radius:26px; padding:16px 40px; font-family:"Oswald";
+               font-size:62px; color:var(--marinho); }
+  .preco .de s { color:var(--vermelho); text-decoration-thickness:6px; }
+  .preco .por { background:var(--amarelo); border:7px solid #111; border-radius:30px; padding:20px 50px 26px; text-align:center;
+                font-family:"Oswald"; font-weight:700; color:#111; box-shadow:0 12px 30px rgba(0,0,0,.35); }
+  .preco .por small { display:block; font-size:44px; font-weight:500; }
+  .preco .por span { font-size:170px; line-height:1; }
+  .preco .chips { display:flex; flex-wrap:wrap; justify-content:center; gap:14px; }
+  .preco .chip { background:#fff; border:4px solid var(--marinho); border-radius:40px; padding:10px 26px; font-family:"Poppins";
+                 font-weight:800; font-size:32px; color:var(--marinho); }
+  .preco .botao { background:var(--vermelho); color:#fff; font-family:"Oswald"; font-weight:700; font-size:92px; padding:8px 60px 14px;
+                  border-radius:30px; border:6px solid #fff; box-shadow:0 10px 30px rgba(0,0,0,.35); }
+  .preco .prazo { background:var(--vermelho); color:#fff; font-family:"Poppins"; font-weight:800; font-size:34px; padding:8px 24px;
+                  border-radius:14px; transform:rotate(-3deg); }
+  /* formato "Qual você usa?" (escolha A×B): cena num cartão, 2 opções, contagem, revelação */
+  .cena { position:absolute; left:50%; transform:translateX(-50%); top:250px; width:700px; height:540px; background:#fff;
+          border:7px solid var(--marinho); border-radius:40px; display:flex; align-items:center; justify-content:center;
+          box-shadow:0 14px 40px rgba(0,0,0,.35); }
+  .cena img { max-width:86%; max-height:86%; }
+  .ops { position:absolute; left:80px; right:80px; top:830px; display:flex; gap:40px; }
+  .op { flex:1; position:relative; background:var(--creme); border:7px solid var(--marinho); border-radius:30px; text-align:center;
+        font-family:"Poppins"; font-weight:900; font-size:72px; color:var(--marinho); padding:18px 6px 14px; letter-spacing:-0.02em;
+        box-shadow:0 10px 26px rgba(0,0,0,.3); white-space:nowrap; }
+  .op i { position:absolute; left:50%; top:-30px; transform:translateX(-50%); font-style:normal; background:var(--marinho); color:#fff;
+          font-size:34px; width:56px; height:56px; line-height:56px; border-radius:50%; border:4px solid #fff; }
+  .op.certa { background:var(--amarelo); border-color:#111; color:#111; transform:scale(1.06); }
+  .op.certa i { background:#1f9d3a; }
+  .op.errada { background:#d9d9d9; color:#777; text-decoration:line-through; text-decoration-color:var(--vermelho); text-decoration-thickness:8px; }
+  .op.errada i { background:var(--vermelho); }
+  .conta { position:absolute; left:780px; top:190px; width:170px; height:170px; border-radius:50%; background:var(--vermelho);
+           border:8px solid #fff; color:#fff; font-family:"Oswald"; font-weight:700; font-size:120px; line-height:146px; text-align:center;
+           box-shadow:0 10px 30px rgba(0,0,0,.4); }
+  .leg.baixa { top:1030px; }
+  .leg.baixa .en { font-size:70px; } .leg.baixa .pron { font-size:36px; margin-top:8px; } .leg.baixa .pt { font-size:54px; margin-top:8px; }
+  /* formato "Como se diz?" (ref.: quiz A/B/C com contagem 5-1, revelação em verde) */
+  .csd { position:absolute; left:60px; right:60px; top:330px; display:flex; flex-direction:column; align-items:center; gap:14px; }
+  .csd .tagq { background:var(--amarelo); color:var(--marinho); font-family:"Poppins"; font-weight:900; font-size:58px; padding:6px 30px 10px;
+               border-radius:12px; text-transform:uppercase; letter-spacing:-0.01em; box-shadow:0 8px 20px rgba(0,0,0,.35); text-align:center; }
+  .csd .opc { background:rgba(11,31,75,.92); color:#fff; font-family:"Poppins"; font-weight:700; font-size:50px; padding:4px 26px 8px;
+              border-radius:12px; box-shadow:0 6px 16px rgba(0,0,0,.3); }
+  .csd .ok { background:#1f9d3a; color:#fff; font-family:"Poppins"; font-weight:800; font-size:62px; padding:6px 30px 10px; border-radius:14px;
+             box-shadow:0 8px 20px rgba(0,0,0,.35); }
+  .csd .okp { background:#1f9d3a; color:#fff; font-family:"Poppins"; font-weight:700; font-size:50px; padding:4px 26px 8px; border-radius:12px; margin-top:6px; }
+  .csd .num { width:150px; height:150px; border-radius:50%; background:rgba(17,17,17,.9); border:7px solid #fff; color:#fff; font-family:"Poppins";
+              font-weight:900; font-size:96px; line-height:132px; text-align:center; margin-top:18px; box-shadow:0 8px 20px rgba(0,0,0,.4); }
+  .prog.verm { background:var(--vermelho); top:250px; }
+  /* formato "Lista com emoji" (beat "item"): lista inteira desde o início com "?" e vai se completando; item atual em destaque */
+  .lst { position:absolute; left:60px; right:60px; top:262px; background:rgba(247,243,234,.95); border:6px solid var(--marinho);
+         border-radius:30px; padding:18px 28px; box-shadow:0 10px 30px rgba(0,0,0,.3); }
+  .lst .row { display:flex; align-items:center; gap:18px; font-family:"Poppins"; padding:4px 12px; border-radius:16px; }
+  .lst .row .em { width:60px; font-size:46px; text-align:center; }
+  .lst .row .w { font-weight:800; font-size:44px; color:var(--marinho); }
+  .lst .row .p { font-weight:600; font-size:32px; color:#666; margin-left:auto; }
+  .lst .row.vazio .w { color:#b9b3a6; }
+  .lst .row.atual { background:var(--amarelo); }
+  .big { position:absolute; left:60px; right:60px; text-align:center; font-family:"Poppins"; paint-order:stroke fill; -webkit-text-stroke:14px #000; }
+  .big .e2 { font-size:120px; -webkit-text-stroke:0; line-height:1.1; }
+  .big .en { color:var(--amarelo); font-weight:900; font-size:96px; line-height:1.05; }
+  .big .pron { color:#fff; font-weight:800; font-size:42px; -webkit-text-stroke:9px #000; margin-top:6px; }
+  .big .pt { color:var(--verde); font-weight:900; font-size:66px; margin-top:6px; }
+  .big .txt { color:#fff; font-weight:900; font-size:72px; line-height:1.1; text-wrap:balance; }
+</style></head>
+<body>
+<div id="fundo"></div><div id="topo"></div>
+<div id="c"></div>
+<script>
+const d = window.DADOS || {tipo:"frase", en:"What did you say?", pron:"/UÓT did iú SÊI/", pt:"O que você disse?"};
+document.getElementById("fundo").style.backgroundImage = d.fundo ? `url('${d.fundo}')` : "";
+if (d.transparente) { document.body.style.background = "transparent"; document.getElementById("fundo").style.display = "none"; }
+const esc = s => String(s ?? "").replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+const red = s => esc(s).replace(/\*(.+?)\*/g, '<span class="vermelho">$1</span>');
+let h = "";
+if (d.tipo === "abertura") h = `<div class="leg"><div class="branco">${esc(d.texto).replace(/\n/g, "<br>")}</div></div>`;
+else if (d.tipo === "frase") h = `${d.progresso ? `<div class="prog">${esc(d.progresso)}</div>` : ""}<div class="leg"><div class="en">${esc(d.en)}</div>
+     ${d.pron ? `<div class="pron">${esc(d.pron)}</div>` : ""}${d.mostrar_pt && d.pt ? `<div class="pt">${esc(d.pt)}</div>` : ""}</div>`;
+else if (d.tipo === "ponte") h = `<div class="cartao">${red(d.texto).replace(/\n/g, "<br>")}</div>`;
+else if (d.tipo === "produto") { h = `<div class="tag">${red(d.tag)}</div>${d.pagina ? `<img class="pagina" src="${d.pagina}">` : ""}`;
+  document.getElementById("topo").style.display = "none"; }
+else if (d.tipo === "kit") { const pos = [[60,30,-6],[730,30,6],[395,0,0],[225,380,-4],[565,380,4]];
+  h = `<div class="tag">${red(d.tag)}</div><div class="kit">${d.capas.map((c,i)=>`<img src="${c}" style="left:${pos[i][0]}px;top:${pos[i][1]}px;transform:rotate(${pos[i][2]}deg);z-index:${i==2?5:i}">`).join("")}</div>
+       <div class="lista">${d.itens.map(red).join("<br>")}</div>`; document.getElementById("topo").style.display = "none"; }
+else if (d.tipo === "preco") { h = `<div class="tag">${red(d.tag)}</div><div class="preco" style="top:400px">
+       <div class="de">Separado: <s>${esc(d.de)}</s></div>
+       <div class="por"><small>Kit completo hoje</small><span>${esc(d.por)}</span></div>
+       <div class="chips">${d.chips.map(c=>`<div class="chip">${esc(c)}</div>`).join("")}</div>
+       ${d.prazo ? `<div class="prazo">${esc(d.prazo)}</div>` : ""}
+       <div class="botao">Link na bio 👆</div></div>`; document.getElementById("topo").style.display = "none"; }
+else if (d.tipo === "escolha") { const ok = d.estado === "revela";
+  const op = (k, txt) => `<div class="op ${ok ? (d.certa === k ? "certa" : "errada") : ""}"><i>${ok ? (d.certa === k ? "✓" : "✗") : k.toUpperCase()}</i>${esc(txt)}</div>`;
+  h = `${d.progresso ? `<div class="prog">${esc(d.progresso)}</div>` : ""}<div class="cena"><img src="${d.img}"></div>
+       <div class="ops">${op("a", d.a)}${op("b", d.b)}</div>${d.num ? `<div class="conta">${esc(d.num)}</div>` : ""}
+       ${d.en ? `<div class="leg baixa" data-max="250"><div class="en">${esc(d.en)}</div>${d.pron ? `<div class="pron">${esc(d.pron)}</div>` : ""}
+       ${d.mostrar_pt && d.pt ? `<div class="pt">${esc(d.pt)}</div>` : ""}</div>` : ""}`; }
+else if (d.tipo === "comosediz") {
+  const L = "ABC";
+  h = `${d.progresso ? `<div class="prog verm">${esc(d.progresso)}</div>` : ""}<div class="csd">` + (d.revela
+    ? `<div class="ok">${L[d.certa]}) ${esc(d.opcoes[d.certa])}</div><div class="okp">${esc(d.pron)}</div>`
+    : `<div class="tagq">${esc(d.pergunta)}</div>${d.opcoes.map((o,i)=>`<div class="opc">${L[i]}) ${esc(o)}</div>`).join("")}
+       ${d.num ? `<div class="num">${esc(d.num)}</div>` : ""}`) + `</div>`; }
+else if (d.tipo === "item" || d.tipo === "lista_fim") {
+  const rows = d.lista.map((it, i) => { const ok = d.tipo === "lista_fim" || i < d.atual || (i === d.atual && !d.pergunta);
+    return `<div class="row ${ok ? "" : "vazio"} ${i === d.atual ? "atual" : ""}"><div class="em">${ok ? it.emoji : "❔"}</div>
+      <div class="w">${ok ? esc(it.en) : "?"}</div><div class="p">${ok && (i < d.atual || d.mostrar_pt || d.tipo === "lista_fim") ? esc(it.pt) : ""}</div></div>`; }).join("");
+  h = `${d.progresso ? `<div class="prog">${esc(d.progresso)}</div>` : ""}<div class="lst" id="lst">${rows}</div>`;
+  if (d.tipo === "item" && d.pergunta) h += `<div class="big" id="big"><div class="txt">Como se diz</div>
+      <div class="en" style="color:#fff;font-size:104px">${esc(d.pergunta).toUpperCase()}?</div>
+      ${d.num ? `<div class="csd" style="position:static;margin-top:16px"><div class="num" style="margin:0 auto">${esc(d.num)}</div></div>` : ""}</div>`;
+  else if (d.tipo === "item") h += `<div class="big" id="big"><div class="e2">${d.emoji}</div><div class="en">${esc(d.en)}</div>
+      ${d.pron ? `<div class="pron">${esc(d.pron)}</div>` : ""}${d.mostrar_pt ? `<div class="pt">${esc(d.pt)}</div>` : ""}</div>`;
+  else h += `<div class="big" id="big"><div class="txt">${esc(d.texto).replace(/\n/g, "<br>")}</div></div>`;
+  document.getElementById("topo").style.display = "none"; }
+document.getElementById("c").innerHTML = h;
+const lst = document.getElementById("lst"), big = document.getElementById("big");
+if (lst && big) { const pos = () => { big.style.top = (lst.offsetTop + lst.offsetHeight + 40) + "px"; }; pos(); document.fonts.ready.then(pos); }
+// encolhe a legenda até caber acima da cabeça do mascote (topo do bloco em 260 px, limite 520 px de altura)
+const leg = document.querySelector(".leg");
+if (leg) document.fonts.ready.then(() => { let f = 1; const lim = +(leg.dataset.max || 520); while (leg.offsetHeight > lim && f > 0.5) { f -= 0.04;
+  leg.querySelectorAll("div").forEach(el => { el.style.fontSize = (parseFloat(getComputedStyle(el).fontSize) * (f / (f + 0.04))) + "px"; }); } });
+</script>
+</body></html>

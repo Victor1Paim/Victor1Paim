@@ -1,0 +1,62 @@
+[
+ {
+  "id": "g",
+  "tipo": "cheia",
+  "texto": "UMA <b>ERRADA</b><br>ANULA UMA <b>CERTA</b>"
+ },
+ {
+  "id": "e",
+  "tipo": "conta",
+  "pill": "Está no edital",
+  "linhas": [
+   [
+    "✅ Acertou",
+    "+1",
+    "#23a455",
+    0.9
+   ],
+   [
+    "❌ Errou",
+    "−1",
+    "#e2231a",
+    2.3
+   ],
+   [
+    "⬜ Em branco",
+    "0",
+    "#6b7280",
+    3.7
+   ]
+  ]
+ },
+ {
+  "id": "x",
+  "tipo": "compara",
+  "pill": "Faça a conta",
+  "colunas": [
+   [
+    "60 certas<br>40 chutes errados",
+    "20 pts",
+    "#e2231a",
+    0.3
+   ],
+   [
+    "60 certas<br>40 em branco",
+    "60 pts",
+    "#23a455",
+    3.4
+   ]
+  ]
+ },
+ {
+  "id": "m",
+  "tipo": "pagina",
+  "pill": "treino certo ou errado",
+  "pagina": 2
+ },
+ {
+  "id": "c",
+  "tipo": "cta",
+  "pausa": 0.8
+ }
+]

@@ -1,0 +1,30 @@
+{
+ "voz": "ElevenLabs Davi Andrei 2CECaLAGTS5NRGxgbcxr",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Eu não estudo por mim. Eu estudo pela minha casa."
+  },
+  {
+   "id": "a",
+   "lingua": "pt",
+   "texto": "Minha mãe segurou as pontas a vida inteira. Um dia eu quero ser quem segura."
+  },
+  {
+   "id": "b",
+   "lingua": "pt",
+   "texto": "O caminho que eu escolhi: Assistente Administrativo do CONFEF. Carteira assinada, quatro mil duzentos e quarenta reais de salário no edital, mais estabilidade que um emprego comum."
+  },
+  {
+   "id": "p",
+   "lingua": "pt",
+   "texto": "Um tema por noite, a pegadinha da banca marcada, questão real pra treinar."
+  },
+  {
+   "id": "c",
+   "lingua": "pt",
+   "texto": "Pra ajudar em casa, primeiro vem o plano de estudo. Toque em Saiba mais e confira."
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "template": "caderno2.html",
+ "respiro": 0.5,
+ "passos": [
+  {
+   "fala": "g",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 478,
+     "s": 104,
+     "c": "r",
+     "txt": "3 QUESTÕES DE",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 600,
+     "s": 96,
+     "c": "r",
+     "txt": "CONSTITUCIONAL",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 728,
+     "s": 72,
+     "c": "z",
+     "txt": "que caíram em concurso ⚖️",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "ctx",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 58,
+     "c": "r",
+     "txt": "Quadrix · CFO · 2025",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 60,
+     "c": "b",
+     "txt": "Conselho Federal de Odontologia",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 10,
+     "c": "b",
+     "txt": "",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 714,
+     "s": 64,
+     "c": "z",
+     "txt": "art. 5º da CF/88",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "q1",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 64,
+     "c": "r",
+     "txt": "1/3",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 66,
+     "c": "b",
+     "txt": "A lei não prejudicará",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 80,
+     "c": "z",
+     "txt": "direito adquirido ?",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "r1",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 832,
+     "s": 90,
+     "c": "r",
+     "txt": "✅ CERTO",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 950,
+     "s": 66,
+     "c": "b",
+     "txt": "art. 5º, XXXVI",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1068,
+     "s": 72,
+     "c": "v",
+     "txt": "+ ato perfeito e coisa julgada",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "q2",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 64,
+     "c": "r",
+     "txt": "2/3",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 70,
+     "c": "b",
+     "txt": "liberdade de crença",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 66,
+     "c": "z",
+     "txt": "protege locais de culto ?",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "r2",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 832,
+     "s": 90,
+     "c": "v",
+     "txt": "✅ CERTO",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 950,
+     "s": 62,
+     "c": "b",
+     "txt": "art. 5º, VI",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1068,
+     "s": 72,
+     "c": "v",
+     "txt": "cultos e liturgias protegidos",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "q3",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 64,
+     "c": "r",
+     "txt": "3/3",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 66,
+     "c": "b",
+     "txt": "sigilo da correspondência",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 72,
+     "c": "z",
+     "txt": "por decisão administrativa ?",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "r3",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 832,
+     "s": 90,
+     "c": "v",
+     "txt": "❌ ERRADO",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 950,
+     "s": 66,
+     "c": "b",
+     "txt": "art. 5º, XII",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1068,
+     "s": 72,
+     "c": "v",
+     "txt": "correspondência é inviolável",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "res",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 360,
+     "s": 110,
+     "c": "r",
+     "txt": "RESUMO",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 596,
+     "s": 58,
+     "c": "b",
+     "txt": "lei não prejudica direito adquirido",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 832,
+     "s": 58,
+     "c": "b",
+     "txt": "crença protege culto e liturgia",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1068,
+     "s": 58,
+     "c": "b",
+     "txt": "sem quebra administrativa",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "cta",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1304,
+     "s": 80,
+     "c": "v",
+     "txt": "Quantas você acertou? 👇",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1432,
+     "s": 72,
+     "c": "z",
+     "txt": "Salva pra revisar ✅",
+     "anc": "middle"
+    }
+   ]
+  }
+ ]
+}

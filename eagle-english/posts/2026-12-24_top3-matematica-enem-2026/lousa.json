@@ -1,0 +1,239 @@
+{
+ "template": "caderno2.html",
+ "respiro": 0.5,
+ "passos": [
+  {
+   "fala": "g",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 460,
+     "s": 92,
+     "c": "r",
+     "txt": "3 TEMAS QUE CAÍRAM",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 580,
+     "s": 92,
+     "c": "r",
+     "txt": "MATEMÁTICA · ENEM 2026",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 720,
+     "s": 64,
+     "c": "z",
+     "txt": "o que revisar primeiro 📐",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "fonte",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 56,
+     "c": "r",
+     "txt": "Segundo professores",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 56,
+     "c": "b",
+     "txt": "ouvidos pelo O Povo",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 54,
+     "c": "z",
+     "txt": "prova de 15/11/2026",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "t3",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 72,
+     "c": "r",
+     "txt": "1 · Média",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 54,
+     "c": "b",
+     "txt": "média, mediana e moda",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "t2",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 660,
+     "s": 72,
+     "c": "r",
+     "txt": "2 · Porcentagem",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 778,
+     "s": 54,
+     "c": "b",
+     "txt": "aumento, desconto, juros",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "t1",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 960,
+     "s": 72,
+     "c": "r",
+     "txt": "3 · Geometria plana",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1078,
+     "s": 54,
+     "c": "b",
+     "txt": "áreas, perímetros, semelhança",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "dica",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 64,
+     "c": "r",
+     "txt": "DICA",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 56,
+     "c": "b",
+     "txt": "esses temas aparecem",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 56,
+     "c": "b",
+     "txt": "todo ano no ENEM",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 714,
+     "s": 56,
+     "c": "z",
+     "txt": "comece a revisão por eles ✍️",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "res",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 360,
+     "s": 110,
+     "c": "r",
+     "txt": "RESUMO",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 560,
+     "s": 58,
+     "c": "b",
+     "txt": "média · porcentagem",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 740,
+     "s": 58,
+     "c": "b",
+     "txt": "geometria plana",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "cta",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1000,
+     "s": 76,
+     "c": "v",
+     "txt": "Salva pra revisar ✅",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1130,
+     "s": 64,
+     "c": "z",
+     "txt": "Comenta DECIFREI 👇",
+     "anc": "middle"
+    }
+   ]
+  }
+ ]
+}

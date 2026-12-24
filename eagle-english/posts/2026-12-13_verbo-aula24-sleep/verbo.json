@@ -1,0 +1,243 @@
+{
+  "aula": 24,
+  "verbo": "SLEEP",
+  "significado": "DORMIR",
+  "fundo_inicio": 3,
+  "pronuncias": {
+    "SLEEP": "slíp",
+    "SLEPT": "slépt",
+    "I sleep eight hours.": "ái slíp êit áuers",
+    "Sleep now, please!": "slíp náu, plíz",
+    "I slept a lot.": "ái slépt â lót"
+  },
+  "passos": [
+    {
+      "pt": "gancho",
+      "caixas": [
+        [
+          "PARA! ✋",
+          "vm"
+        ],
+        [
+          "Diz em inglês: “Eu dormi muito”",
+          "br"
+        ]
+      ],
+      "bloco": 1
+    },
+    {
+      "pt": "pt2",
+      "bloco": 1
+    },
+    {
+      "en": "en1",
+      "caixas": [
+        [
+          "SLEEP",
+          "am",
+          "g"
+        ],
+        [
+          "slíp",
+          "pr"
+        ]
+      ],
+      "pausa": 0.3
+    },
+    {
+      "pt": "pt3",
+      "caixas": [
+        [
+          "SLEEP",
+          "am",
+          "g"
+        ],
+        [
+          "slíp",
+          "pr"
+        ],
+        [
+          "DORMIR",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en1",
+      "caixas": [
+        [
+          "SLEEP",
+          "am",
+          "g"
+        ],
+        [
+          "slíp",
+          "pr"
+        ],
+        [
+          "DORMIR",
+          "br"
+        ]
+      ],
+      "pausa": 1.3
+    },
+    {
+      "pt": "pt4",
+      "bloco": 1
+    },
+    {
+      "pt": "pt5",
+      "caixas": [
+        [
+          "Eu durmo oito horas",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en2",
+      "vezes": 2,
+      "caixas": [
+        [
+          "I sleep eight hours.",
+          "am"
+        ],
+        [
+          "ái slíp êit áuers",
+          "pr"
+        ],
+        [
+          "Eu durmo oito horas",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt6",
+      "bloco": 1
+    },
+    {
+      "pt": "pt7",
+      "caixas": [
+        [
+          "Dorme agora, por favor!",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en3",
+      "vezes": 2,
+      "caixas": [
+        [
+          "Sleep now, please!",
+          "am"
+        ],
+        [
+          "slíp náu, plíz",
+          "pr"
+        ],
+        [
+          "Dorme agora, por favor!",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt8",
+      "bloco": 1
+    },
+    {
+      "en": "en4",
+      "caixas": [
+        [
+          "SLEPT",
+          "am",
+          "g"
+        ],
+        [
+          "slépt",
+          "pr"
+        ]
+      ],
+      "pausa": 0.3
+    },
+    {
+      "pt": "pt9",
+      "caixas": [
+        [
+          "SLEPT",
+          "am",
+          "g"
+        ],
+        [
+          "slépt",
+          "pr"
+        ],
+        [
+          "PASSADO DE SLEEP",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en4",
+      "caixas": [
+        [
+          "SLEPT",
+          "am",
+          "g"
+        ],
+        [
+          "slépt",
+          "pr"
+        ],
+        [
+          "PASSADO DE SLEEP",
+          "br"
+        ]
+      ],
+      "pausa": 1.3
+    },
+    {
+      "pt": "pt10",
+      "bloco": 1,
+      "caixas": [
+        [
+          "Lembra da pergunta?",
+          "vm"
+        ],
+        [
+          "“Eu dormi muito” em inglês é…",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en5",
+      "vezes": 2,
+      "caixas": [
+        [
+          "I slept a lot.",
+          "am"
+        ],
+        [
+          "ái slépt â lót",
+          "pr"
+        ],
+        [
+          "Eu dormi muito.",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt11",
+      "fim": "COMENTA\n“APRENDER” 👇",
+      "bloco": 1
+    }
+  ]
+}

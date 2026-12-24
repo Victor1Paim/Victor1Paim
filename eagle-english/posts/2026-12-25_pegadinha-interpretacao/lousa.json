@@ -1,0 +1,224 @@
+{
+ "template": "caderno2.html",
+ "respiro": 0.5,
+ "passos": [
+  {
+   "fala": "g",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 460,
+     "s": 92,
+     "c": "r",
+     "txt": "3 PEGADINHAS DE",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 580,
+     "s": 92,
+     "c": "r",
+     "txt": "INTERPRETAÇÃO",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 720,
+     "s": 64,
+     "c": "z",
+     "txt": "que a banca adora 🎯",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "p1",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 68,
+     "c": "r",
+     "txt": "1 · Extrapolação",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 54,
+     "c": "b",
+     "txt": "a alternativa vai além do texto",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 54,
+     "c": "z",
+     "txt": "\"faz sentido\", mas o texto não diz",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "p2",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 760,
+     "s": 68,
+     "c": "r",
+     "txt": "2 · Redução",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 878,
+     "s": 54,
+     "c": "b",
+     "txt": "pega só um pedaço da ideia",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 996,
+     "s": 54,
+     "c": "z",
+     "txt": "e vende como se fosse o todo",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "p3",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 68,
+     "c": "r",
+     "txt": "3 · Contradição",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 54,
+     "c": "b",
+     "txt": "diz o contrário do texto",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 54,
+     "c": "z",
+     "txt": "muitas vezes com um \"não\" escondido",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "dica",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 800,
+     "s": 64,
+     "c": "r",
+     "txt": "DICA",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 918,
+     "s": 56,
+     "c": "b",
+     "txt": "procure no texto a frase",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1036,
+     "s": 56,
+     "c": "b",
+     "txt": "que PROVA a alternativa ✍️",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "res",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 360,
+     "s": 110,
+     "c": "r",
+     "txt": "RESUMO",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 560,
+     "s": 58,
+     "c": "b",
+     "txt": "foi além? reduziu?",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 740,
+     "s": 58,
+     "c": "b",
+     "txt": "contradisse? descarta!",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "cta",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1000,
+     "s": 76,
+     "c": "v",
+     "txt": "Salva pra revisar ✅",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1130,
+     "s": 64,
+     "c": "z",
+     "txt": "Comenta DECIFREI 👇",
+     "anc": "middle"
+    }
+   ]
+  }
+ ]
+}

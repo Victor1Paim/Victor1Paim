@@ -1,0 +1,58 @@
+{
+ "vozes": {
+  "pt": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Três questões de porcentagem que caíram em concurso. Quantas você acerta?"
+  },
+  {
+   "id": "ctx",
+   "lingua": "pt",
+   "texto": "Quadrix, CRB da Bahia, 2025, assistente administrativo. Jacqueline vende o morango do amor por vinte e cinco reais. Num evento, aumentou o preço em vinte por cento."
+  },
+  {
+   "id": "q1",
+   "lingua": "pt",
+   "texto": "Primeira: o novo preço é trinta e dois reais e cinquenta. Certo ou errado?"
+  },
+  {
+   "id": "r1",
+   "lingua": "pt",
+   "texto": "Errado! Vinte por cento de vinte e cinco é cinco. O novo preço é trinta reais."
+  },
+  {
+   "id": "q2",
+   "lingua": "pt",
+   "texto": "Segunda: dar vinte por cento de desconto no novo preço devolve os vinte e cinco reais. Certo ou errado?"
+  },
+  {
+   "id": "r2",
+   "lingua": "pt",
+   "texto": "Errado! Vinte por cento de trinta reais dá seis reais. Trinta menos seis: vinte e quatro, não vinte e cinco."
+  },
+  {
+   "id": "q3",
+   "lingua": "pt",
+   "texto": "Terceira. Quadrix, Confere, 2024. Um ciclista pedala a quinze quilômetros por hora. Para fazer a mesma viagem num tempo quarenta por cento menor, qual deve ser a nova velocidade?"
+  },
+  {
+   "id": "r3",
+   "lingua": "pt",
+   "texto": "Letra D, vinte e cinco! Tempo quarenta por cento menor é seis décimos do tempo. Então a velocidade é quinze dividido por zero vírgula seis: vinte e cinco quilômetros por hora."
+  },
+  {
+   "id": "res",
+   "lingua": "pt",
+   "texto": "Resumo: aumento e desconto do mesmo percentual não se anulam. E tempo menor? Divide a velocidade pelo tempo que sobrou."
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Quantas você acertou? Comenta o número. E salva pra revisar antes da prova!"
+  }
+ ]
+}

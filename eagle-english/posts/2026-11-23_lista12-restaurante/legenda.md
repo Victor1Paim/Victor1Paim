@@ -1,0 +1,17 @@
+# Lista 8 — "No restaurante" (sem personagem) · seg 23/11 às 19h
+
+## Legenda
+```
+8 frases em inglês pra usar no restaurante 🍽️🇺🇸
+
+Comenta quantas das 8 você acertou 👇
+
+📘 Quer 2.100 frases prontas com tradução e pronúncia? Conheça o Eagle 350, link na bio!
+
+#inglesparabrasileiros #inglesdodiaadia #inglesparaviagem #comosedizemingles #testedeingles
+```
+
+## Comentário fixado
+```
+"Sem gelo, por favor" é "No ice, please." 🧊 Quantas das 8 você acertou?
+```

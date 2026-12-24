@@ -1,0 +1,24 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+# saídas pesadas: guarde no Drive se precisar
+posts/*/video/*.mp4
+posts/*/audio/*.wav
+posts/*/cartoes/
+posts/*/video/quadros/
+posts/*/audio/_mix/
+posts/*/audio/conferencia/
+posts/_teste*/
+posts/*/audio_openai_descartado/
+posts/*/audio_antigo/
+posts/*/video/_*
+posts/*/video/cenas.txt
+
+# pacotes de postagem (hardlinks dos posts; o roteiro entregas/<data>.md vai pro git)
+entregas/*/
+posts/*/brutos/
+posts/_reserva_memes/*/brutos/
+posts/_brutos_meme/
+posts/*/video/camadas_*/
+posts/*/img/_gemini/

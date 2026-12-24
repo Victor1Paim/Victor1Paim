@@ -1,0 +1,54 @@
+{
+ "vozes": {
+  "pt": "Achird",
+  "en": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Três questões de crase que caíram em concurso. Quantas você acerta?"
+  },
+  {
+   "id": "q1",
+   "lingua": "pt",
+   "texto": "Primeira: Cebraspe, TCDF, 2023. Em relação à sua estrutura produtiva. A banca disse: a crase aqui é facultativa. Certo ou errado?"
+  },
+  {
+   "id": "r1",
+   "lingua": "pt",
+   "texto": "Certo! Antes de pronome possessivo feminino, o artigo é opcional. Então a crase também é."
+  },
+  {
+   "id": "q2",
+   "lingua": "pt",
+   "texto": "Segunda: Cebraspe, Polícia Federal, 2025. Restrita apenas àqueles que nasceram com aptidões. A crase em àqueles é facultativa?"
+  },
+  {
+   "id": "r2",
+   "lingua": "pt",
+   "texto": "Errado! Restrita pede a preposição a. A mais aqueles vira àqueles. Aqui a crase é obrigatória."
+  },
+  {
+   "id": "q3",
+   "lingua": "pt",
+   "texto": "Terceira: Cebraspe, Perícia Oficial de Alagoas, 2023. Dá pra pôr crase no a antes de formas, no plural?"
+  },
+  {
+   "id": "r3",
+   "lingua": "pt",
+   "texto": "Errado! Com a sozinho e palavra no plural, não tem crase. Só se fosse às formas."
+  },
+  {
+   "id": "res",
+   "lingua": "pt",
+   "texto": "Resumo: antes de possessivo, crase facultativa. Preposição mais aqueles, crase obrigatória. A sozinho antes de plural, sem crase."
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Quantas você acertou? Comenta o número. E salva pra revisar antes da prova!"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+[
+ {
+  "id": "g",
+  "tipo": "cheia",
+  "texto": "POR ONDE EU<br><b>COMEÇO?</b>"
+ },
+ {
+  "id": "a",
+  "tipo": "broll",
+  "img": "2026-12-17_confef-campanha/broll/edital_celular.jpg",
+  "texto": "EDITAL GIGANTE 😵"
+ },
+ {
+  "id": "p",
+  "tipo": "broll",
+  "img": "2026-12-17_confef-campanha/broll/mesa_estudo.jpg",
+  "texto": "DIRETO AO PONTO"
+ },
+ {
+  "id": "m",
+  "tipo": "folheia",
+  "pill": "1 tema = 1 página"
+ },
+ {
+  "id": "c",
+  "tipo": "cta",
+  "pausa": 0.8
+ }
+]

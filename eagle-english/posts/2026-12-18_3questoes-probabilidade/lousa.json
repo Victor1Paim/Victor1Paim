@@ -1,0 +1,367 @@
+{
+ "template": "caderno2.html",
+ "respiro": 0.5,
+ "passos": [
+  {
+   "fala": "g",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 478,
+     "s": 104,
+     "c": "r",
+     "txt": "3 QUESTÕES DE",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 600,
+     "s": 104,
+     "c": "r",
+     "txt": "PROBABILIDADE",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 728,
+     "s": 72,
+     "c": "z",
+     "txt": "que caíram em concurso 👀",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "ctx",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 58,
+     "c": "r",
+     "txt": "Quadrix · CRC-RR · 2024",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 60,
+     "c": "b",
+     "txt": "Assistente Administrativo",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 714,
+     "s": 68,
+     "c": "b",
+     "txt": "Gael e Laura sorteiam",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 832,
+     "s": 68,
+     "c": "b",
+     "txt": "1 cor entre 5:",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 950,
+     "s": 62,
+     "c": "z",
+     "txt": "verde · vermelho · amarelo",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1068,
+     "s": 62,
+     "c": "z",
+     "txt": "azul · roxo",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "q1",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 64,
+     "c": "r",
+     "txt": "1/3",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 70,
+     "c": "b",
+     "txt": "P(pelo menos 1 verde)",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 80,
+     "c": "z",
+     "txt": "= 32% ?",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "r1",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 832,
+     "s": 90,
+     "c": "r",
+     "txt": "❌ ERRADO",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 950,
+     "s": 66,
+     "c": "b",
+     "txt": "nenhum: 4/5 × 4/5 = 16/25",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1068,
+     "s": 72,
+     "c": "v",
+     "txt": "1 − 16/25 = 9/25 = 36%",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "q2",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 64,
+     "c": "r",
+     "txt": "2/3",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 70,
+     "c": "b",
+     "txt": "P(mesma cor)",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 80,
+     "c": "z",
+     "txt": "= 20% ?",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "r2",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 832,
+     "s": 90,
+     "c": "v",
+     "txt": "✅ CERTO",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 950,
+     "s": 66,
+     "c": "b",
+     "txt": "Laura acerta a cor do Gael",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1068,
+     "s": 72,
+     "c": "v",
+     "txt": "1/5 = 20%",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "q3",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 64,
+     "c": "r",
+     "txt": "3/3",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 66,
+     "c": "b",
+     "txt": "cores diferentes:",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 66,
+     "c": "b",
+     "txt": "P(pelo menos 1 vermelho)",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 714,
+     "s": 80,
+     "c": "z",
+     "txt": "= 40% ?",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "r3",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 950,
+     "s": 90,
+     "c": "v",
+     "txt": "✅ CERTO",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1068,
+     "s": 66,
+     "c": "b",
+     "txt": "pares: 5 × 4 = 20",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1186,
+     "s": 72,
+     "c": "v",
+     "txt": "com vermelho: 8 → 8/20 = 40%",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "res",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 360,
+     "s": 110,
+     "c": "r",
+     "txt": "RESUMO",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 596,
+     "s": 68,
+     "c": "b",
+     "txt": "pelo menos 1 → 1 − P(nenhum)",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 832,
+     "s": 68,
+     "c": "b",
+     "txt": "mesma cor → 1/5",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1068,
+     "s": 68,
+     "c": "b",
+     "txt": "diferentes → 5 × 4",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "cta",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1304,
+     "s": 80,
+     "c": "v",
+     "txt": "Quantas você acertou? 👇",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1432,
+     "s": 72,
+     "c": "z",
+     "txt": "Salva pra revisar ✅",
+     "anc": "middle"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "vozes": {
+  "pt": "Achird",
+  "en": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "c1",
+   "lingua": "pt",
+   "texto": "Ei, você aí! Quer aprender a falar inglês de verdade?"
+  },
+  {
+   "id": "c2",
+   "lingua": "pt",
+   "texto": "Então comenta inglês aqui embaixo..."
+  },
+  {
+   "id": "c3",
+   "lingua": "pt",
+   "texto": "que eu te mando no direct o teste de um minuto!"
+  }
+ ]
+}

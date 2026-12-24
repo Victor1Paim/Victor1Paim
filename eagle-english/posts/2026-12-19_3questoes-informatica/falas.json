@@ -1,0 +1,58 @@
+{
+ "vozes": {
+  "pt": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Três questões de informática que caíram em concurso. Quantas você acerta?"
+  },
+  {
+   "id": "ctx",
+   "lingua": "pt",
+   "texto": "Quadrix, CRB da Bahia, 2025, assistente administrativo."
+  },
+  {
+   "id": "q1",
+   "lingua": "pt",
+   "texto": "Primeira: o byte é a menor unidade de informação do computador, e um bit é formado por oito bytes. Certo ou errado?"
+  },
+  {
+   "id": "r1",
+   "lingua": "pt",
+   "texto": "Errado! Está invertido. O bit é a menor unidade. E um byte é formado por oito bits."
+  },
+  {
+   "id": "q2",
+   "lingua": "pt",
+   "texto": "Segunda: dois computadores quase iguais, um com SSD e outro com HD. O de SSD inicia o sistema mais rápido. Certo ou errado?"
+  },
+  {
+   "id": "r2",
+   "lingua": "pt",
+   "texto": "Certo! O SSD não tem partes mecânicas e lê os dados bem mais rápido que o HD."
+  },
+  {
+   "id": "q3",
+   "lingua": "pt",
+   "texto": "Terceira: keylogger é um programa malicioso que registra tudo o que você digita, sem o seu consentimento. Certo ou errado?"
+  },
+  {
+   "id": "r3",
+   "lingua": "pt",
+   "texto": "Certo! Ele grava cada tecla. É assim que rouba senhas."
+  },
+  {
+   "id": "res",
+   "lingua": "pt",
+   "texto": "Resumo: o bit é a menor unidade, e oito bits formam um byte. SSD é mais rápido que HD. E keylogger grava o que você digita."
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Quantas você acertou? Comenta o número. E salva pra revisar antes da prova!"
+  }
+ ]
+}

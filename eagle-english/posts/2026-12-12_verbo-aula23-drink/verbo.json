@@ -1,0 +1,243 @@
+{
+  "aula": 23,
+  "verbo": "DRINK",
+  "significado": "BEBER",
+  "fundo_inicio": 3,
+  "pronuncias": {
+    "DRINK": "drínk",
+    "DRANK": "drénk",
+    "I drink water every day.": "ái drínk uóter évri dêi",
+    "Drink your juice!": "drínk iór djús",
+    "I drank coffee.": "ái drénk cófi"
+  },
+  "passos": [
+    {
+      "pt": "gancho",
+      "caixas": [
+        [
+          "PARA! ✋",
+          "vm"
+        ],
+        [
+          "Diz em inglês: “Eu bebi café”",
+          "br"
+        ]
+      ],
+      "bloco": 1
+    },
+    {
+      "pt": "pt2",
+      "bloco": 1
+    },
+    {
+      "en": "en1",
+      "caixas": [
+        [
+          "DRINK",
+          "am",
+          "g"
+        ],
+        [
+          "drínk",
+          "pr"
+        ]
+      ],
+      "pausa": 0.3
+    },
+    {
+      "pt": "pt3",
+      "caixas": [
+        [
+          "DRINK",
+          "am",
+          "g"
+        ],
+        [
+          "drínk",
+          "pr"
+        ],
+        [
+          "BEBER",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en1",
+      "caixas": [
+        [
+          "DRINK",
+          "am",
+          "g"
+        ],
+        [
+          "drínk",
+          "pr"
+        ],
+        [
+          "BEBER",
+          "br"
+        ]
+      ],
+      "pausa": 1.3
+    },
+    {
+      "pt": "pt4",
+      "bloco": 1
+    },
+    {
+      "pt": "pt5",
+      "caixas": [
+        [
+          "Eu bebo água todo dia",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en2",
+      "vezes": 2,
+      "caixas": [
+        [
+          "I drink water every day.",
+          "am"
+        ],
+        [
+          "ái drínk uóter évri dêi",
+          "pr"
+        ],
+        [
+          "Eu bebo água todo dia",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt6",
+      "bloco": 1
+    },
+    {
+      "pt": "pt7",
+      "caixas": [
+        [
+          "Bebe o seu suco!",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en3",
+      "vezes": 2,
+      "caixas": [
+        [
+          "Drink your juice!",
+          "am"
+        ],
+        [
+          "drínk iór djús",
+          "pr"
+        ],
+        [
+          "Bebe o seu suco!",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt8",
+      "bloco": 1
+    },
+    {
+      "en": "en4",
+      "caixas": [
+        [
+          "DRANK",
+          "am",
+          "g"
+        ],
+        [
+          "drénk",
+          "pr"
+        ]
+      ],
+      "pausa": 0.3
+    },
+    {
+      "pt": "pt9",
+      "caixas": [
+        [
+          "DRANK",
+          "am",
+          "g"
+        ],
+        [
+          "drénk",
+          "pr"
+        ],
+        [
+          "PASSADO DE DRINK",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en4",
+      "caixas": [
+        [
+          "DRANK",
+          "am",
+          "g"
+        ],
+        [
+          "drénk",
+          "pr"
+        ],
+        [
+          "PASSADO DE DRINK",
+          "br"
+        ]
+      ],
+      "pausa": 1.3
+    },
+    {
+      "pt": "pt10",
+      "bloco": 1,
+      "caixas": [
+        [
+          "Lembra da pergunta?",
+          "vm"
+        ],
+        [
+          "“Eu bebi café” em inglês é…",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en5",
+      "vezes": 2,
+      "caixas": [
+        [
+          "I drank coffee.",
+          "am"
+        ],
+        [
+          "ái drénk cófi",
+          "pr"
+        ],
+        [
+          "Eu bebi café.",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt11",
+      "fim": "COMENTA\n“APRENDER” 👇",
+      "bloco": 1
+    }
+  ]
+}

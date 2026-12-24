@@ -1,0 +1,30 @@
+{
+ "voz": "ElevenLabs Davi Andrei 2CECaLAGTS5NRGxgbcxr",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Faculdade não é o único caminho. E tem número oficial mostrando isso."
+  },
+  {
+   "id": "a",
+   "lingua": "pt",
+   "texto": "A mensalidade média de faculdade presencial é de mil trezentos e setenta e cinco reais. E na rede privada, sessenta e cinco por cento não concluem o curso em que entraram."
+  },
+  {
+   "id": "b",
+   "lingua": "pt",
+   "texto": "Enquanto isso, o CONFEF abriu vaga de Assistente Administrativo pra quem tem ensino médio: quatro mil duzentos e quarenta reais de salário no edital."
+  },
+  {
+   "id": "p",
+   "lingua": "pt",
+   "texto": "O material pra essa prova cabe na mesa: um tema por página, questão real da banca."
+  },
+  {
+   "id": "c",
+   "lingua": "pt",
+   "texto": "Faculdade não é o único caminho. Toque em Saiba mais e veja o material do edital."
+  }
+ ]
+}

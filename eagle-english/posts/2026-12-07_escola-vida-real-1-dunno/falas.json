@@ -1,0 +1,13 @@
+{
+ "vozes": {"pt": "Achird", "en": "Achird"},
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {"id": "p1", "lingua": "pt", "texto": "Na escola te ensinaram assim:"},
+  {"id": "e1", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "I do not know."},
+  {"id": "p2", "lingua": "pt", "texto": "Tá certo! Mas no dia a dia, falando assim, você soa travado, quase um robô."},
+  {"id": "p3", "lingua": "pt", "texto": "Na vida real, entre amigos, o americano fala:"},
+  {"id": "e2", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "I dunno."},
+  {"id": "p4", "lingua": "pt", "texto": "Quer dizer: sei lá, não sei. Agora repete comigo:"},
+  {"id": "p5", "lingua": "pt", "texto": "Sua vez: comenta aqui embaixo, ái dânôu, do jeito que se fala!"}
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "aula": 0,
+ "selo": "ESCOLA × VIDA REAL",
+ "verbo": "I DUNNO",
+ "significado": "",
+ "fundo_inicio": 17,
+ "capa": [["I do not know 📚", "am", "min"], ["ái du nót nôu", "pr"], ["Na vida real? 🤔", "vm"]],
+ "passos": [
+  {"pt": "p1", "caixas": [["I do not know 📚", "am", "min"], ["ái du nót nôu", "pr"]], "bloco": 1},
+  {"en": "e1", "caixas": [["I do not know 📚", "am", "min"], ["ái du nót nôu", "pr"], ["Eu não sei", "br"]], "pausa": 0.4},
+  {"pt": "p2", "caixas": [["Certo, mas travado 🤖", "br"]]},
+  {"pt": "p3", "bloco": 1},
+  {"en": "e2", "vezes": 2, "caixas": [["I dunno ✅", "am", "min"], ["ái dânôu", "pr"], ["Sei lá / não sei", "br"]], "pausa": 0.5},
+  {"pt": "p4", "caixas": [["I dunno ✅", "am", "min"], ["ái dânôu", "pr"]]},
+  {"en": "e2", "caixas": [["I dunno ✅", "am", "min"], ["ái dânôu", "pr"], ["Sei lá / não sei", "br"]], "pausa": 1.6},
+  {"pt": "p5", "fim": "COMENTA\n“I DUNNO” 👇", "bloco": 1}
+ ]
+}

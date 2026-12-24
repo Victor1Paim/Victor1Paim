@@ -1,0 +1,101 @@
+{
+  "vozes": {
+    "pt": "Achird",
+    "en": "Achird"
+  },
+  "modelo": "gemini-3.8-flash-tts",
+  "falas": [
+    {
+      "id": "falas_en",
+      "lingua": "en",
+      "modelo": "gemini-3.8-flash-lite-tts",
+      "texto": "Write.....\n\nI write every day......\n\nWrite it here, please!....\n\nWrote.....\n\nI wrote a letter."
+    },
+    {
+      "id": "gancho",
+      "lingua": "pt",
+      "texto": "Para! Tenta dizer em inglês: eu escrevi uma carta. A resposta está no fim!",
+      "tipo_gancho": "atencao"
+    },
+    {
+      "id": "pt2",
+      "lingua": "pt",
+      "texto": "Hoje, o verbo do dia é:"
+    },
+    {
+      "id": "pt3",
+      "lingua": "pt",
+      "texto": "Que quer dizer escrever. Repita comigo:"
+    },
+    {
+      "id": "pt4",
+      "lingua": "pt",
+      "texto": "Vou te dar dois exemplos. O primeiro:"
+    },
+    {
+      "id": "pt5",
+      "lingua": "pt",
+      "texto": "Eu escrevo todo dia."
+    },
+    {
+      "id": "pt6",
+      "lingua": "pt",
+      "texto": "E o outro:"
+    },
+    {
+      "id": "pt7",
+      "lingua": "pt",
+      "texto": "Escreve aqui, por favor!"
+    },
+    {
+      "id": "pt8",
+      "lingua": "pt",
+      "texto": "Agora presta atenção: no passado, esse verbo vira:"
+    },
+    {
+      "id": "pt9",
+      "lingua": "pt",
+      "texto": "Repita comigo:"
+    },
+    {
+      "id": "pt10",
+      "lingua": "pt",
+      "texto": "E a resposta do começo: eu escrevi uma carta, em inglês, é:"
+    },
+    {
+      "id": "pt11",
+      "lingua": "pt",
+      "texto": "Comenta aprender, que eu te mando o teste no direct!"
+    },
+    {
+      "id": "en1",
+      "lingua": "en",
+      "texto": "Write.",
+      "recorte": true
+    },
+    {
+      "id": "en2",
+      "lingua": "en",
+      "texto": "I write every day.",
+      "recorte": true
+    },
+    {
+      "id": "en3",
+      "lingua": "en",
+      "texto": "Write it here, please!",
+      "recorte": true
+    },
+    {
+      "id": "en4",
+      "lingua": "en",
+      "texto": "Wrote.",
+      "recorte": true
+    },
+    {
+      "id": "en5",
+      "lingua": "en",
+      "texto": "I wrote a letter.",
+      "recorte": true
+    }
+  ]
+}

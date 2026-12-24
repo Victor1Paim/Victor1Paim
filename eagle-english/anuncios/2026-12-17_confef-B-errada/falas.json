@@ -1,0 +1,30 @@
+{
+ "voz": "ElevenLabs Davi Andrei 2CECaLAGTS5NRGxgbcxr",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "No CONFEF, uma errada anula uma certa. Chutar tudo é a pior estratégia."
+  },
+  {
+   "id": "e",
+   "lingua": "pt",
+   "texto": "Tá no edital: cada acerto vale mais um ponto, cada erro tira um ponto, e item em branco vale zero."
+  },
+  {
+   "id": "x",
+   "lingua": "pt",
+   "texto": "Quem acerta sessenta e erra quarenta fica com vinte pontos. Quem deixa essas quarenta em branco fica com sessenta."
+  },
+  {
+   "id": "m",
+   "lingua": "pt",
+   "texto": "Por isso cada tema do material termina com questões reais da Quadrix, de certo ou errado, com gabarito definitivo. Você treina o conteúdo e a decisão."
+  },
+  {
+   "id": "c",
+   "lingua": "pt",
+   "texto": "Toque em Saiba mais e veja como funciona."
+  }
+ ]
+}

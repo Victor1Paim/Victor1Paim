@@ -1,0 +1,298 @@
+{
+ "template": "caderno2.html",
+ "respiro": 0.5,
+ "passos": [
+  {
+   "fala": "g",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 478,
+     "s": 100,
+     "c": "r",
+     "txt": "3 PEGADINHAS DE",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 600,
+     "s": 100,
+     "c": "r",
+     "txt": "CRASE",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 728,
+     "s": 70,
+     "c": "z",
+     "txt": "que a banca adora 🪤",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "q1",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 64,
+     "c": "r",
+     "txt": "1/3 · certo ou errado?",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 70,
+     "c": "b",
+     "txt": "“Vou à pé para",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 70,
+     "c": "b",
+     "txt": "o trabalho.”",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "r1",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 832,
+     "s": 90,
+     "c": "r",
+     "txt": "❌ ERRADO",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 950,
+     "s": 62,
+     "c": "b",
+     "txt": "pé = masculino",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1068,
+     "s": 72,
+     "c": "v",
+     "txt": "vou A PÉ",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "q2",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 64,
+     "c": "r",
+     "txt": "2/3 · certo ou errado?",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 70,
+     "c": "b",
+     "txt": "“Entreguei o",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 70,
+     "c": "b",
+     "txt": "documento à ela.”",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "r2",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 832,
+     "s": 90,
+     "c": "r",
+     "txt": "❌ ERRADO",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 950,
+     "s": 62,
+     "c": "b",
+     "txt": "pronome pessoal: sem artigo",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1068,
+     "s": 72,
+     "c": "v",
+     "txt": "entreguei A ELA",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "q3",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 64,
+     "c": "r",
+     "txt": "3/3 · certo ou errado?",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 80,
+     "c": "b",
+     "txt": "“De segunda à sexta.”",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "r3",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 832,
+     "s": 90,
+     "c": "r",
+     "txt": "❌ ERRADO",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 950,
+     "s": 62,
+     "c": "b",
+     "txt": "de … a: sem artigo",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1068,
+     "s": 72,
+     "c": "v",
+     "txt": "de segunda A sexta",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1186,
+     "s": 58,
+     "c": "z",
+     "txt": "mas: da segunda À sexta",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "res",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 360,
+     "s": 110,
+     "c": "r",
+     "txt": "RESUMO",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 64,
+     "c": "b",
+     "txt": "masculino → sem crase",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 714,
+     "s": 64,
+     "c": "b",
+     "txt": "pronome pessoal → sem crase",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 832,
+     "s": 64,
+     "c": "b",
+     "txt": "de…a sem · da…à com",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "cta",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1304,
+     "s": 80,
+     "c": "v",
+     "txt": "Quantas você acertou? 👇",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1432,
+     "s": 72,
+     "c": "z",
+     "txt": "Salva pra revisar ✅",
+     "anc": "middle"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "vozes": {
+  "pt": "Achird",
+  "en": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "falas_en",
+   "lingua": "en",
+   "modelo": "gemini-3.8-flash-lite-tts",
+   "texto": "Bring.....\n\nBring your friend......\n\nCan you bring water?....\n\nBrought.....\n\nI brought snacks."
+  },
+  {
+   "id": "gancho",
+   "lingua": "pt",
+   "texto": "Travou pra dizer em inglês: eu trouxe uns lanchinhos? A resposta tá no fim!",
+   "tipo_gancho": "problema"
+  },
+  {
+   "id": "pt2",
+   "lingua": "pt",
+   "texto": "Hoje, o verbo do dia é:"
+  },
+  {
+   "id": "pt3",
+   "lingua": "pt",
+   "texto": "Que quer dizer trazer. Repita comigo:"
+  },
+  {
+   "id": "pt4",
+   "lingua": "pt",
+   "texto": "Vou te dar dois exemplos. O primeiro:"
+  },
+  {
+   "id": "pt5",
+   "lingua": "pt",
+   "texto": "Traz seu amigo."
+  },
+  {
+   "id": "pt6",
+   "lingua": "pt",
+   "texto": "E o outro:"
+  },
+  {
+   "id": "pt7",
+   "lingua": "pt",
+   "texto": "Pode trazer água?"
+  },
+  {
+   "id": "pt8",
+   "lingua": "pt",
+   "texto": "Agora presta atenção: no passado, ele muda:"
+  },
+  {
+   "id": "pt9",
+   "lingua": "pt",
+   "texto": "Repita comigo:"
+  },
+  {
+   "id": "pt10",
+   "lingua": "pt",
+   "texto": "E a resposta do começo: eu trouxe uns lanchinhos, em inglês, é:"
+  },
+  {
+   "id": "pt11",
+   "lingua": "pt",
+   "texto": "Comenta aprender, que eu te mando o teste no direct!"
+  },
+  {
+   "id": "en1",
+   "lingua": "en",
+   "texto": "Bring.",
+   "recorte": true
+  },
+  {
+   "id": "en2",
+   "lingua": "en",
+   "texto": "Bring your friend.",
+   "recorte": true
+  },
+  {
+   "id": "en3",
+   "lingua": "en",
+   "texto": "Can you bring water?",
+   "recorte": true
+  },
+  {
+   "id": "en4",
+   "lingua": "en",
+   "texto": "Brought.",
+   "recorte": true
+  },
+  {
+   "id": "en5",
+   "lingua": "en",
+   "texto": "I brought snacks.",
+   "recorte": true
+  }
+ ]
+}

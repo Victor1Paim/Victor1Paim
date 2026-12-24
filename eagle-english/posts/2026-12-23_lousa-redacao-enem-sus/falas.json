@@ -1,0 +1,48 @@
+{
+ "vozes": {
+  "pt": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "O tema da redação do Enem 2026, e três repertórios prontos pra você usar."
+  },
+  {
+   "id": "tema",
+   "lingua": "pt",
+   "texto": "O tema oficial foi: a valorização do Sistema Único de Saúde, o SUS, como direito universal. Texto dissertativo-argumentativo, até trinta linhas."
+  },
+  {
+   "id": "rep1",
+   "lingua": "pt",
+   "texto": "Repertório um: a Constituição. O artigo cento e noventa e seis diz: a saúde é direito de todos e dever do Estado."
+  },
+  {
+   "id": "rep2",
+   "lingua": "pt",
+   "texto": "Dois: a Lei oito mil e oitenta, de mil novecentos e noventa, a Lei Orgânica da Saúde, que organiza o SUS."
+  },
+  {
+   "id": "rep3",
+   "lingua": "pt",
+   "texto": "Três: os princípios do SUS. Universalidade, integralidade e equidade."
+  },
+  {
+   "id": "dica",
+   "lingua": "pt",
+   "texto": "Dica de ouro: não basta citar. Ligue cada repertório ao seu argumento."
+  },
+  {
+   "id": "res",
+   "lingua": "pt",
+   "texto": "Resumo: o tema foi o SUS como direito universal. Repertório: artigo cento e noventa e seis, Lei oito mil e oitenta e os princípios do SUS."
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Salva pra revisar. E se curtiu a explicação, comenta decifrei!"
+  }
+ ]
+}
