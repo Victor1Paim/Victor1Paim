@@ -1,0 +1,38 @@
+{
+ "vozes": {
+  "pt": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Desafio de crase: certo ou errado? Questão real de prova."
+  },
+  {
+   "id": "ctx",
+   "lingua": "pt",
+   "texto": "Cebraspe, concurso da Petrobras de dois mil e vinte e um, cargo de Administração."
+  },
+  {
+   "id": "item",
+   "lingua": "pt",
+   "texto": "O trecho: as invenções relacionadas à escrita tinham muitas vezes efeitos colaterais inesperados."
+  },
+  {
+   "id": "afirm",
+   "lingua": "pt",
+   "texto": "A banca afirma: o acento grave se justifica pela fusão de preposição e artigo feminino em uma locução adverbial de modo."
+  },
+  {
+   "id": "dica",
+   "lingua": "pt",
+   "texto": "Pista: olhe o que a palavra relacionadas pede."
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "E aí, certo ou errado? Comenta sua resposta! O gabarito tá no comentário fixado."
+  }
+ ]
+}

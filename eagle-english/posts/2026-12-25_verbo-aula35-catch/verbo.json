@@ -1,0 +1,243 @@
+{
+ "aula": 35,
+ "verbo": "CATCH",
+ "significado": "PEGAR",
+ "fundo_inicio": 33,
+ "pronuncias": {
+  "CATCH": "kétch",
+  "CAUGHT": "cót",
+  "I catch the bus.": "ái kétch dâ bâs",
+  "Do you catch the bus?": "du iú kétch dâ bâs",
+  "He caught the ball.": "rí cót dâ ból"
+ },
+ "passos": [
+  {
+   "pt": "gancho",
+   "caixas": [
+    [
+     "VOCÊ SABE? 🤔",
+     "vm"
+    ],
+    [
+     "Diz em inglês: “Ele pegou a bola”",
+     "br"
+    ]
+   ],
+   "bloco": 1
+  },
+  {
+   "pt": "pt2",
+   "bloco": 1
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "CATCH",
+     "am",
+     "g"
+    ],
+    [
+     "kétch",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt3",
+   "caixas": [
+    [
+     "CATCH",
+     "am",
+     "g"
+    ],
+    [
+     "kétch",
+     "pr"
+    ],
+    [
+     "PEGAR",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "CATCH",
+     "am",
+     "g"
+    ],
+    [
+     "kétch",
+     "pr"
+    ],
+    [
+     "PEGAR",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt4",
+   "bloco": 1
+  },
+  {
+   "pt": "pt5",
+   "caixas": [
+    [
+     "Eu pego o ônibus",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en2",
+   "vezes": 2,
+   "caixas": [
+    [
+     "I catch the bus.",
+     "am"
+    ],
+    [
+     "ái kétch dâ bâs",
+     "pr"
+    ],
+    [
+     "Eu pego o ônibus",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt6",
+   "bloco": 1
+  },
+  {
+   "pt": "pt7",
+   "caixas": [
+    [
+     "Você pega o ônibus?",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en3",
+   "vezes": 2,
+   "caixas": [
+    [
+     "Do you catch the bus?",
+     "am"
+    ],
+    [
+     "du iú kétch dâ bâs",
+     "pr"
+    ],
+    [
+     "Você pega o ônibus?",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt8",
+   "bloco": 1
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "CAUGHT",
+     "am",
+     "g"
+    ],
+    [
+     "cót",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt9",
+   "caixas": [
+    [
+     "CAUGHT",
+     "am",
+     "g"
+    ],
+    [
+     "cót",
+     "pr"
+    ],
+    [
+     "PASSADO DE CATCH",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "CAUGHT",
+     "am",
+     "g"
+    ],
+    [
+     "cót",
+     "pr"
+    ],
+    [
+     "PASSADO DE CATCH",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt10",
+   "bloco": 1,
+   "caixas": [
+    [
+     "Lembra da pergunta?",
+     "vm"
+    ],
+    [
+     "“Ele pegou a bola” em inglês é…",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en5",
+   "vezes": 2,
+   "caixas": [
+    [
+     "He caught the ball.",
+     "am"
+    ],
+    [
+     "rí cót dâ ból",
+     "pr"
+    ],
+    [
+     "Ele pegou a bola.",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt11",
+   "fim": "COMENTA\n“APRENDER” 👇",
+   "bloco": 1
+  }
+ ]
+}
