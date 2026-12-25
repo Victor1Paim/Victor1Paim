@@ -51,3 +51,22 @@ narrador dizer o preço, frase sobre o corpo de quem assiste.
 ## Métricas
 Retenção 3 s (hook) → CTR do link (corpo+CTA) → custo por compra (página+oferta). Uma variável por vez.
 Campanhas novas sempre criadas pausadas e só ativadas com aprovação do usuário.
+
+## Estudo de ângulos Meta (25/12, texto do usuário)
+Ângulo = o "porquê" (não é hook nem formato). Para o Andromeda o criativo é o targeting: ângulos realmente
+diferentes (cena, pessoa, primeiro frame, promessa) alcançam públicos diferentes; variações rasas são agrupadas.
+Frase do ângulo: "[Pessoa] deveria [ação] porque [razão]".
+
+| Família | Nosso ângulo | Status |
+|---|---|---|
+| Dor/problema | C · Já tentei e parei ("sempre largo") | ✅ prompt pronto |
+| Desejo/resultado | **E · Energia de manhã** ("acorda e começa o dia com 20 min seus") | ⬜ a criar |
+| Mecanismo/como funciona | D · Demonstração (3 níveis, teste do dia 1, dia armado) | ✅ |
+| Prova social | — | ❌ sem prova real ainda (não inventar) |
+| Comparação | **F · Academia × sala / YouTube solto × plano** | ⬜ a criar |
+| Objeção | A · Sem tempo | ✅ |
+| Identidade | B · Mãe pra mãe | ✅ |
+| (emocional) | Virada 01 · recomeço de ano | ✅ pronto |
+
+Teste: rodada 1 = 4–5 ângulos, 1 conjunto por ângulo (ou CBO), 3 hooks por ângulo; público, oferta, página e
+objetivo iguais; julgar por custo por compra, não só CTR. Ordem: ângulo → hook → formato. Campanha criada pausada.
