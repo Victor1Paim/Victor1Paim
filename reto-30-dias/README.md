@@ -47,9 +47,9 @@ Calendário 2026 → 2027 · tênis amarrado no escuro · porta abrindo · só a
 | 1 | Idioma/mercado | ✅ Espanhol, LATAM (24/12/2026) |
 | 2 | Moeda | ✅ USD para toda LATAM (24/12/2026) |
 | 3 | Preço do principal | ✅ US$ 9,90 (24/12/2026); bumps ✅ US$ 6,90 · 5,90 · 5,00; upsell ✅ US$ 14,90 · downsell ✅ US$ 7,90 |
-| 4 | Nome final e marca | ⬜ (provisório: Reto 30 Días en Casa)
+| 4 | Nome final e marca | ⬜ (provisório: Reto 30 Días en Casa; capa usa "Reto de Calistenia 30 Días · Casa Activa") |
+| 5 | Plataforma de venda | ✅ Hotmart (pagamentos locais LATAM), configurada pelo usuário via Claude do Chrome; Kiwify fica de reserva (25/12/2026) |
 | 6 | @ do Instagram | ⬜ (sugestão @casaactiva.reto) |
-| 5 | Plataforma de venda | ✅ Hotmart (pagamentos locais LATAM), configurada pelo usuário via Claude do Chrome; Kiwify fica de reserva (24-25/12/2026) |
 
 ## Referência "vitrine" (24/12) — `referencias/vitrine/`
 - Já existe versão em espanhol do guia ("Reto de Calistenia 30 Días", marca **Casa Activa**, azul-marinho + laranja, capa com mulher fazendo prancha, mockup tablet+celular+fichas, selo "Sin equipo", faixa "30 días · 17 ejercicios ilustrados · 3 niveles").
