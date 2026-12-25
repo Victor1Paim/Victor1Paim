@@ -1,9 +1,9 @@
 # Modelo comum dos PDFs Hoy Empiezo (HTML -> PDF A4 via Playwright)
 import subprocess, json, os
 CSS = """
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Nunito+Sans:wght@400;600;700;800&display=swap');
 @page { size: A4; margin: 0; }
-:root{--navy:#22416B;--navy2:#1B3557;--or:#F26B21;--sand:#F4F1EC;--line:#E3DED6;--ink:#2B2B2B;--mut:#6B6B6B}
+:root{--navy:#2D1457;--navy2:#2D1457;--or:#FF6A2B;--sand:#F4F1EC;--line:#E3DED6;--ink:#2B2B2B;--mut:#6B6B6B}
 *{box-sizing:border-box;margin:0;padding:0}
 html{color-scheme:only light}
 body{font-family:'Nunito Sans',sans-serif;color:var(--ink);font-size:11.5pt;line-height:1.5}
@@ -11,19 +11,19 @@ body{font-family:'Nunito Sans',sans-serif;color:var(--ink);font-size:11.5pt;line
 .pg:last-child{page-break-after:auto}
 .brand{font-weight:800;letter-spacing:.32em;font-size:9pt;color:var(--navy);text-transform:uppercase}
 .foot{position:absolute;left:17mm;right:17mm;bottom:9mm;display:flex;justify-content:space-between;font-size:8.5pt;color:var(--mut);border-top:1px solid var(--line);padding-top:3mm}
-h1{font-family:'Fraunces',serif;color:var(--navy);font-weight:700;line-height:1.05}
-h2{font-family:'Fraunces',serif;color:var(--navy);font-size:22pt;margin:0 0 4mm}
+h1{font-family:'Archivo Black',sans-serif;color:var(--navy);font-weight:700;line-height:1.05}
+h2{font-family:'Archivo Black',sans-serif;color:var(--navy);font-size:22pt;margin:0 0 4mm}
 h3{font-size:12.5pt;color:var(--navy2);margin:5mm 0 2mm;font-weight:800}
-.kick{display:inline-block;background:#FDE7DA;color:#B8480F;font-weight:800;font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;padding:1.2mm 3mm;border-radius:2mm;margin-bottom:3mm}
+.kick{display:inline-block;background:#FFE3EA;color:#D11A4B;font-weight:800;font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;padding:1.2mm 3mm;border-radius:2mm;margin-bottom:3mm}
 p{margin:0 0 2.6mm}
 ul{margin:0 0 3mm 5mm} li{margin:0 0 1.4mm}
 .cover{background:linear-gradient(180deg,#fff 0%,#fff 46%,var(--sand) 46%);display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:26mm}
 .cover .rule{border-top:1.5px solid var(--navy);border-bottom:1.5px solid var(--navy);padding:2.5mm 8mm;margin-bottom:12mm}
-.cover h1{font-size:44pt;margin-bottom:6mm}
+.cover h1{font-size:38pt;text-transform:uppercase;margin-bottom:6mm}
 .cover .sub{font-size:14pt;font-weight:700;color:#3b3b3b;max-width:150mm}
-.cover .art{margin-top:16mm;width:120mm;height:95mm;border-radius:6mm;background:var(--navy);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3mm}
-.cover .art b{font-family:'Fraunces',serif;font-size:54pt;line-height:1}
-.cover .art span{font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:10pt;color:#FFD2B8}
+.cover .art{margin-top:16mm;width:120mm;height:95mm;border-radius:6mm;background:linear-gradient(160deg,#FF6A2B,#FF2E63);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3mm}
+.cover .art b{font-family:'Archivo Black',sans-serif;font-size:54pt;line-height:1}
+.cover .art span{font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:10pt;color:#FFC2D1}
 .cover .band{position:absolute;left:0;right:0;bottom:0;background:var(--navy);color:#fff;font-weight:800;padding:7mm;font-size:12pt}
 .cover .band i{color:var(--or);font-style:normal;margin:0 3mm}
 .box{background:var(--sand);border-radius:4mm;padding:5mm 6mm;margin:3mm 0 4mm}
@@ -37,7 +37,7 @@ tr:nth-child(even) td{background:#FAF8F5}
 .day{border:1.5px solid var(--line);border-radius:3mm;padding:2.5mm;min-height:24mm;font-size:9pt}
 .day b{color:var(--or);font-size:12pt}
 .card{border:1.5px solid var(--line);border-radius:4mm;padding:4mm 5mm;margin-bottom:4mm;break-inside:avoid}
-.tag{display:inline-block;font-size:8.5pt;font-weight:700;background:#EAF0F7;color:var(--navy);border-radius:10mm;padding:.8mm 2.6mm;margin:0 1.5mm 1.5mm 0}
+.tag{display:inline-block;font-size:8.5pt;font-weight:700;background:#F1EAFB;color:var(--navy);border-radius:10mm;padding:.8mm 2.6mm;margin:0 1.5mm 1.5mm 0}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
 .line{border-bottom:1px solid #cfc9bf;height:8mm}
 """

@@ -47,7 +47,7 @@ Calendário 2026 → 2027 · tênis amarrado no escuro · porta abrindo · só a
 | 1 | Idioma/mercado | ✅ Espanhol, LATAM (24/12/2026) |
 | 2 | Moeda | ✅ USD para toda LATAM (24/12/2026) |
 | 3 | Preço do principal | ✅ US$ 9,90 (24/12/2026); bumps ✅ US$ 6,90 · 5,90 · 5,00; upsell ✅ US$ 14,90 · downsell ✅ US$ 7,90 |
-| 4 | Nome e marca | ✅ **Hoy Empiezo** (marca) · produto "Reto 30 Días · Hoy Empiezo"; visual azul-marinho + laranja mantido; escolhido por Claude a pedido do usuário (25/12/2026) |
+| 4 | Nome e marca | ✅ **Hoy Empiezo** (marca) · produto "Reto 30 Días · Hoy Empiezo"; visual: logo opção C "Atardecer" (degradê laranja #FF6A2B → rosa #FF2E63, roxo-escuro #2D1457, fonte Archivo Black) — `marca/logo-oficial-*.png`; escolhido por Claude a pedido do usuário (25/12/2026) |
 | 5 | Plataforma de venda | ✅ Hotmart (pagamentos locais LATAM), configurada pelo usuário via Claude do Chrome; Kiwify fica de reserva (25/12/2026) |
 | 6 | @ do Instagram | ⬜ (sugestão @hoyempiezo.reto; conferir se está livre) |
 
