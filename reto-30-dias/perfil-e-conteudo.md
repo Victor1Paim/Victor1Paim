@@ -63,3 +63,17 @@ contador "días que faltan para el reto" no lançamento.
 - Decidir o @ (decisão 6) e o nome final da marca (decisão 4).
 - Criar a logo Hoy Empiezo (selo) e a capa dos destaques.
 - Página do Facebook + Instagram profissional num portfólio próprio do Reto (não misturar com Move Again/Eagle).
+
+## 8. Ajustes após a pesquisa do Grok (25/12/2026) — `referencias/pesquisas/grok-nicho-latam-2026-12.md`
+| Ajuste | Por quê |
+|---|---|
+| **Série "Día X/30"** no Reels: ela fazendo o treino do dia, legenda "Día 7/30 · Hoy Empiezo" | Formato que mais se repete nos outliers e casa com o nome da marca |
+| **CTA "Comenta EMPIEZO"** → DM com o link (precisa de automação de DM; até lá, "link en la bio") | "Comenta PALABRA" é o CTA de lead mais usado no nicho |
+| Carrossel **"El mismo ejercicio en 3 niveles"** vira série semanal | Um dos temas mais salvos; mostra o diferencial do produto |
+| Pilar novo **"Modificaciones"**: rodilla, pós-parto, espaço pequeno, com bebê | Objeções mais frequentes nos comentários |
+| Tom **"vamos juntas, sin presión"**, um pouco de humor e casa real (bagunça, criança, cachorro) | Contas que mais engajam são reais, não "perfeitas" |
+| Frequência: **5 reels + 2 carrosséis/semana** + stories diários | Faixa das contas que crescem (4–7/semana) |
+| Respostas prontas para as 20 objeções (usar nos comentários e na FAQ da página) | Mesmas palavras do público |
+| **Não usar** ganchos de "glúteos firmes / abdomen plano / después de los 40 abdomen blando" | Resultado de zona = promessa de corpo; arrisca reprovação na Meta |
+Ganchos aprovados do nicho: "Rutina de 15 min, guárdala" · "Sin gimnasio, solo tu peso" · "Día 1: hoy empiezo" ·
+"Tu sala también puede ser el gym" · "Aunque seas mamá y tengas 20 minutos" · "El error que te hace abandonar".
