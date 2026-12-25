@@ -1,9 +1,14 @@
 # 4 ângulos para o Muse — Reto 30 Días en Casa (espanhol LATAM)
 Mesma personagem do UGC 01 em todos (cabelo em rabo de cavalo, **camiseta verde-oliva em todas as cenas**), 1080p 9:16,
 cada cena com fala inteira (gerar 10 s e não cortar). Entregar no Drive, cada arquivo < 10 MB.
+Referências de imagem (pasta `referencias/`, também em `referencias-muse.zip`): anexar no Muse junto com o prompt.
+- `01-personagem-frente.png`, `02-personagem-corpo.png` → identidade e roupa (sempre)
+- `03-cenario-sala.png` → cenário · `04-tablet-pdf.png` → cena do produto por dentro
+- `A-sem-tempo.png`, `B-mae.png`, `C-ja-tentei.png`, `D-demonstracao.png` → primeiro frame de cada ângulo
+
 Base comum (colar no início de cada prompt):
 
-BASE: Vertical 9:16 UGC ad, neutral Latin American Spanish, same Latina woman early 30s as previous project,
+BASE: Use the attached reference images: keep the woman's face, olive t-shirt and the apartment exactly as in them; use the angle image as the first frame. Vertical 9:16 UGC ad, neutral Latin American Spanish, same Latina woman early 30s as previous project,
 hair in a ponytail, OLIVE t-shirt in every scene, dark leggings, real small apartment, phone-camera feel, natural light.
 She presents the plan, she is NOT a coach, doctor or real customer; never says kilos, never shows before/after,
 never talks about her body shape, never says the price. Generate each scene as a full 10 s clip so every line ends
