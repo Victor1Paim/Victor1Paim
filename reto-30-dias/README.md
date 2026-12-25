@@ -54,3 +54,8 @@ Calendário 2026 → 2027 · tênis amarrado no escuro · porta abrindo · só a
 - Copy pronta em espanhol: título SEO, 13 etiquetas, descrição "qué incluye", aviso de saúde. Reaproveitar na página de vendas e nas aulas.
 - Ideia nova: **pacote com 5 guias de treino em casa** (sugestão USD 24,90) → candidato a upsell ou a order bump "lleva los 5".
 - Pendente: confirmar se o PDF em espanhol existe (se sim, vira a entrega principal e economiza a tradução); decidir nome/marca (Casa Activa?).
+
+## Produtos extras (PDFs, 25/12) — `produtos/`
+- planner-imprimible-30-dias.pdf (9 p.) · rutina-express-10-min.pdf (6 p.) · recetario-30-dias.pdf (8 p., 15 receitas) · reto-60-dias-nivel-2.pdf (9 p.)
+- Gerados por `base.py` + um script por produto (HTML → PDF, visual Casa Activa). Para editar: mudar o .py e rodar de novo.
+- Pendente: anexar cada PDF na entrega do produto na Kiwify (painel) · diferenciar upsell (Reto 60 completo, ex.: área de membros/vídeos) do downsell (só PDF).
