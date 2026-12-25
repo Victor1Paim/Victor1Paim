@@ -1,4 +1,4 @@
-# Perfil do Instagram e plano de conteúdo — Reto 30 Días / Casa Activa (LATAM) · v1 25/12/2026
+# Perfil do Instagram e plano de conteúdo — Reto 30 Días / Hoy Empiezo (LATAM) · v1 25/12/2026
 Modelado a partir do perfil do Move Again 50+ (`saude-exterior/perfil-e-conteudo.md`), trocando público e tema:
 mulheres 25–45 na América Latina, espanhol neutro, treino em casa com o peso do corpo, constância > perfeição.
 **Antes de criar a conta:** conferir se o @ está livre (não dá para checar daqui).
@@ -6,10 +6,10 @@ mulheres 25–45 na América Latina, espanhol neutro, treino em casa com o peso 
 ## 1. @ e nome exibido (decisão do usuário)
 | @ | Nome exibido | Observação |
 |---|---|---|
-| **@casaactiva.reto** (recomendado) | Casa Activa · Entrena en casa | Igual à marca da capa; "reto" ajuda a busca |
-| @casaactiva | Casa Activa · Rutinas en casa | Mais curto, provavelmente ocupado |
+| **@hoyempiezo.reto** (recomendado) | Hoy Empiezo · Entrena en casa | Igual à marca; "reto" ajuda a busca |
+| @hoyempiezo.ok | Hoy Empiezo · Rutinas en casa | Alternativa se o primeiro estiver ocupado |
 | @reto30encasa | Reto 30 Días en Casa | Igual ao produto, mas preso a "30 días" |
-| @entrenaencasa.ca | Entrena en Casa · Casa Activa | Forte em busca, marca fica em 2º plano |
+| @entrenaencasa.ca | Entrena en Casa · Hoy Empiezo | Forte em busca, marca fica em 2º plano |
 O nome exibido entra na busca: incluir "en casa", "rutinas" ou "entrena".
 
 ## 2. Bio (até 150 caracteres)
@@ -21,7 +21,7 @@ Reto de 30 días 👇
 Link: página de vendas (Hotmart) ou, antes do lançamento, lista de espera com a "Rutina de 5 minutos" grátis em troca do e-mail.
 Rodapé das legendas longas: "Material educativo. Consulta a un profesional de salud antes de empezar."
 **Destaques:** Empieza aquí · Rutinas · Niveles · Recetas · Preguntas · Opiniones (só com avaliações reais).
-**Foto do perfil:** logo Casa Activa (selo azul-marinho, letra laranja) — a criar; nunca foto de modelo de IA.
+**Foto do perfil:** logo Hoy Empiezo (selo azul-marinho, letra laranja) — a criar; nunca foto de modelo de IA.
 
 ## 3. Pilares de conteúdo
 | Pilar | O que é | Formato | % |
@@ -37,7 +37,7 @@ nunca apresentada como cliente real. Aviso "detente si sientes dolor agudo" em t
 ## 4. Os 12 primeiros posts
 | # | Formato | Gancho (espanhol) | Pilar |
 |---|---|---|---|
-| 1 | Carrossel fixado | "Empieza aquí: qué es Casa Activa y cómo usar este perfil" | Fixado |
+| 1 | Carrossel fixado | "Empieza aquí: qué es Hoy Empiezo y cómo usar este perfil" | Fixado |
 | 2 | Reels (virada 01) | "Este año no empiezo el lunes. Empiezo hoy." | Constancia |
 | 3 | Carrossel | "Descubre tu nivel en 1 minuto (test de flexiones)" | Ejercicio del día |
 | 4 | Reels UGC (ângulo A) | "Si no tienes tiempo para el gimnasio, esto es para ti" | Sin tiempo |
@@ -61,5 +61,5 @@ contador "días que faltan para el reto" no lançamento.
 
 ## 7. Pendências
 - Decidir o @ (decisão 6) e o nome final da marca (decisão 4).
-- Criar a logo Casa Activa (selo) e a capa dos destaques.
+- Criar a logo Hoy Empiezo (selo) e a capa dos destaques.
 - Página do Facebook + Instagram profissional num portfólio próprio do Reto (não misturar com Move Again/Eagle).

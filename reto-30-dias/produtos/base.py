@@ -1,4 +1,4 @@
-# Modelo comum dos PDFs Casa Activa (HTML -> PDF A4 via Playwright)
+# Modelo comum dos PDFs Hoy Empiezo (HTML -> PDF A4 via Playwright)
 import subprocess, json, os
 CSS = """
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700;800&display=swap');
@@ -44,10 +44,10 @@ tr:nth-child(even) td{background:#FAF8F5}
 DISC = "Material educativo. No reemplaza la orientación de un médico, nutricionista ni profesional del ejercicio. Consulta a un profesional de salud antes de empezar, sobre todo si tienes alguna condición médica, estás embarazada o en posparto. Detente si sientes dolor agudo, mareo o falta de aire. Los resultados varían de persona a persona; este material no promete resultados."
 
 def cover(title, sub, big, small, band):
-    return f'<section class="pg cover"><div class="rule brand">Casa Activa</div><h1>{title}</h1><div class="sub">{sub}</div><div class="art"><b>{big}</b><span>{small}</span></div><div class="band">{band}</div></section>'
+    return f'<section class="pg cover"><div class="rule brand">Hoy Empiezo</div><h1>{title}</h1><div class="sub">{sub}</div><div class="art"><b>{big}</b><span>{small}</span></div><div class="band">{band}</div></section>'
 
 def page(title_short, n, body):
-    return f'<section class="pg"><div class="brand" style="margin-bottom:6mm">Casa Activa · {title_short}</div>{body}<div class="foot"><span>{title_short}</span><span>{n}</span></div></section>'
+    return f'<section class="pg"><div class="brand" style="margin-bottom:6mm">Hoy Empiezo · {title_short}</div>{body}<div class="foot"><span>{title_short}</span><span>{n}</span></div></section>'
 
 def render(name, title, pages):
     html = f'<!doctype html><html lang="es"><head><meta charset="utf-8"><title>{title}</title><style>{CSS}</style></head><body>{"".join(pages)}</body></html>'
