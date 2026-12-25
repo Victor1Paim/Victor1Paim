@@ -8,7 +8,9 @@ CFG={'C':[('C1',0.5,6.3,'¿SIEMPRE LO DEJAS?'),('C2',1.4,7.8,'VIDEOS SUELTOS, SI
      'E':[('E1',1.7,5.9,'20 MINUTOS SOLO PARA TI'),('E2',3.6,9.6,'ANTES: CANSADA AL DESPERTAR'),('E3',4.0,8.9,'YA SÉ QUÉ HACER CADA DÍA'),
           ('E4',0.1,4.7,'EL RESTO DEL DÍA VA DISTINTO'),('E5',1.5,5.8,'MIRA EL PLAN EN EL ENLACE')],
      'F':[('F1',0.1,4.4,'¿PAGAS GIMNASIO Y NO VAS?'),('F2',3.6,9.3,'YOUTUBE: SIN ORDEN'),('F3',2.8,8.4,'30 DÍAS · 3 NIVELES · DÍA ARMADO'),
-          ('F4',0.2,6.0,'SIN TRÁFICO, SIN LLUVIA'),('F5',1.3,7.1,'EL ENLACE ESTÁ AQUÍ ABAJO')]}
+          ('F4',0.2,6.0,'SIN TRÁFICO, SIN LLUVIA'),('F5',1.3,7.1,'EL ENLACE ESTÁ AQUÍ ABAJO')],
+     'D':[('D1',3.6,7.8,'EL PLAN POR DENTRO'),('D2',0.5,5.0,'CADA DÍA DICE QUÉ TOCA'),('D3',0.5,5.0,'17 EJERCICIOS ILUSTRADOS'),
+          ('D4',1.9,7.9,'VERSIÓN FÁCIL Y DIFÍCIL'),('D5',3.9,7.0,'TOCA EL ENLACE')]}
 FIX={'1 000':'mil','Ahora, ahora':'Ahora abro'}
 ang=sys.argv[1]; segs=CFG[ang]
 F='/usr/share/fonts/opentype/inter/Inter-Bold.otf'
