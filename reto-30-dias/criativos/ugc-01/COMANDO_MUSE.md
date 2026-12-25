@@ -34,3 +34,10 @@ without captions.
 - Texto principal: "30 días de entrenamiento en casa, de 15 a 30 minutos, con 3 niveles y sin equipos. Empieza hoy, a tu ritmo."
 - Título: "Reto 30 Días en Casa" · Botão: Comprar
 - Regra: nada de antes/depois, kg ou frase sobre o corpo de quem assiste; público 18+.
+
+## Entrega do Muse (25/12) — conferência
+Drive: pasta 1LSkBjYzaR7bVsrgD2bM0VbshxDZnmTQF. Clipes 720×1280, visual UGC muito convincente.
+Fala transcrita (ElevenLabs Scribe) das versões cortadas:
+- e1: só risada (falta "Todos los eneros digo lo mismo...") · e2: ok · e3: só risada (falta a fala)
+- e4: cortada ("Tiene tres niveles. Empieza…") · e5: ok · e6: cortada (falta "el enlace está aquí abajo. Empieza hoy.")
+→ Pedir as versões brutas de 10 s (1, 3, 4, 6) para usar as falas inteiras.
