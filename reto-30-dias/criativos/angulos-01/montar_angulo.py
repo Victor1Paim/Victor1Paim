@@ -2,7 +2,9 @@
 import json,subprocess,sys
 S='/tmp/claude-0/s/559474585051/scratchpad/'
 CFG={'C':[('C1',0.5,6.3,'¿SIEMPRE LO DEJAS?'),('C2',1.4,7.8,'VIDEOS SUELTOS, SIN ORDEN'),('C3',3.0,9.4,'3 NIVELES · TEST DEL DÍA 1'),
-          ('C4',0.2,6.0,'SUBES CUANDO ESTÉS LISTA'),('C5',2.1,7.5,'MIRA EL PLAN EN EL ENLACE')]}
+          ('C4',0.2,6.0,'SUBES CUANDO ESTÉS LISTA'),('C5',2.1,7.5,'MIRA EL PLAN EN EL ENLACE')],
+     'A':[('A1',2.4,6.0,'¿NO TIENES TIEMPO?'),('A2',1.7,7.8,'TRABAJO, CASA, TODO...'),('A3',0.5,7.9,'15 A 30 MIN · CADA DÍA ARMADO'),
+          ('A4',0.1,5.5,'MIENTRAS SE CALIENTA EL CAFÉ'),('A5',0.2,3.3,'MIRA EL PLAN POR DENTRO')]}
 FIX={'1 000':'mil'}
 ang=sys.argv[1]; segs=CFG[ang]
 F='/usr/share/fonts/opentype/inter/Inter-Bold.otf'
