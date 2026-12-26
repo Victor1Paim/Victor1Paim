@@ -9,8 +9,10 @@ CFG={'C':[('C1',0.5,6.3,'¿SIEMPRE LO DEJAS?'),('C2',1.4,7.8,'VIDEOS SUELTOS, SI
           ('E4',0.1,4.7,'EL RESTO DEL DÍA VA DISTINTO'),('E5',1.5,5.8,'MIRA EL PLAN EN EL ENLACE')],
      'F':[('F1',0.1,4.4,'¿PAGAS GIMNASIO Y NO VAS?'),('F2',3.6,9.3,'YOUTUBE: SIN ORDEN'),('F3',2.8,8.4,'30 DÍAS · 3 NIVELES · DÍA ARMADO'),
           ('F4',0.2,6.0,'SIN TRÁFICO, SIN LLUVIA'),('F5',1.3,7.1,'EL ENLACE ESTÁ AQUÍ ABAJO')],
-     'D':[('D1',3.6,7.8,'EL PLAN POR DENTRO'),('D2',0.5,5.0,'CADA DÍA DICE QUÉ TOCA'),('D3',0.5,5.0,'17 EJERCICIOS ILUSTRADOS'),
-          ('D4',1.9,7.9,'VERSIÓN FÁCIL Y DIFÍCIL'),('D5',3.9,7.0,'TOCA EL ENLACE')]}
+     'D':[('D1',3.6,7.8,'EL PLAN POR DENTRO'),('D2',0.5,5.0,'CADA DÍA DICE QUÉ TOCA'),('D3',0.8,7.1,'17 EJERCICIOS ILUSTRADOS'),
+          ('D4',1.9,7.9,'VERSIÓN FÁCIL Y DIFÍCIL'),('D5',3.9,7.0,'TOCA EL ENLACE')],
+     'B':[('B1',3.5,7.9,'TENGO 20 MINUTOS'),('B2',3.6,8.6,'¿20 MINUTOS ALCANZAN?'),('B3',0.7,6.2,'30 DÍAS · MI NIVEL · SIN EQUIPOS'),
+          ('B4',0.5,5.2,'SIN SALIR DE CASA'),('B5',2.4,7.9,'UN RATITO PARA TI')]}
 FIX={'1 000':'mil','Ahora, ahora':'Ahora abro'}
 ang=sys.argv[1]; segs=CFG[ang]
 F='/usr/share/fonts/opentype/inter/Inter-Bold.otf'
