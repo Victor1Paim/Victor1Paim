@@ -60,7 +60,7 @@ def main():
     post = (PROJ / sys.argv[1]).resolve() if not Path(sys.argv[1]).is_absolute() else Path(sys.argv[1])
     so_preparar = "--so-preparar" in sys.argv
     hoje = (datetime.now(timezone.utc) - timedelta(hours=3)).strftime("%Y-%m-%d")
-    if not so_preparar and not post.name.startswith(hoje):
+    if not so_preparar and "--atrasado" not in sys.argv and not post.name.startswith(hoje):
         sys.exit(f"{post.name} não é de hoje ({hoje}): só publico no dia do post")
     md = (post / "legenda.md").read_text()
     legenda, comentario = bloco(md, "Legenda"), bloco(md, "Comentário fixado")
