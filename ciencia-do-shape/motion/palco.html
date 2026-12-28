@@ -21,6 +21,20 @@
 .fnt{position:absolute;left:80px;right:80px;text-align:center;font-family:Inter;font-weight:500;font-size:28px;color:rgba(255,255,255,.75)}
 #cta{position:absolute;left:0;right:0;top:1290px;text-align:center}
 #cta span{display:inline-block;background:#2DD4BF;color:#0B1E3B;font-family:'Archivo Black';font-size:54px;padding:22px 40px;border-radius:70px;box-shadow:0 16px 40px rgba(0,0,0,.3)}
+
+.com{position:absolute;filter:drop-shadow(0 18px 22px rgba(0,0,0,.35))}
+#barra{position:absolute;left:70px;right:70px;top:70px;background:rgba(11,30,59,.88);border-radius:26px;padding:20px 28px;font-family:Inter;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+#barra .tt{display:flex;justify-content:space-between;font-weight:800;font-size:34px;margin-bottom:14px}
+#barra .tr{height:22px;border-radius:12px;background:rgba(255,255,255,.18);overflow:hidden}
+#barra .fi{height:100%;border-radius:12px;background:#2DD4BF}
+#final{position:absolute;inset:0;background:#0B1E3B;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Inter;color:#fff;opacity:0}
+#final h2{font-family:'Archivo Black';font-size:72px;line-height:1.05;text-align:center;margin:0 60px 40px}
+#final .lin{display:flex;align-items:center;gap:26px;width:860px;background:#13294d;border-radius:28px;padding:18px 26px;margin:10px 0;font-size:40px;font-weight:700}
+#final .lin img{width:110px;height:110px;object-fit:contain}
+#final .lin .g{margin-left:auto;font-family:'Archivo Black';color:#FFD166;font-size:48px}
+#final .tot{margin-top:26px;font-family:'Archivo Black';font-size:70px;color:#22C55E}
+#final .fn{position:absolute;bottom:150px;left:80px;right:80px;text-align:center;font-size:26px;color:rgba(255,255,255,.7)}
+#final .sv{margin-top:26px;background:#2DD4BF;color:#0B1E3B;font-family:'Archivo Black';font-size:44px;padding:16px 36px;border-radius:60px}
 </style></head><body>
 <div id=palco>
  <img id=plate class=cam>
@@ -29,7 +43,7 @@
  <div id=frente></div>
 </div>
 <div id=leg></div>
-<div id=lousa><canvas id=cv width=1080 height=1920></canvas><div id=lc></div></div>
+<div id=barra style='opacity:0'></div><div id=final></div><div id=lousa><canvas id=cv width=1080 height=1920></canvas><div id=lc></div></div>
 <script>
 const R=__ROTEIRO__;
 const E=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
@@ -63,6 +77,24 @@ function quadro(t){
   const H=`<div class=card style="top:${c.y}px;opacity:${k};transform:translateY(${(1-k)*40}px) rotate(-1.5deg) scale(${0.94+0.06*k})"><span class=tag>${c.tag}</span><h3>${c.titulo}</h3><p>${c.texto.replace('§',`<span class=hl>${c.destaque}<svg width=300 height=70 style="position:absolute;left:-14px;top:-12px;overflow:visible"><ellipse cx=130 cy=28 rx=142 ry=27 fill=none stroke=#2DD4BF stroke-width=6 pathLength=1 stroke-dasharray=1 stroke-dashoffset=${1-hk} stroke-linecap=round/></svg></span>`)}</p><div class=meta>${c.meta}</div></div>`;if(c.atras)A+=H;else F+=H});
  (R.cta||[]).forEach(c=>{const k=vis(t,c.t0,c.t1,0.3,0.2);if(k>0)F+=`<div id=cta style="opacity:${k};transform:scale(${0.8+0.2*E(L(c.t0,c.t0+0.35,t))+0.05*Math.sin(Math.min(1,L(c.t0,c.t0+0.4,t))*Math.PI)})"><span>${c.txt}</span></div>`});
  atras.innerHTML=A;frente.innerHTML=F;document.querySelectorAll('.l').forEach(e=>{const w=e.scrollWidth;if(w>960){const s=parseFloat(e.style.fontSize);e.style.fontSize=(s*960/w)+'px'}});
+
+ // cenário por cena
+ if(R.maluT!==undefined) malu.style.transform=R.maluT;
+ const pl=s.plate||R.plate; if(plate.getAttribute('src')!==pl) plate.src=pl;
+ // comidas recortadas (atrás=false: na frente da Malu, ao lado dela)
+ let C='';(R.comidas||[]).forEach(c=>{if(t<c.t0||t>c.t1)return;const k=E(L(c.t0,c.t0+0.45,t)),o=1-OUT(L(c.t1-0.25,c.t1,t));
+  const y=c.y-(1-k)*260, r=(1-k)*(c.r||-12);
+  C+=`<img class=com src="${c.img}" style="left:${c.x}px;top:${y}px;width:${c.w}px;opacity:${Math.min(k*1.5,o)};transform:rotate(${r}deg) scale(${0.85+0.15*k})">`});
+ frente.innerHTML+=C;
+ // barra de progresso fixa
+ const B=R.barra; if(B&&t>=B.t0&&t<=B.t1){let v=0;B.passos.forEach(p=>{if(t>=p.t)v=p.v+(p.de!==undefined?0:0)});
+  let vv=0;B.passos.forEach(p=>{if(t>=p.t){const k=E(L(p.t,p.t+0.6,t));vv=p.de+(p.v-p.de)*k}});
+  const ok=vv>=B.meta-0.5;barra.style.opacity=vis(t,B.t0,B.t1,0.3,0.3);
+  barra.innerHTML=`<div class=tt><span>PROTEÍNA DO DIA</span><span style="color:${ok?'#22C55E':'#FFD166'}">${Math.round(vv)} / ${B.meta} g${ok?' ✓':''}</span></div><div class=tr><div class=fi style="width:${Math.min(100,100*vv/B.meta)}%;background:${ok?'#22C55E':'#2DD4BF'}"></div></div>`}else barra.style.opacity=0;
+ // card final para salvar
+ const FN=R.final; if(FN&&t>=FN.t0){const k=E(L(FN.t0,FN.t0+0.35,t));final.style.opacity=k;
+  let h=`<h2>${FN.titulo}</h2>`;FN.linhas.forEach((l,i)=>{const kk=E(L(FN.t0+0.25+i*0.18,FN.t0+0.55+i*0.18,t));h+=`<div class=lin style="opacity:${kk};transform:translateX(${(1-kk)*60}px)"><img src="${l.img}">${l.txt}<span class=g>${l.g}</span></div>`});
+  h+=`<div class=tot style="opacity:${E(L(FN.t0+1.1,FN.t0+1.4,t))}">${FN.total}</div><div class=sv>SALVA ESSE DIA 📌</div><div class=fn>${FN.fonte}</div>`;final.innerHTML=h}else final.style.opacity=0;
  // lousa
  let lk=0;(R.lousa||[]).forEach(l=>{const k=vis(t,l.t0,l.t1,0.35,0.01);if(k>0){lk=k;let h='';
    l.itens.forEach(it=>{if(t<it.t)return;const kk=E(L(it.t,it.t+(it.dur||0.6),t));

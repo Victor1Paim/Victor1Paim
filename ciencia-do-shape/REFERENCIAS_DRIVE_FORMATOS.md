@@ -1,7 +1,7 @@
-# Pasta de referência do Drive · 47 formatos (analisados 14 em 28/12/2026)
+# Pasta de referência do Drive · 47 formatos (analisados 46 em 28/12/2026)
 
 Pasta: https://drive.google.com/drive/folders/1uqpqhSRIJi4iUP4OwHdPSpKZpo7OVI93
-Não baixados (acima de 10 MB pelo conector): Tela verde, Explicando para criança, Giro de notícia, Bastidores, Fofoca, Build in public, UGC, Use isso para isso, Quanto dói tatuar. Para analisar: baixar no celular e mandar no chat, ou reduzir para < 10 MB.
+Os arquivos > 10 MB foram baixados direto pelo link do Drive (curl), sem o conector.
 
 ## Análise por formato (o que acontece na tela)
 
@@ -34,3 +34,34 @@ Não baixados (acima de 10 MB pelo conector): Tela verde, Explicando para crian�
 - Malu reduzida e centralizada (cabeça e ombros inteiros, margem lateral).
 - Texto-herói com tamanho calculado pelo número de letras (nunca passa da largura da tela).
 - Card e círculo de destaque reduzidos para caber no quadro.
+
+## Segunda leva (32 formatos)
+
+| Formato | O que acontece | Na Malu |
+|---|---|---|
+| **Duelo comparativo** | título fixo "PARA DOR NA COLUNA:" + 3 ícones 3D com rótulo (caminhada/bolsa quente/pedalar); ele aponta cada um | "Para quem quer ganhar massa: whey × ovo × frango" |
+| **Explicando para criança** | tablet na mão com 2 imagens ✓/✗ (fruta madura × verde); título "Nutrição para adultos de 10 anos"; colher de brinquedo apontando | "Proteína para quem tem 10 anos": tablet com ✓/✗ de alimentos |
+| **Use isso / não isso** | 2 colunas EVITE (vermelho) × USE (verde) com barras de comparação que crescem | "Evite × use" no lanche, no pré-treino |
+| **Fofoca** | conversa entre 2 pessoas + cards de dado (inflação, notícia) surgindo | Malu "contando" um estudo novo como fofoca, com card do artigo |
+| **Giro de notícia** | ele com microfone, prints de manchete/tabela entrando na frente | "Estudo da semana": print + resumo de 3 frases |
+| **Bastidores do dia** | hora no topo (09:30, 13:00…) + ✅ por tarefa, clipes rápidos | "Dia X de 365": horários da rotina (treino, refeição, sono) |
+| **Resposta a comentário** | print do comentário + tópicos com ícones (VISUAL, VESTIBULAR…), objeto 3D | "Você perguntou…": comentário real + tópicos |
+| **Build in public / cronômetro** | cronômetro grande no notebook (0:58 → 0:00) enquanto estuda o tema | "Explicado em 60 s" com cronômetro real |
+| **Is or not** | dois cards no topo (B2B × B2C) com imagens, ele sentado explicando | "É ou não é proteína?" (ex.: feijão sim, gelatina pouco) |
+| **Tablet na mão** | ele escreve no tablet e mostra pra câmera | Malu mostrando a conta no tablet (alternativa à lousa) |
+| **Mind map** | ela em cima, mapa com setas e passos 01/02/03 embaixo | mapa "o que influencia a hipertrofia" |
+| **Tela na tela** | celular gravado sobre mesa + 1 palavra amarela gigante | b-roll estilo "tela de celular" com palavra-chave |
+| **Depoimento / podcast** | legenda grande 2 cores no peito; cortes para b-roll do procedimento | só com pessoa real autorizada; para a Malu, só o estilo de legenda |
+| **Cinemático / musical** | cortes curtos, cores fortes, sem fala, ritmo da música | aberturas de série (3 s) e b-roll da rotina |
+| **UGC** | selo "UGC EXEMPLO" + 1 palavra por cena sobre close de uso do produto | não usar com marca; serve para "como eu monto a marmita" |
+| **Reunião / esquete em duo / react** | 2 pessoas conversando, humor | duas Malus (clone) em esquete "mito × verdade" |
+| **POV** | câmera em primeira pessoa (pé/mão) | POV "você chegando na academia no Dia 1" (b-roll gerado) |
+| **Lista rápida** | criador com caderno, lista de 50 itens ao fundo + exemplos em PiP | "10 fontes de proteína em 30 s" |
+| **Antes e depois** | ❌ não usar (regra do perfil e de saúde) | — |
+| **Portfólio / tatuar / selfie no espelho / narrado** | nichos de serviço; selfie e narrado = estética de rotina | só o estilo de legenda e de corte |
+
+## Lições da segunda leva
+- **Ícones 3D com rótulo em fila fixa no topo** (duelo, péssimo/bom/excelente) = leitura em 1 s → usar nos comparativos.
+- **Tablet/notebook virado para a câmera** aparece em 4 formatos → criar "Malu com tablet" (quadro novo no HeyGen).
+- **Horário no topo + ✅** (bastidores) é o formato ideal para o "Dia X de 365".
+- **Colunas EVITE × USE com barras** = cartão novo do motor.
