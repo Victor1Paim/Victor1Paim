@@ -1,0 +1,9 @@
+{"quando": "2026-12-28T13:24:35", "etapa": "voz", "modelo": "gemini-3.8-flash-tts", "tokens": {"entrada_texto": 75, "saida_audio": 449}, "usd": 0.004079}
+{"quando": "2026-12-28T13:24:39", "etapa": "voz", "modelo": "gpt-4o-mini-tts", "tokens": {"minuto_audio": 0.4}, "usd": 0.006}
+{"quando": "2026-12-28T13:24:43", "etapa": "voz", "modelo": "gpt-4o-mini-tts", "tokens": {"minuto_audio": 0.4}, "usd": 0.006}
+{"quando": "2026-12-28T13:24:46", "etapa": "voz", "modelo": "gpt-4o-mini-tts", "tokens": {"minuto_audio": 0.4}, "usd": 0.006}
+{"quando": "2026-12-28T13:24:49", "etapa": "voz", "modelo": "gpt-4o-mini-tts", "tokens": {"minuto_audio": 0.4}, "usd": 0.006}
+{"quando": "2026-12-28T13:28:28", "etapa": "voz", "modelo": "gpt-4o-mini-tts", "tokens": {"minuto_audio": 0.4}, "usd": 0.006}
+{"quando": "2026-12-28T13:28:32", "etapa": "voz", "modelo": "gpt-4o-mini-tts", "tokens": {"minuto_audio": 0.4}, "usd": 0.006}
+{"quando": "2026-12-28T13:28:37", "etapa": "voz", "modelo": "gpt-4o-mini-tts", "tokens": {"minuto_audio": 0.4}, "usd": 0.006}
+{"quando": "2026-12-28T13:28:44", "etapa": "voz", "modelo": "gpt-4o-mini-tts", "tokens": {"minuto_audio": 0.4}, "usd": 0.006}
