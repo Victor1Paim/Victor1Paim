@@ -1,0 +1,7 @@
+node_modules
+saida/
+projetos/**/*.mp4
+projetos/**/*.mov
+projetos/**/*.m4a
+projetos/**/*.wav
+!projetos/_comum/*

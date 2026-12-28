@@ -1,0 +1,367 @@
+{
+  "titulo": "Japão — takoyaki e Osaka x Rio (exemplo)",
+  "tema": "limpo",
+  "fontes": {
+    "1": "v1.mp4",
+    "2": "v2.mp4",
+    "3": "v3.mp4"
+  },
+  "destaques": [
+    "polvo",
+    "número",
+    "vendido",
+    "experimentar",
+    "8,5",
+    "gostoso",
+    "vontade",
+    "passariam",
+    "lindíssima",
+    "Rio",
+    "Osaka",
+    "altíssimos",
+    "diferente"
+  ],
+  "trocas": {
+    "Quixote": "Quijote",
+    "Quixote?": "Quijote?"
+  },
+  "cortes": [
+    {
+      "nome": "takoyaki",
+      "segs": [
+        {
+          "v": 1,
+          "a": 0.0,
+          "b": 4.85
+        },
+        {
+          "v": 1,
+          "a": 5.0,
+          "b": 9.45,
+          "z": 1.1,
+          "fy": 0.45
+        },
+        {
+          "v": 1,
+          "a": 11.4,
+          "b": 16.1,
+          "entra": "zoom",
+          "fy": 0.6
+        },
+        {
+          "v": 2,
+          "a": 0.0,
+          "b": 2.15,
+          "z": 1.08,
+          "entra": "whip",
+          "lado": 1
+        },
+        {
+          "v": 2,
+          "a": 5.6,
+          "b": 11.9,
+          "fy": 0.3
+        },
+        {
+          "v": 2,
+          "a": 12.0,
+          "b": 16.6,
+          "z": 1.12,
+          "fy": 0.3
+        },
+        {
+          "v": 2,
+          "a": 18.1,
+          "b": 20.6,
+          "entra": "whip",
+          "lado": -1
+        },
+        {
+          "v": 1,
+          "a": 17.4,
+          "b": 21.95,
+          "z": 1.06,
+          "entra": "zoom"
+        }
+      ],
+      "efeitos": [
+        {
+          "tipo": "mensagem",
+          "ate": 2.6,
+          "nome": "bolinho de polvo no Japão",
+          "texto": "Você teria coragem?",
+          "emoji": "🐙"
+        },
+        {
+          "tipo": "local",
+          "de": 2.9,
+          "ate": 6.0,
+          "texto": "Osaka, Japão"
+        },
+        {
+          "tipo": "punch",
+          "v": 1,
+          "t": 15.15,
+          "ate": 1.1,
+          "dur": 0.9
+        },
+        {
+          "tipo": "selo",
+          "v": 2,
+          "t": 12.15,
+          "ate": 14.4,
+          "linhas": [
+            "NOTA",
+            "8,5"
+          ],
+          "topo": 600
+        },
+        {
+          "tipo": "enquete",
+          "v": 1,
+          "t": 19.8
+        }
+      ]
+    },
+    {
+      "nome": "osaka-rio",
+      "segs": [
+        {
+          "v": 3,
+          "a": 14.6,
+          "b": 20.6,
+          "fy": 0.35
+        },
+        {
+          "v": 3,
+          "a": 21.3,
+          "b": 24.75,
+          "z": 1.1,
+          "fy": 0.35
+        },
+        {
+          "v": 3,
+          "a": 10.0,
+          "b": 14.6,
+          "entra": "whip",
+          "lado": 1
+        },
+        {
+          "v": 3,
+          "a": 24.7,
+          "b": 30.4,
+          "entra": "whip",
+          "lado": -1,
+          "fy": 0.35
+        },
+        {
+          "v": 3,
+          "a": 30.4,
+          "b": 36.4,
+          "z": 1.1,
+          "fy": 0.35
+        }
+      ],
+      "efeitos": [
+        {
+          "tipo": "mensagem",
+          "ate": 2.8,
+          "nome": "pergunta do dia",
+          "texto": "Osaka perde pro Rio?",
+          "emoji": "🇯🇵🆚🇧🇷"
+        },
+        {
+          "tipo": "local",
+          "de": 3.0,
+          "ate": 6.0,
+          "texto": "Osaka, Japão"
+        },
+        {
+          "tipo": "cartao",
+          "v": 3,
+          "t": 18.95,
+          "dur": 3.3,
+          "qual": "rio",
+          "x": 540,
+          "y": 640,
+          "rot": -6
+        },
+        {
+          "tipo": "cartao",
+          "v": 3,
+          "t": 26.2,
+          "dur": 3.0,
+          "qual": "osaka",
+          "x": 540,
+          "y": 430,
+          "rot": 5
+        },
+        {
+          "tipo": "punch",
+          "v": 3,
+          "t": 34.0,
+          "ate": 1.08,
+          "dur": 1.6
+        },
+        {
+          "tipo": "enquete",
+          "v": 3,
+          "t": 34.2
+        }
+      ]
+    },
+    {
+      "nome": "osaka-rio-energetico",
+      "tema": "energetico",
+      "segs": [
+        {
+          "v": 3,
+          "a": 14.6,
+          "b": 20.6,
+          "fy": 0.35
+        },
+        {
+          "v": 3,
+          "a": 21.3,
+          "b": 24.75,
+          "z": 1.12,
+          "fy": 0.35
+        },
+        {
+          "v": 3,
+          "a": 10.0,
+          "b": 14.6,
+          "entra": "whip",
+          "lado": 1
+        },
+        {
+          "v": 3,
+          "a": 24.7,
+          "b": 30.4,
+          "entra": "whip",
+          "lado": -1,
+          "fy": 0.35
+        },
+        {
+          "v": 3,
+          "a": 30.4,
+          "b": 36.4,
+          "z": 1.12,
+          "fy": 0.35
+        }
+      ],
+      "efeitos": [
+        {
+          "tipo": "mensagem",
+          "ate": 2.8,
+          "nome": "pergunta do dia",
+          "texto": "Osaka perde pro Rio?",
+          "emoji": "🇯🇵🆚🇧🇷"
+        },
+        {
+          "tipo": "local",
+          "de": 3.0,
+          "ate": 6.0,
+          "texto": "OSAKA, JAPÃO"
+        },
+        {
+          "tipo": "cartao",
+          "v": 3,
+          "t": 18.95,
+          "dur": 3.3,
+          "qual": "rio",
+          "x": 540,
+          "y": 640,
+          "rot": -6
+        },
+        {
+          "tipo": "fig",
+          "v": 3,
+          "t": 21.4,
+          "dur": 2.2,
+          "emoji": "🤔",
+          "x": 840,
+          "y": 520,
+          "tam": 200
+        },
+        {
+          "tipo": "cartao",
+          "v": 3,
+          "t": 26.2,
+          "dur": 3.0,
+          "qual": "osaka",
+          "x": 540,
+          "y": 430,
+          "rot": 5
+        },
+        {
+          "tipo": "seta",
+          "v": 3,
+          "t": 29.1,
+          "dur": 1.6,
+          "x": 870,
+          "y": 620,
+          "texto": ""
+        },
+        {
+          "tipo": "punch",
+          "v": 3,
+          "t": 19.05,
+          "ate": 1.12,
+          "dur": 1.2
+        },
+        {
+          "tipo": "punch",
+          "v": 3,
+          "t": 34.0,
+          "ate": 1.1,
+          "dur": 1.6
+        },
+        {
+          "tipo": "enquete",
+          "v": 3,
+          "t": 34.2
+        }
+      ]
+    },
+    {
+      "nome": "auto",
+      "segs": [
+        {
+          "v": 3,
+          "a": 0.0,
+          "b": 4.22
+        },
+        {
+          "v": 3,
+          "a": 4.22,
+          "b": 7.87,
+          "z": 1.1
+        },
+        {
+          "v": 3,
+          "a": 9.98,
+          "b": 15.54
+        },
+        {
+          "v": 3,
+          "a": 15.54,
+          "b": 20.48,
+          "z": 1.1
+        },
+        {
+          "v": 3,
+          "a": 21.3,
+          "b": 27.12
+        },
+        {
+          "v": 3,
+          "a": 27.12,
+          "b": 32.0,
+          "z": 1.1
+        }
+      ],
+      "efeitos": []
+    }
+  ]
+}
