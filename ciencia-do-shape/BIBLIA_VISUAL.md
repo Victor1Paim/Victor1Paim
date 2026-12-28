@@ -1,0 +1,89 @@
+# Bíblia visual · Ciência do Shape (@cienciadoshape.br)
+
+Perfil: **Ciência do Shape | Treino e Nutrição**. Vídeos curtos (30–50 s) que explicam treino, nutrição, evolução e autocuidado com base em estudos.
+Use este documento como referência fixa em toda geração de imagem e vídeo (Muse, scripts daqui, capas).
+
+---
+
+## 1. Essência da marca
+- **Promessa:** "A ciência do treino e da nutrição, explicada em 30 segundos."
+- **Tom:** direto, confiável, simpático, levemente bem-humorado. Nunca alarmista, nunca "milagre".
+- **Palavras da marca:** estudo, prova, constância, 1% por dia, decifrado, sem mito.
+- **Nunca:** promessa de corpo ou quilos, antes e depois, "shape garantido", título profissional (nutri, personal, doutora), dieta ou treino individual.
+
+## 2. Paleta (versão 1, pode ser ajustada depois da pesquisa do Muse)
+
+| Função | Nome | HEX | Uso |
+|---|---|---|---|
+| Fundo principal | Grafite | `#121417` | fundo dos vídeos, capas, foto de perfil |
+| Fundo secundário | Grafite claro | `#1E2228` | cartões, caixas de texto |
+| Texto | Branco gelo | `#F5F7FA` | todo texto sobre fundo escuro |
+| Marca / Verdade / Certo | Verde ciência | `#3DDC84` | logo, ✅, "VERDADE", destaques |
+| Mito / Erro | Vermelho alerta | `#FF4D4D` | ❌, "MITO", "ERRO" |
+| Número / Dado | Amarelo dado | `#FFC83D` | números, doses, percentuais |
+| Apoio calmo | Azul sono | `#6C8CFF` | série de autocuidado e sono |
+
+Regras:
+- Sempre fundo escuro nos vídeos (leitura melhor no celular).
+- No máximo 3 cores por quadro: fundo, branco e uma cor de função.
+- Verde só para "certo"; vermelho só para "errado". Nunca trocar.
+
+## 3. Tipografia
+- **Título e gancho:** Poppins ExtraBold, caixa alta, 90–120 px em vídeo 1080×1920.
+- **Texto:** Poppins Medium, 48–60 px.
+- **Números:** Poppins ExtraBold em amarelo dado.
+- **Fonte do estudo (rodapé):** Poppins Regular, 30 px, branco a 70%.
+
+## 4. Logo e foto de perfil
+- **Ícone:** haltere estilizado que forma um "check" ✅, em verde ciência sobre círculo grafite.
+- Alternativa: monograma "CS" com um traço de gráfico subindo.
+- Sem rosto e sem texto pequeno: precisa ser legível em 110 px.
+
+## 5. Séries (selo no topo do vídeo e na capa)
+
+| Série | Cor do selo | Ícone | Formato |
+|---|---|---|---|
+| Mito ou Verdade? | vermelho → verde na revelação | ❓ | afirmação → veredito → 2 frases → fonte |
+| Erro que te atrasa | vermelho | ❌✅ | errado × certo + 3 dicas |
+| Explicado em 30 s | amarelo | 🧮 | a conta na lousa + número circulado |
+| Dia X de 365 | verde | 📅 | recado de constância + 1 ação |
+| Hábito da semana | azul sono | 🌙 | autocuidado, ritmo calmo |
+
+## 6. Layout do vídeo (1080×1920)
+- **Zona segura:** nada importante nos 250 px de cima, nos 400 px de baixo e nos 150 px da direita.
+- **Topo (y 260–380):** selo da série.
+- **1º quadro:** gancho em texto gigante (até 6 palavras), já visível no segundo 0.
+- **Meio:** texto progressivo, uma ideia por tela, corte a cada 2–4 s.
+- **Rodapé (y ~1480):** fonte no modelo "Autor et al., ano".
+- **Fim:** resumo + CTA único ("salva pra revisar" ou "comenta…").
+
+## 7. Persona (apresentadora virtual de IA)
+- **Papel:** apresentadora que resume estudos. Não é nutricionista, personal nem médica.
+- **Rótulo:** "conteúdo criado com IA" em todo vídeo, e a bio avisa que ela é virtual.
+- **Visual:** 25–35 anos, corpo ativo e realista (nada extremo), figurino de treino casual em grafite com detalhe verde ciência, sem logos.
+- **Enquadramento:** peito para cima, olhando para a câmera, estilo UGC de celular.
+- **Cenários fixos:**
+  1. academia com fundo desfocado (treino);
+  2. cozinha clara (nutrição);
+  3. sala ou quarto com luz quente (sono e autocuidado).
+- **Expressões:** explicando, surpresa de "isso é mito!" e sorriso de fechamento.
+- **Voz:** pt-BR neutro, cerca de 150 palavras por minuto, energia média-alta.
+- **Nunca:**
+  - depoimento pessoal ("eu tomo", "eu emagreci");
+  - antes e depois;
+  - foco em partes do corpo;
+  - executar o exercício errado no próprio corpo (o erro entra como ilustração);
+  - parecer com pessoa real.
+
+## 8. Imagens e capas
+- Capa do Reel: fundo grafite, gancho em até 5 palavras, selo da série, persona recortada (quando houver).
+- Destaques (6): Comece aqui · Mitos · Erros · Contas · 365 · Fontes. Ícone em linha verde sobre círculo grafite.
+- Proibido em qualquer imagem: balança com número, fita métrica apertando corpo, comparação de corpos, comprimidos ou ampolas, jaleco.
+
+## 9. Checklist antes de publicar
+- [ ] Gancho legível no 1º quadro
+- [ ] Fonte do estudo na tela
+- [ ] "Conteúdo educativo, não é prescrição" na legenda ou no fim
+- [ ] Rótulo de IA ativado (se tiver a persona)
+- [ ] Sem promessa, sem antes e depois, sem título profissional
+- [ ] Cores usadas nas funções certas
