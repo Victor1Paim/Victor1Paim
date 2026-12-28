@@ -49,3 +49,4 @@ configuração do ambiente e é injetado nas chamadas; o Claude nunca vê o valo
 - Página "Move Again 50+" criada · Page ID **1524808224049585** · categoria "Site de saúde e boa forma".
 - App "Move Again Content Tool" criado · App ID **1681085076230899** · 9 permissões prontas para teste.
 - Faltam: foto da Página (`marca/avatar-perfil.png`), idioma inglês, vínculo com o Instagram, token.
+- 28/12/2026: User Token gerado com as 9 permissões (app 1681085076230899). Consulta da Página retornou só name/id → **Instagram ainda não vinculado à Página**. Próximo: vincular pelo app do Instagram (Central de Contas → Editar perfil → Página) e gerar o token de novo marcando o Instagram.
