@@ -39,3 +39,8 @@
 5. Seg 05: **Treino da Semana #1: inferiores** (3 fichas por objetivo)
 6. Ter 06: Mito ou Verdade: "Creatina incha?"
 7. Qua 07: Prato da Malu: 5 cafés da manhã com proteína
+
+## Aprendizados da propaganda v1 (28/12/2026) — reprovada pelo Victor
+- **Narrador em off não funciona:** a Malu precisa FALAR para a câmera (boca sincronizada com a voz), como criadora autônoma. Clipes mudos + voz por cima = "narrador", sem personalidade.
+- **Imagem "manchada":** clipes do Muse em 704×1248 ampliados para 1080×1920, mais recompressão e zoom digital, perdem nitidez. Evitar zoom extra sobre material de baixa resolução; pedir maior resolução ou fazer upscale de qualidade antes.
+- Próxima tentativa: cenas de fala com lip-sync (ex.: HeyGen com a foto/quadro da cena + áudio Sulafat), b-roll só como apoio curto.
