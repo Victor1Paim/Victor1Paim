@@ -18,7 +18,7 @@ with sync_playwright() as p:
     total = int(R['total'] * FPS)
     ini = int(os.environ.get('INI', 0)); fim = int(os.environ.get('FIM', total))
     for f in range(ini, fim):
-        pg.evaluate(f"quadro({f/FPS})"); pg.wait_for_function("window.pronto===true", timeout=10000)
+        pg.evaluate(f"quadro({f/FPS})"); pg.wait_for_function("window.pronto===true", timeout=60000)
         pg.screenshot(path=f'{P}/frames/{f:05d}.png')
         if f % 150 == 0: print('quadro', f, '/', total, flush=True)
     b.close()
