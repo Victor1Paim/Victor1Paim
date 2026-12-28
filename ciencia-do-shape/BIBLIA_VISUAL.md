@@ -102,3 +102,6 @@ Regras:
 - **Não inventar cenário real.** Lugares reais (Lagoa, Ipanema, Leblon, Cristo, cafés) só a partir de fotos reais que o Victor pesquisa e manda.
 - Antes de gerar cena em local real: pedir as fotos ao Victor, guardar em `cenarios/` e no Drive, e usar como referência de fundo.
 - Conferir geografia: um Cristo só, no Corcovado; ângulos e morros compatíveis com o ponto de vista.
+
+## Foto de perfil oficial (28/12/2026)
+- `persona/FOTO_PERFIL_FINAL.jpg` (de `perfil_praia_v4.png`): Ipanema no fim de tarde, Dois Irmãos ao fundo, camiseta azul-claro, saia branca, bolsa de palha, com óculos.
