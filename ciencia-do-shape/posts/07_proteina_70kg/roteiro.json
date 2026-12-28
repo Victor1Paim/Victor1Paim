@@ -54,7 +54,7 @@
    "linhas": [
     {
      "txt": "PROTEÍNA?",
-     "tam": 215,
+     "tam": 183,
      "t": 2.98,
      "pop": true,
      "cor": "#2DD4BF"
@@ -68,7 +68,7 @@
    "linhas": [
     {
      "txt": "98–140 G",
-     "tam": 240,
+     "tam": 206,
      "t": 9.64,
      "pop": true,
      "cor": "#E8A400"
@@ -82,7 +82,7 @@
    "linhas": [
     {
      "txt": "É FAIXA",
-     "tam": 260,
+     "tam": 235,
      "t": 24.66,
      "pop": true,
      "cor": "#2DD4BF"
@@ -98,7 +98,7 @@
    "y": 120,
    "tag": "POSICIONAMENTO · ISSN",
    "titulo": "Proteína e exercício",
-   "texto": "Para quem treina, a ingestão diária recomendada é de § de peso corporal.",
+   "texto": "Para quem treina, a recomendação diária é de<br>§ de peso corporal.",
    "destaque": "1,4–2,0 g/kg",
    "meta": "Jäger et al., 2017 · Journal of the International Society of Sports Nutrition"
   }
