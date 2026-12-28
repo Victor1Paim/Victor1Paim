@@ -97,3 +97,8 @@ Regras:
 - **Sulafat (Gemini TTS), 12% mais rápida**, gravada numa tomada só (nunca colar frases soltas).
 - Tratamento obrigatório: highpass 80 Hz, adeclick, afftdn, gate leve, fades nas pontas, loudnorm −16 LUFS. Conferir no Whisper antes de usar.
 - Referência: `posts/02_reel_apresentacao/variacoes/1_sulafat_dinamica.mp3`.
+
+## Regra dos cenários (28/12/2026)
+- **Não inventar cenário real.** Lugares reais (Lagoa, Ipanema, Leblon, Cristo, cafés) só a partir de fotos reais que o Victor pesquisa e manda.
+- Antes de gerar cena em local real: pedir as fotos ao Victor, guardar em `cenarios/` e no Drive, e usar como referência de fundo.
+- Conferir geografia: um Cristo só, no Corcovado; ângulos e morros compatíveis com o ponto de vista.
