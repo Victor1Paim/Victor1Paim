@@ -7,3 +7,7 @@ barra-deck/_*
 eagle-english/posts/_fila_*.log
 eagle-english/assets/cta_produto/_fila.log
 eagle-english/assets/cta_produto/_fila_pc.log
+ciencia-do-shape/posts/*/frames/
+ciencia-do-shape/posts/*/m[0-9]/
+ciencia-do-shape/posts/*/_palco.html
+ciencia-do-shape/posts/*/render.log
