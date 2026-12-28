@@ -104,4 +104,4 @@ Regras:
 - Conferir geografia: um Cristo só, no Corcovado; ângulos e morros compatíveis com o ponto de vista.
 
 ## Foto de perfil oficial (28/12/2026)
-- `persona/FOTO_PERFIL_FINAL.jpg` (de `perfil_praia_v4.png`): Ipanema no fim de tarde, Dois Irmãos ao fundo, camiseta azul-claro, saia branca, bolsa de palha, com óculos.
+- `persona/FOTO_PERFIL_FINAL.jpg` (de `perfil_academia_sem.png`): academia vermelha desfocada, top azul-marinho com detalhe menta, rabo de cavalo solto, sem óculos. (Reserva: `perfil_praia_v4.png`.)
