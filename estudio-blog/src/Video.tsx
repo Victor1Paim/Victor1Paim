@@ -24,7 +24,7 @@ export type Seg = { v: number; a: number; b: number; z?: number; fx?: number; fy
 export type Efeito =
   | { tipo: "punch"; v: number; t: number; ate?: number; dur?: number }
   | { tipo: "selo"; v: number; t: number; ate: number; linhas: string[]; topo?: number }
-  | { tipo: "gancho"; ate: number; linhas: string[] }
+  | { tipo: "gancho"; ate: number; linhas: string[]; topo?: number }
   | { tipo: "local"; de: number; ate: number; texto: string }
   | { tipo: "anel"; v: number; pontos: number[][] | string; rotulo: string; larguraFonte?: number }
   | { tipo: "enquete"; v: number; t: number; texto?: string }
@@ -186,7 +186,7 @@ export const Video: React.FC<VideoProps> = (p) => {
           if (f > fim + 8) return null;
           const ent = curva("passa", u(f, 0, 9)), sai = curva("in", u(f, fim, fim + 8));
           return (
-            <AbsoluteFill key={i} style={{ top: 330, alignItems: "center" }}>
+            <AbsoluteFill key={i} style={{ top: e.topo ?? 330, alignItems: "center" }}>
               <div style={{ transform: `scale(${0.6 + 0.4 * ent}) translateY(${-60 * sai}px)`, opacity: 1 - sai, textAlign: "center" }}>
                 {e.linhas.map((l, j) => (
                   <div key={j} style={{ display: "inline-block", margin: "6px 0", padding: "10px 28px", background: j === 1 ? cor : "#fff", color: T.tinta, borderRadius: 14,

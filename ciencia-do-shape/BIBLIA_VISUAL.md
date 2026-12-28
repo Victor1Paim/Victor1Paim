@@ -95,7 +95,8 @@ Regras:
 
 ## Voz oficial (28/12/2026)
 - **Sulafat (Gemini TTS), 12% mais rápida**, gravada numa tomada só (nunca colar frases soltas).
-- Tratamento obrigatório: highpass 80 Hz, adeclick, afftdn, gate leve, fades nas pontas, loudnorm −16 LUFS. Conferir no Whisper antes de usar.
+- Tratamento obrigatório (v2, 28/12): `rubberband=tempo=1.12:pitchq=quality:formant=preserved,highpass=f=90,lowpass=f=7600,deesser=i=0.5:m=0.5:f=0.5,afftdn=nr=18:nf=-40`, fades de 40–60 ms nas pontas, `loudnorm=I=-16:TP=-1.5`, saída 48 kHz. NÃO usar `atempo` nem `adeclick` (deixavam chiado: energia >8 kHz subia de 0,20 para 0,34). Meta: energia >8 kHz < 0,08. Conferir no Whisper.
+- Fala da Malu é sempre ela falando para a câmera (HeyGen foto falante, Avatar 6, a partir do quadro da cena). Nada de narração em off sobre clipe mudo.
 - Referência: `posts/02_reel_apresentacao/variacoes/1_sulafat_dinamica.mp3`.
 
 ## Regra dos cenários (28/12/2026)
