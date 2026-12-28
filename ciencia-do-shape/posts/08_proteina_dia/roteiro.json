@@ -8,42 +8,54 @@
    "n": 240,
    "ini": 0,
    "dur": 8.0,
-   "plate": "academia_vazia.png"
+   "plate": "academia_vazia.png",
+   "z": 1.0,
+   "corte": false
   },
   {
    "dir": "m2",
    "n": 133,
    "ini": 8.0,
    "dur": 4.433333333333334,
-   "plate": "cozinha_vazia.png"
+   "plate": "academia_vazia.png",
+   "z": 1.09,
+   "corte": true
   },
   {
    "dir": "m3",
    "n": 150,
    "ini": 12.433,
    "dur": 5.0,
-   "plate": "cozinha_vazia.png"
+   "plate": "academia_vazia.png",
+   "z": 1.0,
+   "corte": true
   },
   {
    "dir": "m4",
    "n": 121,
    "ini": 17.433,
    "dur": 4.033333333333333,
-   "plate": "cozinha_vazia.png"
+   "plate": "academia_vazia.png",
+   "z": 1.09,
+   "corte": true
   },
   {
    "dir": "m5",
    "n": 181,
    "ini": 21.467,
    "dur": 6.033333333333333,
-   "plate": "cozinha_vazia.png"
+   "plate": "academia_vazia.png",
+   "z": 1.0,
+   "corte": true
   },
   {
    "dir": "m6",
    "n": 99,
    "ini": 27.5,
    "dur": 3.3,
-   "plate": "academia_vazia.png"
+   "plate": "academia_vazia.png",
+   "z": 1.06,
+   "corte": true
   }
  ],
  "punch": [
@@ -98,7 +110,7 @@
   {
    "t0": 26.317,
    "t1": 27.45,
-   "y": 230,
+   "y": 150,
    "linhas": [
     {
      "txt": "100 G ✓",
@@ -116,45 +128,50 @@
    "t0": 9.62,
    "t1": 12.433,
    "x": 20,
-   "y": 760,
-   "w": 300,
-   "r": -12
+   "y": 700,
+   "w": 270,
+   "r": -12,
+   "rot": "2 ovos (100 g)<br><b>13 g</b>"
   },
   {
    "img": "comidas/iogurte.png",
    "t0": 10.3,
    "t1": 12.433,
-   "x": 770,
-   "y": 740,
+   "x": 740,
+   "y": 700,
    "w": 250,
-   "r": 10
+   "r": 10,
+   "rot": "iogurte natural 170 g<br><b>7 g</b>"
   },
   {
    "img": "comidas/frango.png",
    "t0": 13.793,
    "t1": 17.433,
    "x": 10,
-   "y": 720,
-   "w": 320,
-   "r": -12
+   "y": 700,
+   "w": 270,
+   "r": -12,
+   "rot": "filé de frango 120 g<br><b>32 g</b>"
   },
   {
    "img": "comidas/arroz.png",
    "t0": 14.773,
    "t1": 17.433,
-   "x": 760,
+   "x": 740,
    "y": 640,
-   "w": 290,
-   "r": 10
+   "w": 270,
+   "r": 10,
+   "rot": "arroz 4 colheres<br><b>3 g</b>"
   },
   {
    "img": "comidas/feijao.png",
    "t0": 15.553,
    "t1": 17.433,
-   "x": 770,
-   "y": 950,
-   "w": 280,
-   "r": -8
+   "x": 740,
+   "y": 1060,
+   "w": 270,
+   "r": -8,
+   "rot": "feijão 1 concha<br><b>5 g</b>"
   },
   {
    "img": "comidas/leite.png",
@@ -163,25 +180,28 @@
    "x": 70,
    "y": 690,
    "w": 200,
-   "r": -12
+   "r": -12,
+   "rot": "leite 1 copo 200 ml<br><b>6 g</b>"
   },
   {
    "img": "comidas/paoqueijo.png",
    "t0": 19.473,
    "t1": 21.466,
-   "x": 760,
-   "y": 780,
-   "w": 290,
-   "r": 10
+   "x": 740,
+   "y": 700,
+   "w": 270,
+   "r": 10,
+   "rot": "pão + 2 fatias queijo<br><b>9 g</b>"
   },
   {
    "img": "comidas/atum.png",
    "t0": 22.947,
    "t1": 27.5,
    "x": 20,
-   "y": 760,
-   "w": 300,
-   "r": -12
+   "y": 700,
+   "w": 270,
+   "r": -12,
+   "rot": "atum 1 lata (drenado)<br><b>25 g</b>"
   }
  ],
  "barra": {
@@ -231,17 +251,17 @@
   "linhas": [
    {
     "img": "comidas/ovos.png",
-    "txt": "2 ovos + iogurte",
+    "txt": "2 ovos + iogurte 170 g",
     "g": "20 g"
    },
    {
     "img": "comidas/frango.png",
-    "txt": "frango + arroz + feijão",
+    "txt": "frango 120 g + arroz + feijão",
     "g": "40 g"
    },
    {
     "img": "comidas/leite.png",
-    "txt": "leite + pão c/ queijo",
+    "txt": "leite 200 ml + pão c/ queijo",
     "g": "15 g"
    },
    {
