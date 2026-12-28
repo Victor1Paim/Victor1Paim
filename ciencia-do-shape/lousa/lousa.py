@@ -21,7 +21,7 @@ function L(a,b,t){return Math.max(0,Math.min(1,(t-a)/(b-a)))}
 function poeira(){const c=document.getElementById('cv'),g=c.getContext('2d');c.width=1080;c.height=1920;let s=11;const r=()=>{s=(s*16807)%2147483647;return s/2147483647};
  for(let i=0;i<26;i++){const x=r()*1080,y=r()*1920,R=80+r()*260,gr=g.createRadialGradient(x,y,0,x,y,R);gr.addColorStop(0,'rgba(255,255,255,'+(0.025+r()*0.03)+')');gr.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=gr;g.fillRect(x-R,y-R,2*R,2*R)}
  for(let i=0;i<9000;i++){g.fillStyle='rgba(255,255,255,'+(r()*0.05)+')';g.fillRect(r()*1080,r()*1920,1+r()*2,1)}}
-function escreve(el,a,b,t){el.style.clipPath='inset(-20px '+(100-100*E(L(a,b,t)))+'% -20px -20px)'}
+function escreve(el,a,b,t){el.style.clipPath='inset(-20px calc('+(100-100*E(L(a,b,t)))+'% - 40px) -20px -20px)'}
 function apagador(t,ini){const k=L(ini,ini+0.5,t);document.getElementById('lousa').parentElement.style.clipPath=k>0?'inset(0 0 0 '+(100*k)+'%)':'none'}
 """
 CARDS = {

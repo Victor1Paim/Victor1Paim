@@ -1,0 +1,64 @@
+{
+ "titulo": "Apresentação da Malu",
+ "tema": "limpo",
+ "cor": "#2DD4BF",
+ "fontes": {
+  "1": "v1.mp4",
+  "2": "v2.mp4",
+  "3": "v3.mp4",
+  "4": "v4.mp4"
+ },
+ "destaques": [
+  "Malu",
+  "Carioca",
+  "treino",
+  "ciência",
+  "mito",
+  "milagrosa",
+  "365",
+  "Dia",
+  "Segue"
+ ],
+ "cortes": [
+  {
+   "nome": "reel",
+   "segs": [
+    {
+     "v": 1,
+     "a": 0,
+     "b": 7.1
+    },
+    {
+     "v": 2,
+     "a": 0,
+     "b": 5.08,
+     "z": 1.08,
+     "fy": 0.4
+    },
+    {
+     "v": 3,
+     "a": 0,
+     "b": 9.06
+    },
+    {
+     "v": 4,
+     "a": 0,
+     "b": 1.88,
+     "z": 1.08,
+     "fy": 0.4
+    }
+   ],
+   "efeitos": [
+    {
+     "tipo": "gancho",
+     "ate": 2.0,
+     "linhas": [
+      "PRAZER,",
+      "MALU"
+     ],
+     "topo": 1330
+    }
+   ]
+  }
+ ]
+}
