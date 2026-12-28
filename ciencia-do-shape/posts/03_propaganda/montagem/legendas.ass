@@ -1,0 +1,39 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Leg,Inter,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,3,4,5,60,60,0,1
+Style: Tag,Inter,40,&H003B1E0B,&H00FFFFFF,&H00BFD42D,&H00BFD42D,1,0,0,0,100,100,1,0,3,14,0,7,70,70,150,1
+Style: Fim,Inter,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,3,5,5,60,60,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.78,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}Para {\c&HBFD42D&}tudo!{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.80,0:00:01.54,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}você treina e
+Dialogue: 0,0:00:01.56,0:00:02.82,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}não vê {\c&HBFD42D&}resultado?{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.90,0:00:03.48,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}Talvez o problema
+Dialogue: 0,0:00:03.50,0:00:04.04,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}não seja o
+Dialogue: 0,0:00:04.06,0:00:04.68,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}treino,
+Dialogue: 0,0:00:04.70,0:00:05.28,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}e sim o
+Dialogue: 0,0:00:05.30,0:00:05.62,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}que tá no
+Dialogue: 0,0:00:05.64,0:00:06.62,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}seu {\c&HBFD42D&}prato.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.78,0:00:07.56,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}{\c&HBFD42D&}Proteína{\c&HFFFFFF&} em toda
+Dialogue: 0,0:00:07.58,0:00:08.28,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}refeição,
+Dialogue: 0,0:00:08.30,0:00:09.14,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}comida de verdade
+Dialogue: 0,0:00:09.16,0:00:10.18,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}sem neura.
+Dialogue: 0,0:00:10.44,0:00:11.38,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}E o segredo?
+Dialogue: 0,0:00:11.40,0:00:12.30,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}{\c&HBFD42D&}Constância.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.38,0:00:13.32,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}não {\c&HBFD42D&}perfeição.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.68,0:00:14.24,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}Aqui eu te
+Dialogue: 0,0:00:14.26,0:00:15.02,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}ensino treino e
+Dialogue: 0,0:00:15.04,0:00:16.36,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}nutrição com {\c&HBFD42D&}ciência,{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.38,0:00:16.86,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}um dia de
+Dialogue: 0,0:00:16.88,0:00:17.70,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}cada vez.
+Dialogue: 0,0:00:17.84,0:00:18.46,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}Segue o perfil
+Dialogue: 0,0:00:18.48,0:00:19.20,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}e começa comigo
+Dialogue: 0,0:00:19.22,0:00:19.86,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}no dia 1
+Dialogue: 0,0:00:19.88,0:00:21.38,Leg,,0,0,0,,{\fad(60,0)\move(540,1390,540,1372,0,120)}de {\c&HBFD42D&}365.{\c&HFFFFFF&}
+Dialogue: 1,0:00:14.20,0:00:16.20,Tag,,0,0,0,,{\fad(150,150)}LAGOA RODRIGO DE FREITAS
+Dialogue: 2,0:00:21.50,0:00:23.35,Fim,,0,0,0,,{\fad(250,0)\pos(540,880)}Dia 1 de 365
+Dialogue: 2,0:00:21.80,0:00:23.35,Fim,,0,0,0,,{\fad(250,0)\pos(540,1000)\fs60\c&HBFD42D&}@cienciadoshape.br
