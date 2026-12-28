@@ -7,7 +7,7 @@
 #atras,#frente{position:absolute;inset:0;pointer-events:none}
 #malu{transform:scale(.82);transform-origin:50% 100%}
 .bloco{position:absolute;left:0;right:0;text-align:center;line-height:.92;letter-spacing:-2px}
-.l{display:block;font-family:'Archivo Black';text-transform:uppercase;color:#F4E6CC;text-shadow:0 10px 30px rgba(0,0,0,.18)}
+.l{display:block;font-family:'Archivo Black';text-transform:uppercase;color:#0B1E3B;text-shadow:0 6px 24px rgba(255,255,255,.35)}
 #leg{position:absolute;left:60px;right:60px;top:1480px;text-align:center;font-family:Inter;font-style:italic;font-weight:700;font-size:46px;color:#FFE9A8;text-shadow:0 2px 8px rgba(0,0,0,.55)}
 .card{position:absolute;left:110px;right:110px;background:#fff;border-radius:28px;box-shadow:0 24px 60px rgba(0,0,0,.35);padding:34px 38px;font-family:Inter;color:#1b1b1f}
 .card .tag{display:inline-block;background:#2DD4BF;color:#0B1E3B;font-weight:800;font-size:22px;padding:6px 14px;border-radius:8px;margin-bottom:14px}
@@ -45,7 +45,7 @@ function bloco(el,t){ // linhas cinéticas: {t0,t1,y,linhas:[{txt,tam,cor,t}]}
  let h='';const k0=vis(t,el.t0,el.t1);if(k0<=0)return '';
  el.linhas.forEach(li=>{const a=li.t??el.t0;const k=E(L(a,a+0.3,t));if(t<a)return;
   const bl=(1-k)*14, sc=0.86+0.14*k + (li.pop?0.06*Math.sin(Math.min(1,L(a,a+0.35,t))*Math.PI):0);
-  h+=`<span class=l style="font-size:${li.tam}px;color:${li.cor||'#F4E6CC'};filter:blur(${bl}px);opacity:${k};transform:scale(${sc})">${li.txt}</span>`});
+  h+=`<span class=l style="font-size:${li.tam}px;color:${li.cor||'#0B1E3B'};filter:blur(${bl}px);opacity:${k};transform:scale(${sc})">${li.txt}</span>`});
  return `<div class=bloco style="top:${el.y}px;opacity:${k0};filter:blur(${(1-k0)*10}px)">${h}</div>`}
 function quadro(t){
  window.pronto=false;
