@@ -5,11 +5,11 @@
 #palco{position:absolute;inset:0;transform-origin:50% 40%}
 .cam{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover}
 #atras,#frente{position:absolute;inset:0;pointer-events:none}
-#malu{transform:scale(.82);transform-origin:50% 100%}
-.bloco{position:absolute;left:-200px;right:-200px;text-align:center;line-height:.92;letter-spacing:-2px;white-space:nowrap}
-.l{display:block;font-family:'Archivo Black';text-transform:uppercase;color:#0B1E3B;text-shadow:0 6px 24px rgba(255,255,255,.35)}
+#malu{transform:translateY(40px) scale(.8);transform-origin:50% 100%}
+.bloco{position:absolute;left:0;right:0;text-align:center;line-height:.92;letter-spacing:-2px;white-space:nowrap}
+.l{display:inline-block;margin:0 auto;font-family:'Archivo Black';text-transform:uppercase;color:#0B1E3B;text-shadow:0 6px 24px rgba(255,255,255,.35)}
 #leg{position:absolute;left:60px;right:60px;top:1480px;text-align:center;font-family:Inter;font-style:italic;font-weight:700;font-size:46px;color:#FFE9A8;text-shadow:0 2px 8px rgba(0,0,0,.55)}
-.card{position:absolute;left:110px;right:110px;background:#fff;border-radius:28px;box-shadow:0 24px 60px rgba(0,0,0,.35);padding:34px 38px;font-family:Inter;color:#1b1b1f}
+.card{position:absolute;left:90px;right:90px;max-width:900px;background:#fff;border-radius:28px;box-shadow:0 24px 60px rgba(0,0,0,.35);padding:34px 38px;font-family:Inter;color:#1b1b1f}
 .card .tag{display:inline-block;background:#2DD4BF;color:#0B1E3B;font-weight:800;font-size:22px;padding:6px 14px;border-radius:8px;margin-bottom:14px}
 .card h3{font-weight:800;font-size:40px;line-height:1.12;margin-bottom:12px}.card p{font-weight:500;font-size:28px;line-height:1.35;color:#444}
 .card .hl{position:relative;font-weight:800;color:#0B1E3B}.card .meta{font-size:22px;color:#888;margin-top:16px}
@@ -45,7 +45,7 @@ function bloco(el,t){ // linhas cinéticas: {t0,t1,y,linhas:[{txt,tam,cor,t}]}
  let h='';const k0=vis(t,el.t0,el.t1);if(k0<=0)return '';
  el.linhas.forEach(li=>{const a=li.t??el.t0;const k=E(L(a,a+0.3,t));if(t<a)return;
   const bl=(1-k)*14, sc=0.86+0.14*k + (li.pop?0.06*Math.sin(Math.min(1,L(a,a+0.35,t))*Math.PI):0);
-  h+=`<span class=l style="font-size:${li.tam}px;color:${li.cor||'#0B1E3B'};filter:blur(${bl}px);opacity:${k};transform:scale(${sc})">${li.txt}</span>`});
+  h+=`<br><span class=l style="font-size:${li.tam}px;color:${li.cor||'#0B1E3B'};filter:blur(${bl}px);opacity:${k};transform:scale(${sc})">${li.txt}</span>`});
  return `<div class=bloco style="top:${el.y}px;opacity:${k0};filter:blur(${(1-k0)*10}px)">${h}</div>`}
 function quadro(t){
  window.pronto=false;
@@ -60,9 +60,9 @@ function quadro(t){
  (R.atras||[]).forEach(el=>A+=bloco(el,t));
  (R.frente||[]).forEach(el=>F+=bloco(el,t));
  (R.cards||[]).forEach(c=>{const k=vis(t,c.t0,c.t1,0.4,0.3);if(k<=0)return;const hk=E(L(c.t0+0.9,c.t0+1.5,t));
-  const H=`<div class=card style="top:${c.y}px;opacity:${k};transform:translateY(${(1-k)*40}px) rotate(-1.5deg) scale(${0.94+0.06*k})"><span class=tag>${c.tag}</span><h3>${c.titulo}</h3><p>${c.texto.replace('§',`<span class=hl>${c.destaque}<svg width=300 height=80 style="position:absolute;left:-18px;top:-16px;overflow:visible"><ellipse cx=135 cy=34 rx=150 ry=34 fill=none stroke=#2DD4BF stroke-width=6 pathLength=1 stroke-dasharray=1 stroke-dashoffset=${1-hk} stroke-linecap=round/></svg></span>`)}</p><div class=meta>${c.meta}</div></div>`;if(c.atras)A+=H;else F+=H});
+  const H=`<div class=card style="top:${c.y}px;opacity:${k};transform:translateY(${(1-k)*40}px) rotate(-1.5deg) scale(${0.94+0.06*k})"><span class=tag>${c.tag}</span><h3>${c.titulo}</h3><p>${c.texto.replace('§',`<span class=hl>${c.destaque}<svg width=300 height=70 style="position:absolute;left:-14px;top:-12px;overflow:visible"><ellipse cx=130 cy=28 rx=142 ry=27 fill=none stroke=#2DD4BF stroke-width=6 pathLength=1 stroke-dasharray=1 stroke-dashoffset=${1-hk} stroke-linecap=round/></svg></span>`)}</p><div class=meta>${c.meta}</div></div>`;if(c.atras)A+=H;else F+=H});
  (R.cta||[]).forEach(c=>{const k=vis(t,c.t0,c.t1,0.3,0.2);if(k>0)F+=`<div id=cta style="opacity:${k};transform:scale(${0.8+0.2*E(L(c.t0,c.t0+0.35,t))+0.05*Math.sin(Math.min(1,L(c.t0,c.t0+0.4,t))*Math.PI)})"><span>${c.txt}</span></div>`});
- atras.innerHTML=A;frente.innerHTML=F;
+ atras.innerHTML=A;frente.innerHTML=F;document.querySelectorAll('.l').forEach(e=>{const w=e.scrollWidth;if(w>960){const s=parseFloat(e.style.fontSize);e.style.fontSize=(s*960/w)+'px'}});
  // lousa
  let lk=0;(R.lousa||[]).forEach(l=>{const k=vis(t,l.t0,l.t1,0.35,0.01);if(k>0){lk=k;let h='';
    l.itens.forEach(it=>{if(t<it.t)return;const kk=E(L(it.t,it.t+(it.dur||0.6),t));
