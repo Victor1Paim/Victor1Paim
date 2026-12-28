@@ -63,8 +63,8 @@ function bloco(el,t){ // linhas cinéticas: {t0,t1,y,linhas:[{txt,tam,cor,t}]}
  return `<div class=bloco style="top:${el.y}px;opacity:${k0};filter:blur(${(1-k0)*10}px)">${h}</div>`}
 function quadro(t){
  window.pronto=false;
- const s=R.shots.find(s=>t>=s.ini&&t<s.ini+s.dur)||R.shots[R.shots.length-1];
- const rel=t-s.ini, n=Math.min(s.n-1,Math.floor(rel*30));
+ const s=[...R.shots].reverse().find(s=>t>=s.ini-0.002)||R.shots[0];
+ const rel=Math.max(0,t-s.ini), n=Math.max(0,Math.min(s.n-1,Math.floor(rel*30)));
  // câmera: push-in contínuo + punch nas palavras-chave + desfoque de entrada de cena
  let z=1+0.035*(rel/s.dur);
  (R.punch||[]).forEach(p=>{const k=L(p,p+0.45,t);if(t>=p&&k<1)z+=0.07*Math.sin(k*Math.PI)*(1-k*0.3)});
