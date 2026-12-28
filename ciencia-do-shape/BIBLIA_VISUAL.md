@@ -106,3 +106,9 @@ Regras:
 
 ## Foto de perfil oficial (28/12/2026)
 - `persona/FOTO_PERFIL_FINAL.jpg` (de `perfil_academia_sem.png`): academia vermelha desfocada, top azul-marinho com detalhe menta, rabo de cavalo solto, sem óculos. (Reserva: `perfil_praia_v4.png`.)
+
+## Lousa Ciência do Shape (28/12/2026)
+- Motor: `ciencia-do-shape/lousa/lousa.py` (HTML → quadros 1080×1920 → `.mov`), sobreposto à fala da Malu (a voz continua; legenda some sob o cartão).
+- Fundo #0B1E3B com poeira de giz estática; manuscrita (Caveat) só em pergunta/anotação ≤5 palavras; número-herói em Archivo Black #FFD166; fonte em Inter no rodapé.
+- Tempos: nenhum cartão < 2 s; típico 3–4 s; elementos entram um por vez, na ordem da fala; apagador 1× por vídeo, na saída do último cartão.
+- Sem transição de cenário em vídeo de ensinamento: um cenário só.
