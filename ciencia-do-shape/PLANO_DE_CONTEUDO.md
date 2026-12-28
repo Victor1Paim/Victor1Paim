@@ -44,3 +44,11 @@
 - **Narrador em off não funciona:** a Malu precisa FALAR para a câmera (boca sincronizada com a voz), como criadora autônoma. Clipes mudos + voz por cima = "narrador", sem personalidade.
 - **Imagem "manchada":** clipes do Muse em 704×1248 ampliados para 1080×1920, mais recompressão e zoom digital, perdem nitidez. Evitar zoom extra sobre material de baixa resolução; pedir maior resolução ou fazer upscale de qualidade antes.
 - Próxima tentativa: cenas de fala com lip-sync (ex.: HeyGen com a foto/quadro da cena + áudio Sulafat), b-roll só como apoio curto.
+
+## PÚBLICO (28/12/2026, decisão do Victor)
+Público maduro, que quer conhecimento de verdade sobre nutrição, alimentação, atividade física, bem-estar, musculação e hipertrofia. **Não é público leigo.**
+- Linguagem técnica com explicação curta (síntese proteica, volume semanal, déficit, RM, falha), sem infantilizar.
+- Citar estudo com desenho, amostra e limite (ex.: "ensaio randomizado, n = 36, jovens treinados").
+- Menos "dica genérica", mais "o que a evidência mostra e o que isso muda no seu treino/dieta".
+- Formatos que combinam: Estudo da semana, Mito × Verdade com nuance, gráficos e números honestos.
+- **Tom da fala (28/12):** conversa normal, como amiga que treina; nada de palavra sofisticada nem formal. O termo técnico vai NA TELA (card, rótulo, fonte), não na fala.
