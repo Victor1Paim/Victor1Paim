@@ -32,3 +32,7 @@
 {"quando": "2026-12-28T13:22:28", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 224, "entrada_imagem": 1536, "saida_imagem": 1372}, "usd": 0.054568}
 {"quando": "2026-12-28T14:23:41", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 222, "entrada_imagem": 3072, "saida_imagem": 1756}, "usd": 0.078366}
 {"quando": "2026-12-28T14:23:43", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 212, "entrada_imagem": 3072, "saida_imagem": 1756}, "usd": 0.078316}
+{"quando": "2026-12-28T14:24:59", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 241, "entrada_imagem": 3032, "saida_imagem": 1756}, "usd": 0.078141}
+{"quando": "2026-12-28T14:25:01", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 241, "entrada_imagem": 2998, "saida_imagem": 1756}, "usd": 0.077869}
+{"quando": "2026-12-28T14:25:46", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 267, "entrada_imagem": 3032, "saida_imagem": 1756}, "usd": 0.078271}
+{"quando": "2026-12-28T14:25:47", "etapa": "imagem", "modelo": "gpt-image-2", "tokens": {"entrada_texto": 266, "entrada_imagem": 3032, "saida_imagem": 1756}, "usd": 0.078266}
