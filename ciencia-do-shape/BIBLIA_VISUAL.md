@@ -88,3 +88,7 @@ Regras:
 - [ ] Rótulo de IA ativado (se tiver a persona)
 - [ ] Sem promessa, sem antes e depois, sem título profissional
 - [ ] Cores usadas nas funções certas
+
+## Regra dos óculos (28/12/2026)
+- **Com óculos** (pretos de acetato, levemente gatinho, sem reflexo): vídeos explicativos, ensinamentos, cenas internas (casa, café, lousa, falando para a câmera). Referência: `persona/foto_mestra_oculos.png`.
+- **Sem óculos:** esporte e cenas ao ar livre (corrida, praia, orla, Lagoa, academia ao ar livre). Referência: `persona/foto_mestra_sem_oculos.png`.
