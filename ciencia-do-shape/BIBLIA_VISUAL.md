@@ -63,9 +63,10 @@ Regras:
 - **Visual:** 25–35 anos, corpo ativo e realista (nada extremo), figurino de treino casual em grafite com detalhe verde ciência, sem logos.
 - **Enquadramento:** peito para cima, olhando para a câmera, estilo UGC de celular.
 - **Cenários fixos:**
-  1. academia com fundo desfocado (treino);
-  2. cozinha clara (nutrição);
-  3. sala ou quarto com luz quente (sono e autocuidado).
+  1. orla e calçadão do Rio (Ipanema), luz de golden hour (treino e esporte);
+  2. areia e ciclovia da Lagoa (altinha, bike, pôr do sol); cozinha clara para nutrição;
+  3. sala ou varanda com luz quente (sono e autocuidado).
+- **Base escolhida:** Opção 2 (persona/opcao2.png), versão carioca: qualidade de vida, bem-estar, esporte e praia.
 - **Expressões:** explicando, surpresa de "isso é mito!" e sorriso de fechamento.
 - **Voz:** pt-BR neutro, cerca de 150 palavras por minuto, energia média-alta.
 - **Nunca:**
