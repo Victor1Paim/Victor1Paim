@@ -11,7 +11,7 @@ p{font-size:46px;line-height:1.32;margin:0 0 32px}
 .c{text-align:center}.lb{font-size:24px;font-weight:800;letter-spacing:3px;color:#9fb0c8}.lb.v{color:#2DD4BF}.n{font-size:76px;font-weight:900;color:#fff;letter-spacing:-2px}.n.v{color:#2DD4BF}.s{font-size:24px;color:#9fb0c8;margin-top:6px}.ar{font-size:60px;color:#2DD4BF;font-weight:900}
 .pg{position:absolute;top:50px;right:60px;background:#eee;border-radius:30px;padding:8px 20px;font-size:26px;color:#555}
 ul{margin:0;padding-left:36px}li{font-size:42px;line-height:1.3;margin-bottom:22px}.fn{font-size:22px;color:#536471;line-height:1.35;margin-top:10px}"""
-H='<div class=hd><div class=av></div><div><div class=nm>Duda | Ciência do Shape</div><div class=at>@cienciadoshape.br</div></div></div>'
+H='<div class=hd><div class=av></div><div><div class=nm>Duda | Ciência do Shape</div><div class=at>@dudaventura.fit</div></div></div>'
 S=[
 """<p>Subiu na balança na primeira semana de creatina?</p><p>Calma, amiga. Não é gordura.</p><p>Deixa eu te mostrar o que é 👉</p><div class=card><div class=c><div class=lb>GORDURA</div><div class=n>0 kg</div></div><div class=ar>·</div><div class=c><div class=lb v>ÁGUA NO MÚSCULO</div><div class=n v>+0,5 a 2 kg</div><div class=s>nas primeiras semanas</div></div></div>""",
 """<p>A creatina puxa água pra <b>dentro</b> do músculo.</p><p>Não é aquela retenção debaixo da pele, que deixa a gente com cara de inchada.</p><p>É água dentro da célula muscular. Por isso a balança mexe e o espelho quase não.</p>""",

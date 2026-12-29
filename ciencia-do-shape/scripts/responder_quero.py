@@ -7,7 +7,7 @@ Token: <scratchpad>/meta.token. Estado fica FORA do git (tem nome de usuário). 
 import _meta_token, json, os, random, sys, time, unicodedata, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
-IG = "17841427307076698"; EU = "cienciadoshape.br"
+IG = "17841427307076698"; EU = "dudaventura.fit"
 API = "https://graph.facebook.com/v21.0"; TOKEN = _meta_token.ler()
 ESTADO = os.path.join(os.path.dirname(_meta_token.padrao()), "quero_estado.json")
 IMG = "https://raw.githubusercontent.com/victor1paim/victor1paim/claude/charming-cerf-y3w346/ciencia-do-shape/materiais/tabela_proteina_creatina.jpg"

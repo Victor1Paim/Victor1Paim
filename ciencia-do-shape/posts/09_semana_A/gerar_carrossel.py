@@ -28,7 +28,7 @@ S.append("""<div class=pg><div class=k>SALVA E COMEÇA SEGUNDA</div><h2>Salva pr
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/opt/pw-browsers/chromium');pg=b.new_page(viewport={'width':1080,'height':1350})
     for i,c in enumerate(S,1):
-        rod=f"<div class=pe><span>@cienciadoshape.br</span><span>Duda</span></div><div class=n>{i}/{len(S)}</div>" if i>1 else ""
+        rod=f"<div class=pe><span>@dudaventura.fit</span><span>Duda</span></div><div class=n>{i}/{len(S)}</div>" if i>1 else ""
         open('_t.html','w').write(f"<!doctype html><html><head><meta charset=utf-8><style>{CSS}</style></head><body>{c}{rod}</body></html>")
         pg.goto('file://'+os.path.abspath('_t.html'));pg.wait_for_timeout(400);pg.screenshot(path=f'slide_{i:02d}.jpg',type='jpeg',quality=93)
     b.close()
