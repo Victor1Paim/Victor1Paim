@@ -1,5 +1,7 @@
 # Apresentação da Duda · Reel 27 s
 
+> **STATUS (29/12): REPROVADO pelo Victor — não postar.**
+
 ```
 Prazer, eu sou a Duda 🩷
 

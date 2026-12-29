@@ -119,3 +119,6 @@ A persona se chama **Duda** (antes "Malu"). Arquivos antigos mantêm o nome malu
 ## REGRA FIXA (29/12/2026): SEM NARRADOR
 Quem fala é SEMPRE a Duda, em cena, com a boca sincronizada (HeyGen photo-talk ou lip-sync no clipe).
 Nunca voz em off por cima de b-roll. B-roll sem fala só como corte curto (≤ 1,5 s) entre falas dela, sem voz por cima.
+
+## Lição (29/12): apresentação cinematográfica com IA reprovada
+Kling + lip-sync por cima ficou ruim. Rosto variou entre cenas e o lip-sync em clipe de ação não convenceu. Próximas tentativas: menos cenas, mais tempo na fala direta, mesmo rosto (último quadro → primeiro da próxima).
