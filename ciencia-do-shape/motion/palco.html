@@ -35,6 +35,11 @@
 #final .tot{margin-top:26px;font-family:'Archivo Black';font-size:66px;color:#0B1E3B;background:#FFD166;border:5px solid #0B1E3B;border-radius:24px;box-shadow:8px 8px 0 #0B1E3B;padding:6px 34px}
 #final .fn{position:absolute;bottom:150px;left:80px;right:80px;text-align:center;font-size:26px;color:rgba(11,30,59,.7)}
 #final .sv{margin-top:30px;background:#0B1E3B;color:#FFF;font-family:'Archivo Black';font-size:42px;padding:14px 36px;border-radius:60px}
+
+#grade{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 60% at 50% 42%,rgba(0,0,0,0) 55%,rgba(0,0,0,.42) 100%)}
+#haze{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(ellipse 40% 14% at 50% 3%,rgba(255,228,190,.22),rgba(0,0,0,0) 70%),radial-gradient(ellipse 30% 22% at 85% 10%,rgba(255,220,180,.10),rgba(0,0,0,0) 70%)}
+#grao{position:absolute;inset:-40px;pointer-events:none;background:url(../../motion/grao.png);opacity:.06;mix-blend-mode:overlay}
+.bloco .l{text-shadow:0 8px 40px rgba(0,0,0,.55),0 0 2px rgba(0,0,0,.4)}
 </style></head><body>
 <div id=palco>
  <img id=plate class=cam>
@@ -43,7 +48,7 @@
  <div id=frente></div>
 </div>
 <div id=leg></div>
-<div id=barra style='opacity:0'></div><div id=final></div><div id=lousa><canvas id=cv width=1080 height=1920></canvas><div id=lc></div></div>
+<div id=haze></div><div id=grade></div><div id=grao></div><div id=barra style='opacity:0'></div><div id=final></div><div id=lousa><canvas id=cv width=1080 height=1920></canvas><div id=lc></div></div>
 <script>
 const R=__ROTEIRO__;
 const E=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
@@ -79,6 +84,7 @@ function quadro(t){
  atras.innerHTML=A;frente.innerHTML=F;document.querySelectorAll('.l').forEach(e=>{const w=e.scrollWidth;if(w>960){const s=parseFloat(e.style.fontSize);e.style.fontSize=(s*960/w)+'px'}});
 
  // cenário por cena
+ { const fr=Math.floor(t*30); grao.style.transform=`translate(${(fr*37)%40-20}px,${(fr*53)%40-20}px)`; if(R.grade) document.getElementById('cena')&&(cena.style.filter=R.grade); }
  if(R.maluT!==undefined) malu.style.transform=R.maluT;
  const pl=s.plate||R.plate; if(plate.getAttribute('src')!==pl) plate.src=pl;
  // comidas recortadas (atrás=false: na frente da Malu, ao lado dela)
