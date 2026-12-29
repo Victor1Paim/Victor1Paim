@@ -17,3 +17,11 @@ Ideia do Victor: pergunta de cuidado → cozinha → maçã na lente (transiçã
 - A voz das cenas 1–5 é a mesma narração dela (fala em off sobre a ação, como no vídeo de referência, que fala por cima do b-roll).
 - **Montagem:** cortes secos por ação, legenda 2–3 palavras por vez (branca, condensada, sombra), um som sutil no corte do celular, música baixa.
 - **Cenário:** cozinha e academia genéricas geradas (nenhum lugar real).
+
+## v2 aprovada (29/12): ganchos do vídeo "15 ganchos visuais"
+1. Gancho 4 · câmera dentro da geladeira → "Você quer cuidar da sua saúde… mas não sabe por onde começar?"
+2. Gancho 12 · fala enquanto corta frutas → "Eu sou a Duda. Aqui eu te explico o que a ciência diz sobre comida…"
+3. Gancho 9 · maçã sai da frente da lente e revela a academia → "…sobre treino…"
+4. Gancho 11 · caminha em direção à câmera → "…e sobre o que funciona de verdade."
+5. Fala final sentada com a coqueteleira (HeyGen).
+Sem celular jogado. Imagens-base em bases/.
