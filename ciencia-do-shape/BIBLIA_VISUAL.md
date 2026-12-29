@@ -96,7 +96,7 @@ Regras:
 ## Voz oficial (28/12/2026)
 - **Sulafat (Gemini TTS), 12% mais rápida**, gravada numa tomada só (nunca colar frases soltas).
 - Tratamento obrigatório (v2, 28/12): `rubberband=tempo=1.12:pitchq=quality:formant=preserved,highpass=f=90,lowpass=f=7600,deesser=i=0.5:m=0.5:f=0.5,afftdn=nr=18:nf=-40`, fades de 40–60 ms nas pontas, `loudnorm=I=-16:TP=-1.5`, saída 48 kHz. NÃO usar `atempo` nem `adeclick` (deixavam chiado: energia >8 kHz subia de 0,20 para 0,34). Meta: energia >8 kHz < 0,08. Conferir no Whisper.
-- Fala da Malu é sempre ela falando para a câmera (HeyGen foto falante, Avatar 6, a partir do quadro da cena). Nada de narração em off sobre clipe mudo.
+- Fala da Duda é sempre ela falando para a câmera (HeyGen foto falante, Avatar 6, a partir do quadro da cena). Nada de narração em off sobre clipe mudo.
 - Referência: `posts/02_reel_apresentacao/variacoes/1_sulafat_dinamica.mp3`.
 
 ## Regra dos cenários (28/12/2026)
@@ -108,7 +108,10 @@ Regras:
 - `persona/FOTO_PERFIL_FINAL.jpg` (de `perfil_academia_sem.png`): academia vermelha desfocada, top azul-marinho com detalhe menta, rabo de cavalo solto, sem óculos. (Reserva: `perfil_praia_v4.png`.)
 
 ## Lousa Ciência do Shape (28/12/2026)
-- Motor: `ciencia-do-shape/lousa/lousa.py` (HTML → quadros 1080×1920 → `.mov`), sobreposto à fala da Malu (a voz continua; legenda some sob o cartão).
+- Motor: `ciencia-do-shape/lousa/lousa.py` (HTML → quadros 1080×1920 → `.mov`), sobreposto à fala da Duda (a voz continua; legenda some sob o cartão).
 - Fundo #0B1E3B com poeira de giz estática; manuscrita (Caveat) só em pergunta/anotação ≤5 palavras; número-herói em Archivo Black #FFD166; fonte em Inter no rodapé.
 - Tempos: nenhum cartão < 2 s; típico 3–4 s; elementos entram um por vez, na ordem da fala; apagador 1× por vídeo, na saída do último cartão.
 - Sem transição de cenário em vídeo de ensinamento: um cenário só.
+
+## NOME (29/12/2026)
+A persona se chama **Duda** (antes "Malu"). Arquivos antigos mantêm o nome malu_*.png no caminho; o nome público é Duda. Vídeos/legendas que falam "Malu" (01_apresentacao, 06_apresentacao_v2) ficam desatualizados e não devem ser postados sem refazer.

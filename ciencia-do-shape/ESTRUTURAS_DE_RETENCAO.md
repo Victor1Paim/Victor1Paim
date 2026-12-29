@@ -18,10 +18,10 @@ Cada estrutura abre uma **pergunta na cabeça do espectador** que só se fecha n
 - **Gancho = o título do vídeo dito na 1ª frase** ("5 formas de…"): promessa clara + número = o espectador sabe quanto falta (contador mental).
 - **Âncora visual fixa:** uma tela grande com 5 colunas coloridas; a apresentadora aponta a coluna da vez. O espectador sempre sabe "em que item estamos". → Nosso equivalente: **lousa/quadro com a lista**, item acendendo na vez.
 - **Um plano só, câmera parada, ritmo pela fala** (uma frase por item, ~7 s cada). Nada de efeito competindo.
-- **Elemento humano real** atravessando o quadro (o cachorro): quebra a perfeição, prende o olho, prova que é "gente de verdade". → Para a Malu: objetos/vida no cenário (caneca, planta, garrafa), pequenos imprevistos.
+- **Elemento humano real** atravessando o quadro (o cachorro): quebra a perfeição, prende o olho, prova que é "gente de verdade". → Para a Duda: objetos/vida no cenário (caneca, planta, garrafa), pequenos imprevistos.
 - **CTA no fim com recompensa** ("se chegou até aqui… segue pra ver cada um na prática"): o CTA vende a continuação, não o perfil.
 
-## Adaptação para a Malu (regras do perfil valem: fonte citada, sem promessa de corpo, sem antes/depois, sem "eu emagreci")
+## Adaptação para a Duda (regras do perfil valem: fonte citada, sem promessa de corpo, sem antes/depois, sem "eu emagreci")
 
 | Estrutura | Série/pilar do perfil | Exemplo de roteiro (gancho → miolo → fecho) |
 |---|---|---|
@@ -34,7 +34,7 @@ Cada estrutura abre uma **pergunta na cabeça do espectador** que só se fecha n
 **Combinação com o gancho de identificação (pesquisa do Muse):** abrir com o número da pessoa ("Se você pesa 70 kg…", "Se você dorme 6 horas…") e usar uma das 5 estruturas como miolo. Ex.: 70 kg + estrutura 3 → "Se você pesa 70 kg: 100 g ou 140 g de proteína? Comenta."
 
 ## Formato visual na nossa produção
-- Vídeo-lista ("5 formas", "3 erros") → **quadro fixo de lousa** com os itens; a Malu aparece em plano médio ao lado/na frente; o item da vez acende (sinalização de Mayer).
+- Vídeo-lista ("5 formas", "3 erros") → **quadro fixo de lousa** com os itens; a Duda aparece em plano médio ao lado/na frente; o item da vez acende (sinalização de Mayer).
 - Estruturas 1–3 → estilo After Effects: palavra-herói atrás dela, card de estudo flutuante, conta na lousa.
 - Estruturas 4–5 → vlog com troca de cenário (Lagoa, academia, café), transição com desfoque e câmera viva.
 

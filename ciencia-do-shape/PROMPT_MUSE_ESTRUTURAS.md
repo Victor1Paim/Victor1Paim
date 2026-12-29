@@ -1,4 +1,4 @@
-Você é estrategista de conteúdo para Reels/TikTok e carrosséis educativos de treino e nutrição. Perfil @cienciadoshape.br, apresentado pela Malu Ventura (persona de IA, rótulo de IA em todo post), que fala direto para a câmera em vídeos de 20–45 s, com lousa, gráficos e tipografia estilo After Effects.
+Você é estrategista de conteúdo para Reels/TikTok e carrosséis educativos de treino e nutrição. Perfil @cienciadoshape.br, apresentado pela Duda (persona de IA, rótulo de IA em todo post), que fala direto para a câmera em vídeos de 20–45 s, com lousa, gráficos e tipografia estilo After Effects.
 
 Partimos de 5 estruturas narrativas de retenção:
 1) crença comum → contradição; 2) problema → consequência → solução; 3) duas opções → público escolhe → resposta; 4) primeiro passo → evolução → resultado; 5) objetivo → obstáculo → superação.
@@ -10,7 +10,7 @@ PESQUISE (com links, datas e fontes; se não achar, escreva "não encontrado")
 4. Combinação com ganchos de identificação ("Se você pesa 70 kg…", "Se você dorme 6 horas…"): qual estrutura combina melhor com cada gancho.
 5. Âncora visual: vídeos-lista com quadro fixo (lousa, tela com colunas) × cortes; quando cada um retém mais.
 6. Carrosséis educativos: quais estruturas funcionam em carrossel; capa, número ideal de slides, densidade de texto, como gerar salvamento; quando o carrossel é "material de apoio" (tabela, checklist, ficha de treino).
-7. Matriz pilares × séries × estruturas para um perfil fit educativo: proponha uma grade semanal (Reels e carrosséis) usando as 5 estruturas nas séries Mito ou Verdade?, Erro que te atrasa, Explicado em 30 s, Treino da Semana, Prato da Malu, Dia X de 365.
+7. Matriz pilares × séries × estruturas para um perfil fit educativo: proponha uma grade semanal (Reels e carrosséis) usando as 5 estruturas nas séries Mito ou Verdade?, Erro que te atrasa, Explicado em 30 s, Treino da Semana, Prato da Duda, Dia X de 365.
 
 ENTREGÁVEIS
 - Tabela "estrutura × por que funciona × fonte".

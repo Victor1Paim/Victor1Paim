@@ -1,8 +1,8 @@
-# Apresentação · Malu Ventura · carrossel 6 slides
+# Apresentação · Duda · carrossel 6 slides
 
 ## Legenda
 ```
-Oi, eu sou a Malu 👋🌊
+Oi, eu sou a Duda 👋🌊
 
 Por aqui eu traduzo a ciência do treino e da nutrição pra vida real, sem mito e sem promessa milagrosa.
 

@@ -1,4 +1,4 @@
-# Ciência do Shape · Plano de conteúdo da Malu (lançamento de Ano Novo)
+# Ciência do Shape · Plano de conteúdo da Duda (lançamento de Ano Novo)
 
 **Gancho de temporada:** "Dia X de 365": 1% melhor por dia. Começa em 01/01/2027.
 **Frequência:** 1 Reel por dia (fixo) + carrossel em 3 dias da semana + stories diários.
@@ -9,9 +9,9 @@
 |---|---|---|---|
 | Segunda | **Treino da Semana** (carro-chefe) | Carrossel + Reel | 3 fichas: Emagrecimento · Definição · Hipertrofia (exercícios, séries, descanso) |
 | Terça | **Mito ou Verdade?** | Reel tela dividida | "Creatina incha?" |
-| Quarta | **Prato da Malu** (alimentação) | Reel + carrossel | Ideias de café, marmita, pré e pós-treino |
+| Quarta | **Prato da Duda** (alimentação) | Reel + carrossel | Ideias de café, marmita, pré e pós-treino |
 | Quinta | **Erro que te atrasa** | Reel | "Pular o aquecimento", "não progredir carga" |
-| Sexta | **Explicado em 30 s** | Reel lousa + Malu em círculo | "O que é déficit calórico" |
+| Sexta | **Explicado em 30 s** | Reel lousa + Duda em círculo | "O que é déficit calórico" |
 | Sábado | **Rotina carioca** (autocuidado/evolução) | Reel vlog ar livre | Corrida na Lagoa + dica de sono/hábito |
 | Domingo | **Check-in Dia X de 365** | Carrossel/Reel curto | Resumo da semana + checklist salvável + pergunta |
 
@@ -23,7 +23,7 @@
 
 ## Regras de conteúdo
 - Toda informação de saúde com fonte (autor, ano) na tela ou na legenda.
-- Sem antes/depois, promessa de quilos/prazo ou dieta individual; a Malu não diz "eu emagreci/eu tomo".
+- Sem antes/depois, promessa de quilos/prazo ou dieta individual; a Duda não diz "eu emagreci/eu tomo".
 - Sem título de nutri/personal. Comida = ideias gerais, nunca plano calórico individual.
 - Rótulo de IA ligado no Instagram em todo post (sem aviso na bio nem no texto do vídeo).
 - 1 CTA por post: salvar (fichas/checklists), enviar (identificação), comentar (dúvidas).
@@ -38,10 +38,10 @@
 4. Dom 04: Check-in Dia 4: checklist da semana 1
 5. Seg 05: **Treino da Semana #1: inferiores** (3 fichas por objetivo)
 6. Ter 06: Mito ou Verdade: "Creatina incha?"
-7. Qua 07: Prato da Malu: 5 cafés da manhã com proteína
+7. Qua 07: Prato da Duda: 5 cafés da manhã com proteína
 
 ## Aprendizados da propaganda v1 (28/12/2026) — reprovada pelo Victor
-- **Narrador em off não funciona:** a Malu precisa FALAR para a câmera (boca sincronizada com a voz), como criadora autônoma. Clipes mudos + voz por cima = "narrador", sem personalidade.
+- **Narrador em off não funciona:** a Duda precisa FALAR para a câmera (boca sincronizada com a voz), como criadora autônoma. Clipes mudos + voz por cima = "narrador", sem personalidade.
 - **Imagem "manchada":** clipes do Muse em 704×1248 ampliados para 1080×1920, mais recompressão e zoom digital, perdem nitidez. Evitar zoom extra sobre material de baixa resolução; pedir maior resolução ou fazer upscale de qualidade antes.
 - Próxima tentativa: cenas de fala com lip-sync (ex.: HeyGen com a foto/quadro da cena + áudio Sulafat), b-roll só como apoio curto.
 

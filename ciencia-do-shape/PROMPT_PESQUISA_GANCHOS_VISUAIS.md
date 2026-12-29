@@ -1,6 +1,6 @@
 Use no Muse ou no Grok.
 
-Você é diretor de conteúdo de Reels/TikTok e especialista em produção com avatar de IA. Perfil @cienciadoshape.br: a Malu Ventura (persona de IA, rótulo de IA em todo post) ensina treino e nutrição com ciência em vídeos de 20–40 s. A produção usa: avatar falante (HeyGen, fundo transparente), cenários reais como fundo, b-roll gerado por imagem-para-vídeo (OpenArt/Kling/Veo), lousa e tipografia estilo After Effects (texto atrás da pessoa, cards flutuantes).
+Você é diretor de conteúdo de Reels/TikTok e especialista em produção com avatar de IA. Perfil @cienciadoshape.br: a Duda (persona de IA, rótulo de IA em todo post) ensina treino e nutrição com ciência em vídeos de 20–40 s. A produção usa: avatar falante (HeyGen, fundo transparente), cenários reais como fundo, b-roll gerado por imagem-para-vídeo (OpenArt/Kling/Veo), lousa e tipografia estilo After Effects (texto atrás da pessoa, cards flutuantes).
 
 OBJETIVO: aprofundar GANCHOS VISUAIS e FORMATOS de vídeo que prendem nos primeiros 2 s e são viáveis com avatar de IA.
 
@@ -13,6 +13,6 @@ PESQUISE (links, datas, fontes; "não encontrado" quando não houver):
 
 ENTREGÁVEIS:
 - Tabela "gancho visual × por que funciona × viabilidade com IA (alta/média/baixa) × como produzir".
-- 10 aberturas de 2 s prontas para a Malu (descrição de cena + fala + texto na tela).
+- 10 aberturas de 2 s prontas para a Duda (descrição de cena + fala + texto na tela).
 - 5 roteiros completos (25–35 s) combinando gancho visual + gancho falado + uma estrutura de retenção, com fontes científicas.
 - Lista dos 10 formatos mais adequados ao perfil, em ordem de prioridade, com o motivo.

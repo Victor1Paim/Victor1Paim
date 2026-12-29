@@ -1,8 +1,8 @@
-# Apresentação da Malu (Reel, 23 s)
+# Apresentação da Duda (Reel, 23 s)
 
 ## Legenda
 ```
-Prazer, Malu 👋🌊
+Prazer, Duda 👋🌊
 
 Carioca, apaixonada por treino e por entender o porquê das coisas. Aqui eu traduzo a ciência do treino e da nutrição pra vida real, sem mito e sem promessa milagrosa.
 
