@@ -115,3 +115,7 @@ Regras:
 
 ## NOME (29/12/2026)
 A persona se chama **Duda** (antes "Malu"). Arquivos antigos mantêm o nome malu_*.png no caminho; o nome público é Duda. Vídeos/legendas que falam "Malu" (01_apresentacao, 06_apresentacao_v2) ficam desatualizados e não devem ser postados sem refazer.
+
+## REGRA FIXA (29/12/2026): SEM NARRADOR
+Quem fala é SEMPRE a Duda, em cena, com a boca sincronizada (HeyGen photo-talk ou lip-sync no clipe).
+Nunca voz em off por cima de b-roll. B-roll sem fala só como corte curto (≤ 1,5 s) entre falas dela, sem voz por cima.
