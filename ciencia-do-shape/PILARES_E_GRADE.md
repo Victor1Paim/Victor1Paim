@@ -1,6 +1,6 @@
 # Ciência do Shape · pilares e grade semanal (v1, 29/12/2026)
 
-Base: pesquisa 8 do Muse (60 dias, 29/10–29/12/2026) e pesquisa do Grok. Apresentadora: Duda. Público que já treina.
+**Público principal: FEMININO (mulheres 18–35 que treinam).** Base: pesquisa 8 do Muse (60 dias, 29/10–29/12/2026) e pesquisa do Grok. Apresentadora: Duda. Público que já treina.
 Tom de conversa; termo técnico só na tela. Todo vídeo com fonte, sem antes/depois, sem promessa, sem prescrição.
 
 ## Os 5 pilares
