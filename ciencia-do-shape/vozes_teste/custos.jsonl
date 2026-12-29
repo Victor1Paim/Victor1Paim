@@ -7,3 +7,6 @@
 {"quando": "2026-12-29T00:21:00", "etapa": "voz", "modelo": "gpt-4o-mini-tts", "tokens": {"minuto_audio": 0.215}, "usd": 0.003225}
 {"quando": "2026-12-29T00:21:03", "etapa": "voz", "modelo": "gpt-4o-mini-tts", "tokens": {"minuto_audio": 0.20916666666666667}, "usd": 0.003138}
 {"quando": "2026-12-29T00:21:06", "etapa": "voz", "modelo": "gpt-4o-mini-tts", "tokens": {"minuto_audio": 0.2275}, "usd": 0.003413}
+{"quando": "2026-12-29T00:22:31", "etapa": "voz", "modelo": "gpt-4o-mini-tts", "tokens": {"minuto_audio": 0.22833333333333333}, "usd": 0.003425}
+{"quando": "2026-12-29T00:22:34", "etapa": "voz", "modelo": "gpt-4o-mini-tts", "tokens": {"minuto_audio": 0.20416666666666666}, "usd": 0.003062}
+{"quando": "2026-12-29T00:22:37", "etapa": "voz", "modelo": "gpt-4o-mini-tts", "tokens": {"minuto_audio": 0.19166666666666668}, "usd": 0.002875}
