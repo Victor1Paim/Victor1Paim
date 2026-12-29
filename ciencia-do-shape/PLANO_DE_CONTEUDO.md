@@ -52,3 +52,5 @@ Público maduro, que quer conhecimento de verdade sobre nutrição, alimentaçã
 - Menos "dica genérica", mais "o que a evidência mostra e o que isso muda no seu treino/dieta".
 - Formatos que combinam: Estudo da semana, Mito × Verdade com nuance, gráficos e números honestos.
 - **Tom da fala (28/12):** conversa normal, como amiga que treina; nada de palavra sofisticada nem formal. O termo técnico vai NA TELA (card, rótulo, fonte), não na fala.
+- **Efeitos sonoros (29/12):** discretos, nunca por cima da fala. Volume ~-20 dB abaixo da voz, só em trocas de cena e na barra; nada chamativo. Gerados no ElevenLabs (sound-generation).
+- **Voz (29/12, teste):** Jessica (ElevenLabs premade, multilingual v2, pt), tempo 1.08.

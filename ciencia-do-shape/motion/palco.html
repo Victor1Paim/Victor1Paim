@@ -22,19 +22,19 @@
 #cta{position:absolute;left:0;right:0;top:1290px;text-align:center}
 #cta span{display:inline-block;background:#2DD4BF;color:#0B1E3B;font-family:'Archivo Black';font-size:54px;padding:22px 40px;border-radius:70px;box-shadow:0 16px 40px rgba(0,0,0,.3)}
 
-.com{position:absolute;text-align:center}.com img{width:100%;filter:drop-shadow(0 18px 22px rgba(0,0,0,.35))}.com .rot{display:inline-block;white-space:nowrap;transform-origin:50% 0;margin-top:6px;background:rgba(11,30,59,.9);color:#fff;font-family:Inter;font-weight:800;font-size:30px;line-height:1.15;padding:10px 16px;border-radius:16px;box-shadow:0 8px 20px rgba(0,0,0,.3)}.com .rot b{color:#FFD166}
+.com{position:absolute;text-align:center}.com img{display:block;margin:0 auto;filter:drop-shadow(0 18px 22px rgba(0,0,0,.35))}.com .rot{display:inline-block;white-space:nowrap;transform-origin:50% 0;margin-top:6px;background:rgba(11,30,59,.9);color:#fff;font-family:Inter;font-weight:800;font-size:30px;line-height:1.15;padding:10px 16px;border-radius:16px;box-shadow:0 8px 20px rgba(0,0,0,.3)}.com .rot b{color:#FFD166}
 #barra{position:absolute;left:70px;right:70px;top:70px;background:rgba(11,30,59,.88);border-radius:26px;padding:20px 28px;font-family:Inter;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.3)}
 #barra .tt{display:flex;justify-content:space-between;font-weight:800;font-size:34px;margin-bottom:14px}
 #barra .tr{height:22px;border-radius:12px;background:rgba(255,255,255,.18);overflow:hidden}
 #barra .fi{height:100%;border-radius:12px;background:#2DD4BF}
-#final{position:absolute;inset:0;background:#0B1E3B;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Inter;color:#fff;opacity:0}
-#final h2{font-family:'Archivo Black';font-size:72px;line-height:1.05;text-align:center;margin:0 60px 40px}
-#final .lin{display:flex;align-items:center;gap:26px;width:860px;background:#13294d;border-radius:28px;padding:18px 26px;margin:10px 0;font-size:40px;font-weight:700}
-#final .lin img{width:110px;height:110px;object-fit:contain}
-#final .lin .g{margin-left:auto;white-space:nowrap;font-family:'Archivo Black';color:#FFD166;font-size:48px}
-#final .tot{margin-top:26px;font-family:'Archivo Black';font-size:70px;color:#22C55E}
-#final .fn{position:absolute;bottom:150px;left:80px;right:80px;text-align:center;font-size:26px;color:rgba(255,255,255,.7)}
-#final .sv{margin-top:26px;background:#2DD4BF;color:#0B1E3B;font-family:'Archivo Black';font-size:44px;padding:16px 36px;border-radius:60px}
+#final{position:absolute;inset:0;background:#FFF3DF;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Inter;color:#0B1E3B;opacity:0}
+#final h2{font-family:'Archivo Black';font-size:68px;line-height:1.05;text-align:center;margin:0 70px 34px;color:#0B1E3B}
+#final .lin{display:flex;align-items:center;gap:22px;width:860px;box-sizing:border-box;background:#FFFFFF;border:5px solid #0B1E3B;border-radius:30px;box-shadow:9px 9px 0 #0B1E3B;padding:14px 22px;margin:12px 0;font-size:36px;font-weight:800}
+#final .lin img{width:110px;height:110px;object-fit:contain;filter:drop-shadow(0 6px 8px rgba(0,0,0,.25))}
+#final .lin .g{margin-left:auto;white-space:nowrap;font-family:'Archivo Black';color:#0B1E3B;font-size:40px;background:#2DD4BF;border:4px solid #0B1E3B;border-radius:40px;padding:4px 20px}
+#final .tot{margin-top:26px;font-family:'Archivo Black';font-size:66px;color:#0B1E3B;background:#FFD166;border:5px solid #0B1E3B;border-radius:24px;box-shadow:8px 8px 0 #0B1E3B;padding:6px 34px}
+#final .fn{position:absolute;bottom:150px;left:80px;right:80px;text-align:center;font-size:26px;color:rgba(11,30,59,.7)}
+#final .sv{margin-top:30px;background:#0B1E3B;color:#FFF;font-family:'Archivo Black';font-size:42px;padding:14px 36px;border-radius:60px}
 </style></head><body>
 <div id=palco>
  <img id=plate class=cam>
@@ -84,7 +84,7 @@ function quadro(t){
  // comidas recortadas (atrás=false: na frente da Malu, ao lado dela)
  let C='';(R.comidas||[]).forEach(c=>{if(t<c.t0||t>c.t1)return;const k=E(L(c.t0,c.t0+0.45,t)),o=1-OUT(L(c.t1-0.25,c.t1,t));
   const y=c.y-(1-k)*260, r=(1-k)*(c.r||-12);
-  const kr=E(L(c.t0+0.35,c.t0+0.7,t));C+=`<div class=com style="left:${c.x}px;top:${y}px;width:${c.w}px;opacity:${Math.min(k*1.5,o)}"><img src="${c.img}" style="transform:rotate(${r}deg) scale(${0.85+0.15*k})">${c.rot?`<div class=rot style="opacity:${kr};transform:translateY(${(1-kr)*14}px)">${c.rot}</div>`:''}</div>`});
+  const kr=E(L(c.t0+0.35,c.t0+0.7,t));const lw=Math.max(c.w,330),cx=Math.min(Math.max(c.x-(lw-c.w)/2,54),1026-lw);C+=`<div class=com style="left:${cx}px;top:${y}px;width:${lw}px;opacity:${Math.min(k*1.5,o)}"><img src="${c.img}" style="width:${c.w}px;transform:rotate(${r}deg) scale(${0.85+0.15*k})">${c.rot?`<div class=rot style="opacity:${kr};transform:translateY(${(1-kr)*14}px)">${c.rot}</div>`:''}</div>`});
  frente.innerHTML+=C;
  // barra de progresso fixa
  const B=R.barra; if(B&&t>=B.t0&&t<=B.t1){let v=0;B.passos.forEach(p=>{if(t>=p.t)v=p.v+(p.de!==undefined?0:0)});
