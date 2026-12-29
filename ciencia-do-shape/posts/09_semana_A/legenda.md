@@ -18,4 +18,4 @@ Base: Pelland et al. 2025; Schoenfeld et al. 2019; Refalo et al. 2023/2025; Krau
 
 #treinofeminino #musculacao #treinoiniciante #academia #cienciadoshape
 ```
-- Ativar rótulo de IA (a foto da capa é a Duda).
+- Ativar rótulo de IA (capa gerada por IA).
