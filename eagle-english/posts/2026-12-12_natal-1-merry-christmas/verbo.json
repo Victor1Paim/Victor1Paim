@@ -1,0 +1,20 @@
+{
+ "aula": 0,
+ "selo": "NATAL 🎄",
+ "verbo": "NATAL",
+ "significado": "",
+ "fundo_inicio": 51,
+ "capa": [["Merry Christmas! 🎄", "am", "min"], ["E você responde o quê? 🤔", "vm"]],
+ "passos": [
+  {"pt": "gancho", "caixas": [["Merry Christmas! 🎄", "am", "min"], ["E você responde o quê? 🤔", "vm"]], "bloco": 1},
+  {"en": "e1", "vezes": 1, "caixas": [["Merry Christmas!", "am", "min"], ["méri krísmâs", "pr"], ["Feliz Natal!", "br"]], "pausa": 0.4},
+  {"pt": "p2", "caixas": [["A RESPOSTA 👇", "vm"]]},
+  {"en": "e2", "vezes": 2, "caixas": [["Merry Christmas to you too!", "am", "min"], ["méri krísmâs tu iú tú", "pr"], ["Feliz Natal pra você também!", "br"]], "pausa": 0.4},
+  {"pt": "p3", "caixas": [["SERVE PRA TODAS AS FESTAS 🎉", "vm"]]},
+  {"en": "e3", "vezes": 2, "caixas": [["Happy holidays!", "am", "min"], ["rápi rólidêis", "pr"], ["Boas festas!", "br"]], "pausa": 0.4},
+  {"pt": "p4", "caixas": [["A CONVERSA INTEIRA 🔁", "vm"]], "bloco": 1},
+  {"en": "e1", "caixas": [["— Merry Christmas!", "am", "min"], ["méri krísmâs", "pr"]], "pausa": 0.3},
+  {"en": "e2", "caixas": [["— Merry Christmas to you too!", "am", "min"], ["méri krísmâs tu iú tú", "pr"]], "pausa": 0.5},
+  {"pt": "p5", "fim": "COMENTA\n“NATAL” 🎄👇", "bloco": 1}
+ ]
+}

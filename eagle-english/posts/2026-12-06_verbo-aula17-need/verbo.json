@@ -1,0 +1,234 @@
+{
+ "aula": 17,
+ "verbo": "NEED",
+ "significado": "PRECISAR",
+ "fundo_inicio": 43,
+ "pronuncias": {
+  "NEED": "níd",
+  "NEEDED": "nídid",
+  "I need help.": "ái níd rélp",
+  "Do you need anything?": "du iú níd énithing?",
+  "I needed a break.": "ái nídid a brêik"
+ },
+ "passos": [
+  {
+   "pt": "pt1",
+   "caixas": [
+    [
+     "1 verbo por dia",
+     "am",
+     "min"
+    ],
+    [
+     "100 dias seguidos",
+     "vm"
+    ]
+   ],
+   "bloco": 1
+  },
+  {
+   "pt": "pt2",
+   "bloco": 1
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "NEED",
+     "am",
+     "g"
+    ],
+    [
+     "níd",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt3",
+   "caixas": [
+    [
+     "NEED",
+     "am",
+     "g"
+    ],
+    [
+     "níd",
+     "pr"
+    ],
+    [
+     "PRECISAR",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "NEED",
+     "am",
+     "g"
+    ],
+    [
+     "níd",
+     "pr"
+    ],
+    [
+     "PRECISAR",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt4",
+   "bloco": 1
+  },
+  {
+   "pt": "pt5",
+   "caixas": [
+    [
+     "Eu preciso de ajuda",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en2",
+   "vezes": 2,
+   "caixas": [
+    [
+     "I need help.",
+     "am"
+    ],
+    [
+     "ái níd rélp",
+     "pr"
+    ],
+    [
+     "Eu preciso de ajuda",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt6",
+   "bloco": 1
+  },
+  {
+   "pt": "pt7",
+   "caixas": [
+    [
+     "Precisa de alguma coisa?",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en3",
+   "vezes": 2,
+   "caixas": [
+    [
+     "Do you need anything?",
+     "am"
+    ],
+    [
+     "du iú níd énithing?",
+     "pr"
+    ],
+    [
+     "Precisa de alguma coisa?",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt8",
+   "bloco": 1
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "NEEDED",
+     "am",
+     "g"
+    ],
+    [
+     "nídid",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt9",
+   "caixas": [
+    [
+     "NEEDED",
+     "am",
+     "g"
+    ],
+    [
+     "nídid",
+     "pr"
+    ],
+    [
+     "PASSADO DE NEED",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "NEEDED",
+     "am",
+     "g"
+    ],
+    [
+     "nídid",
+     "pr"
+    ],
+    [
+     "PASSADO DE NEED",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt10",
+   "bloco": 1
+  },
+  {
+   "en": "en5",
+   "vezes": 2,
+   "caixas": [
+    [
+     "I needed a break.",
+     "am"
+    ],
+    [
+     "ái nídid a brêik",
+     "pr"
+    ],
+    [
+     "Eu precisava de uma pausa.",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt11",
+   "fim": "SEGUE ✅\nE COMENTA\n“APRENDER”",
+   "bloco": 1
+  }
+ ]
+}

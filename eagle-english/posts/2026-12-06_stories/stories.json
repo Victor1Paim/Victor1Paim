@@ -1,0 +1,20 @@
+{
+ "dia": "dom 06/12",
+ "tipo_cta": "não só prova (link quiz)",
+ "frases": [],
+ "fundo_inicio": 48,
+ "frames": [
+  {
+   "html": "<div class='t' style='top:330px;font-size:74px'>Você estudou inglês<br>na escola e hoje<br><span class='am'>não lembra de nada</span>? 📚😅</div><div class='vazio' style='top:760px;height:380px;border:none;color:transparent'></div>",
+   "personagem": {"pose": "pensando", "pes": 1880, "largura": 280}
+  },
+  {
+   "html": "<div class='selo'>INGLÊS PRA USAR ✅</div><div class='t' style='top:430px;font-size:62px'>Não é pra prova,<br>é pra <span class='am'>falar</span>:</div><div class='caixa c-am' style='top:650px;font-size:52px'>frase pronta do dia a dia</div><div class='caixa c-pr' style='top:790px;font-size:52px'>pronúncia escrita do jeito que se lê</div><div class='caixa c-br' style='top:930px;font-size:52px'>aula curtinha, sem decoreba</div><div class='caixa c-mr' style='top:1090px;font-size:46px'>Eagle Primeira Classe 🦅</div>",
+   "personagem": {"pose": "confiante", "pes": 1880, "largura": 260}
+  },
+  {
+   "html": "<div class='t' style='top:340px;font-size:70px'>Descubra <span class='am'>onde você trava</span><br>no inglês 🔎</div><div class='t' style='top:620px;font-size:48px'>Teste de 1 minuto</div><div class='vazio' style='top:760px;height:200px;border:none;color:transparent'></div>",
+   "personagem": {"pose": "feliz", "pes": 1880, "largura": 280}
+  }
+ ]
+}

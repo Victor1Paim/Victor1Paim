@@ -1,0 +1,30 @@
+[
+ {
+  "id": "g",
+  "tipo": "broll",
+  "img": "2026-12-17_confef-campanha/broll/formatura.jpg",
+  "texto": "TERMINEI O COLÉGIO<br><b>SEM RUMO</b>"
+ },
+ {
+  "id": "a",
+  "tipo": "broll",
+  "img": "2026-12-17_confef-campanha/broll/janela.jpg",
+  "texto": "17,5%",
+  "fonte": "Jovens de 15 a 29 anos que não estudavam nem trabalhavam · IBGE, PNAD Contínua 2025"
+ },
+ {
+  "id": "b",
+  "tipo": "cheia",
+  "texto": "SÓ PEDE<br><b>ENSINO MÉDIO</b>"
+ },
+ {
+  "id": "p",
+  "tipo": "folheia",
+  "pill": "1 tema = 1 página"
+ },
+ {
+  "id": "c",
+  "tipo": "cta",
+  "pausa": 0.8
+ }
+]

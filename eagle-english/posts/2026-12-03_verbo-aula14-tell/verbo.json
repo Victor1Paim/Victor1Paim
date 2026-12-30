@@ -1,0 +1,234 @@
+{
+ "aula": 14,
+ "verbo": "TELL",
+ "significado": "CONTAR / DIZER",
+ "fundo_inicio": 28,
+ "pronuncias": {
+  "TELL": "têl",
+  "TOLD": "tôuld",
+  "Tell me!": "têl mi!",
+  "Tell him I'm here.": "têl rim áim rír",
+  "I told you!": "ái tôuld iú!"
+ },
+ "passos": [
+  {
+   "pt": "pt1",
+   "caixas": [
+    [
+     "1 verbo por dia",
+     "am",
+     "min"
+    ],
+    [
+     "100 dias seguidos",
+     "vm"
+    ]
+   ],
+   "bloco": 1
+  },
+  {
+   "pt": "pt2",
+   "bloco": 1
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "TELL",
+     "am",
+     "g"
+    ],
+    [
+     "têl",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt3",
+   "caixas": [
+    [
+     "TELL",
+     "am",
+     "g"
+    ],
+    [
+     "têl",
+     "pr"
+    ],
+    [
+     "CONTAR / DIZER",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "TELL",
+     "am",
+     "g"
+    ],
+    [
+     "têl",
+     "pr"
+    ],
+    [
+     "CONTAR / DIZER",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt4",
+   "bloco": 1
+  },
+  {
+   "pt": "pt5",
+   "caixas": [
+    [
+     "Me conta!",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en2",
+   "vezes": 2,
+   "caixas": [
+    [
+     "Tell me!",
+     "am"
+    ],
+    [
+     "têl mi!",
+     "pr"
+    ],
+    [
+     "Me conta!",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt6",
+   "bloco": 1
+  },
+  {
+   "pt": "pt7",
+   "caixas": [
+    [
+     "Diz pra ele que eu tô aqui",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en3",
+   "vezes": 2,
+   "caixas": [
+    [
+     "Tell him I'm here.",
+     "am"
+    ],
+    [
+     "têl rim áim rír",
+     "pr"
+    ],
+    [
+     "Diz pra ele que eu tô aqui",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt8",
+   "bloco": 1
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "TOLD",
+     "am",
+     "g"
+    ],
+    [
+     "tôuld",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt9",
+   "caixas": [
+    [
+     "TOLD",
+     "am",
+     "g"
+    ],
+    [
+     "tôuld",
+     "pr"
+    ],
+    [
+     "PASSADO DE TELL",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "TOLD",
+     "am",
+     "g"
+    ],
+    [
+     "tôuld",
+     "pr"
+    ],
+    [
+     "PASSADO DE TELL",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt10",
+   "bloco": 1
+  },
+  {
+   "en": "en5",
+   "vezes": 2,
+   "caixas": [
+    [
+     "I told you!",
+     "am"
+    ],
+    [
+     "ái tôuld iú!",
+     "pr"
+    ],
+    [
+     "Eu te falei!",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt11",
+   "fim": "SEGUE ✅\nE COMENTA\n“APRENDER”",
+   "bloco": 1
+  }
+ ]
+}

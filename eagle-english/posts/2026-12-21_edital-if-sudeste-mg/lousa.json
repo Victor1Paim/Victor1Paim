@@ -1,0 +1,265 @@
+{
+ "template": "caderno2.html",
+ "respiro": 0.5,
+ "passos": [
+  {
+   "fala": "g",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 478,
+     "s": 96,
+     "c": "r",
+     "txt": "IF SUDESTE MG",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 600,
+     "s": 96,
+     "c": "r",
+     "txt": "28 VAGAS 📅",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 728,
+     "s": 66,
+     "c": "z",
+     "txt": "edital aberto · resumo em 40 s",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "c1",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 64,
+     "c": "r",
+     "txt": "1/3 · O CONCURSO",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 58,
+     "c": "b",
+     "txt": "Técnico-administrativo",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 58,
+     "c": "b",
+     "txt": "Banca: Instituto Access",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 714,
+     "s": 58,
+     "c": "b",
+     "txt": "Nível D: médio/técnico",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 832,
+     "s": 58,
+     "c": "b",
+     "txt": "Nível E: superior",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "c2",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 64,
+     "c": "r",
+     "txt": "2/3 · INSCRIÇÃO",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 62,
+     "c": "v",
+     "txt": "21/12/2026 a 04/02/2027",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 58,
+     "c": "b",
+     "txt": "site: access.org.br",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 714,
+     "s": 58,
+     "c": "b",
+     "txt": "Taxa: R$ 130 (D) · R$ 180 (E)",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "c3",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 64,
+     "c": "r",
+     "txt": "3/3 · PROVA",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 62,
+     "c": "v",
+     "txt": "21/03/2027 (provável)",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 58,
+     "c": "b",
+     "txt": "Juiz de Fora-MG",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 714,
+     "s": 56,
+     "c": "b",
+     "txt": "Vencimento: R$ 3.181,39 (D)",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 832,
+     "s": 56,
+     "c": "b",
+     "txt": "R$ 5.215,39 (E)",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 950,
+     "s": 52,
+     "c": "z",
+     "txt": "+ auxílio-alimentação",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "res",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 360,
+     "s": 110,
+     "c": "r",
+     "txt": "RESUMO",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 64,
+     "c": "b",
+     "txt": "28 vagas",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 714,
+     "s": 64,
+     "c": "b",
+     "txt": "inscrição → 04/02",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 832,
+     "s": 64,
+     "c": "b",
+     "txt": "prova → 21/03",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 968,
+     "s": 48,
+     "c": "z",
+     "txt": "Fonte: Edital nº 10/2026 IF Sudeste MG",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "cta",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1304,
+     "s": 76,
+     "c": "v",
+     "txt": "Vai fazer? Comenta DECIFREI 👇",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1432,
+     "s": 72,
+     "c": "z",
+     "txt": "Salva pra não perder ✅",
+     "anc": "middle"
+    }
+   ]
+  }
+ ]
+}

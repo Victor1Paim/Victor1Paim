@@ -1,0 +1,43 @@
+[
+ {
+  "id": "g",
+  "tipo": "cheia",
+  "texto": "FACULDADE NÃO É<br>O <b>ÚNICO</b> CAMINHO"
+ },
+ {
+  "id": "a",
+  "tipo": "compara",
+  "pill": "Números oficiais",
+  "colunas": [
+   [
+    "Mensalidade média<br>presencial",
+    "R$ 1.375",
+    "#e2231a",
+    0.3
+   ],
+   [
+    "Não concluem<br>(rede privada)",
+    "65%",
+    "#e2231a",
+    3.5
+   ]
+  ],
+  "fonte": "Mensalidade: Instituto Semesp, 1º sem. 2025 · Não concluem o curso de ingresso: INEP/MEC, Censo da Educação Superior (coorte 2016–2025)"
+ },
+ {
+  "id": "b",
+  "tipo": "cheia",
+  "texto": "R$ 4.240<br><b>NO EDITAL</b>"
+ },
+ {
+  "id": "p",
+  "tipo": "broll",
+  "img": "2026-12-17_confef-campanha/broll/mesa_estudo.jpg",
+  "texto": "CABE NA MESA"
+ },
+ {
+  "id": "c",
+  "tipo": "cta",
+  "pausa": 0.8
+ }
+]

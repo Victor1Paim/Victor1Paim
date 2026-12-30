@@ -1,0 +1,41 @@
+{
+ "pagina": "img/pagina.png",
+ "zoom": 1.6,
+ "marca": "@eagle.english.br",
+ "frases": [
+  {
+   "pt": "Tô morrendo de fome!",
+   "en": "I'm starving!",
+   "pron": "áim stárvin!"
+  },
+  {
+   "pt": "Tanto faz.",
+   "en": "Whatever.",
+   "pron": "uotéver"
+  },
+  {
+   "pt": "Tô dentro!",
+   "en": "I'm in!",
+   "pron": "áim ín!"
+  },
+  {
+   "pt": "Mal posso esperar!",
+   "en": "I can't wait!",
+   "pron": "áiként uêit!"
+  },
+  {
+   "pt": "Que vergonha!",
+   "en": "How embarrassing!",
+   "pron": "ráu imbérassin!"
+  },
+  {
+   "pt": "Fica pra próxima.",
+   "en": "Maybe next time.",
+   "pron": "mêibi nékst táim"
+  }
+ ],
+ "cta": {
+  "perfil": "img/perfil.png",
+  "texto": "Frases prontas em inglês pra cada situação, com tradução e pronúncia 🇺🇸"
+ }
+}

@@ -1,0 +1,243 @@
+{
+ "aula": 36,
+ "verbo": "FORGET",
+ "significado": "ESQUECER",
+ "fundo_inicio": 38,
+ "pronuncias": {
+  "FORGET": "forguét",
+  "FORGOT": "forgót",
+  "I forget names.": "ái forguét nêims",
+  "Do you forget names?": "du iú forguét nêims",
+  "I forgot my keys.": "ái forgót mái kíz"
+ },
+ "passos": [
+  {
+   "pt": "gancho",
+   "caixas": [
+    [
+     "TRAVOU? 🤔",
+     "vm"
+    ],
+    [
+     "Como diz: “Esqueci minhas chaves”?",
+     "br"
+    ]
+   ],
+   "bloco": 1
+  },
+  {
+   "pt": "pt2",
+   "bloco": 1
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "FORGET",
+     "am",
+     "g"
+    ],
+    [
+     "forguét",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt3",
+   "caixas": [
+    [
+     "FORGET",
+     "am",
+     "g"
+    ],
+    [
+     "forguét",
+     "pr"
+    ],
+    [
+     "ESQUECER",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "FORGET",
+     "am",
+     "g"
+    ],
+    [
+     "forguét",
+     "pr"
+    ],
+    [
+     "ESQUECER",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt4",
+   "bloco": 1
+  },
+  {
+   "pt": "pt5",
+   "caixas": [
+    [
+     "Eu esqueço nomes",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en2",
+   "vezes": 2,
+   "caixas": [
+    [
+     "I forget names.",
+     "am"
+    ],
+    [
+     "ái forguét nêims",
+     "pr"
+    ],
+    [
+     "Eu esqueço nomes",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt6",
+   "bloco": 1
+  },
+  {
+   "pt": "pt7",
+   "caixas": [
+    [
+     "Você esquece nomes?",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en3",
+   "vezes": 2,
+   "caixas": [
+    [
+     "Do you forget names?",
+     "am"
+    ],
+    [
+     "du iú forguét nêims",
+     "pr"
+    ],
+    [
+     "Você esquece nomes?",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt8",
+   "bloco": 1
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "FORGOT",
+     "am",
+     "g"
+    ],
+    [
+     "forgót",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt9",
+   "caixas": [
+    [
+     "FORGOT",
+     "am",
+     "g"
+    ],
+    [
+     "forgót",
+     "pr"
+    ],
+    [
+     "PASSADO DE FORGET",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "FORGOT",
+     "am",
+     "g"
+    ],
+    [
+     "forgót",
+     "pr"
+    ],
+    [
+     "PASSADO DE FORGET",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt10",
+   "bloco": 1,
+   "caixas": [
+    [
+     "Lembra da pergunta?",
+     "vm"
+    ],
+    [
+     "“Esqueci minhas chaves” em inglês é…",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en5",
+   "vezes": 2,
+   "caixas": [
+    [
+     "I forgot my keys.",
+     "am"
+    ],
+    [
+     "ái forgót mái kíz",
+     "pr"
+    ],
+    [
+     "Esqueci minhas chaves.",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt11",
+   "fim": "COMENTA\n“APRENDER” 👇",
+   "bloco": 1
+  }
+ ]
+}

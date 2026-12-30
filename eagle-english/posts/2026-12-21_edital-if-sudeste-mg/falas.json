@@ -1,0 +1,38 @@
+{
+ "vozes": {
+  "pt": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Edital do IF Sudeste de Minas aberto hoje: vinte e oito vagas. Te explico em quarenta segundos."
+  },
+  {
+   "id": "c1",
+   "lingua": "pt",
+   "texto": "É para técnico-administrativo em educação. Banca: Instituto Access. Vagas para cargos de nível D, médio e técnico, e de nível E, superior."
+  },
+  {
+   "id": "c2",
+   "lingua": "pt",
+   "texto": "Inscrição de vinte e um de dezembro até quatro de fevereiro, no site da Access. Taxa de cento e trinta reais no nível D e cento e oitenta no nível E."
+  },
+  {
+   "id": "c3",
+   "lingua": "pt",
+   "texto": "Prova objetiva prevista para vinte e um de março, em Juiz de Fora. Vencimento inicial pelo edital: três mil cento e oitenta e um reais no nível D e cinco mil duzentos e quinze no nível E, mais auxílio-alimentação."
+  },
+  {
+   "id": "res",
+   "lingua": "pt",
+   "texto": "Resumindo: vinte e oito vagas, inscrição até quatro de fevereiro, prova em vinte e um de março. Confere tudo no edital oficial."
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Salva pra não perder o prazo e comenta DECIFREI se você vai fazer!"
+  }
+ ]
+}

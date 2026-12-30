@@ -1,0 +1,30 @@
+{
+ "voz": "ElevenLabs Davi Andrei 2CECaLAGTS5NRGxgbcxr",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Tem uma regra nessa prova que derruba muita gente. E não é matéria."
+  },
+  {
+   "id": "e",
+   "lingua": "pt",
+   "texto": "No CONFEF, cada questão errada anula uma certa. Chute vira ponto perdido."
+  },
+  {
+   "id": "p",
+   "lingua": "pt",
+   "texto": "Por isso esse pacote treina do jeito da banca: certo ou errado, com a pegadinha marcada em cada tema."
+  },
+  {
+   "id": "m",
+   "lingua": "pt",
+   "texto": "Português, raciocínio lógico, informática, legislação e um plano de estudo até a prova."
+  },
+  {
+   "id": "c",
+   "lingua": "pt",
+   "texto": "A pegadinha da banca tá marcada em cada tema. Toque em Saiba mais e confira uma."
+  }
+ ]
+}

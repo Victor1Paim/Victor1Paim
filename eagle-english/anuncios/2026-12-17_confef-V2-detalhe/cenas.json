@@ -1,0 +1,48 @@
+[
+ {
+  "id": "g",
+  "tipo": "cheia",
+  "texto": "A REGRA QUE<br><b>DERRUBA</b>"
+ },
+ {
+  "id": "e",
+  "tipo": "conta",
+  "pill": "Está no edital",
+  "linhas": [
+   [
+    "✅ Acertou",
+    "+1",
+    "#23a455",
+    0.6
+   ],
+   [
+    "❌ Errou",
+    "−1",
+    "#e2231a",
+    1.6
+   ],
+   [
+    "⬜ Em branco",
+    "0",
+    "#6b7280",
+    2.6
+   ]
+  ]
+ },
+ {
+  "id": "p",
+  "tipo": "broll",
+  "img": "2026-12-17_confef-campanha/broll/mesa_estudo.jpg",
+  "texto": "TREINO NO JEITO<br>DA BANCA"
+ },
+ {
+  "id": "m",
+  "tipo": "folheia",
+  "pill": "Pacote completo"
+ },
+ {
+  "id": "c",
+  "tipo": "cta",
+  "pausa": 0.8
+ }
+]

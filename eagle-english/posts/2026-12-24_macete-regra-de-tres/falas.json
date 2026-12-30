@@ -1,0 +1,43 @@
+{
+ "vozes": {
+  "pt": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Regra de três em trinta segundos, com o macete das setas."
+  },
+  {
+   "id": "ex",
+   "lingua": "pt",
+   "texto": "Dois quilos de arroz custam dez reais. Quanto custam cinco quilos?"
+  },
+  {
+   "id": "seta",
+   "lingua": "pt",
+   "texto": "Se o peso sobe, o preço sobe também. Setas no mesmo sentido: é direta."
+  },
+  {
+   "id": "conta",
+   "lingua": "pt",
+   "texto": "Multiplica cruzado: dois x igual a cinco vezes dez. x igual a vinte e cinco reais."
+  },
+  {
+   "id": "inv",
+   "lingua": "pt",
+   "texto": "Se as setas apontarem ao contrário, tipo mais gente, menos tempo, é inversa: multiplica em linha."
+  },
+  {
+   "id": "res",
+   "lingua": "pt",
+   "texto": "Resumo: setas iguais, multiplica cruzado. Setas opostas, multiplica em linha."
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Salva pra revisar. E se entendeu, comenta decifrei!"
+  }
+ ]
+}

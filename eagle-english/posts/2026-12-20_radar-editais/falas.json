@@ -1,0 +1,38 @@
+{
+ "vozes": {
+  "pt": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Três concursos com inscrição aberta agora. Anota as datas!"
+  },
+  {
+   "id": "c1",
+   "lingua": "pt",
+   "texto": "Primeiro: CONFEF, Conselho Federal de Educação Física, em Brasília. Banca Quadrix. Tem cargos de nível médio e superior. Inscrição até onze de janeiro. Prova em sete de março."
+  },
+  {
+   "id": "c2",
+   "lingua": "pt",
+   "texto": "Segundo: CRC de Pernambuco, Conselho Regional de Contabilidade. Também Quadrix, nível médio e superior. Inscrição até dezenove de janeiro. Prova em quatro de abril."
+  },
+  {
+   "id": "c3",
+   "lingua": "pt",
+   "texto": "Terceiro: Defensoria Pública do Rio Grande do Norte, para defensor público. Banca Cebraspe, nível superior em Direito. Inscrição até treze de janeiro. Prova objetiva em quatro de abril."
+  },
+  {
+   "id": "res",
+   "lingua": "pt",
+   "texto": "Resumindo: CONFEF até onze de janeiro, Defensoria do Rio Grande do Norte até treze, CRC de Pernambuco até dezenove. Confere sempre o edital oficial."
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Salva pra não perder o prazo e comenta qual você vai fazer!"
+  }
+ ]
+}

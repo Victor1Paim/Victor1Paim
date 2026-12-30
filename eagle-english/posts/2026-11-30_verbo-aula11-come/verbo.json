@@ -1,0 +1,234 @@
+{
+ "aula": 11,
+ "verbo": "COME",
+ "significado": "VIR",
+ "fundo_inicio": 13,
+ "pronuncias": {
+  "COME": "kâm",
+  "CAME": "kêim",
+  "Come with me.": "kâm uíth mi",
+  "Can you come?": "kén iú kâm?",
+  "He came late.": "rí kêim lêit"
+ },
+ "passos": [
+  {
+   "pt": "pt1",
+   "caixas": [
+    [
+     "1 verbo por dia",
+     "am",
+     "min"
+    ],
+    [
+     "100 dias seguidos",
+     "vm"
+    ]
+   ],
+   "bloco": 1
+  },
+  {
+   "pt": "pt2",
+   "bloco": 1
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "COME",
+     "am",
+     "g"
+    ],
+    [
+     "kâm",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt3",
+   "caixas": [
+    [
+     "COME",
+     "am",
+     "g"
+    ],
+    [
+     "kâm",
+     "pr"
+    ],
+    [
+     "VIR",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "COME",
+     "am",
+     "g"
+    ],
+    [
+     "kâm",
+     "pr"
+    ],
+    [
+     "VIR",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt4",
+   "bloco": 1
+  },
+  {
+   "pt": "pt5",
+   "caixas": [
+    [
+     "Vem comigo",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en2",
+   "vezes": 2,
+   "caixas": [
+    [
+     "Come with me.",
+     "am"
+    ],
+    [
+     "kâm uíth mi",
+     "pr"
+    ],
+    [
+     "Vem comigo",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt6",
+   "bloco": 1
+  },
+  {
+   "pt": "pt7",
+   "caixas": [
+    [
+     "Você pode vir?",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en3",
+   "vezes": 2,
+   "caixas": [
+    [
+     "Can you come?",
+     "am"
+    ],
+    [
+     "kén iú kâm?",
+     "pr"
+    ],
+    [
+     "Você pode vir?",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt8",
+   "bloco": 1
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "CAME",
+     "am",
+     "g"
+    ],
+    [
+     "kêim",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt9",
+   "caixas": [
+    [
+     "CAME",
+     "am",
+     "g"
+    ],
+    [
+     "kêim",
+     "pr"
+    ],
+    [
+     "PASSADO DE COME",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "CAME",
+     "am",
+     "g"
+    ],
+    [
+     "kêim",
+     "pr"
+    ],
+    [
+     "PASSADO DE COME",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt10",
+   "bloco": 1
+  },
+  {
+   "en": "en5",
+   "vezes": 2,
+   "caixas": [
+    [
+     "He came late.",
+     "am"
+    ],
+    [
+     "rí kêim lêit",
+     "pr"
+    ],
+    [
+     "Ele chegou atrasado.",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt11",
+   "fim": "SEGUE ✅\nE COMENTA\n“APRENDER”",
+   "bloco": 1
+  }
+ ]
+}

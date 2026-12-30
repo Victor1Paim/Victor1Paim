@@ -1,0 +1,24 @@
+{
+ "vozes": {
+  "pt": "Achird",
+  "en": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "c1",
+   "lingua": "pt",
+   "texto": "Imagina desembarcar, o fiscal perguntar o motivo da viagem, e você responder na hora, sem travar?"
+  },
+  {
+   "id": "c2",
+   "lingua": "pt",
+   "texto": "Dá pra chegar lá, mesmo sendo iniciante. Imigração, hotel, restaurante: eu te mostro o que dizer."
+  },
+  {
+   "id": "c3",
+   "lingua": "pt",
+   "texto": "Faz o teste de um minuto e descobre o que falta pra você. O link tá na bio!"
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+  "vozes": {
+    "pt": "Achird",
+    "en": "Achird"
+  },
+  "modelo": "gemini-3.8-flash-tts",
+  "falas": [
+    {
+      "id": "falas_en",
+      "lingua": "en",
+      "modelo": "gemini-3.8-flash-lite-tts",
+      "texto": "Speak.....\n\nI speak a little......\n\nSpeak English, please!....\n\nSpoke.....\n\nI spoke with him."
+    },
+    {
+      "id": "gancho",
+      "lingua": "pt",
+      "texto": "Para! Tenta dizer em inglês: eu falei com ele. A resposta está no fim!",
+      "tipo_gancho": "atencao"
+    },
+    {
+      "id": "pt2",
+      "lingua": "pt",
+      "texto": "Hoje, o verbo do dia é:"
+    },
+    {
+      "id": "pt3",
+      "lingua": "pt",
+      "texto": "Que quer dizer falar. Repita comigo:"
+    },
+    {
+      "id": "pt4",
+      "lingua": "pt",
+      "texto": "Vou te dar dois exemplos. O primeiro:"
+    },
+    {
+      "id": "pt5",
+      "lingua": "pt",
+      "texto": "Eu falo um pouco."
+    },
+    {
+      "id": "pt6",
+      "lingua": "pt",
+      "texto": "E o outro:"
+    },
+    {
+      "id": "pt7",
+      "lingua": "pt",
+      "texto": "Fala inglês, por favor!"
+    },
+    {
+      "id": "pt8",
+      "lingua": "pt",
+      "texto": "Agora presta atenção: no passado, esse verbo vira:"
+    },
+    {
+      "id": "pt9",
+      "lingua": "pt",
+      "texto": "Repita comigo:"
+    },
+    {
+      "id": "pt10",
+      "lingua": "pt",
+      "texto": "E a resposta do começo: eu falei com ele, em inglês, é:"
+    },
+    {
+      "id": "pt11",
+      "lingua": "pt",
+      "texto": "Comenta aprender, que eu te mando o teste no direct!"
+    },
+    {
+      "id": "en1",
+      "lingua": "en",
+      "texto": "Speak.",
+      "recorte": true
+    },
+    {
+      "id": "en2",
+      "lingua": "en",
+      "texto": "I speak a little.",
+      "recorte": true
+    },
+    {
+      "id": "en3",
+      "lingua": "en",
+      "texto": "Speak English, please!",
+      "recorte": true
+    },
+    {
+      "id": "en4",
+      "lingua": "en",
+      "texto": "Spoke.",
+      "recorte": true
+    },
+    {
+      "id": "en5",
+      "lingua": "en",
+      "texto": "I spoke with him.",
+      "recorte": true
+    }
+  ]
+}

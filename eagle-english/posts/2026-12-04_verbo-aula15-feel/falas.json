@@ -1,0 +1,100 @@
+{
+ "vozes": {
+  "pt": "Achird",
+  "en": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "falas_en",
+   "lingua": "en",
+   "modelo": "gemini-3.8-flash-lite-tts",
+   "texto": "Feel.....\n\nI feel good.....\n\nHow do you feel?....\n\nFelt.....\n\nI felt sick."
+  },
+  {
+   "id": "pt1",
+   "lingua": "pt",
+   "texto": "Um verbo por dia, cem dias seguidos. Aula quinze."
+  },
+  {
+   "id": "pt2",
+   "lingua": "pt",
+   "texto": "Hoje, o verbo do dia é:"
+  },
+  {
+   "id": "pt3",
+   "lingua": "pt",
+   "texto": "Que quer dizer sentir. Repita comigo:"
+  },
+  {
+   "id": "pt4",
+   "lingua": "pt",
+   "texto": "Vou te dar dois exemplos. O primeiro:"
+  },
+  {
+   "id": "pt5",
+   "lingua": "pt",
+   "texto": "Eu me sinto bem."
+  },
+  {
+   "id": "pt6",
+   "lingua": "pt",
+   "texto": "E o outro:"
+  },
+  {
+   "id": "pt7",
+   "lingua": "pt",
+   "texto": "Como você se sente?"
+  },
+  {
+   "id": "pt8",
+   "lingua": "pt",
+   "texto": "Agora presta atenção: no passado, esse verbo vira:"
+  },
+  {
+   "id": "pt9",
+   "lingua": "pt",
+   "texto": "Repita comigo:"
+  },
+  {
+   "id": "pt10",
+   "lingua": "pt",
+   "texto": "Por exemplo: eu passei mal!"
+  },
+  {
+   "id": "pt11",
+   "lingua": "pt",
+   "texto": "Segue o perfil pra não perder a próxima aula, e comenta aprender!"
+  },
+  {
+   "id": "en1",
+   "lingua": "en",
+   "texto": "Feel.",
+   "recorte": true
+  },
+  {
+   "id": "en2",
+   "lingua": "en",
+   "texto": "I feel good.",
+   "recorte": true
+  },
+  {
+   "id": "en3",
+   "lingua": "en",
+   "texto": "How do you feel?",
+   "recorte": true
+  },
+  {
+   "id": "en4",
+   "lingua": "en",
+   "texto": "Felt.",
+   "recorte": true
+  },
+  {
+   "id": "en5",
+   "lingua": "en",
+   "texto": "I felt sick.",
+   "recorte": true
+  }
+ ]
+}

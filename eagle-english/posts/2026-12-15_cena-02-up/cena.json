@@ -1,0 +1,44 @@
+{
+ "clipe": "brutos/serie02.mp4",
+ "crop": "632:348:44:186",
+ "lento": 0.65,
+ "titulo": [
+  "Inglês com filmes 🎬",
+  "(oferecer ajuda)"
+ ],
+ "falas": [
+  {
+   "ini": 0.75,
+   "fim": 2.3,
+   "en": "Good afternoon.",
+   "pron": "gúd éftârnún",
+   "pt": "Boa tarde.",
+   "foco": 0.6
+  },
+  {
+   "ini": 9.7,
+   "fim": 12.5,
+   "en": "Are you in need of any assistance today, sir?",
+   "pron": "ár iú in níd óv éni assístâns tudêi, sâr?",
+   "pt": "O senhor precisa de alguma ajuda hoje?",
+   "foco": 0.6
+  },
+  {
+   "ini": 13.45,
+   "fim": 15.95,
+   "en": "I could help you cross the street.",
+   "pron": "ái kúd hélp iú krós dhâ strít",
+   "pt": "Posso te ajudar a atravessar a rua.",
+   "foco": 0.6
+  },
+  {
+   "ini": 27.95,
+   "fim": 29.0,
+   "en": "No. I'm doing fine.",
+   "pron": "nôu. áim dúin fáin",
+   "pt": "Não. Eu tô bem.",
+   "foco": 0.0
+  }
+ ],
+ "cta": "Inglês pra usar na vida, não só pra prova."
+}

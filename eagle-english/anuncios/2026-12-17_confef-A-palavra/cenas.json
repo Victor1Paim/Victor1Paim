@@ -1,0 +1,35 @@
+[
+ {
+  "id": "g",
+  "tipo": "cheia",
+  "texto": "UMA <b>PALAVRA</b> MUDA<br>O GABARITO"
+ },
+ {
+  "id": "q",
+  "tipo": "item",
+  "pill": "Certo ou errado?",
+  "fonte": "QUADRIX · CREF19/AL · ASSISTENTE ADMINISTRATIVO · 2024 · ITEM 10",
+  "enunciado": "No trecho “447 delas não <mark>tem</mark> quadras esportivas”, a forma verbal não concorda com o sujeito."
+ },
+ {
+  "id": "r",
+  "tipo": "item",
+  "pill": "Gabarito definitivo",
+  "pcls": "v",
+  "fonte": "QUADRIX · CREF19/AL · ASSISTENTE ADMINISTRATIVO · 2024 · ITEM 10",
+  "enunciado": "No trecho “447 delas não <mark>tem</mark> → <b style='color:#23a455'>têm</b> quadras esportivas”, a forma verbal não concorda com o sujeito.",
+  "gabarito": "CERTO",
+  "explica": "Sujeito no plural → <b>têm</b>, com acento."
+ },
+ {
+  "id": "m",
+  "tipo": "pagina",
+  "pill": "⚠ pegadinha destacada",
+  "pagina": 2
+ },
+ {
+  "id": "c",
+  "tipo": "cta",
+  "pausa": 0.8
+ }
+]

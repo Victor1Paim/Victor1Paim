@@ -1,0 +1,58 @@
+{
+ "vozes": {
+  "pt": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Três questões de Direito Constitucional que caíram em concurso. Quantas você acerta?"
+  },
+  {
+   "id": "ctx",
+   "lingua": "pt",
+   "texto": "Quadrix, Conselho Federal de Odontologia, 2025. Todas sobre o artigo quinto da Constituição."
+  },
+  {
+   "id": "q1",
+   "lingua": "pt",
+   "texto": "Primeira: a lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada. Certo ou errado?"
+  },
+  {
+   "id": "r1",
+   "lingua": "pt",
+   "texto": "Certo! É o texto do artigo quinto, inciso trinta e seis. Lei nova não derruba o que já foi garantido."
+  },
+  {
+   "id": "q2",
+   "lingua": "pt",
+   "texto": "Segunda: a liberdade de consciência e de crença abrange a proteção aos locais de culto e às suas liturgias. Certo ou errado?"
+  },
+  {
+   "id": "r2",
+   "lingua": "pt",
+   "texto": "Certo! Inciso seis: a Constituição garante, na forma da lei, a proteção aos locais de culto e às liturgias."
+  },
+  {
+   "id": "q3",
+   "lingua": "pt",
+   "texto": "Terceira: o sigilo da correspondência pode ser violado por decisão administrativa, nos casos que a lei estabelecer. Certo ou errado?"
+  },
+  {
+   "id": "r3",
+   "lingua": "pt",
+   "texto": "Errado! Inciso doze: a correspondência é inviolável. A exceção do texto, com ordem judicial, é para as comunicações telefônicas. Decisão administrativa não quebra esse sigilo."
+  },
+  {
+   "id": "res",
+   "lingua": "pt",
+   "texto": "Resumo: lei nova não prejudica direito adquirido. A liberdade de crença protege cultos e liturgias. E sigilo não se quebra por decisão administrativa."
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Quantas você acertou? Comenta o número. E salva pra revisar antes da prova!"
+  }
+ ]
+}

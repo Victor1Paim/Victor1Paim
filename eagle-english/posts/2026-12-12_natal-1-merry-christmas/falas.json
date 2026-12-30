@@ -1,0 +1,14 @@
+{
+ "vozes": {"pt": "Achird", "en": "Achird"},
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {"id": "gancho", "lingua": "pt", "tipo_gancho": "curiosidade", "texto": "Alguém te diz Merry Christmas. Você sabe o que responder? Fica até o fim!"},
+  {"id": "e1", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "Merry Christmas!"},
+  {"id": "p2", "lingua": "pt", "texto": "Feliz Natal! Pra devolver com carinho, você responde:"},
+  {"id": "e2", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "Merry Christmas to you too!"},
+  {"id": "p3", "lingua": "pt", "texto": "Feliz Natal pra você também! E tem outra forma, que serve pra todas as festas de fim de ano:"},
+  {"id": "e3", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "Happy holidays!"},
+  {"id": "p4", "lingua": "pt", "texto": "Boas festas! Agora treina a conversa inteira:"},
+  {"id": "p5", "lingua": "pt", "texto": "Comenta natal e marca alguém pra treinar com você!"}
+ ]
+}

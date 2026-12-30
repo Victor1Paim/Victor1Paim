@@ -1,0 +1,47 @@
+{
+ "vozes": {
+  "pt": "Achird",
+  "en": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "q1",
+   "lingua": "pt",
+   "texto": "No trabalho, em inglês. Como se diz: tenho uma reunião?"
+  },
+  {
+   "id": "r1",
+   "lingua": "en",
+   "texto": "I have a meeting.",
+   "modelo": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "id": "q2",
+   "lingua": "pt",
+   "texto": "Como se diz: pausa pro café?"
+  },
+  {
+   "id": "r2",
+   "lingua": "en",
+   "texto": "Coffee break!",
+   "modelo": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "id": "q3",
+   "lingua": "pt",
+   "texto": "E como se diz: posso sair mais cedo?"
+  },
+  {
+   "id": "r3",
+   "lingua": "en",
+   "texto": "Can I leave early?",
+   "modelo": "gemini-3.8-flash-lite-tts"
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Quantas você acertou? Comenta aí! E segue o perfil pra mais desafios como esse."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "vozes": {
+  "pt": "Achird",
+  "en": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "t",
+   "lingua": "pt",
+   "texto": "Porcentagem em cinquenta segundos. Esse truque cai em toda prova!"
+  },
+  {
+   "id": "p1",
+   "lingua": "pt",
+   "texto": "Porcentagem quer dizer por cem. Vinte e cinco por cento é vinte e cinco sobre cem."
+  },
+  {
+   "id": "p2",
+   "lingua": "pt",
+   "texto": "O truque: dez por cento é só andar a vírgula uma casa. Dez por cento de trezentos e cinquenta? Trinta e cinco."
+  },
+  {
+   "id": "p3",
+   "lingua": "pt",
+   "texto": "E um por cento? Anda duas casas: três e cinquenta."
+  },
+  {
+   "id": "p4",
+   "lingua": "pt",
+   "texto": "Agora monta o resto. Quinze por cento é dez por cento, mais cinco por cento, que é a metade: trinta e cinco, mais dezessete e meio."
+  },
+  {
+   "id": "p5",
+   "lingua": "pt",
+   "texto": "Dá cinquenta e dois e meio. Sem fazer conta de multiplicar!"
+  },
+  {
+   "id": "p6",
+   "lingua": "pt",
+   "texto": "Agora é a sua vez: quanto é vinte por cento de oitenta?"
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Comenta a resposta aqui embaixo, e segue o perfil pra mais aulas de concurso e ENEM!"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "vozes": {
+  "pt": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Três pegadinhas de concordância que a banca adora. Quantas você acerta?"
+  },
+  {
+   "id": "q1",
+   "lingua": "pt",
+   "texto": "Primeira: fazem dois anos que eu estudo para concurso. Certo ou errado?"
+  },
+  {
+   "id": "r1",
+   "lingua": "pt",
+   "texto": "Errado! O verbo fazer, indicando tempo, é impessoal e fica no singular: faz dois anos."
+  },
+  {
+   "id": "q2",
+   "lingua": "pt",
+   "texto": "Segunda: houveram muitos problemas na prova. Certo ou errado?"
+  },
+  {
+   "id": "r2",
+   "lingua": "pt",
+   "texto": "Errado! Haver, no sentido de existir, também é impessoal: houve muitos problemas. Mas com existir, o verbo concorda: existiram muitos problemas."
+  },
+  {
+   "id": "q3",
+   "lingua": "pt",
+   "texto": "Terceira: aluga-se casas. Certo ou errado?"
+  },
+  {
+   "id": "r3",
+   "lingua": "pt",
+   "texto": "Errado! É voz passiva: casas são alugadas. O verbo concorda com casas: alugam-se casas."
+  },
+  {
+   "id": "res",
+   "lingua": "pt",
+   "texto": "Resumindo: faz e houve, no singular. Na passiva com se, o verbo concorda: alugam-se casas."
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Comenta quantas você acertou e salva pra revisar!"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "dia": "qua 02/12",
+ "tipo_cta": "viagem (link quiz)",
+ "frases": [],
+ "fundo_inicio": 27,
+ "frames": [
+  {
+   "html": "<div class='t' style='top:330px;font-size:78px'>Vai viajar e tem<br>medo de <span class='am'>travar</span><br>no aeroporto? ✈️</div><div class='vazio' style='top:720px;height:380px;border:none;color:transparent'></div>",
+   "personagem": {
+    "pose": "pensando",
+    "pes": 1880,
+    "largura": 280
+   }
+  },
+  {
+   "html": "<div class='selo'>O JEITO FÁCIL ✅</div><div class='t' style='top:430px;font-size:64px'>Treine <span class='am'>antes de ir</span>:</div><div class='caixa c-am' style='top:580px;font-size:52px'>a frase pronta de cada situação</div><div class='caixa c-pr' style='top:720px;font-size:52px'>pronúncia escrita do jeito que se lê</div><div class='caixa c-br' style='top:860px;font-size:52px'>aula curtinha, no seu ritmo</div><div class='caixa c-mr' style='top:1020px;font-size:46px'>Eagle Primeira Classe ✈️</div>",
+   "personagem": {
+    "pose": "confiante",
+    "pes": 1880,
+    "largura": 260
+   }
+  },
+  {
+   "html": "<div class='t' style='top:360px;font-size:72px'>Descubra <span class='am'>onde<br>você trava</span> 👇</div><div class='t' style='top:620px;font-size:48px'>Teste rápido · 1 minuto</div><div class='vazio' style='top:780px;height:200px;border:none;color:transparent'></div>",
+   "personagem": {
+    "pose": "feliz",
+    "pes": 1880,
+    "largura": 280
+   }
+  }
+ ]
+}

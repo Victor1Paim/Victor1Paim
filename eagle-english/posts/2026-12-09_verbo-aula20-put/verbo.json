@@ -1,0 +1,242 @@
+{
+  "aula": 20,
+  "verbo": "PUT",
+  "significado": "COLOCAR",
+  "fundo_inicio": 43,
+  "pronuncias": {
+    "PUT": "pút",
+    "Put it here.": "pút it rír",
+    "Put on your shoes.": "pút ón iór xúz",
+    "I put it on the table.": "ái pút it ón dâ têibol"
+  },
+  "passos": [
+    {
+      "pt": "gancho",
+      "caixas": [
+        [
+          "Aquela vergonha de travar…",
+          "br"
+        ],
+        [
+          "“Coloquei na mesa” 😳",
+          "vm"
+        ]
+      ],
+      "bloco": 1
+    },
+    {
+      "pt": "pt2",
+      "bloco": 1
+    },
+    {
+      "en": "en1",
+      "caixas": [
+        [
+          "PUT",
+          "am",
+          "g"
+        ],
+        [
+          "pút",
+          "pr"
+        ]
+      ],
+      "pausa": 0.3
+    },
+    {
+      "pt": "pt3",
+      "caixas": [
+        [
+          "PUT",
+          "am",
+          "g"
+        ],
+        [
+          "pút",
+          "pr"
+        ],
+        [
+          "COLOCAR",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en1",
+      "caixas": [
+        [
+          "PUT",
+          "am",
+          "g"
+        ],
+        [
+          "pút",
+          "pr"
+        ],
+        [
+          "COLOCAR",
+          "br"
+        ]
+      ],
+      "pausa": 1.3
+    },
+    {
+      "pt": "pt4",
+      "bloco": 1
+    },
+    {
+      "pt": "pt5",
+      "caixas": [
+        [
+          "Coloca aqui",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en2",
+      "vezes": 2,
+      "caixas": [
+        [
+          "Put it here.",
+          "am"
+        ],
+        [
+          "pút it rír",
+          "pr"
+        ],
+        [
+          "Coloca aqui",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt6",
+      "bloco": 1
+    },
+    {
+      "pt": "pt7",
+      "caixas": [
+        [
+          "Calça o tênis.",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en3",
+      "vezes": 2,
+      "caixas": [
+        [
+          "Put on your shoes.",
+          "am"
+        ],
+        [
+          "pút ón iór xúz",
+          "pr"
+        ],
+        [
+          "Calça o tênis.",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt8",
+      "bloco": 1
+    },
+    {
+      "en": "en4",
+      "caixas": [
+        [
+          "PUT",
+          "am",
+          "g"
+        ],
+        [
+          "pút",
+          "pr"
+        ]
+      ],
+      "pausa": 0.3
+    },
+    {
+      "pt": "pt9",
+      "caixas": [
+        [
+          "PUT",
+          "am",
+          "g"
+        ],
+        [
+          "pút",
+          "pr"
+        ],
+        [
+          "PASSADO: IGUAL!",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en4",
+      "caixas": [
+        [
+          "PUT",
+          "am",
+          "g"
+        ],
+        [
+          "pút",
+          "pr"
+        ],
+        [
+          "PASSADO: IGUAL!",
+          "br"
+        ]
+      ],
+      "pausa": 1.3
+    },
+    {
+      "pt": "pt10",
+      "bloco": 1,
+      "caixas": [
+        [
+          "Lembra da pergunta?",
+          "vm"
+        ],
+        [
+          "“Coloquei na mesa” em inglês é…",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en5",
+      "vezes": 2,
+      "caixas": [
+        [
+          "I put it on the table.",
+          "am"
+        ],
+        [
+          "ái pút it ón dâ têibol",
+          "pr"
+        ],
+        [
+          "Coloquei na mesa.",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt11",
+      "fim": "COMENTA\n“APRENDER” 👇",
+      "bloco": 1
+    }
+  ]
+}

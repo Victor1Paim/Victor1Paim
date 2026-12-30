@@ -1,0 +1,8 @@
+{"tipo": "confunda", "capa": {"titulo": "NÃO\n*CONFUNDA!*", "sub": "5 palavras que parecem, mas não são", "emojis": "🤔🇺🇸"},
+ "pares": [
+  {"a": {"emoji": "💡", "en": "Actually", "pt": "Na verdade", "pron": "ékchuali"}, "b": {"emoji": "📅", "en": "Currently", "pt": "Atualmente", "pron": "kârentli"}, "nota": "*Actually* não é atualmente!"},
+  {"a": {"emoji": "🍿", "en": "Snack", "pt": "Lanche", "pron": "snék"}, "b": {"emoji": "🍽️", "en": "Lunch", "pt": "Almoço", "pron": "lânch"}, "nota": "*Lunch* não é lanche!"},
+  {"a": {"emoji": "🧵", "en": "Fabric", "pt": "Tecido", "pron": "fébrik"}, "b": {"emoji": "🏭", "en": "Factory", "pt": "Fábrica", "pron": "féktori"}, "nota": "*Fabric* não é fábrica!"},
+  {"a": {"emoji": "😮", "en": "Realize", "pt": "Perceber", "pron": "rialáiz"}, "b": {"emoji": "🏆", "en": "Achieve", "pt": "Realizar (um sonho)", "pron": "atchív"}, "nota": "*Realize* não é realizar!"},
+  {"a": {"emoji": "🎃", "en": "Costume", "pt": "Fantasia", "pron": "kóstium"}, "b": {"emoji": "🔁", "en": "Habit", "pt": "Costume (hábito)", "pron": "rébit"}, "nota": "*Costume* não é costume!"}
+ ], "cta": {"perfil": "img/perfil.jpg", "fundo": "#0c0f14", "texto": "Inglês do jeito fácil, sem decoreba: aula curtinha e pronúncia escrita 🇺🇸 Link no perfil!"}}

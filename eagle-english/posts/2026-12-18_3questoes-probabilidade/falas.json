@@ -1,0 +1,58 @@
+{
+ "vozes": {
+  "pt": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Três questões de probabilidade que caíram em concurso. Quantas você acerta?"
+  },
+  {
+   "id": "ctx",
+   "lingua": "pt",
+   "texto": "Quadrix, CRC de Roraima, 2024, assistente administrativo. Gael e Laura vão sortear uma cor para pintar o cabelo, entre cinco cores: verde, vermelho, amarelo, azul e roxo."
+  },
+  {
+   "id": "q1",
+   "lingua": "pt",
+   "texto": "Primeira: a chance de pelo menos um dos dois pintar de verde é trinta e dois por cento. Certo ou errado?"
+  },
+  {
+   "id": "r1",
+   "lingua": "pt",
+   "texto": "Errado! Use o contrário: nenhum verde é quatro quintos vezes quatro quintos, dezesseis vinte e cinco avos. Sobra nove vinte e cinco avos: trinta e seis por cento."
+  },
+  {
+   "id": "q2",
+   "lingua": "pt",
+   "texto": "Segunda: a chance de os dois escolherem a mesma cor é vinte por cento. Certo ou errado?"
+  },
+  {
+   "id": "r2",
+   "lingua": "pt",
+   "texto": "Certo! A cor do Gael não importa. A Laura só precisa acertar a mesma: uma em cinco, vinte por cento."
+  },
+  {
+   "id": "q3",
+   "lingua": "pt",
+   "texto": "Terceira: se as cores forem diferentes, a chance de pelo menos uma ser vermelha é quarenta por cento. Certo ou errado?"
+  },
+  {
+   "id": "r3",
+   "lingua": "pt",
+   "texto": "Certo! Cores diferentes: cinco vezes quatro, vinte pares. Com vermelho, oito. Oito em vinte: quarenta por cento."
+  },
+  {
+   "id": "res",
+   "lingua": "pt",
+   "texto": "Resumo: pelo menos um? Calcule o contrário e tire de cem por cento. Mesma cor? Uma em cinco. Cores diferentes? Cinco vezes quatro."
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Quantas você acertou? Comenta o número. E salva pra revisar antes da prova!"
+  }
+ ]
+}

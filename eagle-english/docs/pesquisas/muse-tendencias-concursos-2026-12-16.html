@@ -1,0 +1,1233 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Concursos, ENEM e inglês — o que está performando agora</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+
+      :root {
+        --bg: #f4f4f1;
+        --surface: #ffffff;
+        --surface-2: #ececea;
+        --ink: #16171b;
+        --ink-2: #4c4f57;
+        --line: #d9d9d2;
+        --gold: #8a6d0f;
+        --gold-bright: #b8912a;
+        --gold-soft: #f3ead0;
+        --black: #101014;
+        --on-black: #f2ead2;
+        --warn-bg: #fdf3e0;
+        --warn-line: #d9a441;
+        --warn-ink: #6b4e08;
+        --good: #1e6b3c;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0e0e11;
+          --surface: #17171c;
+          --surface-2: #1f1f26;
+          --ink: #eceade;
+          --ink-2: #a9a79b;
+          --line: #2c2c34;
+          --gold: #d4af37;
+          --gold-bright: #e6c65c;
+          --gold-soft: #2a2410;
+          --black: #000000;
+          --on-black: #f2ead2;
+          --warn-bg: #2b2110;
+          --warn-line: #8a6d0f;
+          --warn-ink: #e8cf8f;
+          --good: #7fc79b;
+        }
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Archivo", system-ui, sans-serif;
+        font-size: 16px;
+        line-height: 1.55;
+      }
+      a { color: var(--gold); text-decoration-thickness: 1px; text-underline-offset: 2px; overflow-wrap: anywhere; }
+      a:hover { color: var(--gold-bright); }
+      .mono { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background: var(--black);
+        color: var(--on-black);
+        padding: 3rem 1.25rem 2.5rem;
+      }
+      .hero-inner { max-width: 1080px; margin: 0 auto; }
+      .hero .perfil {
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 0.85rem;
+        letter-spacing: 0.04em;
+        color: var(--gold-bright);
+        margin: 0 0 0.9rem;
+      }
+      .hero h1 {
+        font-size: clamp(1.9rem, 5.2vw, 3.4rem);
+        line-height: 1.04;
+        font-weight: 900;
+        letter-spacing: -0.015em;
+        margin: 0 0 1rem;
+        max-width: 20ch;
+      }
+      .hero h1 em { font-style: normal; color: var(--gold-bright); }
+      .hero p.lede { font-size: 1.08rem; max-width: 62ch; margin: 0 0 1.6rem; color: #d8d2bd; }
+      .hero-meta {
+        display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem;
+        font-family: "IBM Plex Mono", monospace; font-size: 0.82rem; color: #b9b294;
+        border-top: 1px solid #33301f; padding-top: 1.1rem;
+      }
+      .hero-meta b { color: var(--on-black); font-weight: 600; }
+
+      /* ---------- Nav ---------- */
+      nav.toc {
+        position: sticky; top: 0; z-index: 20;
+        background: var(--surface);
+        border-bottom: 1px solid var(--line);
+      }
+      nav.toc .wrap {
+        max-width: 1080px; margin: 0 auto; padding: 0.55rem 1.25rem;
+        display: flex; flex-wrap: wrap; gap: 0.25rem 0.4rem;
+      }
+      nav.toc a {
+        color: var(--ink-2); text-decoration: none; font-size: 0.85rem; font-weight: 600;
+        padding: 0.45rem 0.6rem; border-radius: 6px; display: inline-flex; align-items: center; min-height: 2.25rem;
+      }
+      nav.toc a:hover { color: var(--ink); background: var(--surface-2); }
+
+      main { max-width: 1080px; margin: 0 auto; padding: 0 1.25rem 3rem; }
+      section { padding-top: 3rem; scroll-margin-top: 4.5rem; }
+      .sec-head { display: flex; align-items: baseline; gap: 0.9rem; margin-bottom: 0.4rem; }
+      .sec-num {
+        font-family: "IBM Plex Mono", monospace; font-weight: 600; font-size: 0.95rem;
+        color: var(--gold); border: 1.5px solid var(--gold); border-radius: 8px;
+        padding: 0.15rem 0.5rem; flex: none; transform: translateY(-2px);
+      }
+      h2 { font-size: clamp(1.45rem, 3.4vw, 2rem); font-weight: 800; letter-spacing: -0.01em; margin: 0; line-height: 1.15; }
+      h3 { font-size: 1.12rem; font-weight: 700; margin: 1.8rem 0 0.6rem; }
+      .sec-sub { color: var(--ink-2); max-width: 68ch; margin: 0.4rem 0 1.4rem; }
+      p { max-width: 72ch; }
+      ul, ol { max-width: 72ch; padding-left: 1.3rem; }
+      li { margin-bottom: 0.45rem; }
+      .small { font-size: 0.88rem; color: var(--ink-2); }
+      .nd { color: var(--ink-2); font-style: italic; }
+
+      /* ---------- Alert / honest box ---------- */
+      .honest {
+        background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: 12px;
+        padding: 1.1rem 1.25rem; margin: 1.4rem 0;
+      }
+      .honest h3 { margin: 0 0 0.5rem; color: var(--warn-ink); font-size: 1rem; }
+      .honest p, .honest li { color: var(--warn-ink); }
+      .honest p:last-child { margin-bottom: 0; }
+
+      /* ---------- Stat strip ---------- */
+      .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.9rem; margin: 1.4rem 0 0.4rem; }
+      .stat { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 1.05rem 1.15rem; }
+      .stat .big { font-size: 1.9rem; font-weight: 900; letter-spacing: -0.02em; line-height: 1.05; color: var(--ink); }
+      .stat .big span { color: var(--gold); }
+      .stat p { margin: 0.45rem 0 0; font-size: 0.9rem; color: var(--ink-2); max-width: none; }
+
+      /* ---------- Tables ---------- */
+      .tbl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+      table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+      th, td { text-align: left; padding: 0.7rem 0.85rem; vertical-align: top; border-bottom: 1px solid var(--line); }
+      thead th { background: var(--surface-2); font-size: 0.78rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-2); white-space: nowrap; }
+      tbody tr:last-child td { border-bottom: none; }
+      td.num, th.num { font-family: "IBM Plex Mono", monospace; font-size: 0.88rem; white-space: nowrap; }
+      table.top20 { font-size: 0.88rem; }
+      table.top20 th, table.top20 td { padding: 0.6rem 0.55rem; }
+      table.top20 td.num, table.top20 th.num { white-space: normal; }
+      table.top20 td:first-child, table.top20 th:first-child { padding-left: 0.85rem; }
+      table.top20 td:last-child, table.top20 th:last-child { padding-right: 0.85rem; }
+      td .autor { font-weight: 700; }
+      td .data { color: var(--ink-2); font-size: 0.84rem; }
+      .rank { font-family: "IBM Plex Mono", monospace; font-weight: 600; color: var(--gold); font-size: 1rem; }
+      .tag {
+        display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.03em;
+        border: 1px solid var(--gold); color: var(--gold); border-radius: 999px; padding: 0.08rem 0.5rem; white-space: nowrap;
+      }
+      .tag.est { border-color: var(--warn-line); color: var(--warn-ink); background: var(--warn-bg); }
+
+      @media (max-width: 760px) {
+        .tbl-wrap { overflow-x: visible; border: none; background: transparent; }
+        table, tbody, tr, td { display: block; width: 100%; }
+        thead { display: none; }
+        tbody tr {
+          background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+          padding: 0.9rem 1rem; margin-bottom: 0.8rem;
+        }
+        td { border: none; padding: 0.22rem 0; }
+        td::before {
+          content: attr(data-label); display: block; font-size: 0.7rem; font-weight: 700;
+          letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-2); margin-bottom: 0.1rem;
+        }
+        td.num { white-space: normal; }
+      }
+
+      /* ---------- Rank lists ---------- */
+      .ranklist { display: grid; gap: 0.8rem; margin-top: 1rem; }
+      .rankitem {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+        padding: 1rem 1.15rem; display: grid; grid-template-columns: 3rem 1fr; gap: 0.4rem 1rem;
+      }
+      .rankitem .n { font-size: 1.7rem; font-weight: 900; color: var(--gold); line-height: 1; font-family: "IBM Plex Mono", monospace; }
+      .rankitem h3 { margin: 0 0 0.3rem; font-size: 1.05rem; }
+      .rankitem p { margin: 0; font-size: 0.93rem; color: var(--ink-2); max-width: none; }
+      .rankitem .evid { grid-column: 2; font-size: 0.85rem; }
+      @media (max-width: 560px) { .rankitem { grid-template-columns: 2.2rem 1fr; } .rankitem .evid { grid-column: 1 / -1; } }
+
+      /* ---------- Bar chart ---------- */
+      .chart { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 1.2rem 1.25rem 0.7rem; margin: 1.2rem 0; }
+      .chart h3 { margin: 0 0 0.2rem; }
+      .chart .cap { font-size: 0.85rem; color: var(--ink-2); margin: 0 0 1rem; max-width: none; }
+      .bar-row { display: grid; grid-template-columns: minmax(130px, 240px) 1fr 4.2rem; align-items: center; gap: 0.8rem; margin-bottom: 0.75rem; }
+      .bar-row .lbl { font-size: 0.9rem; font-weight: 600; }
+      .bar-track { background: var(--surface-2); border-radius: 5px; height: 1.35rem; overflow: hidden; }
+      .bar-fill { background: linear-gradient(90deg, var(--gold-bright), var(--gold)); height: 100%; border-radius: 5px; }
+      .bar-fill.dim { background: var(--ink-2); opacity: 0.55; }
+      .bar-row .val { font-family: "IBM Plex Mono", monospace; font-weight: 600; font-size: 0.95rem; text-align: right; }
+      @media (max-width: 560px) { .bar-row { grid-template-columns: 1fr 4rem; } .bar-row .lbl { grid-column: 1 / -1; } }
+
+      /* ---------- Hooks ---------- */
+      .hook-group { margin-top: 1.6rem; }
+      .hook {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+        padding: 0.95rem 1.15rem; margin-bottom: 0.7rem;
+      }
+      .hook blockquote { margin: 0 0 0.45rem; font-size: 1.04rem; font-weight: 700; line-height: 1.35; }
+      .hook .src { font-size: 0.85rem; color: var(--ink-2); margin: 0; max-width: none; }
+      .adapt-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0.8rem; margin-top: 1rem; }
+      .adapt { background: var(--gold-soft); border: 1px solid var(--line); border-radius: 12px; padding: 0.95rem 1.1rem; }
+      .adapt p { margin: 0; font-weight: 700; font-size: 1rem; line-height: 1.4; max-width: none; }
+      .adapt .uso { font-weight: 500; font-size: 0.85rem; color: var(--ink-2); margin-top: 0.4rem; }
+
+      /* ---------- Plan ---------- */
+      .day { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; margin-bottom: 1rem; overflow: hidden; }
+      .day-head {
+        background: var(--black); color: var(--on-black);
+        padding: 0.65rem 1.15rem; display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; align-items: baseline;
+      }
+      .day-head .d { font-weight: 800; font-size: 1rem; }
+      .day-head .foco { font-size: 0.85rem; color: #c9c2a4; }
+      .slot { display: grid; grid-template-columns: 4.6rem 1fr; gap: 0.2rem 1rem; padding: 0.85rem 1.15rem; border-top: 1px solid var(--line); }
+      .slot:first-of-type { border-top: none; }
+      .slot .hora { font-family: "IBM Plex Mono", monospace; font-weight: 600; color: var(--gold); font-size: 0.98rem; }
+      .slot h4 { margin: 0 0 0.2rem; font-size: 0.99rem; }
+      .slot p { margin: 0; font-size: 0.9rem; color: var(--ink-2); max-width: none; }
+      .slot .gancho { color: var(--ink); font-weight: 600; }
+      @media (max-width: 560px) { .slot { grid-template-columns: 1fr; } }
+
+      /* ---------- Recommendations ---------- */
+      .rec { display: grid; gap: 0.9rem; margin-top: 1rem; counter-reset: rec; }
+      .rec-item { background: var(--black); color: var(--on-black); border-radius: 14px; padding: 1.3rem 1.4rem; }
+      .rec-item .impacto { font-family: "IBM Plex Mono", monospace; font-size: 0.78rem; letter-spacing: 0.06em; color: var(--gold-bright); margin: 0 0 0.4rem; }
+      .rec-item h3 { margin: 0 0 0.5rem; color: #fff; font-size: 1.2rem; }
+      .rec-item p { margin: 0; color: #d8d2bd; max-width: 68ch; }
+      .rec-item p + p { margin-top: 0.5rem; }
+
+      footer { max-width: 1080px; margin: 0 auto; padding: 0 1.25rem 2.5rem; color: var(--ink-2); font-size: 0.88rem; }
+      footer .src-list { columns: 2; column-gap: 2rem; }
+      @media (max-width: 640px) { footer .src-list { columns: 1; } }
+      footer li { break-inside: avoid; }
+    </style>
+  </head>
+  <body>
+
+    <header class="hero">
+      <div class="hero-inner">
+        <p class="perfil">@EDITALDECIFRADO_ · CONCURSOS + ENEM + INGLÊS · 100% FACELESS</p>
+        <h1>O que está performando <em>agora</em> no nicho — e o que mudar no perfil</h1>
+        <p class="lede">Análise dos últimos 30–60 dias em Reels e TikTok de concursos, ENEM, vestibular, estudos e inglês para brasileiros: posts documentados com métricas públicas, rankings de formato e de estilo visual, ganchos verificados, calendário oficial e um plano de 14 dias na grade atual do perfil (9h · 12h30 · 18h30).</p>
+        <div class="hero-meta">
+          <span>Pesquisa lida em <b>16/12/2026</b></span>
+          <span>Janela: <b>±17/10 a 16/12/2026</b></span>
+          <span>Horários em <b>America/Sao_Paulo</b></span>
+          <span>Métrica não pública = <b>“não disponível”</b></span>
+        </div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Índice">
+      <div class="wrap">
+        <a href="#resumo">Resumo</a>
+        <a href="#top20">Top 20</a>
+        <a href="#rankings">Rankings</a>
+        <a href="#faceless">Faceless</a>
+        <a href="#ganchos">Ganchos</a>
+        <a href="#duracao">Duração e ritmo</a>
+        <a href="#ctas">CTAs</a>
+        <a href="#carrosseis">Carrosséis</a>
+        <a href="#calendario">Calendário</a>
+        <a href="#ingles">Inglês</a>
+        <a href="#trends">Áudios e trends</a>
+        <a href="#horarios">Horários</a>
+        <a href="#plano">Plano de 14 dias</a>
+        <a href="#recomendacoes">5 recomendações</a>
+      </div>
+    </nav>
+
+    <main>
+
+      <!-- ============ RESUMO ============ -->
+      <section id="resumo">
+        <div class="sec-head"><span class="sec-num">§</span><h2>Resumo — leia antes de usar qualquer número</h2></div>
+
+        <div class="honest">
+          <h3>O limite desta pesquisa (importante)</h3>
+          <p><strong>Não existe um “Top 20 oficial” verificável do nicho brasileiro de concursos/ENEM nos últimos 30–60 dias.</strong> Nenhuma plataforma, banca ou ferramenta pública consultada publica essa lista com views, salvamentos e compartilhamentos por post. A tabela da seção 1 é uma <strong>amostra documentada de 20 posts dentro da janela, com a métrica que cada fonte realmente mostra</strong> — não um ranking definitivo. No Instagram, views e salvamentos de posts de terceiros <strong>não são públicos</strong>: nos 20 posts, salvamentos aparecem como “não disponível” em 20 de 20 no Instagram (só os 5 posts de TikTok via biblioteca Handler trazem o número — e são de educação global, não do nicho BR). Comparar “curtidas do Instagram” com “views do TikTok” na mesma tabela é metodologicamente imperfeito e está sinalizado linha a linha.</p>
+          <p>Todas as leituras são de <strong>índice web público</strong> (páginas indexadas e relatórios públicos), lidas em 16/12/2026 — não verificação ao vivo dentro dos apps.</p>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <div class="big">71 <span>mil</span></div>
+            <p>curtidas no post do Inep (15/12) com o tema da redação da reaplicação do ENEM 2026 — o maior número público do nicho na janela. O sinal mais forte do período é <strong>pós-ENEM</strong>: tema da redação, questão anulada e memes de reação.</p>
+          </div>
+          <div class="stat">
+            <div class="big">6,87<span>×</span></div>
+            <p>views usuais da conta para vídeos educativos com <strong>text hook</strong> (texto-gancho) na abertura, contra 4,35× do vídeo educativo típico — Blossom, 1.057 vídeos de educação (dado geral de educação, não do nicho BR).</p>
+          </div>
+          <div class="stat">
+            <div class="big">9<span>×</span></div>
+            <p>mais <strong>salvamentos</strong> de carrossel vs. imagem única no Estudo Instagram 2026 da Metricool (24,3 milhões de posts — dado geral). Carrossel é o formato de salvamento.</p>
+          </div>
+          <div class="stat">
+            <div class="big">+203<span>%</span></div>
+            <p>de comentários quando o post <strong>pede comentário</strong> (Metricool). Pedir salvamento: +92% de salvamentos. Pedir curtida: −4,9% de curtidas.</p>
+          </div>
+        </div>
+
+        <h3>As 5 conclusões que importam para o @editaldecifrado_</h3>
+        <ol>
+          <li><strong>Fato oficial do dia vence aula fria.</strong> Na janela, os maiores números públicos do nicho são de notícia oficial (tema da redação, questão anulada, edital publicado) e de humor pós-prova — não de aulas descoladas do calendário.</li>
+          <li><strong>Faceless funciona em educação, mas por estilo, não por ser faceless.</strong> As fontes divergem (detalhe na seção Faceless): o que vence dentro do faceless é <strong>voiceover + texto-gancho gigante nos 2 primeiros segundos</strong> e passo a passo visual — exatamente a matéria-prima do perfil.</li>
+          <li><strong>O visual lousa/caderno do perfil está no estilo certo</strong> (passo a passo faceless = 11,83× na Blossom), mas o gargalo provável é a abertura: sem premissa legível sem som nos 2 primeiros segundos, o formato certo não deslancha.</li>
+          <li><strong>CTA de palavra-chave gera comentário desproporcional ao alcance:</strong> um carrossel do Estratégia com 210 curtidas gerou 76 comentários com o CTA “DOZERO”. Comentário e salvamento se pedem explicitamente; curtida, não.</li>
+          <li><strong>Janeiro é o mês do calendário:</strong> resultado do ENEM em 18/01/2027, 1ªs chamadas de Unicamp (25/01) e FUVEST (26/01), resultado da UERJ (14/01) e prazos de inscrição abertos (CONFEF até 11/01, DPE-RN até 13/01, CRC-PE até 19/01). O plano de 14 dias prepara o perfil para essa onda.</li>
+        </ol>
+      </section>
+
+      <!-- ============ TOP 20 ============ -->
+      <section id="top20">
+        <div class="sec-head"><span class="sec-num">1</span><h2>Top 20 — amostra documentada de posts da janela</h2></div>
+        <p class="sec-sub">Ordenada pela maior métrica pública disponível em cada fonte, de forma transparente — <strong>não é ranking oficial</strong>. “Views” só aparece onde a fonte publica (TikTok via Handler). Duração, gancho e estrutura só constam onde a fonte os descreve; fora isso, “não disponível” — os vídeos não foram assistidos quadro a quadro nesta pesquisa.</p>
+
+        <div class="tbl-wrap">
+          <table class="top20">
+            <thead>
+              <tr>
+                <th>#</th><th>Post / autor</th><th>Views</th><th>Curtidas</th><th>Coment.</th><th>Salv. / Compart.</th><th>Duração</th><th>Gancho, estrutura e por que funcionou</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="#"><span class="rank">1</span></td>
+                <td data-label="Post / autor"><span class="autor">Turbolearn AI</span> — TikTok educação (global, não BR) <span class="data">· 06/12/2026</span><br /><a href="https://gethandler.ai/outliers/turbolearn-ai-tiktok-talking-head-cad22f/">Ver post (Handler)</a></td>
+                <td data-label="Views" class="num">877 mil</td>
+                <td data-label="Curtidas" class="num">65 mil</td>
+                <td data-label="Comentários" class="num">888</td>
+                <td data-label="Salv. / Compart." class="num">3,9 mil / 35 mil</td>
+                <td data-label="Duração" class="num nd">não disponível</td>
+                <td data-label="Gancho e análise">Gancho “anti-conselho” em tom deadpan sobre escolher respostas de prova, depois pitch de estudo; talking head. Compartilhamento altíssimo (35 mil) — humor + utilidade de prova; outlier de 447× a mediana da conta.</td>
+              </tr>
+              <tr>
+                <td data-label="#"><span class="rank">2</span></td>
+                <td data-label="Post / autor"><span class="autor">Phrasly.AI</span> — TikTok educação (global), @sav <span class="data">· 20/11/2026</span><br /><a href="https://gethandler.ai/outliers/phrasly-ai-tiktok-talking-head-04b3d0/">Ver post (Handler)</a></td>
+                <td data-label="Views" class="num">512 mil</td>
+                <td data-label="Curtidas" class="num">6,1 mil</td>
+                <td data-label="Comentários" class="num">208</td>
+                <td data-label="Salv. / Compart." class="num">1,6 mil / 16 mil</td>
+                <td data-label="Duração" class="num nd">não disponível</td>
+                <td data-label="Gancho e análise">Hook de lista numerada (“sites para matar o tédio”), item-piadas e demonstração. Lista + curiosidade; 16 mil compartilhamentos.</td>
+              </tr>
+              <tr>
+                <td data-label="#"><span class="rank">3</span></td>
+                <td data-label="Post / autor"><span class="autor">AI Study Tools</span> — TikTok, @studytipswithj <span class="data">· 23/11/2026</span><br /><a href="https://gethandler.ai/outliers/ai-study-tools-tiktok-talking-head-bd8d5c/">Ver post (Handler)</a></td>
+                <td data-label="Views" class="num">322 mil</td>
+                <td data-label="Curtidas" class="num">14 mil</td>
+                <td data-label="Comentários" class="num">133</td>
+                <td data-label="Salv. / Compart." class="num">2,7 mil / 5 mil</td>
+                <td data-label="Duração" class="num nd">não disponível</td>
+                <td data-label="Gancho e análise">Começa recitando uma definição seca de biologia e quebra: pede a explicação “como fofoca dramática” e corta para quadro branco interativo. Contraste tédio × drama — o formato “explique como fofoca” é replicável em lousa faceless.</td>
+              </tr>
+              <tr>
+                <td data-label="#"><span class="rank">4</span></td>
+                <td data-label="Post / autor"><span class="autor">AI Language Learning</span> — TikTok, @englishgurukat <span class="data">· 30/11/2026</span><br /><a href="https://gethandler.ai/outliers/ai-language-learning-tiktok-talking-head-dc7821/">Ver post (Handler)</a></td>
+                <td data-label="Views" class="num">92 mil</td>
+                <td data-label="Curtidas" class="num">10 mil</td>
+                <td data-label="Comentários" class="num">86</td>
+                <td data-label="Salv. / Compart." class="num">696 / 328</td>
+                <td data-label="Duração" class="num">±28 s</td>
+                <td data-label="Gancho e análise">Talking head único, app de inglês em quadro. Tema inglês + promessa direta; outlier de 18× da conta.</td>
+              </tr>
+              <tr>
+                <td data-label="#"><span class="rank">5</span></td>
+                <td data-label="Post / autor"><span class="autor">Retain (AI Study Tools)</span> — TikTok, @studywithsheryl <span class="data">· 05/12/2026</span><br /><a href="https://gethandler.ai/outliers/retain-tiktok-talking-head/">Ver post (Handler)</a></td>
+                <td data-label="Views" class="num">53 mil</td>
+                <td data-label="Curtidas" class="num">3,3 mil</td>
+                <td data-label="Comentários" class="num">114</td>
+                <td data-label="Salv. / Compart." class="num">2,2 mil / 376</td>
+                <td data-label="Duração" class="num">±39 s</td>
+                <td data-label="Gancho e análise">Abre com urgência (“vídeo será deletado”) + slime sensorial, depois tutorial. Salvamentos desproporcionais (2,2 mil em 53 mil views): utilidade percebida. <strong>Nota: esse tipo de urgência é falsa se o vídeo não for deletado — não replicar a tática.</strong></td>
+              </tr>
+              <tr>
+                <td data-label="#"><span class="rank">6</span></td>
+                <td data-label="Post / autor"><span class="autor">Inep (@inep_oficial)</span> — tema da redação da reaplicação/PPL do ENEM 2026 <span class="data">· 15/12/2026</span><br /><a href="https://www.instagram.com/p/Dg-fJI6F5HT/">Ver post (Instagram)</a></td>
+                <td data-label="Views" class="num nd">não disponível</td>
+                <td data-label="Curtidas" class="num">71 mil</td>
+                <td data-label="Comentários" class="num">920</td>
+                <td data-label="Salv. / Compart." class="num nd">não disponível</td>
+                <td data-label="Duração" class="num">imagem/carrossel</td>
+                <td data-label="Gancho e análise">Texto na imagem: ‘Tema da redação: “ADULTIZAÇÃO PRECOCE COMO EXPLORAÇÃO DA CRIANÇA E DO ADOLESCENTE NO BRASIL”’; mão com caneta, identidade Inep/MEC. Notícia oficial do dia + tema ligado a debate público atual (ECA Digital/“Lei Felca” citados nos comentários).</td>
+              </tr>
+              <tr>
+                <td data-label="#"><span class="rank">7</span></td>
+                <td data-label="Post / autor"><span class="autor">@bilinguando</span> — inglês, karaokê “Last Christmas” com pronúncia propositalmente ruim <span class="data">· 01/12/2026</span><br /><a href="https://www.instagram.com/reel/DgaFBmaBthO/">Ver post (Instagram)</a></td>
+                <td data-label="Views" class="num nd">não disponível</td>
+                <td data-label="Curtidas" class="num">42 mil</td>
+                <td data-label="Comentários" class="num">630</td>
+                <td data-label="Salv. / Compart." class="num nd">não disponível</td>
+                <td data-label="Duração" class="num nd">não disponível</td>
+                <td data-label="Gancho e análise">Texto na tela: “Rosto: 🇧🇷 Voz: 🇺🇸”; depois tablet com karaokê; CTA nos comentários: “Comenta GRUPO”. Humor autodepreciativo de pronúncia — comentários transcrevendo foneticamente a letra; perfil pequeno (8,7 mil seguidores) com 42 mil curtidas.</td>
+              </tr>
+              <tr>
+                <td data-label="#"><span class="rank">8</span></td>
+                <td data-label="Post / autor"><span class="autor">Metrópoles no TikTok</span> — professora corrigindo prova de criança (“Hilux”, “beringela”) <span class="data">· dez/2026</span><br /><a href="https://quenty.com.br/resumo/5-dezembro-2026/prova-de-crianca-com-hilux-m-de-4-pernas-e-beringela-escrita-pela-professora-vira-debate-de-gabarito">Ver resumo (Quenty)</a></td>
+                <td data-label="Views" class="num nd">não disponível</td>
+                <td data-label="Curtidas" class="num">95 mil*</td>
+                <td data-label="Comentários" class="num">+2,5 mil*</td>
+                <td data-label="Salv. / Compart." class="num nd">não disponível</td>
+                <td data-label="Duração" class="num nd">não disponível</td>
+                <td data-label="Gancho e análise">Prova escolar em tela; o público corrige quem corrige. Erro de português de autoridade + humor. *Segundo a Quenty, citando o TikTok do Metrópoles. <strong>Origem/veracidade da prova não confirmada pela própria fonte</strong> — vale como fenômeno de formato, não como fato.</td>
+              </tr>
+              <tr>
+                <td data-label="#"><span class="rank">9</span></td>
+                <td data-label="Post / autor"><span class="autor">@pessoafernanda</span> — mesmo tema de redação do ENEM (reaplicação) <span class="data">· 15/12/2026</span><br /><a href="https://www.instagram.com/p/Dg-xFKpxq0Y/">Ver post (Instagram)</a></td>
+                <td data-label="Views" class="num nd">não disponível</td>
+                <td data-label="Curtidas" class="num">5,9 mil</td>
+                <td data-label="Comentários" class="num">37</td>
+                <td data-label="Salv. / Compart." class="num nd">não disponível</td>
+                <td data-label="Duração" class="num">imagem</td>
+                <td data-label="Gancho e análise">Mesmo texto oficial do tema, design com logos Inep/MEC. Republicação rápida de fato oficial por perfil de nicho (Português/Redação/concursos).</td>
+              </tr>
+              <tr>
+                <td data-label="#"><span class="rank">10</span></td>
+                <td data-label="Post / autor"><span class="autor">@ifg_oficial</span> — “EDITAL PUBLICADO! CONCURSO PÚBLICO — DOCENTES”, inscrições a partir de 17/12 <span class="data">· 03/12/2026</span><br /><a href="https://www.instagram.com/p/DgfWpplBtpy/">Ver post (Instagram)</a></td>
+                <td data-label="Views" class="num nd">não disponível</td>
+                <td data-label="Curtidas" class="num">5,8 mil</td>
+                <td data-label="Comentários" class="num">75</td>
+                <td data-label="Salv. / Compart." class="num nd">não disponível</td>
+                <td data-label="Duração" class="num">imagem</td>
+                <td data-label="Gancho e análise">Fundo verde, texto gigante “EDITAL PUBLICADO!”, foto do campus, logo da banca (Instituto AOCP). Resumo de edital de fonte oficial — o formato “edital publicado” gera busca e clique.</td>
+              </tr>
+              <tr>
+                <td data-label="#"><span class="rank">11</span></td>
+                <td data-label="Post / autor"><span class="autor">@educaprefsp (SME-SP)</span> — carrossel de 3 slides, processo seletivo de professores, inscrições 15–23/12/2026 <span class="data">· 11/12/2026</span><br /><a href="https://www.instagram.com/p/Dg0w1VrsHF1/">Ver post (Instagram)</a></td>
+                <td data-label="Views" class="num nd">não disponível</td>
+                <td data-label="Curtidas" class="num">5,4 mil</td>
+                <td data-label="Comentários" class="num">1,3 mil</td>
+                <td data-label="Salv. / Compart." class="num nd">não disponível</td>
+                <td data-label="Duração" class="num">carrossel 3 slides</td>
+                <td data-label="Gancho e análise">Slide 1 anuncia; slide 2 lista componentes (inclui Português, Matemática, Inglês); slide 3 traz prazos e site oficial. Comentário alto (1,3 mil) — em grande parte críticas a contratação temporária vs. concurso: engajamento por controvérsia, não por aprovação do formato.</td>
+              </tr>
+              <tr>
+                <td data-label="#"><span class="rank">12</span></td>
+                <td data-label="Post / autor"><span class="autor">@professorferretto</span> — carrossel de memes/reação ao ENEM 2026 (questão anulada) <span class="data">· 19/11/2026</span><br /><a href="https://www.instagram.com/p/Df7Yrl3Edus/">Ver post (Instagram)</a></td>
+                <td data-label="Views" class="num nd">não disponível</td>
+                <td data-label="Curtidas" class="num">5 mil</td>
+                <td data-label="Comentários" class="num">43</td>
+                <td data-label="Salv. / Compart." class="num nd">não disponível</td>
+                <td data-label="Duração" class="num">carrossel multimídia</td>
+                <td data-label="Gancho e análise">Slides com memes, prints de gabarito e relatos de notas baixas (“Fiz 7/90”). Humor pós-prova + identificação; transforma ansiedade em comunidade.</td>
+              </tr>
+              <tr>
+                <td data-label="#"><span class="rank">13</span></td>
+                <td data-label="Post / autor"><span class="autor">@concurseiracomtdah</span> — carrossel de 7 slides, concurso UFRGS professor, inscrições 02–16/12, salários até R$ 13.753,96 <span class="data">· 25/11/2026</span><br /><a href="https://www.instagram.com/p/DgKwb7RFjjy/">Ver post (Instagram)</a></td>
+                <td data-label="Views" class="num nd">não disponível</td>
+                <td data-label="Curtidas" class="num">1,1 mil</td>
+                <td data-label="Comentários" class="num">7</td>
+                <td data-label="Salv. / Compart." class="num nd">não disponível</td>
+                <td data-label="Duração" class="num">carrossel 7 slides</td>
+                <td data-label="Gancho e análise">Capa com foto do campus; slides 2–5: resumo, cargos/áreas, salários; slide final: cartão da criadora. Modelo completo e salvável de “resumo de edital em carrossel” (salvamentos: não disponível).</td>
+              </tr>
+              <tr>
+                <td data-label="#"><span class="rank">14</span></td>
+                <td data-label="Post / autor"><span class="autor">@ospedagogicos</span> — carrossel de 8 slides “6 EDITAIS ABERTOS EM DEZEMBRO!” <span class="data">· 01/12/2026</span><br /><a href="https://www.instagram.com/p/DgazBtUll66/">Ver post (Instagram)</a></td>
+                <td data-label="Views" class="num nd">não disponível</td>
+                <td data-label="Curtidas" class="num">410</td>
+                <td data-label="Comentários" class="num">21</td>
+                <td data-label="Salv. / Compart." class="num nd">não disponível</td>
+                <td data-label="Duração" class="num">carrossel 8 slides</td>
+                <td data-label="Gancho e análise">Um slide por edital (órgão, vagas, prazo, prova, salário); CTA final: ‘COMENTE “EU”’. Lista de editais = utilidade imediata para quem busca vaga na área de educação.</td>
+              </tr>
+              <tr>
+                <td data-label="#"><span class="rank">15</span></td>
+                <td data-label="Post / autor"><span class="autor">@descomplica</span> — “O Inep anulou uma questão de Matemática do Enem 2026!” <span class="data">· 18/11/2026</span><br /><a href="https://www.instagram.com/reel/Df5UwloJzGc/">Ver post (Instagram)</a></td>
+                <td data-label="Views" class="num nd">não disponível</td>
+                <td data-label="Curtidas" class="num">270</td>
+                <td data-label="Comentários" class="num">6</td>
+                <td data-label="Salv. / Compart." class="num nd">não disponível</td>
+                <td data-label="Duração" class="num nd">não disponível</td>
+                <td data-label="Gancho e análise">Professor em câmera explica a contradição média × mediana da questão da tabela de futebol; questão oficial em tela. “Erro que reprova/questão anulada” colado ao gabarito oficial do dia — tema quente, métrica pública modesta neste post específico.</td>
+              </tr>
+              <tr>
+                <td data-label="#"><span class="rank">16</span></td>
+                <td data-label="Post / autor"><span class="autor">@estrategiaconcursos</span> — carrossel de 4 slides, aulas grátis de Português e Exatas “do zero” (14–21/12) <span class="data">· 09/12/2026</span><br /><a href="https://www.instagram.com/p/Dgvfp7miCoh/">Ver post (Instagram)</a></td>
+                <td data-label="Views" class="num nd">não disponível</td>
+                <td data-label="Curtidas" class="num">210</td>
+                <td data-label="Comentários" class="num">76</td>
+                <td data-label="Salv. / Compart." class="num nd">não disponível</td>
+                <td data-label="Duração" class="num">carrossel 4 slides</td>
+                <td data-label="Gancho e análise">Slide 1: professores sobre fundo de lousa roxa; slide 2: caderno com gramática (“Fui à escola”) e regra de três; CTA: comentar “DOZERO”. O CTA de palavra-chave gerou 76 comentários com só 210 curtidas — o motor foi o CTA, não o alcance.</td>
+              </tr>
+              <tr>
+                <td data-label="#"><span class="rank">17</span></td>
+                <td data-label="Post / autor"><span class="autor">@eusoutiagorocha</span> — react a cantor brasileiro viral cantando em inglês, correção palavra a palavra <span class="data">· 01/12/2026</span><br /><a href="https://www.instagram.com/reel/DgaRCvyhdGl/">Ver post (Instagram)</a></td>
+                <td data-label="Views" class="num nd">não disponível</td>
+                <td data-label="Curtidas" class="num">240</td>
+                <td data-label="Comentários" class="num">14</td>
+                <td data-label="Salv. / Compart." class="num nd">não disponível</td>
+                <td data-label="Duração" class="num nd">não disponível</td>
+                <td data-label="Gancho e análise">Texto na tela afirma que o vídeo original passou de 3 milhões de views em 24 h (afirmação do post, não verificada independentemente); react + tradução de “cheetah”, “rod” etc. Formato react/tradução de viral — pega carona em momento já quente.</td>
+              </tr>
+              <tr>
+                <td data-label="#"><span class="rank">18</span></td>
+                <td data-label="Post / autor"><span class="autor">@institutoponte_</span> — “3 coisas que marcaram a prova de Matemática do ENEM 2026” <span class="data">· 23/11/2026</span><br /><a href="https://www.instagram.com/reel/DgFZpZmI_XD/">Ver post (Instagram)</a></td>
+                <td data-label="Views" class="num nd">não disponível</td>
+                <td data-label="Curtidas" class="num">83</td>
+                <td data-label="Comentários" class="num">12</td>
+                <td data-label="Salv. / Compart." class="num nd">não disponível</td>
+                <td data-label="Duração" class="num nd">não disponível</td>
+                <td data-label="Gancho e análise">Fala inicial transcrita no índice: “Hoje eu vou comentar três coisas que marcaram muito essa prova”; lista: tempo/enunciados longos, temas clássicos, questão do Abaporu (escala/proporção). Estrutura “top 3 da prova” pós-exame — replicável faceless com a questão em tela.</td>
+              </tr>
+              <tr>
+                <td data-label="#"><span class="rank">19</span></td>
+                <td data-label="Post / autor"><span class="autor">@fabiokamoto</span> — edital Prefeitura de Sousa/PB, 45 vagas professor, R$ 5.387,16, inscrições 18/12/2026–14/01/2027 <span class="data">· 14/12/2026</span><br /><a href="https://www.instagram.com/reel/Dg8WlzNNugh/">Ver post (Instagram)</a></td>
+                <td data-label="Views" class="num nd">não disponível</td>
+                <td data-label="Curtidas" class="num">63</td>
+                <td data-label="Comentários" class="num">6</td>
+                <td data-label="Salv. / Compart." class="num nd">não disponível</td>
+                <td data-label="Duração" class="num nd">não disponível</td>
+                <td data-label="Gancho e análise">Split-screen: prédio da prefeitura em cima, coletiva embaixo, tarja com vagas/salário/prazos. Resumo de edital em vídeo local — hiperlocalismo; a métrica baixa mostra que “edital” sozinho não viraliza sem gancho.</td>
+              </tr>
+              <tr>
+                <td data-label="#"><span class="rank">20</span></td>
+                <td data-label="Post / autor"><span class="autor">@redacaofaciloficial</span> — carrossel de 4 slides “TEMAS DO ENEM 2026” (regular + reaplicação) <span class="data">· 15/12/2026</span><br /><a href="https://www.instagram.com/p/Dg-qCBDpVs3/">Ver post (Instagram)</a></td>
+                <td data-label="Views" class="num nd">não disponível</td>
+                <td data-label="Curtidas" class="num">13</td>
+                <td data-label="Comentários" class="num nd">não disponível</td>
+                <td data-label="Salv. / Compart." class="num nd">não disponível</td>
+                <td data-label="Duração" class="num">carrossel 4 slides</td>
+                <td data-label="Gancho e análise">Slides com os dois temas oficiais e, no fim, oferta de turma 2027. Mesmo tema do post nº 6, sem a autoridade/distribuição do Inep: 13 curtidas vs. 71 mil — distribuição e timing pesam mais que o tema isolado.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Leituras honestas da tabela</h3>
+        <ul>
+          <li>No nicho BR, os maiores números públicos da janela são de <strong>notícia oficial do dia e humor</strong>, não de aula.</li>
+          <li>Aulas frias indexadas no período ficaram, em geral, entre dezenas e poucas centenas de curtidas públicas — isso <strong>não</strong> prova que performaram mal em views (views do Instagram não são públicos), apenas que não há métrica pública maior verificável.</li>
+          <li>Salvamentos: <strong>não disponível em 20 de 20 posts do Instagram</strong>; disponíveis apenas nos 5 do TikTok via Handler (educação global, não nicho BR).</li>
+        </ul>
+      </section>
+
+      <!-- ============ RANKINGS ============ -->
+      <section id="rankings">
+        <div class="sec-head"><span class="sec-num">2–3</span><h2>Rankings — estilos visuais e formatos</h2></div>
+        <p class="sec-sub">Não há mediana de views por estilo ou formato <strong>específica do nicho BR</strong> em fonte pública. Os rankings abaixo são qualitativos, sustentados pelos posts documentados na seção 1 e por dados gerais de educação/plataforma — a base de cada linha está indicada. Onde a coluna cita multiplicador, é a mediana da biblioteca citada, não do nicho.</p>
+
+        <h3>Estilos visuais</h3>
+        <div class="ranklist">
+          <div class="rankitem">
+            <div class="n">1</div>
+            <div><h3>Faceless com voz (voiceover) + texto-gancho gigante nos 2 primeiros segundos</h3>
+            <p>No Virlo (01/10–05/11/2026), em Educação o melhor estilo faceless foi o <strong>voiceover</strong>; vídeos educativos com text hook na abertura atingiram <strong>6,87×</strong> as views usuais da conta (1.057 vídeos), contra 4,35× do vídeo educativo típico (Blossom).</p></div>
+            <p class="evid">Base: geral educação · <a href="https://blossai.com/blog/education-text-overlay-benchmarks">Blossom</a> · <a href="https://virlo.ai/data/faceless-content">Virlo</a></p>
+          </div>
+          <div class="rankitem">
+            <div class="n">2</div>
+            <div><h3>Silencioso + texto na tela + som em alta (sem voz)</h3>
+            <p>Virlo: faceless sem voz = <strong>1,59×</strong> as views de TikToks similares, mediana de 29.951 views (741 vídeos). Blossom: overlay de texto + trending sound = <strong>20,27×</strong> (159 vídeos).</p></div>
+            <p class="evid">Base: geral · <a href="https://virlo.ai/data/faceless-content">Virlo</a> · <a href="https://blossai.com/blog/education-text-overlay-benchmarks">Blossom</a></p>
+          </div>
+          <div class="rankitem">
+            <div class="n">3</div>
+            <div><h3>Lousa/caderno com escrita aparecendo + narração (passo a passo)</h3>
+            <p>É o estilo das 18h30 do perfil — e está bem posicionado: na Blossom, faceless <strong>passo a passo</strong> = <strong>11,83×</strong> as views usuais (183 vídeos), contra 2,49× falando para a câmera; faceless no geral, 8,24× (363 vídeos) vs. 2,59× (242).</p></div>
+            <p class="evid">Base: geral educação · <a href="https://blossai.com/blog/faceless-educational-videos-vs-on-camera">Blossom</a></p>
+          </div>
+          <div class="rankitem">
+            <div class="n">4</div>
+            <div><h3>Split-screen / tela com a questão oficial + correção por cima</h3>
+            <p>É o visual dos posts nº 15 (questão do ENEM em tela) e nº 19 (split prefeitura/coletiva) da tabela, e de post indexado de Pablo Jamilk com a questão no topo e a legenda “Pega o vacilo da banca!” (09/09/2026, fora da janela — só como referência de formato).</p></div>
+            <p class="evid">Base: qualitativa de nicho · <a href="https://www.instagram.com/reel/DdEd0Ultf7I/">Post de referência</a></p>
+          </div>
+          <div class="rankitem">
+            <div class="n">5</div>
+            <div><h3>Slides animados / carrossel gráfico (fundo sólido + texto grande)</h3>
+            <p>Formato dos posts nº 6, 13, 14 e 20 da tabela. O desempenho de carrossel em salvamentos está detalhado na seção Carrosséis.</p></div>
+            <p class="evid">Base: qualitativa de nicho + dado geral</p>
+          </div>
+          <div class="rankitem">
+            <div class="n">6</div>
+            <div><h3>Quadro branco / tablet com demonstração interativa</h3>
+            <p>Aparece no outlier nº 3 da tabela (whiteboard interativo logo após o hook).</p></div>
+            <p class="evid">Base: geral educação · <a href="https://gethandler.ai/outliers/ai-study-tools-tiktok-talking-head-bd8d5c/">Handler</a></p>
+          </div>
+          <div class="rankitem">
+            <div class="n">7</div>
+            <div><h3>Talking head puro (rosto falando, sem questão nem texto forte)</h3>
+            <p>Virlo: talking to camera = <strong>0,75×</strong> no TikTok na janela out–nov/2026. <strong>Divergência:</strong> o Handler mostra talking head como 32% dos outliers de educação — rosto não “morreu”; o que os dados punem é rosto <strong>sem</strong> hook/demonstração. Para um perfil 100% faceless, a lição é importar o hook e a demonstração, não o rosto.</p></div>
+            <p class="evid">Base: geral, com divergência sinalizada · <a href="https://virlo.ai/data/faceless-content">Virlo</a></p>
+          </div>
+        </div>
+
+        <div class="honest">
+          <h3>Sobre o “fundo preto com detalhes dourados” dos carrosséis do perfil</h3>
+          <p>Nenhuma fonte consultada traz dado de desempenho desse design específico no nicho. Tratar como escolha estética sem evidência: desempenho = <strong>não disponível</strong>. O que tem evidência é a <em>estrutura</em> (capa com fato em texto gigante, 1 ideia por slide, CTA no fim) — ver seção Carrosséis.</p>
+        </div>
+
+        <div class="chart" role="img" aria-label="Gráfico de barras: multiplicadores de views em educação segundo a Blossom — passo a passo faceless 11,83×, faceless no geral 8,24×, texto-gancho na abertura 6,87×, vídeo educativo típico 4,35×, falando para a câmera 2,59×">
+          <h3>Multiplicadores de views em vídeos educativos (Blossom)</h3>
+          <p class="cap">Vezes as views usuais da própria conta · dados gerais de educação, últimos 180 dias até 11/12/2026 · <a href="https://blossai.com/blog/faceless-educational-videos-vs-on-camera">fonte</a></p>
+          <div class="bar-row"><span class="lbl">Passo a passo faceless</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="val">11,83×</span></div>
+          <div class="bar-row"><span class="lbl">Faceless (geral)</span><div class="bar-track"><div class="bar-fill" style="width:70%"></div></div><span class="val">8,24×</span></div>
+          <div class="bar-row"><span class="lbl">Texto-gancho na abertura</span><div class="bar-track"><div class="bar-fill" style="width:58%"></div></div><span class="val">6,87×</span></div>
+          <div class="bar-row"><span class="lbl">Vídeo educativo típico</span><div class="bar-track"><div class="bar-fill dim" style="width:37%"></div></div><span class="val">4,35×</span></div>
+          <div class="bar-row"><span class="lbl">Falando para a câmera</span><div class="bar-track"><div class="bar-fill dim" style="width:22%"></div></div><span class="val">2,59×</span></div>
+        </div>
+
+        <h3>Formatos</h3>
+        <p class="sec-sub">Alcance, salvamentos e compartilhamentos <strong>de nicho</strong> por formato: não disponível (não há estudo público com esse recorte). Ordem qualitativa sustentada pelos posts da seção 1 + dados gerais citados.</p>
+        <div class="ranklist">
+          <div class="rankitem">
+            <div class="n">1</div>
+            <div><h3>Questão comentada colada a fato do dia</h3>
+            <p>Gabarito, questão anulada, tema da redação. Posts nº 6, 9, 15 e 20 da tabela. O tema da redação gerou, segundo monitoramento citado pela imprensa, mais de 6 milhões de interações em 24 h nas redes em 08/11.</p></div>
+            <p class="evid"><a href="https://psychofinance.com/article/o-que-esta-viralizando-no-brasil-enem-sus-kit-de-emergencia-novela">Monitoramento citado</a></p>
+          </div>
+          <div class="rankitem">
+            <div class="n">2</div>
+            <div><h3>Pegadinha / erro da banca (“erro que reprova”)</h3>
+            <p>Gancho documentado “Pega o vacilo da banca!” (set/2026, fora da janela) e a questão anulada do ENEM (post nº 15).</p></div>
+            <p class="evid"><a href="https://www.instagram.com/reel/DdEd0Ultf7I/">Post de referência</a></p>
+          </div>
+          <div class="rankitem">
+            <div class="n">3</div>
+            <div><h3>Resumo de edital / lista de editais</h3>
+            <p>Posts nº 10, 13, 14 e 19 — utilidade alta; alcance público moderado/baixo fora de contas oficiais. Edital sozinho não viraliza: o post nº 19 (63 curtidas) é o contraexemplo.</p></div>
+          </div>
+          <div class="rankitem">
+            <div class="n">4</div>
+            <div><h3>Top N / “o que mais caiu” pós-prova</h3>
+            <p>Post nº 18 (“3 coisas que marcaram a prova”) — estrutura de lista ancorada na prova recém-realizada.</p></div>
+          </div>
+          <div class="rankitem">
+            <div class="n">5</div>
+            <div><h3>Meme / reação pós-prova</h3>
+            <p>Post nº 12 (5 mil curtidas) e Shorts de meme de concurseiro FGV de 05/12/2026 indexado (views: não disponível).</p></div>
+            <p class="evid"><a href="https://www.youtube.com/shorts/4Sec-H-1458">Shorts indexado</a></p>
+          </div>
+          <div class="rankitem">
+            <div class="n">6</div>
+            <div><h3>Desafio com resposta no comentário</h3>
+            <p>Padrão documentado nos CTAs da seção CTAs; comentários desproporcionais nos posts nº 7 e 16.</p></div>
+          </div>
+          <div class="rankitem">
+            <div class="n">7</div>
+            <div><h3>“Decore em 30s” / macete / mnemônico</h3>
+            <p>Formato frequente no nicho, mas <strong>sem post BR com métrica pública verificável na janela</strong> — desempenho: não disponível. Entra no plano como teste, não como certeza.</p></div>
+          </div>
+          <div class="rankitem">
+            <div class="n">8</div>
+            <div><h3>Rotina de estudo / motivação pura</h3>
+            <p><strong>Sem evidência de topo na janela</strong> nas fontes consultadas — não disponível.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FACELESS ============ -->
+      <section id="faceless">
+        <div class="sec-head"><span class="sec-num">4</span><h2>Faceless e UGC — o que funciona sem rosto</h2></div>
+        <p class="sec-sub">O perfil produz 100% sem rosto (voz sintética + motion + texto). A pergunta certa não é “faceless funciona?”, e sim “qual estilo de faceless funciona?” — porque as fontes divergem.</p>
+
+        <div class="honest">
+          <h3>A divergência que você precisa conhecer</h3>
+          <p><strong>Revid</strong> (176.367 TikToks com +1.000 curtidas, out/2025–out/2026): faceless com mediana de <strong>114 mil views</strong> e 17,4% acima de 1 milhão, contra 67 mil e 12,7% com uma pessoa em câmera — com a ressalva da própria fonte de que a amostra só contém vídeos já bem-sucedidos (viés de seleção). <a href="https://www.revid.ai/blog/faceless-video-for-small-creators">Fonte</a></p>
+          <p><strong>Virlo</strong>, na janela 01/10–05/11/2026 (a mais próxima do período pedido), mediu em <strong>Educação</strong> faceless 0,87× vs. rosto 1,06× (866 TikToks): no recorte recente, faceless genérico <strong>não</strong> venceu — venceu o <strong>estilo voiceover</strong> dentro do faceless. <a href="https://virlo.ai/data/faceless-content">Fonte</a></p>
+          <p>Conclusão segura: aposte no estilo (voiceover + texto-gancho + passo a passo), não na ausência de rosto por si só.</p>
+        </div>
+
+        <h3>O que diferencia quem engaja</h3>
+        <ul>
+          <li><strong>Premissa legível sem som nos 2 primeiros segundos</strong> — texto-gancho gigante na abertura (6,87× na Blossom, seção Rankings).</li>
+          <li><strong>Um elemento novo por etapa</strong> — a escrita aparecendo, a questão sendo riscada, o rótulo de cada passo. Blossom: faceless com texto rotulando cada passo = <strong>10,43×</strong> (106 vídeos). <a href="https://blossai.com/blog/faceless-educational-videos-vs-on-camera">Fonte</a></li>
+          <li><strong>Conteúdo salvável</strong> — lista, questão, resumo: ver os salvamentos do outlier nº 5 da tabela (2,2 mil saves em 53 mil views).</li>
+          <li><strong>Passo a passo visual &gt; explicação parada</strong> — 11,83× vs. 2,49× (Blossom).</li>
+        </ul>
+
+        <h3>UGC no nicho</h3>
+        <p>O caso documentado é o carrossel de memes do @professorferretto (post nº 12), que <strong>reposta UGC de candidatos</strong> — vídeos de comemoração, prints de nota, relatos (“Fiz 7/90”): UGC de <em>reação pós-prova</em>, não UGC de aula. É um formato de comunidade que um perfil faceless consegue operar sem aparecer: curadoria de reação da audiência em janelas de resultado e gabarito.</p>
+        <p>O contraexemplo também está documentado: a conta de redação @vaiestudamika postou 4–5 dicas/dia em nov/2026 com views de 0–251 por post — <strong>volume sem hook não gerou alcance</strong>. <a href="https://stringers.io/en/apps/ios_6806009425.html">Fonte</a></p>
+      </section>
+
+      <!-- ============ GANCHOS ============ -->
+      <section id="ganchos">
+        <div class="sec-head"><span class="sec-num">5</span><h2>Ganchos — 18 verificados + 12 adaptados para o perfil</h2></div>
+        <p class="sec-sub">Dos 30 ganchos pedidos, só <strong>18 foram encontrados verbatim ou transcritos pela fonte, com link</strong>. Completar 30 como “reais” exigiria inventar texto — o que as regras desta análise proíbem. Os outros 12 estão na segunda parte como <strong>adaptações propostas</strong> para o @editaldecifrado_, construídas sobre os padrões verificados e sobre fatos do calendário oficial — são texto novo, claramente marcados, não citações.</p>
+
+        <div class="hook-group">
+          <h3>Curiosidade <span class="tag">verificado</span></h3>
+          <div class="hook">
+            <blockquote>“O Inep anulou uma questão de Matemática do Enem 2026!”</blockquote>
+            <p class="src">@descomplica, 18/11/2026 · <a href="https://www.instagram.com/reel/Df5UwloJzGc/">instagram.com/reel/Df5UwloJzGc</a></p>
+          </div>
+          <div class="hook">
+            <blockquote>“Hoje eu vou comentar três coisas que marcaram muito essa prova”</blockquote>
+            <p class="src">@institutoponte_, 23/11/2026 (fala inicial transcrita no índice) · <a href="https://www.instagram.com/reel/DgFZpZmI_XD/">instagram.com/reel/DgFZpZmI_XD</a></p>
+          </div>
+          <div class="hook">
+            <blockquote>“Olha essa questão de Português para concurso público! Será que você acerta?”</blockquote>
+            <p class="src">@academiadeportugues no TikTok — 392 curtidas, 8 comentários no índice; data do post: não disponível · <a href="https://www.tiktok.com/@academiadeportugues/video/7605987904275451143?_d=secCgYIASAHKAESPgo8AfxWn2j7DlVQWvX7MmriA4qsFr0cQ5OE3VVnz%2BQ7miyD3mmczuqexfbS9jekIY7Ek8mdgBB2nGcZu1pEGgA%3D&_r=1&_svg=1&checksum=4cfe98aa88a6ecff268c4dc75211a02df11a070d44c1fe6bb3ef7b42453168f2&lang=pt-BR&preview_pb=0&reflow_page_type">ver no TikTok</a></p>
+          </div>
+        </div>
+
+        <div class="hook-group">
+          <h3>Erro comum / pegadinha <span class="tag">verificado</span></h3>
+          <div class="hook">
+            <blockquote>“Pega o vacilo da banca!”</blockquote>
+            <p class="src">Pablo Jamilk, 09/09/2026 — <strong>fora da janela</strong>, citado como referência de formato · <a href="https://www.instagram.com/reel/DdEd0Ultf7I/">instagram.com/reel/DdEd0Ultf7I</a></p>
+          </div>
+          <div class="hook">
+            <blockquote>“Americano não fala o T desse jeito 👀 Quando T + N aparecem juntos, o T quase some na pronúncia.”</blockquote>
+            <p class="src">Teacher Sophi, TikTok — 2.757 curtidas, 73 comentários no índice; data: não disponível · <a href="https://www.tiktok.com/@teacher_sophi/video/7612677562690522388?is_from_webapp=1&sender_device=pc">ver no TikTok</a></p>
+          </div>
+          <div class="hook">
+            <blockquote>“Consegue pronunciar todas essas palavras corretamente? 😵💫 Essas palavras parecem iguais… mas a pronúncia muda tudo!”</blockquote>
+            <p class="src">Eli Sato, TikTok — 385 curtidas, 8 comentários no índice; data: não disponível; link direto não reproduzido na pesquisa.</p>
+          </div>
+        </div>
+
+        <div class="hook-group">
+          <h3>Número / fato em texto gigante <span class="tag">verificado</span></h3>
+          <div class="hook">
+            <blockquote>‘Tema da redação: “ADULTIZAÇÃO PRECOCE COMO EXPLORAÇÃO DA CRIANÇA E DO ADOLESCENTE NO BRASIL”’</blockquote>
+            <p class="src">Texto de capa do post do Inep, 15/12/2026 — fato + aspas oficiais como gancho · <a href="https://www.instagram.com/p/Dg-fJI6F5HT/">instagram.com/p/Dg-fJI6F5HT</a></p>
+          </div>
+          <div class="hook">
+            <blockquote>“CONCURSOS PÚBLICOS — 6 EDITAIS ABERTOS EM DEZEMBRO!”</blockquote>
+            <p class="src">@ospedagogicos, 01/12/2026 · <a href="https://www.instagram.com/p/DgazBtUll66/">instagram.com/p/DgazBtUll66</a></p>
+          </div>
+          <div class="hook">
+            <blockquote>“EDITAL PUBLICADO! CONCURSO PÚBLICO — DOCENTES”</blockquote>
+            <p class="src">@ifg_oficial, 03/12/2026 · <a href="https://www.instagram.com/p/DgfWpplBtpy/">instagram.com/p/DgfWpplBtpy</a></p>
+          </div>
+        </div>
+
+        <div class="hook-group">
+          <h3>Desafio / comentário <span class="tag">verificado</span></h3>
+          <div class="hook">
+            <blockquote>“Você achou a prova difícil? Comenta aqui quantas questões você conseguiu acertar!”</blockquote>
+            <p class="src">Instituto Ponte (versão Facebook do post nº 18) · <a href="https://www.facebook.com/reel/1711573780575252/">facebook.com/reel/1711573780575252</a></p>
+          </div>
+          <div class="hook">
+            <blockquote>“Salva pra treinar depois. E comenta: qual dessas você quer aprender a pronunciar melhor?”</blockquote>
+            <p class="src">Eli Sato, TikTok — 1.531 curtidas, 23 comentários no índice; data: não disponível; link direto não reproduzido na pesquisa.</p>
+          </div>
+          <div class="hook">
+            <blockquote>“Comenta GRUPO para entrar na melhor comunidade”</blockquote>
+            <p class="src">CTA nos comentários do post nº 7 (@bilinguando) · <a href="https://www.instagram.com/reel/DgaFBmaBthO/">instagram.com/reel/DgaFBmaBthO</a></p>
+          </div>
+          <div class="hook">
+            <blockquote>Comentar “DOZERO” para participar das aulas</blockquote>
+            <p class="src">Post nº 16 (@estrategiaconcursos) — 76 comentários com 210 curtidas · <a href="https://www.instagram.com/p/Dgvfp7miCoh/">instagram.com/p/Dgvfp7miCoh</a></p>
+          </div>
+          <div class="hook">
+            <blockquote>‘COMENTE “EU” e siga estudando’</blockquote>
+            <p class="src">Slide final do post nº 14 (@ospedagogicos) · <a href="https://www.instagram.com/p/DgazBtUll66/">instagram.com/p/DgazBtUll66</a></p>
+          </div>
+        </div>
+
+        <div class="hook-group">
+          <h3>Urgência real (fato, não promessa) <span class="tag">verificado</span></h3>
+          <div class="hook">
+            <blockquote>“Inscrições: 15/12 a 23/12”</blockquote>
+            <p class="src">Prazo real como gancho — post nº 11 (@educaprefsp) · <a href="https://www.instagram.com/p/Dg0w1VrsHF1/">instagram.com/p/Dg0w1VrsHF1</a></p>
+          </div>
+          <div class="hook">
+            <blockquote>“Início das inscrições: 17/12”</blockquote>
+            <p class="src">Post nº 10 (@ifg_oficial) · <a href="https://www.instagram.com/p/DgfWpplBtpy/">instagram.com/p/DgfWpplBtpy</a></p>
+          </div>
+          <div class="hook">
+            <blockquote>Estrutura “explique como fofoca”: definição seca → pedido de explicação dramática → quadro</blockquote>
+            <p class="src">Hook estrutural descrito pela fonte (não é transcrição) — outlier nº 3 · <a href="https://gethandler.ai/outliers/ai-study-tools-tiktok-talking-head-bd8d5c/">Handler</a></p>
+          </div>
+          <div class="hook">
+            <blockquote>Contraexemplo: “este vídeo será deletado”</blockquote>
+            <p class="src">Urgência <strong>falsa</strong> documentada no outlier nº 5 — citado para <strong>não</strong> replicar · <a href="https://gethandler.ai/outliers/retain-tiktok-talking-head/">Handler</a></p>
+          </div>
+        </div>
+
+        <h3 style="margin-top:2.2rem">12 adaptações propostas para o @editaldecifrado_ <span class="tag est">texto novo — não é citação</span></h3>
+        <p class="sec-sub">Construídas sobre os padrões verificados acima e sobre fatos do calendário oficial da seção Calendário. São sugestões de redação para os formatos do perfil — nenhuma métrica é prometida.</p>
+        <div class="adapt-grid">
+          <div class="adapt"><p>“O Inep ANULOU essa questão — e o erro dela reprova em qualquer prova”</p><p class="uso">Curiosidade + erro · questão comentada 12h30/18h30, split-screen com a questão oficial</p></div>
+          <div class="adapt"><p>“Pega o vacilo da banca: a alternativa certa se entrega numa palavra”</p><p class="uso">Erro comum · pegadinha da banca em vídeo-lousa</p></div>
+          <div class="adapt"><p>“ACHIEVE não se lê ‘a-tchí-ve’. Salva e treina em voz alta”</p><p class="uso">Erro comum + salvamento · aula do verbo das 9h</p></div>
+          <div class="adapt"><p>“Ship × sheep: uma vogal muda o navio pra ovelha”</p><p class="uso">Curiosidade · pronúncia 12h30 (pares mínimos, formato nº 1 do inglês)</p></div>
+          <div class="adapt"><p>“EDITAL ABERTO HOJE: 28 vagas, inscrições até 04/02”</p><p class="uso">Número + urgência real · IF Sudeste MG, inscrições de 21/12 a 04/02/2027 (seção Calendário)</p></div>
+          <div class="adapt"><p>“R$ 32.379,22 de salário inicial. Inscrições só até 13/01”</p><p class="uso">Número + urgência real · DPE-RN (Cebraspe), prazo oficial</p></div>
+          <div class="adapt"><p>“3 coisas que marcaram a prova — a 2ª decide sua nota”</p><p class="uso">Número · top 3 pós-prova, questão em tela</p></div>
+          <div class="adapt"><p>“Será que você acerta? Comenta a alternativa antes de eu corrigir”</p><p class="uso">Desafio · questão comentada com pausa para o comentário</p></div>
+          <div class="adapt"><p>“Comenta DECIFREI se você quer a parte 2 dessa questão amanhã”</p><p class="uso">Desafio/palavra-chave · espelha o padrão “DOZERO”/“GRUPO” verificado</p></div>
+          <div class="adapt"><p>“O ENEM 2027 ainda não tem edital. Quem monta a base agora, estuda o edital depois”</p><p class="uso">Urgência real sem promessa · fato confirmado: sem edital até 13/12/2026</p></div>
+          <div class="adapt"><p>“Resultado do ENEM: 18 de janeiro. O que fazer ANTES dele sair”</p><p class="uso">Urgência real · contagem para a data oficial do Inep</p></div>
+          <div class="adapt"><p>“Explicando porcentagem como fofoca: a regra de três traiu todo mundo”</p><p class="uso">Curiosidade · estrutura “explique como fofoca” adaptada à lousa faceless</p></div>
+        </div>
+      </section>
+
+      <!-- ============ DURAÇÃO ============ -->
+      <section id="duracao">
+        <div class="sec-head"><span class="sec-num">6</span><h2>Duração e ritmo ideais</h2></div>
+        <p class="sec-sub">Tudo abaixo é <strong>dado geral de plataforma</strong> — não existe estudo público com esse recorte para o nicho. E os estudos <strong>divergem</strong> conforme a métrica (views, alcance ou engajamento): a divergência é real e está mostrada, não escondida.</p>
+
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>Plataforma</th><th>Estudo</th><th>Amostra</th><th>O que os dados mostram</th></tr></thead>
+            <tbody>
+              <tr>
+                <td data-label="Plataforma"><strong>TikTok</strong></td>
+                <td data-label="Estudo">Yap &amp; Done (publicado 18/11/2026)</td>
+                <td data-label="Amostra" class="num">563.198 vídeos (jan/2025–out/2026)</td>
+                <td data-label="Resultado">1,5–3 min = +9% views; <strong>&gt;3 min = +32% views e +51% salvamentos/view</strong> vs. a média do próprio criador; &lt;15 s = −38% salvamentos/view.</td>
+              </tr>
+              <tr>
+                <td data-label="Plataforma"><strong>TikTok</strong></td>
+                <td data-label="Estudo">Socialinsider</td>
+                <td data-label="Amostra" class="num">8.007.795 TikToks de marcas (jan–jun/2026)</td>
+                <td data-label="Resultado">Mediana de views maior na faixa <strong>2–3 min</strong>; taxa de engajamento maior em <strong>15–30 s (6,00%)</strong>.</td>
+              </tr>
+              <tr>
+                <td data-label="Plataforma"><strong>Instagram Reels</strong></td>
+                <td data-label="Estudo">Yap &amp; Done</td>
+                <td data-label="Amostra" class="num">563.198 vídeos</td>
+                <td data-label="Resultado">&lt;15 s = +19% views; 30–45 s = −11% views.</td>
+              </tr>
+              <tr>
+                <td data-label="Plataforma"><strong>Instagram Reels</strong></td>
+                <td data-label="Estudo">Buffer (estudo de nov/2026)</td>
+                <td data-label="Amostra" class="num">2.730.166 Reels</td>
+                <td data-label="Resultado"><strong>90–179 s = +7,4% de alcance</strong> (melhor faixa); 30–59 s = +2,7%; &gt;180 s = −49,3% (Reels &gt;3 min não são recomendados a não seguidores).</td>
+              </tr>
+              <tr>
+                <td data-label="Plataforma"><strong>Instagram Reels</strong></td>
+                <td data-label="Estudo">Socialinsider</td>
+                <td data-label="Amostra" class="num">9,77 milhões de Reels de marcas</td>
+                <td data-label="Resultado">45–60 s com maior engajamento (0,35%).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small">Fontes: <a href="https://www.yapanddone.com/studies/video-length">Yap &amp; Done — estudo de duração</a> · <a href="https://algomuse.io/blog/how-long-should-a-tiktok-or-reel-be">AlgoMuse (Socialinsider/Buffer)</a></p>
+
+        <h3>Tempo até a primeira informação útil e ritmo de cortes</h3>
+        <p><strong>Não há estudo público recente</strong> com número de cortes por segundo ou “segundo exato da primeira informação” para este nicho — qualquer número mais preciso seria estimativa sem fonte: <span class="nd">não disponível</span>. O verificável é: (i) texto-gancho nos primeiros segundos = desempenho muito acima do típico em educação (Blossom, seção Rankings); (ii) a recomendação prática derivada disso é <strong>premissa completa na tela antes de qualquer vinheta ou introdução</strong>.</p>
+
+        <div class="honest">
+          <h3>Tradução prudente para os formatos do perfil <span class="tag est">inferência</span></h3>
+          <p>Isto é <strong>inferência a partir dos dados gerais acima</strong>, não medição do nicho: questão comentada e aula-lousa tendem ao polo “valor/salvamento” (TikTok 60–180 s; Reels 45–90 s, testando até 179 s); pronúncia e macete tendem ao polo “engajamento rápido” (15–45 s). As durações do plano de 14 dias seguem essa lógica — e devem ser validadas no painel do próprio perfil.</p>
+        </div>
+      </section>
+
+      <!-- ============ CTAs ============ -->
+      <section id="ctas">
+        <div class="sec-head"><span class="sec-num">7</span><h2>CTAs que mais geram comentário, salvamento e seguidor</h2></div>
+
+        <div class="stats">
+          <div class="stat"><div class="big">+203<span>%</span></div><p>de <strong>comentários</strong> ao pedir comentário no post.</p></div>
+          <div class="stat"><div class="big">+92<span>%</span></div><p>de <strong>salvamentos</strong> ao pedir salvamento no post.</p></div>
+          <div class="stat"><div class="big">−4,9<span>%</span></div><p>de <strong>curtidas</strong> ao pedir curtida — pedir like atrapalha.</p></div>
+          <div class="stat"><div class="big">76<span>/210</span></div><p>comentários gerados pelo CTA “DOZERO” num carrossel com só 210 curtidas (@estrategiaconcursos).</p></div>
+        </div>
+        <p class="small">Percentuais: Metricool, Estudo Instagram 2026 (24,3 milhões de posts — dado geral). <a href="https://metricool.com/pt/engajamento-instagram/">Fonte</a></p>
+
+        <h3>Exemplos reais de nicho</h3>
+        <ul>
+          <li><strong>Palavra-chave nos comentários:</strong> “DOZERO” (76 comentários/210 curtidas — <a href="https://www.instagram.com/p/Dgvfp7miCoh/">post nº 16</a>), “GRUPO” (<a href="https://www.instagram.com/reel/DgaFBmaBthO/">post nº 7</a>), “EU” (<a href="https://www.instagram.com/p/DgazBtUll66/">post nº 14</a>).</li>
+          <li><strong>Pergunta de desempenho pós-prova:</strong> “Comenta aqui quantas questões você conseguiu acertar!” — <a href="https://www.facebook.com/reel/1711573780575252/">Instituto Ponte</a>.</li>
+          <li><strong>Salvamento ligado a treino futuro:</strong> “Salva pra treinar depois” / “Salva esse vídeo” (Eli Sato; Teacher Sophi — seção Ganchos).</li>
+          <li><strong>Seguir para série diária:</strong> fechamento documentado de Eli Sato (“segue o perfil que eu tenho um plano pra você”) — distinto do CTA de venda (“clique no link do meu curso na BIO”, de @academiadeportugues).</li>
+        </ul>
+        <p><strong>Limite que se mantém:</strong> nenhum CTA acima promete aprovação — e nenhum do perfil deve prometer. CTA de <em>ação</em> (comentar a alternativa, salvar para revisar, seguir a série), nunca de <em>resultado</em>.</p>
+      </section>
+
+      <!-- ============ CARROSSÉIS ============ -->
+      <section id="carrosseis">
+        <div class="sec-head"><span class="sec-num">8</span><h2>Carrosséis — o formato de salvamento</h2></div>
+        <p class="sec-sub">Salvamentos por carrossel <strong>de nicho</strong>: não disponível (o Instagram não expõe salvamentos de terceiros). O que é verificável está abaixo.</p>
+
+        <div class="stats">
+          <div class="stat"><div class="big">9<span>×</span></div><p>mais salvamentos que imagem única, e &gt;2× o alcance (Metricool, dado geral).</p></div>
+          <div class="stat"><div class="big">3,08<span>%</span></div><p>de engajamento médio do carrossel, vs. 1,99% da imagem única (Metricool).</p></div>
+          <div class="stat"><div class="big">3–8</div><p>slides nos carrosséis de nicho documentados na janela: 3 (SME-SP), 4 (Estratégia; Redação Fácil), 7 (UFRGS), 8 (Os Pedagógicos).</p></div>
+        </div>
+        <p class="small">O Instagram reexibe o carrossel a quem não interagiu na primeira vez; carrosséis geram 4,7× mais views e 5,8× mais interações no Instagram que no TikTok. <a href="https://metricool.com/press-release-instagram-study-2026/">Metricool — press release do estudo</a> · <a href="https://metricool.com/pt/engajamento-instagram/">página do estudo</a></p>
+
+        <h3>Características dos carrosséis de nicho documentados</h3>
+        <ul>
+          <li><strong>Capa = fato/promessa em texto gigante:</strong> “EDITAL PUBLICADO!”, “6 EDITAIS ABERTOS EM DEZEMBRO!”, tema oficial entre aspas.</li>
+          <li><strong>1 edital / 1 ideia por slide</strong>, com prazo e salário visíveis.</li>
+          <li><strong>Último slide = CTA</strong> (palavra-chave) ou cartão do criador.</li>
+          <li>Exemplos: <a href="https://www.instagram.com/p/DgKwb7RFjjy/">UFRGS, 7 slides</a> · <a href="https://www.instagram.com/p/DgazBtUll66/">6 editais, 8 slides</a> · <a href="https://www.instagram.com/p/Dg0w1VrsHF1/">SME-SP, 3 slides</a></li>
+        </ul>
+        <p>Sobre o design <strong>preto com dourado</strong> do perfil: nenhum exemplo com métrica pública foi encontrado nas fontes consultadas — desempenho <span class="nd">não disponível</span>; não há base para afirmar que esse design salva mais (ou menos). A estrutura acima é o que tem evidência.</p>
+      </section>
+
+      <!-- ============ CALENDÁRIO ============ -->
+      <section id="calendario">
+        <div class="sec-head"><span class="sec-num">9</span><h2>Calendário — ENEM, vestibulares e editais (fontes oficiais)</h2></div>
+        <p class="sec-sub">Só entram datas com edital publicado ou previsão oficial, com fonte. Volume de buscas por concurso (Google Trends etc.): <span class="nd">não disponível</span> nas fontes consultadas — nenhum ranking de buscas é afirmado aqui.</p>
+
+        <h3>ENEM e vestibulares</h3>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>Evento</th><th>Data confirmada</th><th>Fonte</th></tr></thead>
+            <tbody>
+              <tr>
+                <td data-label="Evento">ENEM 2026 — reaplicação e ENEM PPL (tema da redação: “Adultização precoce como exploração da criança e do adolescente no Brasil”; a aplicação regular teve tema ligado ao SUS)</td>
+                <td data-label="Data" class="num">15 e 16/12/2026</td>
+                <td data-label="Fonte"><a href="https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/enem-2026-adultizacao-precoce-e-tema-da-redacao-da-reaplicacao">MEC/gov.br (oficial)</a></td>
+              </tr>
+              <tr>
+                <td data-label="Evento"><strong>ENEM 2026 — resultado individual</strong></td>
+                <td data-label="Data" class="num"><strong>18/01/2027</strong></td>
+                <td data-label="Fonte">Inep, anunciado em 15/11/2026 (repercutido de forma concordante por múltiplas fontes)</td>
+              </tr>
+              <tr>
+                <td data-label="Evento">ENEM 2027</td>
+                <td data-label="Data" class="num"><strong>Sem edital e sem datas até 13/12/2026</strong></td>
+                <td data-label="Fonte"><a href="https://www.concurso.app/blog/enem-2027-edital-e-calendario-oficial-ainda-nao-foram-divulg-mxeh9zz3">Registro da ausência de edital</a> — qualquer data circulando é estimativa de portal, não do Inep</td>
+              </tr>
+              <tr>
+                <td data-label="Evento">FUVEST 2027 (USP) — 2ª fase já realizada em 06–07/12/2026; específicas 08–11/12/2026; ENEM-USP com inscrições de 08/12/2026 a 08/01/2027</td>
+                <td data-label="Data" class="num">1ª chamada: <strong>26/01/2027</strong></td>
+                <td data-label="Fonte"><a href="https://www.fuvest.br/vestibular-da-usp/">FUVEST (oficial)</a></td>
+              </tr>
+              <tr>
+                <td data-label="Evento">Unicamp 2027 — 1ª fase 18/10/2026; 2ª fase 29–30/11/2026; habilidades específicas 02–04/12/2026</td>
+                <td data-label="Data" class="num">1ª chamada: <strong>25/01/2027</strong>; matrícula on-line 26–27/01; 2ª chamada 01/02/2027</td>
+                <td data-label="Fonte"><a href="https://www.comvest.unicamp.br/ingresso-2027/vestibular-2027/">Comvest (oficial)</a></td>
+              </tr>
+              <tr>
+                <td data-label="Evento">UERJ 2027 — Exame Discursivo 29/11/2026; listagem de notas 18/12/2026</td>
+                <td data-label="Data" class="num">Resultado: <strong>14/01/2027</strong></td>
+                <td data-label="Fonte">Datas atribuídas ao edital UERJ/DEPSEA, repercutidas <a href="https://vestibulares.estrategia.com/portal/enem-e-vestibulares/vestibulares/vestibular-uerj/">aqui</a> — a página oficial da UERJ não foi aberta nesta pesquisa: <strong>conferir no site do vestibular antes de publicar</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Concursos com edital publicado (dez/2026)</h3>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>Concurso</th><th>Banca / vagas</th><th>Inscrições</th><th>Fonte</th></tr></thead>
+            <tbody>
+              <tr>
+                <td data-label="Concurso">CONFEF</td>
+                <td data-label="Banca / vagas">Quadrix · 32 imediatas + 968 CR (1.000 no total)</td>
+                <td data-label="Inscrições" class="num">02/12/2026–11/01/2027</td>
+                <td data-label="Fonte"><a href="https://quadrix.org.br/">Banca (oficial)</a></td>
+              </tr>
+              <tr>
+                <td data-label="Concurso">CRC-PE</td>
+                <td data-label="Banca / vagas">Quadrix · 4 imediatas + 356 CR (360)</td>
+                <td data-label="Inscrições" class="num">08/12/2026–19/01/2027</td>
+                <td data-label="Fonte"><a href="https://quadrix.org.br/">Banca (oficial)</a></td>
+              </tr>
+              <tr>
+                <td data-label="Concurso">DPE-RN — Defensor Público Substituto</td>
+                <td data-label="Banca / vagas">Cebraspe · 10 + CR · R$ 32.379,22 · prova objetiva 04/04/2027</td>
+                <td data-label="Inscrições" class="num">15/12/2026–13/01/2027</td>
+                <td data-label="Fonte">Edital no DOU/Diário Oficial de 02/12/2026, repercutido: <a href="https://folha.qconcursos.com/n/concurso-dpe-rn-edital-defensor-2026">Folha QConcursos</a></td>
+              </tr>
+              <tr>
+                <td data-label="Concurso">Concurso Público Unificado do Maranhão (AGED, Detran-MA, Iprev-MA, Sema, Fase)</td>
+                <td data-label="Banca / vagas">FCC · 446 vagas · edital nº 02/2026 de 01/12/2026</td>
+                <td data-label="Inscrições" class="num">05/01–04/02/2027</td>
+                <td data-label="Fonte"><a href="https://blog.grancursosonline.com.br/concurso-publico-1-dezembro-2026/">Gran Cursos</a></td>
+              </tr>
+              <tr>
+                <td data-label="Concurso">IF Sudeste MG (carreira administrativa)</td>
+                <td data-label="Banca / vagas">Instituto ACCESS · 28 vagas · prova prevista 21/03/2027</td>
+                <td data-label="Inscrições" class="num">21/12/2026–04/02/2027</td>
+                <td data-label="Fonte"><a href="https://blog.grancursosonline.com.br/concurso-publico-9-dezembro-2026/">Gran Cursos</a></td>
+              </tr>
+              <tr>
+                <td data-label="Concurso">CPNU / CNU</td>
+                <td data-label="Banca / vagas"><strong>Sem nova edição em 2026 e sem edital de 3ª edição</strong>; fato atual: 6ª convocação da lista de espera do CPNU 1 em 03/12/2026 (1.388 convocados, Edital nº 100/2026, DOU)</td>
+                <td data-label="Inscrições" class="num">—</td>
+                <td data-label="Fonte"><a href="https://blog.grancursosonline.com.br/concurso-nacional-unificado/">Gran Cursos</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small">Contexto de volume (oferta, não busca): só em 09/12/2026 foram 16 editais e 1.240 vagas imediatas, segundo o Gran — <a href="https://blog.grancursosonline.com.br/concurso-publico-9-dezembro-2026/">fonte</a>. Há pauta de edital toda semana; o que falta é gancho, não edital.</p>
+      </section>
+
+      <!-- ============ INGLÊS ============ -->
+      <section id="ingles">
+        <div class="sec-head"><span class="sec-num">10</span><h2>Inglês para brasileiros — os 10 formatos</h2></div>
+        <p class="sec-sub">Ordem qualitativa. Base: posts BR documentados + bibliotecas globais de inglês/educação (Virlo “Clear English”, atualizado em 09/12/2026 — <a href="https://virlo.ai/agents/clear-english-jpctm6">fonte</a>; Handler, post nº 4 da tabela).</p>
+
+        <div class="ranklist">
+          <div class="rankitem"><div class="n">1</div><div><h3>Pronúncia que brasileiro erra</h3><p>Pares mínimos e sons que não existem em português — “ship × sheep”, TH, T+N que quase some. É o formato de Teacher Sophi e Eli Sato (ganchos verificados nº 5 e 6).</p></div></div>
+          <div class="rankitem"><div class="n">2</div><div><h3>React / tradução de viral em inglês</h3><p>Post nº 17 da tabela: react dissecando a letra palavra a palavra, pegando carona em momento já quente.</p></div></div>
+          <div class="rankitem"><div class="n">3</div><div><h3>Humor de pronúncia propositalmente ruim + karaokê</h3><p>Post nº 7 (@bilinguando, 42 mil curtidas) — o maior número público de inglês BR na janela, num perfil de 8,7 mil seguidores.</p></div></div>
+          <div class="rankitem"><div class="n">4</div><div><h3>Shadowing / “speak fast and clear”</h3><p>Ler junto e repetir — grupo em alta no Virlo Clear English (@glowupyourlanguage, @dailyenglish290).</p></div></div>
+          <div class="rankitem"><div class="n">5</div><div><h3>Série numerada de pronúncia</h3><p>Episódio por tema (question words etc.) — @english_doctor2, 02/12/2026, 48,6 mil (métrica do Virlo; a unidade não é explicitada na página além do ranking).</p></div></div>
+          <div class="rankitem"><div class="n">6</div><div><h3>1 verbo/palavra por dia com pronúncia escrita para brasileiros</h3><p>É o formato das 9h do perfil. Evidência BR análoga: o projeto “falar a data em inglês todo dia” (dia 349 em 15/12/2026) — <a href="https://medium.com/@themethodtoday/eu-sou-o-turista-e-o-policial-como-349-dias-falando-a-data-em-ingl%C3%AAs-me-ensinaram-que-flu%C3%AAncia-%C3%A9-9db8b82a411b">relato</a> (métricas de vídeo: não disponível). Compatível com série diária; <strong>desempenho viral desse formato específico: não disponível</strong>.</p></div></div>
+          <div class="rankitem"><div class="n">7</div><div><h3>Walk &amp; talk / clipe curto de podcast</h3><p>Virlo Clear English (@walk.and.talk.podcast).</p></div></div>
+          <div class="rankitem"><div class="n">8</div><div><h3>Conversação guiada curta e repetível para iniciantes</h3><p>@englishconversationfast, 21/11/2026, no Virlo.</p></div></div>
+          <div class="rankitem"><div class="n">9</div><div><h3>Questão comentada de inglês de prova (interpretação de texto)</h3><p><strong>É o formato central para casar com concursos/ENEM — mas sem post com métrica pública verificável na janela</strong> nas fontes consultadas: desempenho não disponível. É uma <strong>lacuna de oferta documentada</strong>, não prova de demanda — por isso entra no plano como aposta testável do slot 12h30, não como formato garantido.</p></div></div>
+          <div class="rankitem"><div class="n">10</div><div><h3>Lista salvável de vocabulário com “repete em voz alta”</h3><p>Lista PT→EN + CTA de salvamento/treino — o padrão do gancho verificado nº 11 (Eli Sato).</p></div></div>
+        </div>
+      </section>
+
+      <!-- ============ TRENDS ============ -->
+      <section id="trends">
+        <div class="sec-head"><span class="sec-num">11</span><h2>Áudios e trends em alta — e o encaixe no nicho</h2></div>
+
+        <h3>O que está em alta agora</h3>
+        <ul>
+          <li><strong>Radar de sons TikTok Brasil</strong> (amostra Endless, atualizada em 16/12/2026 às 12:49 UTC — explicitamente <strong>não</strong> é ranking oficial do TikTok): “BLUE WATER CANDY” (317,6 mil vídeos), “Bota” — Lyss xemeis (42 mil vídeos), sons originais de criadores BR entre os mais usados da semana. <a href="https://endless.app/pt/radar/tiktok/brazil/songs">Endless — radar BR</a></li>
+          <li><strong>Retrospectiva oficial TikTok 2026</strong> (publicada em 04/12/2026): música nº 1 no Brasil = “Peão Todo Tatuado” (Jeninho e Mariana Fagundes); depois “Morena” (Luan Santana) e “Hate That I Made You Love Me” (Ariana Grande); trend nº 1 = Morango Cravejado. <a href="https://www.voh.com.br/noticias/tiktok-divulga-retrospectiva-de-2026-no-brasil-e-no-mundo/">Fonte</a></li>
+          <li><strong>Trends de Reels da semana 08–14/12/2026</strong> (Chatfuel, atualizado em 15/12/2026): dominadas por Natal/fim de ano — “Underneath the Tree” (Kelly Clarkson), “Mambo No. 5” (Lou Bega) na trend “Copie o duende”, retrospectiva “bolo de conquistas de 2026”. <a href="https://chatfuel.com/pt/blog/instagram-reels-trends">Chatfuel</a></li>
+        </ul>
+
+        <div class="honest">
+          <h3>Encaixe no nicho <span class="tag est">inferência</span></h3>
+          <p>Nenhum áudio em alta da semana é “de estudo”. O uso documentado que funciona em educação é <strong>som em alta como cama para texto</strong> (Blossom: overlay + trending sound = 20,27×; Virlo: silencioso + texto = 1,59×), e a trend de <strong>retrospectiva/conquistas de 2026</strong> é a única da lista naturalmente adaptável a “minha retrospectiva de estudos” sem forçar tema natalino. Verifique a disponibilidade do áudio para conta comercial antes de usar (alerta das próprias fontes).</p>
+        </div>
+      </section>
+
+      <!-- ============ HORÁRIOS ============ -->
+      <section id="horarios">
+        <div class="sec-head"><span class="sec-num">12</span><h2>Melhores horários e quantidade de posts</h2></div>
+        <p class="sec-sub">Tudo abaixo é <strong>dado geral de plataforma</strong>. Horário e frequência específicos do nicho concursos/ENEM: <span class="nd">não disponível</span> — nenhum estudo consultado traz esse recorte.</p>
+
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>Plataforma</th><th>Estudo</th><th>Amostra</th><th>Melhor janela</th></tr></thead>
+            <tbody>
+              <tr><td data-label="Plataforma">TikTok</td><td data-label="Estudo">Sprout Social, mar/2026</td><td data-label="Amostra" class="num">~2 bilhões de interações, 307 mil perfis</td><td data-label="Janela">Ter–qui, 14h–18h (hora local); fim de semana pior</td></tr>
+              <tr><td data-label="Plataforma">TikTok</td><td data-label="Estudo">Buffer, set/2026</td><td data-label="Amostra" class="num">7,1 milhões de posts</td><td data-label="Janela">Domingo 9h (pico isolado); sábado = melhor dia; views sobem 18h–23h</td></tr>
+              <tr><td data-label="Plataforma">TikTok</td><td data-label="Estudo">Metricool, Estudo TikTok 2026</td><td data-label="Amostra" class="num">2,3 milhões de posts, 92 mil contas</td><td data-label="Janela">A partir das 16h, <strong>pico 20h</strong>; por dia: seg 19h, ter 16h, qua 17h, qui 17h, sex 16h, sáb 17h, dom 20h</td></tr>
+              <tr><td data-label="Plataforma">Instagram</td><td data-label="Estudo">Buffer, set/2026</td><td data-label="Amostra" class="num">9,6 milhões de posts, 200 mil+ contas</td><td data-label="Janela">Qui 9h; qua 12h e 18h; noite 18h–23h; qua = melhor dia; sex/sáb piores</td></tr>
+              <tr><td data-label="Plataforma">Instagram</td><td data-label="Estudo">Sprout Social, mar/2026</td><td data-label="Amostra" class="num">~2 bilhões de interações</td><td data-label="Janela">Seg 14h–16h; ter 13h–19h; qua 12h–21h; qui 12h–14h</td></tr>
+              <tr><td data-label="Plataforma">Instagram</td><td data-label="Estudo">Metricool 2026</td><td data-label="Amostra" class="num">24,3 milhões de posts</td><td data-label="Janela">Maior atividade 18h–21h, <strong>pico 20h</strong>; 70% das views nos 3 primeiros dias (Reels: 65% das views e 61% das interações em 3 dias)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small">Fontes: <a href="https://hotmart.com/pt-br/blog/melhor-horario-para-postar-no-tiktok">Hotmart (Sprout/Buffer TikTok)</a> · <a href="https://metricool.com/pt/melhor-horario-postar-tiktok/">Metricool TikTok</a> · <a href="https://blog.hotmart.com/pt-br/melhor-horario-para-postar-no-instagram/">Hotmart (Buffer/Sprout Instagram)</a> · <a href="https://metricool.com/pt/engajamento-instagram/">Metricool Instagram</a></p>
+
+        <h3>Síntese e o que isso diz da grade atual (9h · 12h30 · 18h30)</h3>
+        <ul>
+          <li><strong>Convergência geral:</strong> meio de semana + fim de tarde/começo de noite (≈18h–21h, pico 20h) é a interseção Metricool/Sprout/Buffer nas duas plataformas. O slot das <strong>18h30 já está dentro</strong> dessa janela.</li>
+          <li>Os estudos <strong>divergem</strong> sobre fim de semana no TikTok (Sprout: pior; Buffer: sábado é o melhor dia) — testar com os dados do próprio perfil (TikTok Studio/Insights), como recomendam as próprias fontes.</li>
+          <li>O slot das <strong>9h</strong> tem um apoio pontual (Buffer: qui 9h é pico no Instagram) e o das <strong>12h30</strong> fica perto da janela de qua 12h do Buffer e do início da faixa da Sprout (ter 13h) — mas nenhum estudo valida a grade inteira para este nicho. A grade se mantém por consistência de série; o ajuste fino é medir no painel.</li>
+          <li><strong>Quantidade de posts/dia:</strong> nenhum estudo consultado estabelece um ótimo diário para o nicho. A evidência anedótica documentada é negativa: 4–5 posts/dia sem hook renderam 0–251 views/post (seção Faceless). Frequência “ideal” = não disponível; o defensável é consistência testável (série diária fixa) medida no próprio painel — os 3 posts/dia atuais são sustentáveis como <em>consistência</em>, não como número mágico.</li>
+        </ul>
+      </section>
+
+      <!-- ============ PLANO 14 DIAS ============ -->
+      <section id="plano">
+        <div class="sec-head"><span class="sec-num">13</span><h2>Plano de 14 dias — 3 posts/dia na grade atual</h2></div>
+        <p class="sec-sub">De <strong>segunda, 21/12/2026, a domingo, 03/01/2027</strong> (America/Sao_Paulo). Grade fixa: <strong>9h</strong> aula do verbo (série), <strong>12h30</strong> pronúncia/questão rápida, <strong>18h30</strong> aula de concurso/ENEM ou carrossel. Temas ancorados nos fatos e prazos reais da seção Calendário; durações seguem a inferência da seção Duração (marcada como inferência lá). Ganchos citados como “adaptado nº X” são os da seção Ganchos. Nenhum post promete aprovação; prazos citados são os oficiais.</p>
+
+        <div class="day">
+          <div class="day-head"><span class="d">Dia 1 · Seg, 21/12/2026</span><span class="foco">Abrem as inscrições do IF Sudeste MG</span></div>
+          <div class="slot"><span class="hora">9h</span><div><h4>Verbo do dia: ACHIEVE — aula do verbo (série fixa)</h4><p><span class="gancho">Gancho: “ACHIEVE não se lê ‘a-tchí-ve’. Salva e treina em voz alta”</span> (adaptado nº 3) · pronúncia escrita para brasileiros + 2 frases de prova · 30–40 s · CTA: salvar para treinar.</p></div></div>
+          <div class="slot"><span class="hora">12h30</span><div><h4>Questão anulada de Matemática do ENEM 2026 (média × mediana) — questão comentada em split-screen com a questão oficial</h4><p><span class="gancho">Gancho: “O Inep ANULOU essa questão — e o erro dela reprova em qualquer prova”</span> (adaptado nº 1) · 45–60 s · CTA: comentar a alternativa antes da correção.</p></div></div>
+          <div class="slot"><span class="hora">18h30</span><div><h4>Resumo de edital: IF Sudeste MG (28 vagas, Instituto ACCESS, prova prevista 21/03/2027) — vídeo-lousa ou carrossel de 7 slides</h4><p><span class="gancho">Gancho: “EDITAL ABERTO HOJE: 28 vagas, inscrições até 04/02”</span> (adaptado nº 5) · 60–90 s (vídeo) · CTA: palavra-chave nos comentários.</p></div></div>
+        </div>
+
+        <div class="day">
+          <div class="day-head"><span class="d">Dia 2 · Ter, 22/12/2026</span><span class="foco">Pronúncia + pegadinha da banca</span></div>
+          <div class="slot"><span class="hora">9h</span><div><h4>Verbo do dia: IMPROVE — aula do verbo</h4><p><span class="gancho">Gancho: “IMPROVE aparece em toda prova de inglês — e quase ninguém pronuncia certo”</span> · 30–40 s · CTA: salvar para treinar.</p></div></div>
+          <div class="slot"><span class="hora">12h30</span><div><h4>Pronúncia: pares mínimos ship × sheep — formato nº 1 do inglês</h4><p><span class="gancho">Gancho: “Ship × sheep: uma vogal muda o navio pra ovelha”</span> (adaptado nº 4) · 20–30 s · CTA: comentar qual das duas você ouviu.</p></div></div>
+          <div class="slot"><span class="hora">18h30</span><div><h4>Pegadinha da banca: crase — questão comentada em vídeo-lousa, passo a passo rotulado</h4><p><span class="gancho">Gancho: “Pega o vacilo da banca: a alternativa certa se entrega numa palavra”</span> (adaptado nº 2) · 60–90 s · CTA: salvar para revisar.</p></div></div>
+        </div>
+
+        <div class="day">
+          <div class="day-head"><span class="d">Dia 3 · Qua, 23/12/2026</span><span class="foco">Quarta é o melhor dia geral no Instagram (Buffer) — dia do carrossel de editais</span></div>
+          <div class="slot"><span class="hora">9h</span><div><h4>Verbo do dia: INCREASE — aula do verbo</h4><p><span class="gancho">Gancho: “INCREASE × DECREASE: o par que a prova adora trocar”</span> · 30–40 s.</p></div></div>
+          <div class="slot"><span class="hora">12h30</span><div><h4>“Decore em 30s”: macete de porcentagem — <em>teste de formato</em> (desempenho de nicho não disponível; medir no painel)</h4><p><span class="gancho">Gancho: “Decore isso em 30 segundos e porcentagem vira questão ganha”</span> · 30 s · CTA: salvar.</p></div></div>
+          <div class="slot"><span class="hora">18h30</span><div><h4>Carrossel preto e dourado: “Editais com inscrição aberta agora” — CONFEF (até 11/01), DPE-RN (até 13/01), CRC-PE (até 19/01), 8 slides, 1 edital por slide com vagas e prazo</h4><p><span class="gancho">Capa: “3 EDITAIS ABERTOS — prazos em janeiro”</span> · último slide com CTA de palavra-chave “EDITAL” (padrão verificado “DOZERO”/“EU”).</p></div></div>
+        </div>
+
+        <div class="day">
+          <div class="day-head"><span class="d">Dia 4 · Qui, 24/12/2026</span><span class="foco">Véspera de Natal — conteúdo leve; qui 9h é pico pontual no Instagram (Buffer)</span></div>
+          <div class="slot"><span class="hora">9h</span><div><h4>Verbo do dia: AVOID — aula do verbo</h4><p><span class="gancho">Gancho: “AVOID não é ‘evitar’ do jeito que você pensa — ele pede -ing depois”</span> · 30–40 s.</p></div></div>
+          <div class="slot"><span class="hora">12h30</span><div><h4>Pronúncia com humor: karaokê de Natal com pronúncia “abrasileirada” e correção — formato do post nº 7 da tabela</h4><p><span class="gancho">Gancho: “Rosto: 🇧🇷 Voz: 🇺🇸 — versão pronúncia certa no final”</span> · 30–45 s · CTA: comentar a transcrição fonética (o comportamento que o post original gerou).</p></div></div>
+          <div class="slot"><span class="hora">18h30</span><div><h4>Retrospectiva de estudos 2026 — trend “bolo de conquistas” adaptada: texto na tela + som em alta, sem voz</h4><p><span class="gancho">Gancho: “Minha retrospectiva de estudos 2026 em 5 números”</span> · 20–30 s · verificar o áudio para conta comercial antes de usar.</p></div></div>
+        </div>
+
+        <div class="day">
+          <div class="day-head"><span class="d">Dia 5 · Sex, 25/12/2026</span><span class="foco">Natal — grade mantida, temas de revisão leve</span></div>
+          <div class="slot"><span class="hora">9h</span><div><h4>Verbo do dia: ALLOW — aula do verbo</h4><p><span class="gancho">Gancho: “ALLOW × LET: os dois são ‘permitir’, a prova sabe a diferença”</span> · 30–40 s.</p></div></div>
+          <div class="slot"><span class="hora">12h30</span><div><h4>Desafio com resposta no comentário: questão rápida de Português (crase), correção fixada no comentário</h4><p><span class="gancho">Gancho: “Só quem estudou crase acerta essa — comenta a letra”</span> · 30–45 s.</p></div></div>
+          <div class="slot"><span class="hora">18h30</span><div><h4>Top 3 da prova de Matemática do ENEM 2026 — estrutura do post nº 18, faceless com a questão em tela</h4><p><span class="gancho">Gancho: “3 coisas que marcaram a prova — a 2ª decide sua nota”</span> (adaptado nº 7) · 45–60 s · CTA: salvar.</p></div></div>
+        </div>
+
+        <div class="day">
+          <div class="day-head"><span class="d">Dia 6 · Sáb, 26/12/2026</span><span class="foco">Questão comentada + carrossel de redação</span></div>
+          <div class="slot"><span class="hora">9h</span><div><h4>Verbo do dia: REQUIRE — aula do verbo</h4><p><span class="gancho">Gancho: “REQUIRE é o verbo dos editais em inglês: ‘é obrigatório’”</span> · 30–40 s.</p></div></div>
+          <div class="slot"><span class="hora">12h30</span><div><h4>Questão comentada: a questão do Abaporu (escala/proporção) do ENEM 2026 — split-screen</h4><p><span class="gancho">Gancho: “A questão do Abaporu derrubou meio Brasil — o erro está na escala”</span> · 45–60 s.</p></div></div>
+          <div class="slot"><span class="hora">18h30</span><div><h4>Carrossel: os dois temas de redação do ENEM 2026 (aplicação regular — SUS; reaplicação — adultização precoce) + repertório para cada um, 4–6 slides</h4><p><span class="gancho">Capa: “TEMAS DO ENEM 2026 — os 2, com repertório”</span> · CTA final: salvar para a revisão de janeiro.</p></div></div>
+        </div>
+
+        <div class="day">
+          <div class="day-head"><span class="d">Dia 7 · Dom, 27/12/2026</span><span class="foco">Edital de maior salário do calendário</span></div>
+          <div class="slot"><span class="hora">9h</span><div><h4>Verbo do dia: PROVIDE — aula do verbo</h4><p><span class="gancho">Gancho: “PROVIDE não é ‘providenciar’ — falso amigo clássico de prova”</span> · 30–40 s.</p></div></div>
+          <div class="slot"><span class="hora">12h30</span><div><h4>Pronúncia: o T que quase some (button, mountain) — padrão do gancho verificado nº 5</h4><p><span class="gancho">Gancho: “Americano não fala o T de ‘button’ do jeito que você pensa”</span> · 20–30 s · CTA: “salva pra treinar depois”.</p></div></div>
+          <div class="slot"><span class="hora">18h30</span><div><h4>Resumo de edital: DPE-RN Defensor (Cebraspe, 10 vagas + CR, prova 04/04/2027) — vídeo-lousa</h4><p><span class="gancho">Gancho: “R$ 32.379,22 de salário inicial. Inscrições só até 13/01”</span> (adaptado nº 6) · 60–90 s.</p></div></div>
+        </div>
+
+        <div class="day">
+          <div class="day-head"><span class="d">Dia 8 · Seg, 28/12/2026</span><span class="foco">Virada de ano de estudo — base antes do edital</span></div>
+          <div class="slot"><span class="hora">9h</span><div><h4>Verbo do dia: DEVELOP — aula do verbo</h4><p><span class="gancho">Gancho: “DEVELOP em texto de prova é ‘desenvolver’ — e o substantivo muda tudo”</span> · 30–40 s.</p></div></div>
+          <div class="slot"><span class="hora">12h30</span><div><h4>“Erro que reprova”: concordância verbal — questão comentada rápida com a armadilha destacada</h4><p><span class="gancho">Gancho: “Esse erro de concordância cai todo ano — e a banca esconde no meio da frase”</span> · 30–45 s.</p></div></div>
+          <div class="slot"><span class="hora">18h30</span><div><h4>Aula-lousa: como montar o ciclo de estudos de janeiro (ENEM 2027 ainda sem edital — fato)</h4><p><span class="gancho">Gancho: “O ENEM 2027 ainda não tem edital. Quem monta a base agora, estuda o edital depois”</span> (adaptado nº 10) · 60–90 s · CTA: salvar o ciclo.</p></div></div>
+        </div>
+
+        <div class="day">
+          <div class="day-head"><span class="d">Dia 9 · Ter, 29/12/2026</span><span class="foco">Teste do formato “inglês de prova” (lacuna de oferta documentada)</span></div>
+          <div class="slot"><span class="hora">9h</span><div><h4>Verbo do dia: REDUCE — aula do verbo</h4><p><span class="gancho">Gancho: “REDUCE × INCREASE: o par da semana passada, agora ao contrário”</span> · 30–40 s (amarra a série — retenção de quem acompanha).</p></div></div>
+          <div class="slot"><span class="hora">12h30</span><div><h4>Inglês de prova: falso cognato “actually” + mini-questão de interpretação estilo ENEM — <em>teste</em> do formato nº 9 da seção Inglês</h4><p><span class="gancho">Gancho: “ACTUALLY não significa ‘atualmente’ — e isso já derrubou candidato”</span> · 30–45 s · medir comentários e salvamentos no painel.</p></div></div>
+          <div class="slot"><span class="hora">18h30</span><div><h4>Questão comentada de Português de banca — pegadinha, vídeo-lousa passo a passo</h4><p><span class="gancho">Gancho: “Será que você acerta? Comenta a alternativa antes de eu corrigir”</span> (adaptado nº 8) · 60–90 s.</p></div></div>
+        </div>
+
+        <div class="day">
+          <div class="day-head"><span class="d">Dia 10 · Qua, 30/12/2026</span><span class="foco">Carrossel-calendário de janeiro (quarta = dia forte)</span></div>
+          <div class="slot"><span class="hora">9h</span><div><h4>Verbo do dia: SUPPORT — aula do verbo</h4><p><span class="gancho">Gancho: “SUPPORT em inglês de prova é ‘apoiar’ — não ‘suportar’”</span> · 30–40 s.</p></div></div>
+          <div class="slot"><span class="hora">12h30</span><div><h4>Desafio relâmpago: 3 questões rápidas (Português, RLM, Inglês), respostas nos comentários</h4><p><span class="gancho">Gancho: “3 questões, 45 segundos: quantas você acerta? Comenta o placar”</span> · 45 s (padrão da pergunta pós-prova verificada).</p></div></div>
+          <div class="slot"><span class="hora">18h30</span><div><h4>Carrossel: “Janeiro decide” — prazos CONFEF 11/01, DPE-RN 13/01, CRC-PE 19/01; resultado UERJ 14/01; resultado ENEM 18/01; 1ªs chamadas Unicamp 25/01 e FUVEST 26/01 — 6–8 slides</h4><p><span class="gancho">Capa: “JANEIRO: 7 datas que você não pode perder”</span> · CTA: salvar (carrossel-calendário é conteúdo de salvamento por natureza).</p></div></div>
+        </div>
+
+        <div class="day">
+          <div class="day-head"><span class="d">Dia 11 · Qui, 31/12/2026</span><span class="foco">Réveillon — comunidade e série</span></div>
+          <div class="slot"><span class="hora">9h</span><div><h4>Verbo do dia: MANAGE — aula do verbo</h4><p><span class="gancho">Gancho: “MANAGE TO: o verbo de ‘conseguir’ que fecha 2026”</span> · 30–40 s.</p></div></div>
+          <div class="slot"><span class="hora">12h30</span><div><h4>Série numerada de pronúncia, episódio 1: question words (what, where, when, why) — formato nº 5 do inglês</h4><p><span class="gancho">Gancho: “Episódio 1: o WH que some na boca do brasileiro”</span> · 20–30 s · CTA: seguir para a série.</p></div></div>
+          <div class="slot"><span class="hora">18h30</span><div><h4>Retrospectiva do perfil + metas de estudo 2027 da comunidade — faceless, texto + narração, sem promessa de resultado</h4><p><span class="gancho">Gancho: “O que esse perfil decifrou em 2026 — e o que vem em janeiro”</span> · 45–60 s · CTA: comentar a meta (pergunta aberta, padrão verificado).</p></div></div>
+        </div>
+
+        <div class="day">
+          <div class="day-head"><span class="d">Dia 12 · Sex, 01/01/2027</span><span class="foco">Ano novo — RLM passo a passo</span></div>
+          <div class="slot"><span class="hora">9h</span><div><h4>Verbo do dia: DEAL WITH — aula do verbo (phrasal)</h4><p><span class="gancho">Gancho: “DEAL WITH: o phrasal verb nº 1 dos textos de prova”</span> · 30–40 s.</p></div></div>
+          <div class="slot"><span class="hora">12h30</span><div><h4>“Decore em 30s”: macete de regra de três — segundo teste do formato</h4><p><span class="gancho">Gancho: “Regra de três em 30 segundos, sem decorar fórmula”</span> · 30 s.</p></div></div>
+          <div class="slot"><span class="hora">18h30</span><div><h4>Aula-lousa de RLM: regra de três com questão de banca, escrita aparecendo passo a passo rotulado (estilo nº 3 do ranking)</h4><p><span class="gancho">Gancho: “Explicando regra de três como fofoca: a grandeza traiu todo mundo”</span> (adaptado nº 12) · 60–90 s · CTA: salvar.</p></div></div>
+        </div>
+
+        <div class="day">
+          <div class="day-head"><span class="d">Dia 13 · Sáb, 02/01/2027</span><span class="foco">Antecipação do edital do Maranhão</span></div>
+          <div class="slot"><span class="hora">9h</span><div><h4>Verbo do dia: REACH — aula do verbo</h4><p><span class="gancho">Gancho: “REACH não pede ‘to’: o erro que a prova planta”</span> · 30–40 s.</p></div></div>
+          <div class="slot"><span class="hora">12h30</span><div><h4>Questão comentada de Inglês do ENEM: interpretação de texto (trecho curto em tela, vocabulário de prova destacado)</h4><p><span class="gancho">Gancho: “A resposta estava na 2ª linha — técnica de interpretação em 45 segundos”</span> · 45–60 s.</p></div></div>
+          <div class="slot"><span class="hora">18h30</span><div><h4>Resumo antecipado: Concurso Unificado do Maranhão (FCC, 446 vagas) — inscrições abrem 05/01</h4><p><span class="gancho">Gancho: “446 vagas: inscrições abrem SEGUNDA (05/01) — o que já dá pra adiantar”</span> · 60–90 s · urgência real, prazo oficial.</p></div></div>
+        </div>
+
+        <div class="day">
+          <div class="day-head"><span class="d">Dia 14 · Dom, 03/01/2027</span><span class="foco">Preparação para a semana de resultados</span></div>
+          <div class="slot"><span class="hora">9h</span><div><h4>Verbo do dia: APPLY (apply for) — aula do verbo</h4><p><span class="gancho">Gancho: “APPLY FOR é o verbo de janeiro: inscrever-se”</span> · 30–40 s · fecha o ciclo de 14 verbos com o tema do mês.</p></div></div>
+          <div class="slot"><span class="hora">12h30</span><div><h4>Desafio final da quinzena: pronúncia das palavras mais erradas da série + gabarito nos comentários</h4><p><span class="gancho">Gancho: “Comenta DECIFREI se você quer a parte 2 dessa série amanhã”</span> (adaptado nº 9) · 30–45 s.</p></div></div>
+          <div class="slot"><span class="hora">18h30</span><div><h4>Carrossel: “Antes do resultado” — o que fazer até 18/01 (documentos, conta gov.br, calendário de chamadas), 5–7 slides</h4><p><span class="gancho">Capa: “Resultado do ENEM: 18 de janeiro. O que fazer ANTES dele sair”</span> (adaptado nº 11) · CTA: salvar + seguir para a cobertura de janeiro.</p></div></div>
+        </div>
+
+        <p class="small">Depois do dia 14: a quinzena seguinte se ancora nas janelas reais de janeiro — fim das inscrições do CONFEF (11/01) e da DPE-RN (13/01), resultado da UERJ (14/01), <strong>resultado do ENEM (18/01)</strong> — o maior fato do nicho no período, com questão comentada, reação da comunidade e carrossel de próximos passos —, fim das inscrições do CRC-PE (19/01) e 1ªs chamadas de Unicamp (25/01) e FUVEST (26/01).</p>
+      </section>
+
+      <!-- ============ RECOMENDAÇÕES ============ -->
+      <section id="recomendacoes">
+        <div class="sec-head"><span class="sec-num">14</span><h2>5 recomendações — o que mudar no estilo agora, em ordem de impacto</h2></div>
+
+        <div class="rec">
+          <div class="rec-item">
+            <p class="impacto">IMPACTO 1 · ABERTURA</p>
+            <h3>Premissa inteira na tela, sem som, nos 2 primeiros segundos — em todos os vídeos</h3>
+            <p>É o multiplicador mais consistente da pesquisa: texto-gancho na abertura = 6,87× as views usuais em educação (Blossom, 1.057 vídeos); passo a passo com cada etapa rotulada = 10,43×. Na prática: nada de vinheta, saudação ou “hoje vamos falar de…” — o primeiro frame já é a questão, o erro ou o fato, em texto gigante, e a narração entra por cima. O estilo lousa/caderno do perfil já é o formato certo (11,83×); o que muda é <em>quando</em> a informação aparece.</p>
+          </div>
+          <div class="rec-item">
+            <p class="impacto">IMPACTO 2 · PAUTA</p>
+            <h3>Amarrar a pauta ao fato oficial do dia — calendário vira editor-chefe</h3>
+            <p>Os maiores números públicos da janela são notícia oficial e reação pós-prova (Inep: 71 mil curtidas; tema da redação: +6 milhões de interações em 24 h segundo monitoramento citado), enquanto aulas frias ficaram em dezenas/centenas de curtidas públicas. Monte a semana a partir da seção Calendário: abertura e fechamento de inscrições, gabaritos, resultados (ENEM em 18/01 é o próximo pico). E aprenda com o par nº 6 × nº 20: mesmo tema, 71 mil vs. 13 curtidas — quem publica <em>na hora do fato</em>, com a fonte oficial, captura a onda.</p>
+          </div>
+          <div class="rec-item">
+            <p class="impacto">IMPACTO 3 · CTA</p>
+            <h3>Trocar CTA genérico por CTA de ação com palavra-chave — e nunca pedir curtida</h3>
+            <p>Os números da Metricool são diretos: pedir comentário = +203% de comentários; pedir salvamento = +92%; pedir curtida = −4,9%. No nicho, a palavra-chave funciona desproporcional ao alcance (“DOZERO”: 76 comentários com 210 curtidas). Padronize: um CTA por post, sempre de ação — comentar a alternativa ou a palavra-chave, salvar para treinar/revisar, seguir a série do verbo. Nada de promessa de aprovação em nenhum deles.</p>
+          </div>
+          <div class="rec-item">
+            <p class="impacto">IMPACTO 4 · CARROSSEL</p>
+            <h3>Tratar o carrossel como produto de salvamento, com a estrutura documentada — 2× por semana</h3>
+            <p>Carrossel = 9× os salvamentos da imagem única (Metricool, dado geral) e é reexibido a quem não interagiu. A estrutura que os exemplos de nicho repetem: capa com fato em texto gigante, 3–8 slides, 1 ideia/edital por slide com prazo e salário visíveis, último slide com CTA. O preto e dourado pode ficar — é identidade, sem evidência contra — mas quem carrega o desempenho é a estrutura, não a paleta. Use para o que é salvável por natureza: listas de editais, calendários, resumos e checklists.</p>
+          </div>
+          <div class="rec-item">
+            <p class="impacto">IMPACTO 5 · DURAÇÃO E TESTE</p>
+            <h3>Separar os formatos por polo de duração — e transformar o 12h30 no laboratório de “inglês de prova”</h3>
+            <p>Pelos dados gerais (inferência, seção Duração): aula-lousa e questão comentada no polo valor (Reels 45–90 s, testando até 179 s; no TikTok, 60–180 s performam em views e salvamentos), pronúncia e macete no polo rápido (15–45 s). E use o slot das 12h30 para testar sistematicamente a questão comentada de inglês de prova (interpretação): é a lacuna de oferta documentada que casa os dois mundos do perfil — sem métrica pública que a valide, então teste com régua própria (comentários e salvamentos por post no painel) por 2–3 semanas antes de escalar. Some a isso o espelho no TikTok: os estudos de duração e horário divergem por plataforma, e é lá que views/salvamentos de terceiros são públicos para comparar.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ LACUNAS ============ -->
+      <section id="lacunas">
+        <div class="sec-head"><span class="sec-num">!</span><h2>O que não foi possível verificar</h2></div>
+        <ul>
+          <li>Ranking oficial Top 20 do nicho BR com views/saves/shares: <strong>não existe em fonte pública</strong> — a seção 1 é amostra documentada, não ranking.</li>
+          <li>Views e salvamentos de posts do Instagram de terceiros: não públicos (20/20 “não disponível” na tabela).</li>
+          <li>30 ganchos verbatim: só 18 verificáveis; duração/gancho quadro a quadro e frequência de cortes: não verificados vídeo a vídeo.</li>
+          <li>Mediana de views por estilo visual/formato <strong>específica do nicho BR</strong>: não disponível; os rankings das seções 2–3 são qualitativos, com a base geral sinalizada linha a linha.</li>
+          <li>Desempenho de “fundo preto com dourado”, de “decore em 30s/mnemônico” e de “inglês para concursos (interpretação)” na janela: sem métrica pública verificável.</li>
+          <li>Volume de buscas por concurso: não disponível. Página oficial da UERJ não foi aberta (datas via edital citado por fonte secundária — conferir antes de publicar).</li>
+          <li>Áudios: o TikTok não publica chart oficial BR; o radar usado é amostra de terceiro, sinalizada como tal.</li>
+        </ul>
+      </section>
+
+    </main>
+
+    <footer>
+      <h3 style="color:var(--ink)">Fontes principais</h3>
+      <p>Pesquisa lida via índice web público em 16/12/2026. Todas as afirmações das seções trazem o link da fonte junto ao dado.</p>
+      <ul class="src-list">
+        <li>Duração: <a href="https://www.yapanddone.com/studies/video-length">Yap &amp; Done</a> · <a href="https://algomuse.io/blog/how-long-should-a-tiktok-or-reel-be">AlgoMuse (Socialinsider/Buffer)</a></li>
+        <li>Faceless/texto: <a href="https://blossai.com/blog/faceless-educational-videos-vs-on-camera">Blossom — faceless vs. câmera</a> · <a href="https://blossai.com/blog/education-text-overlay-benchmarks">Blossom — text overlay</a> · <a href="https://virlo.ai/data/faceless-content">Virlo</a> · <a href="https://www.revid.ai/blog/faceless-video-for-small-creators">Revid</a></li>
+        <li>Outliers de educação: <a href="https://gethandler.ai/outliers/education-apps/">Handler</a></li>
+        <li>Metricool: <a href="https://metricool.com/press-release-instagram-study-2026/">Estudo Instagram 2026</a> · <a href="https://metricool.com/pt/engajamento-instagram/">Engajamento</a> · <a href="https://metricool.com/pt/melhor-horario-postar-tiktok/">Horários TikTok</a></li>
+        <li>Horários: <a href="https://hotmart.com/pt-br/blog/melhor-horario-para-postar-no-tiktok">Hotmart — TikTok</a> · <a href="https://blog.hotmart.com/pt-br/melhor-horario-para-postar-no-instagram/">Hotmart — Instagram</a></li>
+        <li>Oficiais/calendário: <a href="https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/enem-2026-adultizacao-precoce-e-tema-da-redacao-da-reaplicacao">MEC/gov.br</a> · <a href="https://www.fuvest.br/vestibular-da-usp/">FUVEST</a> · <a href="https://www.comvest.unicamp.br/ingresso-2027/vestibular-2027/">Comvest/Unicamp</a> · <a href="https://quadrix.org.br/">Quadrix</a></li>
+        <li>Trends: <a href="https://endless.app/pt/radar/tiktok/brazil/songs">Endless — radar BR</a> · <a href="https://www.voh.com.br/noticias/tiktok-divulga-retrospectiva-de-2026-no-brasil-e-no-mundo/">Retrospectiva TikTok 2026</a> · <a href="https://chatfuel.com/pt/blog/instagram-reels-trends">Chatfuel — trends de Reels</a></li>
+        <li>Inglês: <a href="https://virlo.ai/agents/clear-english-jpctm6">Virlo — Clear English</a></li>
+      </ul>
+      <p>Relatório de análise para o @editaldecifrado_ · dados de 16/12/2026 · nenhum número nesta página é estimativa disfarçada: o que é inferência está marcado como inferência, e o que não é público está escrito “não disponível”.</p>
+    </footer>
+
+  </body>
+</html>

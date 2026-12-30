@@ -1,0 +1,43 @@
+{
+ "vozes": {
+  "pt": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Três pegadinhas de interpretação de texto que a banca adora."
+  },
+  {
+   "id": "p1",
+   "lingua": "pt",
+   "texto": "Primeira: extrapolação. A alternativa vai além do texto. Parece fazer sentido, mas o texto não diz aquilo."
+  },
+  {
+   "id": "p2",
+   "lingua": "pt",
+   "texto": "Segunda: redução. Pega só um pedaço da ideia e vende como se fosse o todo."
+  },
+  {
+   "id": "p3",
+   "lingua": "pt",
+   "texto": "Terceira: contradição. Diz o contrário do texto, muitas vezes com um não escondido."
+  },
+  {
+   "id": "dica",
+   "lingua": "pt",
+   "texto": "Dica: só marque a alternativa se achar no texto a frase que prova o que ela diz."
+  },
+  {
+   "id": "res",
+   "lingua": "pt",
+   "texto": "Resumo: foi além, reduziu ou contradisse? Descarta!"
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Salva pra revisar. E se ajudou, comenta decifrei!"
+  }
+ ]
+}

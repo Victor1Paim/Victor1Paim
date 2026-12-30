@@ -1,0 +1,74 @@
+{
+ "vozes": {
+  "pt": "Achird",
+  "en": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "u1",
+   "lingua": "pt",
+   "texto": "As formas do desafio vieram daqui!"
+  },
+  {
+   "id": "u2",
+   "lingua": "pt",
+   "texto": "Derrete o chocolate e despeja."
+  },
+  {
+   "id": "u3",
+   "lingua": "pt",
+   "texto": "Desenforma inteirinho."
+  },
+  {
+   "id": "u4",
+   "lingua": "pt",
+   "texto": "Seis formas num molde só."
+  },
+  {
+   "id": "u5",
+   "lingua": "pt",
+   "texto": "Vermelho, verde ou cinza. Tá no link do vídeo!"
+  },
+  {
+   "id": "a1",
+   "lingua": "pt",
+   "texto": "As formas do desafio vieram deste molde!"
+  },
+  {
+   "id": "a2",
+   "lingua": "pt",
+   "texto": "Derrete, despeja,"
+  },
+  {
+   "id": "a3",
+   "lingua": "pt",
+   "texto": "geladeira,"
+  },
+  {
+   "id": "a4",
+   "lingua": "pt",
+   "texto": "e sai inteirinho do molde!"
+  },
+  {
+   "id": "a5",
+   "lingua": "pt",
+   "texto": "Chocolate de Natal pra curtir em família."
+  },
+  {
+   "id": "a6",
+   "lingua": "pt",
+   "texto": "Agora, vamos descobrir essas formas em inglês!"
+  },
+  {
+   "id": "b1",
+   "lingua": "pt",
+   "texto": "O chocolate da ceia veio deste molde!"
+  },
+  {
+   "id": "b6",
+   "lingua": "pt",
+   "texto": "Agora, bora pra ceia em inglês!"
+  }
+ ]
+}

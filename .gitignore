@@ -1,0 +1,14 @@
+__pycache__/
+eagle-english/posts/*/video/abertura/
+eagle-english/posts/*/video/ugc_camadas/
+eagle-english/posts/*/video/publi/
+eagle-english/assets/fundos/maldivas/
+barra-deck/_*
+eagle-english/posts/_fila_*.log
+eagle-english/assets/cta_produto/_fila.log
+eagle-english/assets/cta_produto/_fila_pc.log
+ciencia-do-shape/posts/*/frames/
+ciencia-do-shape/posts/*/m[0-9]/
+ciencia-do-shape/posts/*/_palco.html
+ciencia-do-shape/posts/*/render.log
+ciencia-do-shape/posts/*/render*.log

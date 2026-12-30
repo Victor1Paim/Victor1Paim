@@ -1,0 +1,43 @@
+{
+ "vozes": {
+  "pt": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Porcentagem de cabeça, sem calculadora, em três passos."
+  },
+  {
+   "id": "p1",
+   "lingua": "pt",
+   "texto": "Passo um: dez por cento é só andar a vírgula uma casa. Dez por cento de trezentos e quarenta é trinta e quatro."
+  },
+  {
+   "id": "p2",
+   "lingua": "pt",
+   "texto": "Passo dois: cinco por cento é a metade dos dez. Metade de trinta e quatro: dezessete."
+  },
+  {
+   "id": "p3",
+   "lingua": "pt",
+   "texto": "Passo três: um por cento é andar a vírgula duas casas. Um por cento de trezentos e quarenta: três vírgula quatro."
+  },
+  {
+   "id": "ex",
+   "lingua": "pt",
+   "texto": "Agora junta: quinze por cento é dez mais cinco. Trinta e quatro mais dezessete: cinquenta e um."
+  },
+  {
+   "id": "res",
+   "lingua": "pt",
+   "texto": "Resumo: dez por cento anda uma casa, cinco é a metade, um anda duas casas. O resto é somar."
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Treino: quanto é quinze por cento de oitenta? Comenta a resposta. E salva pra revisar!"
+  }
+ ]
+}

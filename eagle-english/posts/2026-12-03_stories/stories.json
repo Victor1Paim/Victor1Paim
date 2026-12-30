@@ -1,0 +1,32 @@
+{
+ "dia": "qui 03/12",
+ "tipo_cta": "já tentou (link oferta)",
+ "frases": [],
+ "fundo_inicio": 33,
+ "frames": [
+  {
+   "html": "<div class='t' style='top:330px;font-size:76px'>Já pagou cursinho<br>e <span class='am'>não aprendeu</span>? 😓</div><div class='vazio' style='top:640px;height:380px;border:none;color:transparent'></div>",
+   "personagem": {
+    "pose": "triste",
+    "pes": 1880,
+    "largura": 280
+   }
+  },
+  {
+   "html": "<div class='selo'>NÃO FOI VOCÊ ✅</div><div class='t' style='top:430px;font-size:66px'>O problema foi<br>o <span class='am'>método</span>.</div><div class='caixa c-br' style='top:680px;font-size:50px'>decorar regra não faz falar</div><div class='caixa c-am' style='top:820px;font-size:50px'>aqui é uma frase pronta por vez</div><div class='caixa c-pr' style='top:960px;font-size:50px'>falada em voz alta, com pronúncia escrita</div>",
+   "personagem": {
+    "pose": "confiante",
+    "pes": 1880,
+    "largura": 260
+   }
+  },
+  {
+   "html": "<div class='t' style='top:340px;font-size:70px'>Dessa vez o inglês<br><span class='am'>vai sair</span> 🦅</div><div class='caixa c-mr' style='top:600px;font-size:48px'>Eagle Primeira Classe</div><div class='t' style='top:720px;font-size:44px'>sem mensalidade · até 3x no cartão</div><div class='vazio' style='top:860px;height:180px;border:none;color:transparent'></div>",
+   "personagem": {
+    "pose": "feliz",
+    "pes": 1880,
+    "largura": 280
+   }
+  }
+ ]
+}

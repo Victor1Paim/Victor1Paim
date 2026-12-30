@@ -1,0 +1,18 @@
+{
+ "vozes": {"pt": "Achird", "en": "Achird"},
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {"id": "gancho", "lingua": "pt", "tipo_gancho": "atencao", "texto": "Para tudo! Vai viajar? Essas cinco frases salvam sua viagem. E a número um é a que mais faz falta!"},
+  {"id": "p5", "lingua": "pt", "texto": "Número cinco. Pra saber se é longe:"},
+  {"id": "e5", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "Is it far?"},
+  {"id": "p4", "lingua": "pt", "texto": "Número quatro. Pra saber o preço:"},
+  {"id": "e4", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "How much is this?"},
+  {"id": "p3", "lingua": "pt", "texto": "Número três. Pra achar a estação:"},
+  {"id": "e3", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "Where is the station?"},
+  {"id": "p2", "lingua": "pt", "texto": "Número dois. Pra pegar um táxi:"},
+  {"id": "e2", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "Where can I get a taxi?"},
+  {"id": "p1", "lingua": "pt", "texto": "E a número um. Quando o gringo fala rápido demais:"},
+  {"id": "e1", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "Could you speak slowly, please?"},
+  {"id": "p6", "lingua": "pt", "texto": "Comenta viagem, que eu te mando mais frases no direct!"}
+ ]
+}

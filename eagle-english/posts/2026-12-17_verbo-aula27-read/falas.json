@@ -1,0 +1,101 @@
+{
+  "vozes": {
+    "pt": "Achird",
+    "en": "Achird"
+  },
+  "modelo": "gemini-3.8-flash-tts",
+  "falas": [
+    {
+      "id": "falas_en",
+      "lingua": "en",
+      "modelo": "gemini-3.8-flash-lite-tts",
+      "texto": "Read.....\n\nI read every day......\n\nRead this, please!....\n\nRed.....\n\nI red your message."
+    },
+    {
+      "id": "gancho",
+      "lingua": "pt",
+      "texto": "Para! Tenta dizer em inglês: eu li sua mensagem. A resposta está no fim!",
+      "tipo_gancho": "atencao"
+    },
+    {
+      "id": "pt2",
+      "lingua": "pt",
+      "texto": "Hoje, o verbo do dia é:"
+    },
+    {
+      "id": "pt3",
+      "lingua": "pt",
+      "texto": "Que quer dizer ler. Repita comigo:"
+    },
+    {
+      "id": "pt4",
+      "lingua": "pt",
+      "texto": "Vou te dar dois exemplos. O primeiro:"
+    },
+    {
+      "id": "pt5",
+      "lingua": "pt",
+      "texto": "Eu leio todo dia."
+    },
+    {
+      "id": "pt6",
+      "lingua": "pt",
+      "texto": "E o outro:"
+    },
+    {
+      "id": "pt7",
+      "lingua": "pt",
+      "texto": "Lê isso, por favor!"
+    },
+    {
+      "id": "pt8",
+      "lingua": "pt",
+      "texto": "Agora presta atenção: no passado, ele se escreve igual, mas o som muda:"
+    },
+    {
+      "id": "pt9",
+      "lingua": "pt",
+      "texto": "Repita comigo:"
+    },
+    {
+      "id": "pt10",
+      "lingua": "pt",
+      "texto": "E a resposta do começo: eu li sua mensagem, em inglês, é:"
+    },
+    {
+      "id": "pt11",
+      "lingua": "pt",
+      "texto": "Comenta aprender, que eu te mando o teste no direct!"
+    },
+    {
+      "id": "en1",
+      "lingua": "en",
+      "texto": "Read.",
+      "recorte": true
+    },
+    {
+      "id": "en2",
+      "lingua": "en",
+      "texto": "I read every day.",
+      "recorte": true
+    },
+    {
+      "id": "en3",
+      "lingua": "en",
+      "texto": "Read this, please!",
+      "recorte": true
+    },
+    {
+      "id": "en4",
+      "lingua": "en",
+      "texto": "Red.",
+      "recorte": true
+    },
+    {
+      "id": "en5",
+      "lingua": "en",
+      "texto": "I red your message.",
+      "recorte": true
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+ "template": "caderno2.html",
+ "respiro": 0.5,
+ "passos": [
+  {
+   "fala": "g",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 460,
+     "s": 96,
+     "c": "r",
+     "txt": "DESAFIO DE CRASE",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 580,
+     "s": 80,
+     "c": "r",
+     "txt": "CERTO OU ERRADO?",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 720,
+     "s": 64,
+     "c": "z",
+     "txt": "questão real de prova ✍️",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "ctx",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 58,
+     "c": "r",
+     "txt": "Cebraspe · Petrobras · 2021",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 54,
+     "c": "b",
+     "txt": "cargo: Administração",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "item",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 640,
+     "s": 52,
+     "c": "z",
+     "txt": "\"As invenções relacionadas à escrita",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 740,
+     "s": 52,
+     "c": "z",
+     "txt": "tinham muitas vezes efeitos",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 840,
+     "s": 52,
+     "c": "z",
+     "txt": "colaterais inesperados\"",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "afirm",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 54,
+     "c": "r",
+     "txt": "A banca afirma:",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 50,
+     "c": "b",
+     "txt": "a crase se justifica pela fusão de",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 578,
+     "s": 50,
+     "c": "b",
+     "txt": "preposição e artigo feminino em",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 678,
+     "s": 50,
+     "c": "b",
+     "txt": "uma locução adverbial de modo",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "dica",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 860,
+     "s": 58,
+     "c": "v",
+     "txt": "Pista: olhe o que pede",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 960,
+     "s": 58,
+     "c": "v",
+     "txt": "\"relacionadas\" 🤔",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "cta",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 560,
+     "s": 84,
+     "c": "r",
+     "txt": "CERTO ou ERRADO?",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 720,
+     "s": 64,
+     "c": "z",
+     "txt": "Comenta sua resposta 👇",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 860,
+     "s": 58,
+     "c": "b",
+     "txt": "gabarito no comentário fixado",
+     "anc": "middle"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+  "aula": 25,
+  "verbo": "WRITE",
+  "significado": "ESCREVER",
+  "fundo_inicio": 8,
+  "pronuncias": {
+    "WRITE": "ráit",
+    "WROTE": "rôut",
+    "I write every day.": "ái ráit évri dêi",
+    "Write it here, please!": "ráit ít hír, plíz",
+    "I wrote a letter.": "ái rôut â léter"
+  },
+  "passos": [
+    {
+      "pt": "gancho",
+      "caixas": [
+        [
+          "PARA! ✋",
+          "vm"
+        ],
+        [
+          "Diz em inglês: “Eu escrevi uma carta”",
+          "br"
+        ]
+      ],
+      "bloco": 1
+    },
+    {
+      "pt": "pt2",
+      "bloco": 1
+    },
+    {
+      "en": "en1",
+      "caixas": [
+        [
+          "WRITE",
+          "am",
+          "g"
+        ],
+        [
+          "ráit",
+          "pr"
+        ]
+      ],
+      "pausa": 0.3
+    },
+    {
+      "pt": "pt3",
+      "caixas": [
+        [
+          "WRITE",
+          "am",
+          "g"
+        ],
+        [
+          "ráit",
+          "pr"
+        ],
+        [
+          "ESCREVER",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en1",
+      "caixas": [
+        [
+          "WRITE",
+          "am",
+          "g"
+        ],
+        [
+          "ráit",
+          "pr"
+        ],
+        [
+          "ESCREVER",
+          "br"
+        ]
+      ],
+      "pausa": 1.3
+    },
+    {
+      "pt": "pt4",
+      "bloco": 1
+    },
+    {
+      "pt": "pt5",
+      "caixas": [
+        [
+          "Eu escrevo todo dia",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en2",
+      "vezes": 2,
+      "caixas": [
+        [
+          "I write every day.",
+          "am"
+        ],
+        [
+          "ái ráit évri dêi",
+          "pr"
+        ],
+        [
+          "Eu escrevo todo dia",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt6",
+      "bloco": 1
+    },
+    {
+      "pt": "pt7",
+      "caixas": [
+        [
+          "Escreve aqui, por favor!",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en3",
+      "vezes": 2,
+      "caixas": [
+        [
+          "Write it here, please!",
+          "am"
+        ],
+        [
+          "ráit ít hír, plíz",
+          "pr"
+        ],
+        [
+          "Escreve aqui, por favor!",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt8",
+      "bloco": 1
+    },
+    {
+      "en": "en4",
+      "caixas": [
+        [
+          "WROTE",
+          "am",
+          "g"
+        ],
+        [
+          "rôut",
+          "pr"
+        ]
+      ],
+      "pausa": 0.3
+    },
+    {
+      "pt": "pt9",
+      "caixas": [
+        [
+          "WROTE",
+          "am",
+          "g"
+        ],
+        [
+          "rôut",
+          "pr"
+        ],
+        [
+          "PASSADO DE WRITE",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en4",
+      "caixas": [
+        [
+          "WROTE",
+          "am",
+          "g"
+        ],
+        [
+          "rôut",
+          "pr"
+        ],
+        [
+          "PASSADO DE WRITE",
+          "br"
+        ]
+      ],
+      "pausa": 1.3
+    },
+    {
+      "pt": "pt10",
+      "bloco": 1,
+      "caixas": [
+        [
+          "Lembra da pergunta?",
+          "vm"
+        ],
+        [
+          "“Eu escrevi uma carta” em inglês é…",
+          "br"
+        ]
+      ]
+    },
+    {
+      "en": "en5",
+      "vezes": 2,
+      "caixas": [
+        [
+          "I wrote a letter.",
+          "am"
+        ],
+        [
+          "ái rôut â léter",
+          "pr"
+        ],
+        [
+          "Eu escrevi uma carta.",
+          "br"
+        ]
+      ],
+      "pausa": 0.5
+    },
+    {
+      "pt": "pt11",
+      "fim": "COMENTA\n“APRENDER” 👇",
+      "bloco": 1
+    }
+  ]
+}

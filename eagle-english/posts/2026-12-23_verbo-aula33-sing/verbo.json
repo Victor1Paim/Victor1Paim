@@ -1,0 +1,243 @@
+{
+ "aula": 33,
+ "verbo": "SING",
+ "significado": "CANTAR",
+ "fundo_inicio": 28,
+ "pronuncias": {
+  "SING": "sing",
+  "SANG": "séng",
+  "I sing in the shower.": "ái sing in dâ cháuer",
+  "Do you sing?": "du iú sing",
+  "She sang a song.": "xí séng â sóng"
+ },
+ "passos": [
+  {
+   "pt": "gancho",
+   "caixas": [
+    [
+     "PARA! ✋",
+     "vm"
+    ],
+    [
+     "Diz em inglês: “Ela cantou uma música”",
+     "br"
+    ]
+   ],
+   "bloco": 1
+  },
+  {
+   "pt": "pt2",
+   "bloco": 1
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "SING",
+     "am",
+     "g"
+    ],
+    [
+     "sing",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt3",
+   "caixas": [
+    [
+     "SING",
+     "am",
+     "g"
+    ],
+    [
+     "sing",
+     "pr"
+    ],
+    [
+     "CANTAR",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en1",
+   "caixas": [
+    [
+     "SING",
+     "am",
+     "g"
+    ],
+    [
+     "sing",
+     "pr"
+    ],
+    [
+     "CANTAR",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt4",
+   "bloco": 1
+  },
+  {
+   "pt": "pt5",
+   "caixas": [
+    [
+     "Eu canto no chuveiro",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en2",
+   "vezes": 2,
+   "caixas": [
+    [
+     "I sing in the shower.",
+     "am"
+    ],
+    [
+     "ái sing in dâ cháuer",
+     "pr"
+    ],
+    [
+     "Eu canto no chuveiro",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt6",
+   "bloco": 1
+  },
+  {
+   "pt": "pt7",
+   "caixas": [
+    [
+     "Você canta?",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en3",
+   "vezes": 2,
+   "caixas": [
+    [
+     "Do you sing?",
+     "am"
+    ],
+    [
+     "du iú sing",
+     "pr"
+    ],
+    [
+     "Você canta?",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt8",
+   "bloco": 1
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "SANG",
+     "am",
+     "g"
+    ],
+    [
+     "séng",
+     "pr"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "pt": "pt9",
+   "caixas": [
+    [
+     "SANG",
+     "am",
+     "g"
+    ],
+    [
+     "séng",
+     "pr"
+    ],
+    [
+     "PASSADO DE SING",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en4",
+   "caixas": [
+    [
+     "SANG",
+     "am",
+     "g"
+    ],
+    [
+     "séng",
+     "pr"
+    ],
+    [
+     "PASSADO DE SING",
+     "br"
+    ]
+   ],
+   "pausa": 1.3
+  },
+  {
+   "pt": "pt10",
+   "bloco": 1,
+   "caixas": [
+    [
+     "Lembra da pergunta?",
+     "vm"
+    ],
+    [
+     "“Ela cantou uma música” em inglês é…",
+     "br"
+    ]
+   ]
+  },
+  {
+   "en": "en5",
+   "vezes": 2,
+   "caixas": [
+    [
+     "She sang a song.",
+     "am"
+    ],
+    [
+     "xí séng â sóng",
+     "pr"
+    ],
+    [
+     "Ela cantou uma música.",
+     "br"
+    ]
+   ],
+   "pausa": 0.5
+  },
+  {
+   "pt": "pt11",
+   "fim": "COMENTA\n“APRENDER” 👇",
+   "bloco": 1
+  }
+ ]
+}

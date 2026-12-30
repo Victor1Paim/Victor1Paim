@@ -1,0 +1,284 @@
+{
+ "template": "caderno2.html",
+ "respiro": 0.5,
+ "passos": [
+  {
+   "fala": "g",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 460,
+     "s": 96,
+     "c": "r",
+     "txt": "TEMA DA REDAÇÃO",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 580,
+     "s": 96,
+     "c": "r",
+     "txt": "ENEM 2026",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 720,
+     "s": 66,
+     "c": "z",
+     "txt": "+ 3 repertórios prontos 📝",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "tema",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 60,
+     "c": "r",
+     "txt": "Tema oficial (Inep):",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 58,
+     "c": "b",
+     "txt": "A valorização do SUS",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 58,
+     "c": "b",
+     "txt": "como direito universal",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 714,
+     "s": 56,
+     "c": "z",
+     "txt": "dissertativo · até 30 linhas",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "rep1",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 64,
+     "c": "r",
+     "txt": "1 · Constituição",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 58,
+     "c": "b",
+     "txt": "art. 196 da CF/88:",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 54,
+     "c": "z",
+     "txt": "“saúde é direito de todos",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 700,
+     "s": 54,
+     "c": "z",
+     "txt": "e dever do Estado”",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "rep2",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 860,
+     "s": 64,
+     "c": "r",
+     "txt": "2 · Lei 8.080/1990",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 978,
+     "s": 56,
+     "c": "b",
+     "txt": "Lei Orgânica da Saúde",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "rep3",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1130,
+     "s": 64,
+     "c": "r",
+     "txt": "3 · Princípios do SUS",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1248,
+     "s": 52,
+     "c": "v",
+     "txt": "universalidade · integralidade",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1350,
+     "s": 52,
+     "c": "v",
+     "txt": "equidade",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "dica",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 360,
+     "s": 64,
+     "c": "r",
+     "txt": "DICA",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 478,
+     "s": 56,
+     "c": "b",
+     "txt": "não basta citar:",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 596,
+     "s": 56,
+     "c": "b",
+     "txt": "ligue o repertório",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 714,
+     "s": 56,
+     "c": "z",
+     "txt": "ao seu argumento ✍️",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "res",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 360,
+     "s": 110,
+     "c": "r",
+     "txt": "RESUMO",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 560,
+     "s": 56,
+     "c": "b",
+     "txt": "tema: SUS como direito universal",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 740,
+     "s": 56,
+     "c": "b",
+     "txt": "art. 196 · Lei 8.080",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 920,
+     "s": 56,
+     "c": "b",
+     "txt": "universal · integral · equitativo",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "cta",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1200,
+     "s": 76,
+     "c": "v",
+     "txt": "Salva pra revisar ✅",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1330,
+     "s": 64,
+     "c": "z",
+     "txt": "Comenta DECIFREI 👇",
+     "anc": "middle"
+    }
+   ]
+  }
+ ]
+}

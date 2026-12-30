@@ -1,0 +1,198 @@
+{
+ "vozes": {
+  "pt": "Achird",
+  "en": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "titulo",
+   "lingua": "pt",
+   "texto": "Inglês dentro de casa. Repete comigo!"
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Salva pra treinar em casa, comenta qual você mais fala, e segue o perfil!"
+  },
+  {
+   "id": "pts",
+   "lingua": "pt",
+   "texto": "Liga a luz....\n\nDesliga a TV....\n\nCadê o controle....\n\nFecha a porta....\n\nAbre a janela....\n\nTá frio aqui....\n\nTô no banho....\n\nAcorda....\n\nArruma a cama....\n\nTira o sapato....\n\nLava a louça....\n\nA janta tá pronta....\n\nVem comer....\n\nBoa noite, gente!"
+  },
+  {
+   "id": "ens",
+   "lingua": "en",
+   "modelo": "gemini-3.8-flash-lite-tts",
+   "texto": "Turn on the light....\n\nTurn off the TV....\n\nWhere's the remote?...\n\nClose the door....\n\nOpen the window....\n\nIt's cold in here....\n\nI'm in the shower....\n\nWake up!...\n\nMake your bed....\n\nTake off your shoes....\n\nDo the dishes....\n\nDinner's ready!...\n\nCome and eat!...\n\nGood night, everyone!"
+  },
+  {
+   "id": "p1",
+   "lingua": "pt",
+   "texto": "Liga a luz",
+   "recorte": true
+  },
+  {
+   "id": "p2",
+   "lingua": "pt",
+   "texto": "Desliga a TV",
+   "recorte": true
+  },
+  {
+   "id": "p3",
+   "lingua": "pt",
+   "texto": "Cadê o controle?",
+   "recorte": true
+  },
+  {
+   "id": "p4",
+   "lingua": "pt",
+   "texto": "Fecha a porta",
+   "recorte": true
+  },
+  {
+   "id": "p5",
+   "lingua": "pt",
+   "texto": "Abre a janela",
+   "recorte": true
+  },
+  {
+   "id": "p6",
+   "lingua": "pt",
+   "texto": "Tá frio aqui",
+   "recorte": true
+  },
+  {
+   "id": "p7",
+   "lingua": "pt",
+   "texto": "Tô no banho",
+   "recorte": true
+  },
+  {
+   "id": "p8",
+   "lingua": "pt",
+   "texto": "Acorda!",
+   "recorte": true
+  },
+  {
+   "id": "p9",
+   "lingua": "pt",
+   "texto": "Arruma a cama",
+   "recorte": true
+  },
+  {
+   "id": "p10",
+   "lingua": "pt",
+   "texto": "Tira o sapato",
+   "recorte": true
+  },
+  {
+   "id": "p11",
+   "lingua": "pt",
+   "texto": "Lava a louça",
+   "recorte": true
+  },
+  {
+   "id": "p12",
+   "lingua": "pt",
+   "texto": "A janta tá pronta!",
+   "recorte": true
+  },
+  {
+   "id": "p13",
+   "lingua": "pt",
+   "texto": "Vem comer!",
+   "recorte": true
+  },
+  {
+   "id": "p14",
+   "lingua": "pt",
+   "texto": "Boa noite, gente!",
+   "recorte": true
+  },
+  {
+   "id": "e1",
+   "lingua": "en",
+   "texto": "Turn on the light",
+   "recorte": true
+  },
+  {
+   "id": "e2",
+   "lingua": "en",
+   "texto": "Turn off the TV",
+   "recorte": true
+  },
+  {
+   "id": "e3",
+   "lingua": "en",
+   "texto": "Where's the remote?",
+   "recorte": true
+  },
+  {
+   "id": "e4",
+   "lingua": "en",
+   "texto": "Close the door",
+   "recorte": true
+  },
+  {
+   "id": "e5",
+   "lingua": "en",
+   "texto": "Open the window",
+   "recorte": true
+  },
+  {
+   "id": "e6",
+   "lingua": "en",
+   "texto": "It's cold in here",
+   "recorte": true
+  },
+  {
+   "id": "e7",
+   "lingua": "en",
+   "texto": "I'm in the shower",
+   "recorte": true
+  },
+  {
+   "id": "e8",
+   "lingua": "en",
+   "texto": "Wake up!",
+   "recorte": true
+  },
+  {
+   "id": "e9",
+   "lingua": "en",
+   "texto": "Make your bed",
+   "recorte": true
+  },
+  {
+   "id": "e10",
+   "lingua": "en",
+   "texto": "Take off your shoes",
+   "recorte": true
+  },
+  {
+   "id": "e11",
+   "lingua": "en",
+   "texto": "Do the dishes",
+   "recorte": true
+  },
+  {
+   "id": "e12",
+   "lingua": "en",
+   "texto": "Dinner's ready!",
+   "recorte": true
+  },
+  {
+   "id": "e13",
+   "lingua": "en",
+   "texto": "Come and eat!",
+   "recorte": true
+  },
+  {
+   "id": "e14",
+   "lingua": "en",
+   "texto": "Good night, everyone!",
+   "recorte": true
+  }
+ ]
+}

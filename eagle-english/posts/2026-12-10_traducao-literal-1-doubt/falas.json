@@ -1,0 +1,14 @@
+{
+ "vozes": {"pt": "Achird", "en": "Achird"},
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {"id": "gancho", "lingua": "pt", "tipo_gancho": "emocao", "texto": "Dá um frio na barriga quando o gringo faz cara de confuso, né? Muitas vezes é por causa dessa frase:"},
+  {"id": "e1", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "I have a doubt."},
+  {"id": "p2", "lingua": "pt", "texto": "Em português, dúvida é normal. Mas em inglês, doubt soa como desconfiança. Pra fazer uma pergunta, o certo é:"},
+  {"id": "e2", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "I have a question."},
+  {"id": "p3", "lingua": "pt", "texto": "Tenho uma pergunta. E pra pedir licença antes, fica ainda melhor:"},
+  {"id": "e3", "lingua": "en", "modelo": "gemini-3.8-flash-lite-tts", "texto": "Can I ask a question?"},
+  {"id": "p4", "lingua": "pt", "texto": "Posso fazer uma pergunta? Agora repete comigo a versão certa:"},
+  {"id": "p5", "lingua": "pt", "texto": "Comenta question se você também falava assim!"}
+ ]
+}

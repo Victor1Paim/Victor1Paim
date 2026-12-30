@@ -1,0 +1,53 @@
+{
+ "vozes": {
+  "pt": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Três questões de matemática que caíram no Enem 2025. Quantas você acerta?"
+  },
+  {
+   "id": "q1",
+   "lingua": "pt",
+   "texto": "Primeira. Pediram dez mil litros de gasolina; foram enviados dez mil e duzentos e chegaram nove mil e novecentos. A perda é sempre a mesma. Para receber o dobro, quanto enviar, no mínimo?"
+  },
+  {
+   "id": "r1",
+   "lingua": "pt",
+   "texto": "Letra C, vinte mil e trezentos! Perdeu trezentos litros na viagem. O dobro do pedido é vinte mil, mais os trezentos que se perdem."
+  },
+  {
+   "id": "q2",
+   "lingua": "pt",
+   "texto": "Segunda. Um carro faz duzentos e quarenta quilômetros: metade com gás natural, a dez quilômetros por metro cúbico, a dois reais; metade com gasolina, a oito quilômetros por litro, a três reais. Qual a diferença entre os gastos?"
+  },
+  {
+   "id": "r2",
+   "lingua": "pt",
+   "texto": "Letra D, vinte e um reais! Gás: doze metros cúbicos, vinte e quatro reais. Gasolina: quinze litros, quarenta e cinco. A diferença é vinte e um."
+  },
+  {
+   "id": "q3",
+   "lingua": "pt",
+   "texto": "Terceira. Dez litros de uma solução têm noventa e nove vírgula noventa e cinco por cento de S um. Quantos litros de S um tirar para ficar com noventa e nove vírgula nove por cento?"
+  },
+  {
+   "id": "r3",
+   "lingua": "pt",
+   "texto": "Letra E, cinco litros! O S dois é só cinco mililitros. Para ele virar zero vírgula um por cento, o total cai pela metade: de dez para cinco litros."
+  },
+  {
+   "id": "res",
+   "lingua": "pt",
+   "texto": "Resumo: ache o que não muda, a perda fixa, o rendimento, o S dois, e monte a conta a partir dele."
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Quantas você acertou? Comenta o número. E salva pra revisar!"
+  }
+ ]
+}

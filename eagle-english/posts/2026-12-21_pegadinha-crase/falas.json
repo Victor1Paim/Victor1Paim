@@ -1,0 +1,53 @@
+{
+ "vozes": {
+  "pt": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Três pegadinhas de crase que a banca adora. Quantas você acerta?"
+  },
+  {
+   "id": "q1",
+   "lingua": "pt",
+   "texto": "Primeira: vou à pé para o trabalho. Certo ou errado?"
+  },
+  {
+   "id": "r1",
+   "lingua": "pt",
+   "texto": "Errado! Pé é palavra masculina, e antes de masculino não tem crase: vou a pé."
+  },
+  {
+   "id": "q2",
+   "lingua": "pt",
+   "texto": "Segunda: entreguei o documento à ela. Certo ou errado?"
+  },
+  {
+   "id": "r2",
+   "lingua": "pt",
+   "texto": "Errado! Antes de pronome pessoal, como ela, não vai artigo. Então não tem crase: entreguei a ela."
+  },
+  {
+   "id": "q3",
+   "lingua": "pt",
+   "texto": "Terceira: atendimento de segunda à sexta. Certo ou errado?"
+  },
+  {
+   "id": "r3",
+   "lingua": "pt",
+   "texto": "Errado! Com de, sem artigo, o a também fica sem artigo: de segunda a sexta. Mas com da, vem crase: da segunda à sexta."
+  },
+  {
+   "id": "res",
+   "lingua": "pt",
+   "texto": "Resumindo: antes de masculino e de pronome pessoal, sem crase. De, a, sem crase. Da, à, com crase."
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Comenta quantas você acertou e salva pra revisar!"
+  }
+ ]
+}

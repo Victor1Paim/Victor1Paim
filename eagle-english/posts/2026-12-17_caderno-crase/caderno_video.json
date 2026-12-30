@@ -1,0 +1,51 @@
+{
+ "pagina": "img/pagina.png",
+ "titulo": "Crase em 50 segundos",
+ "fala_titulo": "titulo",
+ "cta": "cta",
+ "respiro": 0.35,
+ "itens": [
+  {
+   "pt": "Crase",
+   "en": "a + a = à",
+   "pron": "preposição + artigo",
+   "a_pt": "p1",
+   "a_en": "e1"
+  },
+  {
+   "pt": "Vou à escola",
+   "en": "ir a + a escola",
+   "pron": "feminino",
+   "a_pt": "p2",
+   "a_en": "e2"
+  },
+  {
+   "pt": "Truque",
+   "en": "troque pelo masculino",
+   "pron": "ao = tem crase",
+   "a_pt": "p3",
+   "a_en": "e3"
+  },
+  {
+   "pt": "Vou à Bahia",
+   "en": "volto da Bahia",
+   "pron": "da = tem crase",
+   "a_pt": "p4",
+   "a_en": "e4"
+  },
+  {
+   "pt": "A partir de hoje",
+   "en": "antes de verbo",
+   "pron": "sem crase",
+   "a_pt": "p5",
+   "a_en": "e5"
+  },
+  {
+   "pt": "Às dez horas",
+   "en": "hora exata",
+   "pron": "tem crase",
+   "a_pt": "p6",
+   "a_en": "e6"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "voz": "ElevenLabs Davi Andrei 2CECaLAGTS5NRGxgbcxr",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Responde antes de eu virar a página: certo ou errado?"
+  },
+  {
+   "id": "q",
+   "lingua": "pt",
+   "texto": "Seria mantida a correção gramatical se o pronome “se” fosse para o início do período, assim: “Se trata”."
+  },
+  {
+   "id": "r",
+   "lingua": "pt",
+   "texto": "Errado! Na norma padrão, não se começa frase com pronome oblíquo átono. O certo é: trata-se."
+  },
+  {
+   "id": "m",
+   "lingua": "pt",
+   "texto": "Essa é uma questão real da Quadrix, com gabarito definitivo. E o material inteiro é assim: um tema por página, pegadinha destacada e treino de certo ou errado."
+  },
+  {
+   "id": "c",
+   "lingua": "pt",
+   "texto": "Comenta seu palpite e toca em Saiba mais."
+  }
+ ]
+}

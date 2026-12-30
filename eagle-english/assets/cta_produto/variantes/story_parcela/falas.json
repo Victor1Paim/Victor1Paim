@@ -1,0 +1,9 @@
+{
+ "vozes": {"pt": "Achird", "en": "Achird"},
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {"id": "c1", "lingua": "pt", "texto": "Ei, você aí! Quer aprender inglês de verdade, sem pagar mensalidade?"},
+  {"id": "c2", "lingua": "pt", "texto": "No Ígol Primeira Classe você paga uma vez só. Dá pra parcelar em até cinco vezes de seis e oitenta e oito no cartão... ou pagar no Pix com dez por cento de desconto. São dez aulas curtinhas, com mapas mentais e a pronúncia escrita."},
+  {"id": "c3", "lingua": "pt", "texto": "Toca no link aqui do story e começa hoje!"}
+ ]
+}

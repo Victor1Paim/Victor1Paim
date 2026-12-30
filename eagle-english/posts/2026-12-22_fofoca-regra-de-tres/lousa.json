@@ -1,0 +1,311 @@
+{
+ "template": "caderno2.html",
+ "respiro": 0.5,
+ "passos": [
+  {
+   "fala": "g",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 420,
+     "s": 90,
+     "c": "r",
+     "txt": "☕ FOFOCA:",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 560,
+     "s": 100,
+     "c": "a",
+     "txt": "REGRA DE TRÊS",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 700,
+     "s": 62,
+     "c": "z",
+     "txt": "o segredo que a banca não conta",
+     "anc": "middle"
+    }
+   ]
+  },
+  {
+   "fala": "p1",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 340,
+     "s": 62,
+     "c": "r",
+     "txt": "DIRETA 📈",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 450,
+     "s": 60,
+     "c": "b",
+     "txt": "3 cadernos = R$ 12",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 550,
+     "s": 60,
+     "c": "b",
+     "txt": "5 cadernos = R$ ?",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "p2",
+   "el": [
+    {
+     "t": "texto",
+     "x": 200,
+     "y": 720,
+     "s": 64,
+     "c": "z",
+     "txt": "cad.",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 560,
+     "y": 720,
+     "s": 64,
+     "c": "z",
+     "txt": "R$",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 200,
+     "y": 830,
+     "s": 72,
+     "c": "b",
+     "txt": "3",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 560,
+     "y": 830,
+     "s": 72,
+     "c": "b",
+     "txt": "12",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 200,
+     "y": 940,
+     "s": 72,
+     "c": "b",
+     "txt": "5",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 560,
+     "y": 940,
+     "s": 72,
+     "c": "b",
+     "txt": "x",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "p3",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1080,
+     "s": 64,
+     "c": "a",
+     "txt": "3x = 12 · 5 = 60",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "p4",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1200,
+     "s": 72,
+     "c": "v",
+     "txt": "x = 20 → R$ 20 ✅",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "p5",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 340,
+     "s": 62,
+     "c": "r",
+     "txt": "INVERSA 🔄",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 450,
+     "s": 58,
+     "c": "b",
+     "txt": "4 pedreiros → 6 dias",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 550,
+     "s": 58,
+     "c": "b",
+     "txt": "8 pedreiros → ? dias",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "p6",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 700,
+     "s": 60,
+     "c": "z",
+     "txt": "+ gente = − dias",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 810,
+     "s": 60,
+     "c": "a",
+     "txt": "multiplica em LINHA",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 920,
+     "s": 68,
+     "c": "b",
+     "txt": "4 · 6 = 8x",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "p7",
+   "el": [
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 1060,
+     "s": 72,
+     "c": "v",
+     "txt": "x = 3 dias ✅",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "res",
+   "apaga": true,
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 360,
+     "s": 110,
+     "c": "r",
+     "txt": "RESUMO",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 560,
+     "s": 60,
+     "c": "b",
+     "txt": "sobem juntas → DIRETA",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 670,
+     "s": 60,
+     "c": "a",
+     "txt": "   multiplica cruzado",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 800,
+     "s": 60,
+     "c": "b",
+     "txt": "uma sobe, outra desce →",
+     "anc": "start"
+    },
+    {
+     "t": "texto",
+     "x": 130,
+     "y": 910,
+     "s": 60,
+     "c": "a",
+     "txt": "   INVERSA: em linha",
+     "anc": "start"
+    }
+   ]
+  },
+  {
+   "fala": "cta",
+   "el": [
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1180,
+     "s": 80,
+     "c": "v",
+     "txt": "Comenta DECIFREI 👇",
+     "anc": "middle"
+    },
+    {
+     "t": "texto",
+     "x": 540,
+     "y": 1310,
+     "s": 72,
+     "c": "z",
+     "txt": "Salva pra revisar ✅",
+     "anc": "middle"
+    }
+   ]
+  }
+ ]
+}

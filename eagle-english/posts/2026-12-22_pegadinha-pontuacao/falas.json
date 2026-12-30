@@ -1,0 +1,53 @@
+{
+ "vozes": {
+  "pt": "Achird"
+ },
+ "modelo": "gemini-3.8-flash-tts",
+ "falas": [
+  {
+   "id": "g",
+   "lingua": "pt",
+   "texto": "Três pegadinhas de vírgula que a banca adora. Quantas você acerta?"
+  },
+  {
+   "id": "q1",
+   "lingua": "pt",
+   "texto": "Primeira: os candidatos aprovados, serão convocados. Certo ou errado?"
+  },
+  {
+   "id": "r1",
+   "lingua": "pt",
+   "texto": "Errado! Não se separa o sujeito do verbo com vírgula: os candidatos aprovados serão convocados."
+  },
+  {
+   "id": "q2",
+   "lingua": "pt",
+   "texto": "Segunda: estude Maria! Certo ou errado?"
+  },
+  {
+   "id": "r2",
+   "lingua": "pt",
+   "texto": "Errado! Maria é vocativo, e vocativo sempre vem com vírgula: estude, Maria!"
+  },
+  {
+   "id": "q3",
+   "lingua": "pt",
+   "texto": "Terceira: eu estudei mas, não passei. Certo ou errado?"
+  },
+  {
+   "id": "r3",
+   "lingua": "pt",
+   "texto": "Errado! A vírgula vem antes do mas, não depois: eu estudei, mas não passei."
+  },
+  {
+   "id": "res",
+   "lingua": "pt",
+   "texto": "Resumindo: sujeito e verbo, sem vírgula. Vocativo, com vírgula. E a vírgula vem antes do mas."
+  },
+  {
+   "id": "cta",
+   "lingua": "pt",
+   "texto": "Comenta quantas você acertou e salva pra revisar!"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "aula": 0,
+ "selo": "NA IMIGRAÇÃO ✈️",
+ "verbo": "IMIGRAÇÃO",
+ "significado": "",
+ "fundo_inicio": 33,
+ "capa": [["What's the purpose of your trip?", "am", "min"], ["uóts dâ pârpâs óv iór tríp", "pr"], ["Você saberia responder? 😬", "vm"]],
+ "passos": [
+  {"pt": "gancho", "caixas": [["What's the purpose of your trip?", "am", "min"], ["uóts dâ pârpâs óv iór tríp", "pr"], ["Você saberia responder? 😬", "vm"]], "bloco": 1},
+  {"en": "e1", "vezes": 2, "caixas": [["What's the purpose of your trip?", "am", "min"], ["uóts dâ pârpâs óv iór tríp", "pr"], ["Qual o motivo da viagem?", "br"]], "pausa": 0.4},
+  {"pt": "p2", "caixas": [["1️⃣ O MOTIVO", "vm"]]},
+  {"en": "e2", "vezes": 2, "caixas": [["I'm here on vacation.", "am", "min"], ["áim rír ón veikêishân", "pr"], ["Estou aqui de férias.", "br"]], "pausa": 0.4},
+  {"pt": "p3", "caixas": [["2️⃣ QUANTO TEMPO", "vm"]]},
+  {"en": "e3", "vezes": 2, "caixas": [["I'll stay for ten days.", "am", "min"], ["áil stêi fór tén dêis", "pr"], ["Vou ficar dez dias.", "br"]], "pausa": 0.4},
+  {"pt": "p4", "caixas": [["3️⃣ ONDE VAI FICAR", "vm"]]},
+  {"en": "e4", "vezes": 2, "caixas": [["I'm staying at a hotel.", "am", "min"], ["áim stêiin ét a rotél", "pr"], ["Vou ficar num hotel.", "br"]], "pausa": 0.4},
+  {"pt": "p5", "caixas": [["RESPOSTA COMPLETA ✅", "vm"]], "bloco": 1},
+  {"en": "e2", "caixas": [["I'm here on vacation.", "am", "min"], ["áim rír ón veikêishân", "pr"]], "pausa": 0.2},
+  {"en": "e3", "caixas": [["I'll stay for ten days.", "am", "min"], ["áil stêi fór tén dêis", "pr"]], "pausa": 0.2},
+  {"en": "e4", "caixas": [["I'm staying at a hotel.", "am", "min"], ["áim stêiin ét a rotél", "pr"]], "pausa": 0.5},
+  {"pt": "p6", "fim": "COMENTA\n“VIAGEM” ✈️👇", "bloco": 1}
+ ]
+}
