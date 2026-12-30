@@ -11,7 +11,7 @@
   <meta property="og:title" content="Eventos e buffet · Barra Deck"><meta property="og:description" content="Escolha o cardápio, diga quantas pessoas e veja a estimativa na hora."><meta property="og:image" content="og.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=f699ed2e">
 </head>
 <body>
 <a class="skip" href="#cardapios">Pular para os cardápios</a>
@@ -24,6 +24,7 @@
   <section class="sec" id="cardapios"><div class="w"><header class="sec__h"><h2>Escolha o clima da festa</h2><p>Valores por pessoa para eventos no clube, na opção sem bebida alcoólica.</p></header>
     <div class="filtros" role="group" aria-label="Filtrar cardápios"><button type="button" data-filtro="todos" aria-pressed="true">Todos</button><button type="button" data-filtro="almoco" aria-pressed="false">Almoços</button><button type="button" data-filtro="festa" aria-pressed="false">Coquetel e boteco</button><button type="button" data-filtro="manha" aria-pressed="false">Café da manhã</button></div>
     <div class="cards cards--todos" data-cards></div></div></section>
+  <section class="estica" data-estica><div class="estica__p"><div class="estica__q"><picture><source media="(max-width:700px)" srcset="assets/img/eventos/bandeja-800.webp"><img src="assets/img/eventos/bandeja-1600.webp" alt="Mini empratados prontos para servir" width="1600" height="1067" loading="lazy"></picture></div><div class="estica__t"><div class="w"><h2>Da cozinha direto para a festa</h2><p>Preparado pela nossa equipe e servido na hora certa.</p></div></div></div></section>
   <section class="sec incl" id="incluso"><div class="w"><div><h2>Você cuida dos convidados</h2><dl><dt>Equipe</dt><dd>Garçons, cozinheiro e copeiro. No churrasco, o churrasqueiro também vai.</dd><dt>Material</dt><dd>Talheres, pratos, copos e taças.</dd><dt>Bebidas</dt><dd>Água, sucos e refrigerantes em todos os cardápios. Cerveja, chopp ou open bar, se você quiser.</dd><dt>Comida</dt><dd>Da entrada à sobremesa, feita pela cozinha do Barra Deck.</dd></dl></div>
     <figure><img src="assets/img/eventos/tabua.webp" alt="Tábua de frios servida em evento" width="1000" height="800" loading="lazy"><img src="assets/img/eventos/empratado.webp" alt="Mini empratados com ovo de codorna" width="1000" height="800" loading="lazy"><img src="assets/img/eventos/chopp.webp" alt="Garçom com bandeja de chopp" width="1000" height="800" loading="lazy"><img src="assets/img/eventos/caldinho.webp" alt="Caldinhos cremosos com cebolinha" width="1000" height="800" loading="lazy"><img src="assets/img/eventos/salgados.webp" alt="Salgados assados" width="1000" height="800" loading="lazy"></figure></div></section>
   <section class="sec montar" id="montar"><div class="w"><header class="sec__h"><h2>Monte seu evento</h2><p>Leva um minuto. Nada é pago aqui: o pedido vai para o nosso WhatsApp e a equipe confirma tudo com você.</p></header>
@@ -48,6 +49,7 @@
     <details><summary>Preciso pagar pelo site?</summary><p>Não. O pagamento é combinado com a equipe, de preferência por transferência.</p></details></div></section>
 </main>
 <footer><div class="w"><p>No Clube da Aeronáutica da Barra da Tijuca · Av. Rachel de Queiroz, s/n · Rio de Janeiro – RJ</p><p><a href="https://wa.me/5521981716022" target="_blank" rel="noopener">WhatsApp (21) 98171-6022</a></p><p class="fino">Algumas fotos de pratos são ilustrativas.</p></div></footer>
-<dialog class="dlg" data-dlg aria-labelledby="dt"><header><h2 id="dt" data-dlg-t></h2><button class="x" type="button" data-fechar aria-label="Fechar">×</button></header><div class="dlg__c" data-dlg-c tabindex="0"></div><footer><button class="btn btn--cobre" type="button" data-dlg-e>Escolher este cardápio</button></footer></dialog>
-<script src="assets/js/dados.js"></script><script src="assets/js/app.js"></script>
+<div class="sacola" data-sacola aria-live="polite"><img class="sacola__f" data-sacola-f alt="" width="48" height="48"><div class="sacola__t"><b data-sacola-t></b><span data-sacola-d></span></div><a class="btn btn--cobre" href="#montar">Continuar</a></div>
+<dialog class="dlg" data-dlg aria-labelledby="dt"><img class="dlg__f" data-dlg-f alt="" width="960" height="640"><header><h2 id="dt" data-dlg-t></h2><button class="x" type="button" data-fechar aria-label="Fechar">×</button></header><div class="dlg__c" data-dlg-c tabindex="0"></div><footer><button class="btn btn--cobre" type="button" data-dlg-e>Escolher este cardápio</button></footer></dialog>
+<script src="assets/js/dados.js?v=9d7c4e28"></script><script src="assets/js/efeitos.js?v=65f861fa"></script><script src="assets/js/app.js?v=d54fcc92"></script>
 </body></html>

@@ -33,3 +33,8 @@
 ## Barra Deck — arquivos de produção (regra do cliente, 21/12/2026)
 - Folhas de produção, listas de retirada/entrega e planilhas da cozinha **nunca** mostram valores (R$, total, taxa, preço). Só itens, quantidades, horários, clientes e observações.
 - Fluxo combinado: o cliente vai criar uma pasta nova no Drive só com pedidos conferidos e confirmados; a divisão final da produção é feita a partir dela.
+
+## Efeitos de site que ele gosta (30/12/2026, "estilo Apple")
+- Clique com resposta (onda no ponto do toque + mola), foto voando para o carrinho, página/cartão que estica até virar a tela, foto que estica na rolagem.
+- Código pronto e sem biblioteca: `projetos/barra-deck-eventos/assets/js/efeitos.js` (respeita `prefers-reduced-motion`).
+- Os vídeos de referência não estão nesta sessão; pedir de novo se precisar.

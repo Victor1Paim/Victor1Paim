@@ -5,6 +5,7 @@
   const reais = (v) => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
   const BEB = { sem: 'Sem bebida alcoólica', com: 'Com bebida alcoólica', open: 'Open bar' };
   const f = $('[data-form]'), dlg = $('[data-dlg]');
+  let voando = false;
   const atual = () => M.find((m) => m.id === f.cardapio.value);
 
   // Cartões
@@ -21,8 +22,18 @@
 
   // Detalhe do cardápio
   const lista = (t, l) => `<section><h3>${t}</h3><ul>${l.map((x) => `<li>${x}</li>`).join('')}</ul></section>`;
-  function ver(id) {
+  const cartao = (id) => $(`[data-ver="${id}"]`).closest('.card');
+  let aberto = null;
+  function ver(id) { aberto = id; FX.esticar(cartao(id), dlg, () => abrir(id)); }
+  function fechar() {
+    if (!dlg.open) return Promise.resolve();
+    const c = aberto && cartao(aberto);
+    return FX.esticar(dlg, c && !c.hidden ? c : null, () => dlg.close());
+  }
+  dlg.addEventListener('cancel', (e) => { e.preventDefault(); fechar(); });
+  function abrir(id) {
     const m = M.find((x) => x.id === id);
+    $('[data-dlg-f]').src = `assets/img/cardapios/${id}.webp`;
     $('[data-dlg-t]').textContent = m.nome;
     $('[data-dlg-c]').innerHTML = `<table class="precos"><caption>Valor por pessoa, em eventos no clube</caption>${Object.entries(m.preco).map(([k, v]) => `<tr><th scope="row">${m.alcool ? BEB[k] : 'Completo'}</th><td>${reais(v)}</td></tr>`).join('')}</table>
       <div class="partes">${m.partes.map(([t, l]) => lista(t, l)).join('')}${(m.escolhas || []).map((e) => lista(`${e.nome} (escolha ${e.max})`, e.itens)).join('')}
@@ -30,15 +41,28 @@
     $('[data-dlg-e]').dataset.escolher = id;
     dlg.showModal(); $('[data-dlg-c]').scrollTop = 0;
   }
-  function escolher(id) {
-    if (dlg.open) dlg.close();
+  const sacola = $('[data-sacola]');
+  let montando = false;
+  function mostrarSacola() { sacola.classList.toggle('on', !!atual() && !montando && !dlg.open); }
+  async function escolher(id) {
+    await fechar();
+    voando = true;
     f.cardapio.value = id; mudarCardapio(); atualizar();
-    $('#montar').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    const m = atual(), foto = $('img', cartao(id)), alvo = $('[data-sacola-f]');
+    const novo = `assets/img/cardapios/${id}.webp`;
+    $('[data-sacola-t]').textContent = m.nome;
+    $$('.card').forEach((c) => c.classList.toggle('escolhido', c === cartao(id)));
+    mostrarSacola();
+    // espera a barra subir para a foto cair no lugar certo
+    if (!sacola.dataset.pronta) { sacola.dataset.pronta = 1; await new Promise((r) => setTimeout(r, 260)); }
+    await FX.voar(foto, alvo);
+    voando = false; alvo.src = novo; FX.quicar(alvo);
   }
+  new IntersectionObserver(([x]) => { montando = x.isIntersecting; mostrarSacola(); }, { rootMargin: '0px 0px -25% 0px' }).observe($('#montar'));
   document.addEventListener('click', (e) => {
     const v = e.target.closest('[data-ver]'), s = e.target.closest('[data-escolher]');
     if (v) ver(v.dataset.ver); else if (s) escolher(s.dataset.escolher);
-    else if (e.target.closest('[data-fechar]') || e.target === dlg) dlg.close();
+    else if (e.target.closest('[data-fechar]') || e.target === dlg) fechar();
   });
 
   // Simulador
@@ -62,6 +86,7 @@
     else if (n < MIN) { t.textContent = `Mínimo de ${MIN} pessoas`; d.textContent = `Informe ${MIN} pessoas ou mais para ver a estimativa.`; }
     else if (!noClube()) { t.textContent = 'Valor sob consulta'; d.textContent = 'Eventos fora do clube têm orçamento próprio. Envie o pedido e a equipe responde pelo WhatsApp.'; }
     else { const p = m.preco[f.bebida.value]; t.textContent = reais(p * n); d.textContent = `${m.nome}${m.alcool ? ', ' + BEB[f.bebida.value].toLowerCase() : ''}: ${n} pessoas × ${reais(p)}`; }
+    if (m) { $('[data-sacola-t]').textContent = m.nome; if (!voando) $('[data-sacola-f]').src = `assets/img/cardapios/${m.id}.webp`; $('[data-sacola-d]').textContent = noClube() && n >= MIN ? `${n} pessoas, ${reais(m.preco[f.bebida.value] * n)}` : 'Monte seu evento'; }
   }
   f.addEventListener('input', (e) => { if (e.target === f.cardapio) mudarCardapio(); atualizar(); });
   $$('[data-passo]').forEach((b) => b.addEventListener('click', () => { f.pessoas.value = Math.max(MIN, pessoas() + +b.dataset.passo); atualizar(); }));
