@@ -29,3 +29,4 @@ footer{background:var(--espresso);color:#E9D3C3;padding-block:44px;font-size:16p
 .card.escolhido{border-color:var(--copper);box-shadow:0 0 0 2px var(--copper)}
 ::view-transition-group(folha),::view-transition-group(foto){animation-duration:.52s;animation-timing-function:cubic-bezier(.3,1.12,.4,1)}::view-transition-old(folha),::view-transition-new(folha){height:100%;object-fit:cover;object-position:top;overflow:clip;border-radius:18px}::view-transition-old(foto),::view-transition-new(foto){height:100%;object-fit:cover}::view-transition-group(foto){z-index:2}
 @media(prefers-reduced-motion:reduce){.estica{height:auto}.estica__p{position:relative;height:80vh}.estica__q{clip-path:none}}
+.seg input,.checks input{z-index:1}
