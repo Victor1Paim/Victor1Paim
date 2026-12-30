@@ -1,5 +1,5 @@
 # Um dia de prato cheio com +100 g de proteína · Reel 18 s (sem fala, música no app)
-Duas versões de gancho para teste A/B: A (geladeira) e B (corredor da academia). O corpo do vídeo é igual.
+Gancho: Duda de corpo inteiro na academia (luz fria). CTA: CARDÁPIO (material ainda a criar, não é a tabela de proteína).
 
 ```
 Um dia de prato cheio com +100 g de proteína 🍳🍗
@@ -11,7 +11,7 @@ Um dia de prato cheio com +100 g de proteína 🍳🍗
 🌙 Ceia: crepioca recheada com atum · ~22 g
 = ~125 g no dia, com comida de verdade
 
-Quer os 5 pratos com as porções? Comenta QUERO que eu te mando no direct 📩
+Quer os 5 pratos com as porções? Comenta CARDÁPIO que eu te mando no direct 📩
 Manda pra amiga que acha que proteína é só whey 🩷
 
 Valores aproximados (TACO/Unicamp). Conteúdo educativo, não é prescrição.
