@@ -12,8 +12,8 @@ CSS="body{margin:0;width:1080px;height:1920px;background:transparent;font-family
 T="<div style='position:absolute;left:70px;right:70px;top:170px;text-shadow:0 2px 14px rgba(0,0,0,.7)'><div style='font-size:34px;font-weight:600;opacity:.85'>{a}</div><div style='font-size:64px;font-weight:800;line-height:1.1;margin:10px 0 14px'>{b}</div><div style='font-size:34px;font-weight:600;opacity:.9'>{c}</div></div>"
 G="<div style='position:absolute;left:70px;right:70px;top:1150px;text-align:center;font-size:72px;font-weight:800;line-height:1.15;text-shadow:0 3px 18px rgba(0,0,0,.8)'>{t}</div>"
 F="""<div style='position:absolute;inset:0;background:#0B1E3B;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 90px'>
-<div style='font-size:58px;font-weight:800;line-height:1.2'>Quer os 5 pratos<br>com as porções?</div>
-<div style='font-size:40px;margin-top:70px;opacity:.85'>Comenta</div><div style='font-size:150px;font-weight:900;color:#2DD4BF;letter-spacing:4px'>QUERO</div>
+<div style='font-size:58px;font-weight:800;line-height:1.2'>Quer o cardápio<br>com as porções?</div>
+<div style='font-size:40px;margin-top:70px;opacity:.85'>Comenta</div><div style='font-size:118px;font-weight:900;color:#2DD4BF;letter-spacing:4px'>CARDÁPIO</div>
 <div style='font-size:40px;opacity:.85'>que eu te mando no direct 📩</div>
 <div style='position:absolute;bottom:200px;left:80px;right:80px;font-size:28px;opacity:.6'>Total ≈ 125 g de proteína no dia · valores aproximados (TACO/Unicamp) · conteúdo educativo, não é prescrição</div></div>"""
 with sync_playwright() as p:
