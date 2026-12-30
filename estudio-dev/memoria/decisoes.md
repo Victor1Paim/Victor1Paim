@@ -31,3 +31,8 @@
 ## 21/12/2026 — Barra Deck: produção do Natal
 - 93 comandas (fotos no Drive) lidas e consolidadas. Planilha e PDF de produção em `estudio-dev/privado/barra-deck-natal-producao/` (fora do git: dados de clientes).
 - Leitura de fotos de comanda: OCR com gpt-5.5 via proxy + checagem soma x total; diferenças nas entregas = taxa de entrega.
+
+## 30/12/2026 — Barra Deck: site de eventos (pós-Réveillon)
+- Preços das 10 propostas valem em 2027 **para eventos no clube**. Fora do clube: consultar no WhatsApp. Mínimo de 30 pessoas.
+- Site mostra "a partir de" por pessoa e estimativa no simulador.
+- Fotos reais do Drive usadas só em ângulos sem rosto reconhecível (sem autorização de imagem confirmada; nada de crianças).

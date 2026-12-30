@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Eventos e buffet na Barra da Tijuca · Barra Deck</title>
+  <meta name="description" content="Festas, confraternizações e eventos de empresa com o Barra Deck. Dez cardápios, a partir de 30 pessoas. Monte seu evento e veja a estimativa na hora.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#2A1409">
+  <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:title" content="Eventos e buffet · Barra Deck"><meta property="og:description" content="Escolha o cardápio, diga quantas pessoas e veja a estimativa na hora."><meta property="og:image" content="og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#cardapios">Pular para os cardápios</a>
+<header class="topo"><div class="w"><a href="#inicio" aria-label="Barra Deck, início"><img src="assets/img/logo.webp" alt="Restaurante Barra Deck" width="738" height="612"></a>
+  <nav aria-label="Seções"><a href="#cardapios">Cardápios</a><a href="#incluso">O que está incluído</a><a href="#duvidas">Dúvidas</a></nav><a class="btn btn--cobre" href="#montar">Montar evento</a></div></header>
+<main id="inicio">
+  <section class="hero"><picture><source media="(max-width:700px)" srcset="assets/img/eventos/salao-900.webp"><img src="assets/img/eventos/salao-1800.webp" alt="Salão cheio durante um evento atendido pelo Barra Deck" width="1800" height="1350" fetchpriority="high"></picture>
+    <div class="w"><h1>Você recebe. <em>A gente serve.</em></h1><p class="lead">Buffet completo para festas, confraternizações e eventos de empresa. Comida, bebida, equipe e material em um só lugar.</p><div class="hero__a"><a class="btn btn--cobre" href="#montar">Montar meu evento</a><a class="btn btn--claro" href="#cardapios">Ver os cardápios</a></div></div></section>
+  <section class="fatos" aria-label="Resumo"><div class="w"><ul><li><b>A partir de 30 pessoas</b>do café da manhã ao open bar</li><li><b>10 cardápios prontos</b>com valor por pessoa</li><li><b>No clube ou no seu espaço</b>fora do clube, valor sob consulta</li></ul></div></section>
+  <section class="sec" id="cardapios"><div class="w"><header class="sec__h"><h2>Escolha o clima da festa</h2><p>Valores por pessoa para eventos no clube, na opção sem bebida alcoólica.</p></header>
+    <div class="filtros" role="group" aria-label="Filtrar cardápios"><button type="button" data-filtro="todos" aria-pressed="true">Todos</button><button type="button" data-filtro="almoco" aria-pressed="false">Almoços</button><button type="button" data-filtro="festa" aria-pressed="false">Coquetel e boteco</button><button type="button" data-filtro="manha" aria-pressed="false">Café da manhã</button></div>
+    <div class="cards cards--todos" data-cards></div></div></section>
+  <section class="sec incl" id="incluso"><div class="w"><div><h2>Você cuida dos convidados</h2><dl><dt>Equipe</dt><dd>Garçons, cozinheiro e copeiro. No churrasco, o churrasqueiro também vai.</dd><dt>Material</dt><dd>Talheres, pratos, copos e taças.</dd><dt>Bebidas</dt><dd>Água, sucos e refrigerantes em todos os cardápios. Cerveja, chopp ou open bar, se você quiser.</dd><dt>Comida</dt><dd>Da entrada à sobremesa, feita pela cozinha do Barra Deck.</dd></dl></div>
+    <figure><img src="assets/img/eventos/tabua.webp" alt="Tábua de frios servida em evento" width="1000" height="800" loading="lazy"><img src="assets/img/eventos/empratado.webp" alt="Mini empratados com ovo de codorna" width="1000" height="800" loading="lazy"><img src="assets/img/eventos/chopp.webp" alt="Garçom com bandeja de chopp" width="1000" height="800" loading="lazy"><img src="assets/img/eventos/caldinho.webp" alt="Caldinhos cremosos com cebolinha" width="1000" height="800" loading="lazy"><img src="assets/img/eventos/salgados.webp" alt="Salgados assados" width="1000" height="800" loading="lazy"></figure></div></section>
+  <section class="sec montar" id="montar"><div class="w"><header class="sec__h"><h2>Monte seu evento</h2><p>Leva um minuto. Nada é pago aqui: o pedido vai para o nosso WhatsApp e a equipe confirma tudo com você.</p></header>
+    <form data-form novalidate><div class="campos">
+      <label class="campo"><span>Tipo de evento</span><select name="tipo"><option>Aniversário</option><option>Confraternização</option><option>Evento de empresa</option><option>Casamento</option><option>Batizado ou chá</option><option>Outro</option></select></label>
+      <label class="campo"><span>Cardápio</span><select name="cardapio"><option value="">Escolha</option></select><small class="erro" data-erro="cardapio"></small></label>
+      <div id="escolhas" data-escolhas></div><small class="erro" data-erro="escolhas" role="alert"></small>
+      <fieldset class="campo" data-bebidas><legend>Bebidas</legend><div class="seg"><label><input type="radio" name="bebida" value="sem" checked><span>Sem álcool</span></label><label><input type="radio" name="bebida" value="com"><span>Com álcool</span></label><label><input type="radio" name="bebida" value="open"><span>Open bar</span></label></div><p class="dica" data-bebidas-dica></p></fieldset>
+      <div class="campo"><span id="lp">Quantas pessoas?</span><div class="passo"><button type="button" data-passo="-5" aria-label="Menos 5 pessoas">−</button><input name="pessoas" type="number" inputmode="numeric" min="30" value="50" aria-labelledby="lp"><button type="button" data-passo="5" aria-label="Mais 5 pessoas">+</button></div><small class="erro" data-erro="pessoas"></small><p class="dica">Mínimo de 30 pessoas.</p></div>
+      <fieldset class="campo"><legend>Onde vai ser?</legend><div class="seg"><label><input type="radio" name="local" value="clube" checked><span>No clube</span></label><label><input type="radio" name="local" value="fora"><span>Em outro lugar</span></label></div></fieldset>
+      <label class="campo" data-bairro hidden><span>Bairro ou endereço do evento</span><input name="bairro" autocomplete="off"></label>
+      <div class="dois"><label class="campo"><span>Data</span><input name="data" type="date"><small class="erro" data-erro="data"></small></label><label class="campo"><span>Horário (opcional)</span><input name="horario" type="time"></label></div>
+      <div class="dois"><label class="campo"><span>Seu nome</span><input name="nome" autocomplete="name"><small class="erro" data-erro="nome"></small></label><label class="campo"><span>Telefone com DDD</span><input name="telefone" type="tel" inputmode="tel" autocomplete="tel"><small class="erro" data-erro="telefone"></small></label></div>
+      <label class="campo"><span>Observações (opcional)</span><textarea name="obs" rows="3" placeholder="Alergias, decoração, horário de chegada"></textarea></label>
+    </div>
+    <aside class="resumo"><div aria-live="polite"><small>Estimativa</small><b data-total></b><p data-total-d></p></div><button class="btn btn--zap" type="submit">Pedir orçamento no WhatsApp</button><p class="fino" data-manual hidden>O WhatsApp não abriu? <a href="#" target="_blank" rel="noopener">Toque aqui para enviar</a>.</p><p class="fino">Estimativa para eventos no clube. Data e valor final dependem da confirmação da equipe.</p></aside></form></div></section>
+  <section class="sec faq" id="duvidas"><div class="w"><header class="sec__h"><h2>Antes de pedir</h2></header>
+    <details><summary>Qual é o mínimo de pessoas?</summary><p>30 pessoas.</p></details>
+    <details><summary>Vocês fazem evento fora do clube?</summary><p>Sim. O valor depende do local e é consultado pelo WhatsApp. No formulário, marque "Em outro lugar" e informe o bairro.</p></details>
+    <details><summary>O valor do site é o final?</summary><p>É uma estimativa para eventos no clube. O valor pode ser ajustado pela quantidade de pessoas, e a proposta final é enviada pela equipe.</p></details>
+    <details><summary>Por quanto tempo vale a proposta?</summary><p>Uma semana a partir do envio.</p></details>
+    <details><summary>Preciso pagar pelo site?</summary><p>Não. O pagamento é combinado com a equipe, de preferência por transferência.</p></details></div></section>
+</main>
+<footer><div class="w"><p>No Clube da Aeronáutica da Barra da Tijuca · Av. Rachel de Queiroz, s/n · Rio de Janeiro – RJ</p><p><a href="https://wa.me/5521981716022" target="_blank" rel="noopener">WhatsApp (21) 98171-6022</a></p><p class="fino">Algumas fotos de pratos são ilustrativas.</p></div></footer>
+<dialog class="dlg" data-dlg aria-labelledby="dt"><header><h2 id="dt" data-dlg-t></h2><button class="x" type="button" data-fechar aria-label="Fechar">×</button></header><div class="dlg__c" data-dlg-c tabindex="0"></div><footer><button class="btn btn--cobre" type="button" data-dlg-e>Escolher este cardápio</button></footer></dialog>
+<script src="assets/js/dados.js"></script><script src="assets/js/app.js"></script>
+</body></html>
